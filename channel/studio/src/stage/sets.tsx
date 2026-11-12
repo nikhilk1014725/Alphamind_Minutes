@@ -2,6 +2,7 @@ import React from 'react';
 import {C, W, H} from './theme';
 import {Stars, HangingLamp, HangingCloud, Flame} from './fx';
 import {Layer} from './Stage';
+import {gradeAt} from './grade';
 
 const arch = (cx: number, base: number, w: number, h: number) =>
   `M${cx - w / 2} ${base} L${cx - w / 2} ${base - h * 0.55} Q${cx - w / 2} ${base - h * 0.85} ${cx} ${base - h} Q${cx + w / 2} ${base - h * 0.85} ${cx + w / 2} ${base - h * 0.55} L${cx + w / 2} ${base} Z`;
@@ -90,14 +91,19 @@ const Gallery: React.FC<{x: number; flip?: boolean}> = ({x, flip}) => (
   </g>
 );
 
-export const ArenaBack: React.FC = () => (
+export const ArenaBack: React.FC<{g?: number}> = ({g = 1}) => {
+  const k = gradeAt(g);
+  return (
   <g>
+    <defs>
+      <linearGradient id="skyG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={k.top} /><stop offset="0.55" stopColor={k.mid} /><stop offset="1" stopColor={k.bot} /></linearGradient>
+    </defs>
     <Layer depth={0.15}>
-      <rect x={-900} y={-400} width={W + 1800} height={H + 800} fill="url(#skyDay)" />
-      <circle cx={960} cy={250} r={230} fill="url(#sunGlow)" /><circle cx={960} cy={250} r={64} fill="#fff3c4" />
+      <rect x={-900} y={-400} width={W + 1800} height={H + 800} fill="url(#skyG)" />
+      <circle cx={960} cy={k.sunY} r={230} fill="url(#sunGlow)" /><circle cx={960} cy={k.sunY} r={64} fill={k.sun} />
     </Layer>
     <Layer depth={0.35}>
-      <path d="M-300 640 L100 450 L420 560 L760 400 L1100 560 L1440 430 L1800 560 L2200 640 Z" fill="#c9895a" stroke={C.ink} strokeWidth={4} opacity={0.85} />
+      <path d="M-300 640 L100 450 L420 560 L760 400 L1100 560 L1440 430 L1800 560 L2200 640 Z" fill={k.hill} stroke={C.ink} strokeWidth={3} opacity={0.85} />
     </Layer>
     <Layer depth={0.7}>
       <Gallery x={-10} /><Gallery x={1930} flip />
@@ -107,11 +113,12 @@ export const ArenaBack: React.FC = () => (
       <rect x={-300} y={640} width={W + 600} height={H - 560} fill="url(#sand)" />
       <path d="M-300 650 H2200" stroke={C.goldDeep} strokeWidth={4} opacity={0.6} />
       {/* target pole */}
-      <rect x={1590} y={420} width={14} height={260} fill={C.goldDeep} stroke={C.ink} strokeWidth={4} />
+      <rect x={1590} y={420} width={14} height={260} fill={C.goldDeep} stroke={C.ink} strokeWidth={3} />
       <circle cx={1597} cy={410} r={34} fill={C.cream} stroke={C.ink} strokeWidth={3} /><circle cx={1597} cy={410} r={20} fill={C.velvetLit} /><circle cx={1597} cy={410} r={8} fill={C.ink} />
       {/* viewing dais */}
       <rect x={700} y={604} width={520} height={30} fill={C.goldDeep} stroke={C.ink} strokeWidth={3} />
       <rect x={740} y={574} width={440} height={34} fill={C.gold} stroke={C.ink} strokeWidth={3} />
     </Layer>
   </g>
-);
+  );
+};

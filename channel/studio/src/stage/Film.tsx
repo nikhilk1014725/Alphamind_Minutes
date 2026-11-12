@@ -3,6 +3,8 @@ import {AbsoluteFill, Audio, Sequence, interpolate, staticFile, useCurrentFrame,
 import {Timeline} from '../Short';
 import {StagePilot} from './Pilot';
 import {C} from './theme';
+import {ShotTrack, Plaque, chaptersFrom, curtainOpen, ScreenOverlay} from './shots';
+import {KARNA_SHOTS, TITLES} from './karna';
 
 // EpicFilm: the long film (1920x1080) and its Shorts (1080x1920) from one timeline. Chapters pick a scene from SCENES;
 // small English subtitles are drawn at the bottom from each line's `cap`. Voice = public/<id>/voice.wav (Hindi narration).
@@ -24,13 +26,30 @@ const Subtitle: React.FC<{text: string; format: 'film' | 'short'}> = ({text, for
   </div>
 );
 
+const SHOTS: Record<string, typeof KARNA_SHOTS> = {'film-m04-karna': KARNA_SHOTS};
+
 export const FilmVideo: React.FC<FilmProps> = ({id, format, timeline, mute}) => {
   const f = useCurrentFrame();
-  const {fps} = useVideoConfig();
+  const {fps, width, height} = useVideoConfig();
   if (!timeline) return <AbsoluteFill style={{background: '#000'}} />;
   const t = f / fps;
-  const chapters: Chapter[] = timeline.chapters && timeline.chapters.length ? timeline.chapters : [{start: 0, end: timeline.duration, scene: 'pilot'}];
   const line = timeline.lines.find((l) => t >= l.start && t < l.next);
+  const shots = SHOTS[id];
+  if (shots) {
+    const lines = timeline.lines as unknown as {scene: string; start: number; end: number}[];
+    const chapters = chaptersFrom(lines, timeline.duration, TITLES);
+    const ch = chapters.find((c) => t >= c.start && t < c.end);
+    return (
+      <AbsoluteFill style={{background: '#0d0710'}}>
+        <ShotTrack shots={shots} duration={timeline.duration} fallback={<StagePilot format={format} />} />
+        <ScreenOverlay width={width} height={height} curtains={format === 'film'} open={curtainOpen(t, chapters, timeline.duration)} />
+        {ch && <Plaque hi={ch.hi} en={ch.en} t={t - ch.start - 0.5} />}
+        {line && <Subtitle text={line.cap} format={format} />}
+        {!mute && <Audio src={staticFile(`${id}/voice.wav`)} />}
+      </AbsoluteFill>
+    );
+  }
+  const chapters: Chapter[] = timeline.chapters && timeline.chapters.length ? timeline.chapters : [{start: 0, end: timeline.duration, scene: 'pilot'}];
   const fade = interpolate(f, [0, 12], [0, 1], {extrapolateRight: 'clamp'});
   return (
     <AbsoluteFill style={{background: '#0d0710', opacity: fade}}>

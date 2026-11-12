@@ -60,6 +60,14 @@ export const POSES = {
   point: {armL: [8, 6], armR: [84, 4]},
   plead: {armL: [52, 70], armR: [52, 70]},
   guard: {armL: [30, 95], armR: [20, 40]},
+  heart: {armL: [10, 130], armR: [10, 10]},
+  cheer: {armL: [150, 10], armR: [150, 10]},
+  open: {armL: [80, 10], armR: [80, 10]},
+  folded: {armL: [30, 125], armR: [30, 125]},
+  stiff: {armL: [18, 4], armR: [18, 4]},
+  up: {armL: [8, 6], armR: [150, 8]},
+  draw: {armL: [88, 4], armR: [62, 150]},
+  slap: {armL: [25, 115], armR: [25, 115]},
 } as const;
 
 const INK = '#2a140c';
@@ -241,7 +249,7 @@ export const Puppet: React.FC<PuppetProps> = ({kind, x, y, scale = 1, flip, pose
       </g>
       {/* upper body */}
       <g transform={`rotate(${pose.lean} 0 -300)`}>
-        <Arm x={flip ? 62 : -62} side={1} a={pose.armL} skin={k.skin} band={C.gold} staff={false} />
+        <Arm x={-62} side={1} a={pose.armL} skin={k.skin} band={C.gold} staff={false} />
         {/* torso */}
         <path d={torso} fill={kind === 'queen' ? k.cloth : k.skin} {...OUT} />
         <path d={torso} fill="url(#clothShade)" opacity={kind === 'queen' ? 1 : 0.8} />
@@ -283,7 +291,7 @@ export const Puppet: React.FC<PuppetProps> = ({kind, x, y, scale = 1, flip, pose
         <path d={`M${-half + 4} -318 Q0 -308 ${half - 4} -318 L${half - 6} -298 Q0 -288 ${-half + 6} -298 Z`} fill={C.gold} {...OUT} />
         <path d={`M${-half + 4} -318 Q0 -308 ${half - 4} -318 L${half - 6} -298 Q0 -288 ${-half + 6} -298 Z`} fill="url(#clothShade)" />
         <circle cx={0} cy={-304} r={6} fill={C.velvetLit} {...THIN} />
-        <Arm x={flip ? -62 : 62} side={-1} a={pose.armR} skin={k.skin} band={C.gold} staff={kind === 'sage'} bow={kind === 'warrior'} />
+        <Arm x={62} side={-1} a={pose.armR} skin={k.skin} band={C.gold} staff={kind === 'sage'} bow={kind === 'warrior'} />
         <g transform={`translate(0 -496) rotate(${pose.head} 0 30)`}>
           <Head kind={kind} skin={k.skin} accent={k.accent} mouth={pose.mouth} blink={pose.blink} />
         </g>
