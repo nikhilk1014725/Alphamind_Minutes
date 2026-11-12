@@ -1,0 +1,1030 @@
+{
+ "id": "film-m04-karna",
+ "kind": "film",
+ "title": "The Question That Made Karna a King | वह सवाल, जिसने कर्ण को अंगराज बना दिया",
+ "topic": "epic",
+ "music": "brand/music/cinematic.wav",
+ "voice": {
+  "engine": "edge",
+  "name": "hi-IN-MadhurNeural"
+ },
+ "chapters": [
+  {
+   "t": "0:00",
+   "en": "The Roar at the Gate",
+   "hi": "दरवाज़े पर गूँज"
+  },
+  {
+   "t": "0:38",
+   "en": "Born in Armour",
+   "hi": "जन्म के साथ कवच"
+  },
+  {
+   "t": "1:17",
+   "en": "Building the Arena",
+   "hi": "रंगभूमि की तैयारी"
+  },
+  {
+   "t": "1:58",
+   "en": "Pupils and Rivals",
+   "hi": "शिष्य और होड़"
+  },
+  {
+   "t": "2:46",
+   "en": "The Princes Take the Field",
+   "hi": "राजकुमार मैदान में"
+  },
+  {
+   "t": "3:22",
+   "en": "Arjuna's Turn",
+   "hi": "अर्जुन की बारी"
+  },
+  {
+   "t": "4:14",
+   "en": "A Mountain Walks In",
+   "hi": "द्वार से आया पर्वत"
+  },
+  {
+   "t": "4:49",
+   "en": "Matching Arjuna",
+   "hi": "अर्जुन के बराबर"
+  },
+  {
+   "t": "5:30",
+   "en": "Two Brothers Face to Face",
+   "hi": "दो भाई, आमने-सामने"
+  },
+  {
+   "t": "6:23",
+   "en": "The Question",
+   "hi": "वह सवाल"
+  },
+  {
+   "t": "7:09",
+   "en": "Duryodhan's Decision",
+   "hi": "दुर्योधन का फ़ैसला"
+  },
+  {
+   "t": "7:54",
+   "en": "A Promise of Friendship",
+   "hi": "मित्रता का वचन"
+  },
+  {
+   "t": "8:44",
+   "en": "The Taunt and the Answer",
+   "hi": "ताना और जवाब"
+  },
+  {
+   "t": "9:43",
+   "en": "The Sun Sets, the Question Stays",
+   "hi": "सूरज ढला, सवाल रह गया"
+  }
+ ],
+ "lines": [
+  {
+   "say": "रंगभूमि में तालियाँ थम चुकी थीं, और बाजे चुप थे।",
+   "cap": "The applause in the arena had stopped, and the instruments were silent.",
+   "scene": "ch01",
+   "id": "01.01",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "सबको लगा कि आज का खेल पूरा हुआ।",
+   "cap": "Everyone felt the day's show was over.",
+   "scene": "ch01",
+   "id": "01.02",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "तभी द्वार की ओर से एक गरज उठी।",
+   "cap": "Then a roar rose from the gate.",
+   "scene": "ch01",
+   "id": "01.03",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "किसी योद्धा के भुजाएँ ठोकने की आवाज़, बादल जैसी।",
+   "cap": "A warrior slapping his arms, a sound like thunder.",
+   "scene": "ch01",
+   "id": "01.04",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "लोग सोचने लगे, क्या पहाड़ फट रहे हैं?",
+   "cap": "People wondered: are the mountains splitting?",
+   "scene": "ch01",
+   "id": "01.05",
+   "mood": "+0%",
+   "pause_after": 0.85
+  },
+  {
+   "say": "यह कहानी उसी योद्धा की है।",
+   "cap": "This is the story of that warrior.",
+   "scene": "ch01",
+   "id": "01.06",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "उस एक दिन में उसे चार चीज़ें मिलेंगी: एक सवाल, एक ताना, एक राज्य, और एक दोस्त।",
+   "cap": "In that one day he would receive four things: a question, a taunt, a kingdom, and a friend.",
+   "scene": "ch01",
+   "id": "01.07",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "पर पहले जानिए, वह आया कहाँ से।",
+   "cap": "But first, where did he come from?",
+   "scene": "ch01",
+   "id": "01.08",
+   "mood": "+0%",
+   "pause_after": 1.0
+  },
+  {
+   "say": "कर्ण की कहानी रंगभूमि से बहुत पहले, उसकी माँ कुंती से शुरू होती है।",
+   "cap": "Karna's story begins long before the arena, with his mother, Kunti.",
+   "scene": "ch02",
+   "id": "02.01",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "कुंती की सेवा से खुश होकर ऋषि दुर्वासा ने उन्हें देवताओं को बुलाने का मंत्र दिया।",
+   "cap": "Pleased with Kunti's service, the sage Durvasa gave her a mantra to call the gods.",
+   "scene": "ch02",
+   "id": "02.02",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "तब वे कुँवारी थीं, और उत्सुकता में उन्होंने सूर्य देव को बुला लिया।",
+   "cap": "She was still unmarried, and out of curiosity she called the Sun god.",
+   "scene": "ch02",
+   "id": "02.03",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "उन्हें एक बेटा हुआ, जन्म से ही कवच और कुंडल पहने हुए।",
+   "cap": "A son was born, already wearing armour and earrings.",
+   "scene": "ch02",
+   "id": "02.04",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "पर परिवार के डर से कुंती ने उसे पानी में छोड़ दिया।",
+   "cap": "But fearing her family, Kunti set him adrift on the water.",
+   "scene": "ch02",
+   "id": "02.05",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "एक सारथी और उनकी पत्नी राधा ने उसे पाला, और नाम रखा वसुसेन।",
+   "cap": "A charioteer and his wife Radha raised him and named him Vasusena.",
+   "scene": "ch02",
+   "id": "02.06",
+   "mood": "+0%",
+   "pause_after": 1.0
+  },
+  {
+   "say": "उधर हस्तिनापुर में राजकुमारों की शिक्षा पूरी हो चुकी थी।",
+   "cap": "Meanwhile, in Hastinapur, the princes had finished their training.",
+   "scene": "ch03",
+   "id": "03.01",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "द्रोण ने राजा धृतराष्ट्र से कहा, अब इन्हें अपना हुनर दिखाने दीजिए।",
+   "cap": "Drona asked King Dhritarashtra to let them show their skill.",
+   "scene": "ch03",
+   "id": "03.02",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "धृतराष्ट्र खुश हुए, पर मन में एक दर्द था।",
+   "cap": "Dhritarashtra was pleased, yet there was an ache in his heart.",
+   "scene": "ch03",
+   "id": "03.03",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "वे देख नहीं सकते थे।",
+   "cap": "He could not see.",
+   "scene": "ch03",
+   "id": "03.04",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "उन्हें उन लोगों से जलन होती थी, जो उनके बच्चों का हुनर अपनी आँखों से देखेंगे।",
+   "cap": "He envied the people who would see his children's skill with their own eyes.",
+   "scene": "ch03",
+   "id": "03.05",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "द्रोण ने पेड़ों और झाड़ियों से खाली ज़मीन नापी, जहाँ कुएँ और झरने थे।",
+   "cap": "Drona measured open ground, clear of trees and bushes, with wells and springs.",
+   "scene": "ch03",
+   "id": "03.06",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "शुभ दिन पर उन्होंने देवताओं को आहुति दी।",
+   "cap": "On an auspicious day he made offerings to the gods.",
+   "scene": "ch03",
+   "id": "03.06a",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "कारीगरों ने हथियारों से सजा बड़ा मंच बनाया, और नगर वालों ने मचान और तंबू लगाए।",
+   "cap": "Artisans built a large stage furnished with weapons, and townsfolk raised platforms and tents.",
+   "scene": "ch03",
+   "id": "03.07",
+   "mood": "+0%",
+   "pause_after": 1.0
+  },
+  {
+   "say": "द्रोणाचार्य से बहुत से राजकुमार पढ़ते थे, राधा के पाले बेटे कर्ण भी।",
+   "cap": "Many princes studied under Drona, and so did Radha's adopted son, Karna.",
+   "scene": "ch04",
+   "id": "04.01",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "कर्ण को अर्जुन से जलन थी, और दुर्योधन के सहारे वह अक्सर उसे ललकारता था।",
+   "cap": "Karna was jealous of Arjuna, and, backed by Duryodhan, often challenged him.",
+   "scene": "ch04",
+   "id": "04.02",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "एक दिन द्रोण ने पेड़ पर नकली चिड़िया रखी, और सबसे उसका सिर काटने को कहा।",
+   "cap": "One day Drona set an artificial bird on a tree and told them to cut off its head.",
+   "scene": "ch04",
+   "id": "04.03",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "हर शिष्य से वे पूछते, तुम्हें क्या दिख रहा है?",
+   "cap": "He asked each pupil: what do you see?",
+   "scene": "ch04",
+   "id": "04.04",
+   "mood": "+0%",
+   "pause_after": 0.85
+  },
+  {
+   "say": "जवाब मिला, पेड़, आप, भाई, और चिड़िया।",
+   "cap": "The answer: the tree, you, my brothers, and the bird.",
+   "scene": "ch04",
+   "id": "04.05",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "अर्जुन ने कहा, मुझे सिर्फ़ चिड़िया का सिर दिखता है।",
+   "cap": "Arjuna said: I see only the bird's head.",
+   "scene": "ch04",
+   "id": "04.06",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "यह सुनकर द्रोण के रोंगटे खड़े हो गए, और अर्जुन का तीर सीधा लगा।",
+   "cap": "At those words the hair on Drona's body stood on end, and Arjuna's arrow struck true.",
+   "scene": "ch04",
+   "id": "04.07",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "द्रोण को यक़ीन हो गया कि अर्जुन की बराबरी कोई नहीं कर पाएगा।",
+   "cap": "Drona became sure that no one would ever equal Arjuna.",
+   "scene": "ch04",
+   "id": "04.08",
+   "mood": "+0%",
+   "pause_after": 1.0
+  },
+  {
+   "say": "प्रदर्शन का दिन आया।",
+   "cap": "The day of the display came.",
+   "scene": "ch05",
+   "id": "05.01",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "भीष्म और कृपाचार्य को आगे रखकर राजा मंडप में पहुँचे।",
+   "cap": "The king arrived, with Bhishma and Kripa walking ahead.",
+   "scene": "ch05",
+   "id": "05.02",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "गांधारी, कुंती और राजघराने की स्त्रियाँ ऊँचे मंचों पर बैठीं।",
+   "cap": "Gandhari, Kunti and the royal women took their seats on the platforms.",
+   "scene": "ch05",
+   "id": "05.03",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "सोने से सजे मंच पर मोतियों की लड़ियाँ झूल रही थीं।",
+   "cap": "Strings of pearls hung from the gold-decked stage.",
+   "scene": "ch05",
+   "id": "05.03a",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "फिर सफ़ेद वस्त्रों में द्रोण आए, अपने बेटे अश्वत्थामा के साथ।",
+   "cap": "Then Drona entered in white, with his son Ashwatthama.",
+   "scene": "ch05",
+   "id": "05.04",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "युधिष्ठिर सबसे आगे, बाकी राजकुमार उम्र के क्रम में।",
+   "cap": "Yudhishthira first, the other princes behind in order of age.",
+   "scene": "ch05",
+   "id": "05.04a",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "राजकुमारों ने घोड़े दौड़ाए, निशाने भेदे, और लोग कह उठे, वाह, वाह।",
+   "cap": "The princes rode, hit their marks, and the crowd cried: well done.",
+   "scene": "ch05",
+   "id": "05.05",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "राजा देख नहीं सकते थे, इसलिए विदुर उन्हें हर करतब सुनाते थे।",
+   "cap": "The king could not see, so Vidura described every feat to him.",
+   "scene": "ch05",
+   "id": "05.05a",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "फिर भीम और दुर्योधन गदा लेकर उतरे, और भीड़ दो हिस्सों में बँट गई।",
+   "cap": "Then Bhima and Duryodhan came down with maces, and the crowd split in two.",
+   "scene": "ch05",
+   "id": "05.06",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "शोर बढ़ा, तो द्रोण ने अश्वत्थामा से कहा, दोनों को रोको।",
+   "cap": "As the noise grew, Drona told Ashwatthama: hold them apart.",
+   "scene": "ch05",
+   "id": "05.07",
+   "mood": "+0%",
+   "pause_after": 1.0
+  },
+  {
+   "say": "द्रोण ने बाजे रुकवाए, और गहरी आवाज़ में कहा, अब अर्जुन को देखो।",
+   "cap": "Drona stopped the music and said in a deep voice: now behold Arjuna.",
+   "scene": "ch06",
+   "id": "06.01",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "वह मुझे अपने बेटे से भी प्यारा है।",
+   "cap": "He is dearer to me than my own son.",
+   "scene": "ch06",
+   "id": "06.02",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "सुनहरा कवच पहने अर्जुन उतरा, तो शंख बज उठे।",
+   "cap": "In golden armour Arjuna stepped in, and conches sounded.",
+   "scene": "ch06",
+   "id": "06.03",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "लोग पुकार उठे, यह कुंती का पुत्र है, कुरुओं का रक्षक।",
+   "cap": "The people cried: Kunti's son, protector of the Kurus.",
+   "scene": "ch06",
+   "id": "06.04",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "कुंती की आँखों से आँसू बह निकले।",
+   "cap": "Tears flowed from Kunti's eyes.",
+   "scene": "ch06",
+   "id": "06.05",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "धृतराष्ट्र ने पूछा, यह कैसा शोर है? विदुर ने बताया, अर्जुन आया है।",
+   "cap": "Dhritarashtra asked: what is this uproar? Vidura said: Arjuna has come.",
+   "scene": "ch06",
+   "id": "06.06",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "अर्जुन ने अस्त्रों से आग, पानी, हवा, बादल और पहाड़ रचे, और फिर ओझल कर दिए।",
+   "cap": "With his weapons Arjuna made fire, water, wind, clouds and mountains, then made them vanish.",
+   "scene": "ch06",
+   "id": "06.07",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "चलते हुए लोहे के सूअर के मुँह में उसने एक साथ पाँच तीर डाले।",
+   "cap": "Into the mouth of a moving iron boar he sent five arrows at once.",
+   "scene": "ch06",
+   "id": "06.08",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "रस्सी पर झूलते गाय के सींग के खोखल में, इक्कीस तीर।",
+   "cap": "Into the hollow of a cow's horn swinging on a rope, twenty-one arrows.",
+   "scene": "ch06",
+   "id": "06.09",
+   "mood": "+0%",
+   "pause_after": 1.0
+  },
+  {
+   "say": "अब लौटते हैं उसी पल पर।",
+   "cap": "Now back to that moment.",
+   "scene": "ch07",
+   "id": "07.01",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "भीड़ ने रास्ता छोड़ा, और कर्ण रंगभूमि में आया।",
+   "cap": "The crowd made way, and Karna stepped into the arena.",
+   "scene": "ch07",
+   "id": "07.02",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "जन्म का कवच, कानों में कुंडल, कंधे पर धनुष, वह चलता हुआ पहाड़ लग रहा था।",
+   "cap": "Birth-armour, earrings, bow on his shoulder: he looked like a walking cliff.",
+   "scene": "ch07",
+   "id": "07.03",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "कथा कहती है, वह सुनहरे ताड़ जितना ऊँचा था, और तेज में सूर्य जैसा।",
+   "cap": "The text says he stood tall as a golden palm and shone like the sun.",
+   "scene": "ch07",
+   "id": "07.04",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "उसने द्रोण और कृपाचार्य को बस हल्का सा प्रणाम किया।",
+   "cap": "He gave Drona and Kripa only a light bow.",
+   "scene": "ch07",
+   "id": "07.05",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "पूरी सभा ठहर गई, और हर नज़र में एक ही सवाल था, यह कौन है?",
+   "cap": "The whole assembly froze, every eye asking one thing: who is he?",
+   "scene": "ch07",
+   "id": "07.06",
+   "mood": "+0%",
+   "pause_after": 1.0
+  },
+  {
+   "say": "कथा कहती है, यह अर्जुन का अनजान भाई था।",
+   "cap": "The text calls him Arjuna's unknown brother.",
+   "scene": "ch08",
+   "id": "08.01",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "कर्ण ने अर्जुन से कहा, जो तुमने किया, मैं उससे बढ़कर करूँगा।",
+   "cap": "Karna told Arjuna: I will do more than you did.",
+   "scene": "ch08",
+   "id": "08.02",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "बात पूरी होते ही सब लोग एक साथ उठ खड़े हुए।",
+   "cap": "Hardly had he spoken when everyone rose together.",
+   "scene": "ch08",
+   "id": "08.02a",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "दुर्योधन का मन खिल उठा, और अर्जुन को शर्म और गुस्से ने घेर लिया।",
+   "cap": "Duryodhan's heart brightened; Arjuna was seized by shame and anger.",
+   "scene": "ch08",
+   "id": "08.03",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "द्रोण की आज्ञा से कर्ण ने वही सब कर दिखाया, जो अर्जुन ने किया था।",
+   "cap": "With Drona's permission, Karna did everything Arjuna had done.",
+   "scene": "ch08",
+   "id": "08.04",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "दुर्योधन ने उसे गले लगाकर कहा, भाग्य से तुम मिल गए। मुझे और कुरु राज्य को आज्ञा दो।",
+   "cap": "Duryodhan embraced him: by good fortune I have found you. Command me and the Kuru kingdom.",
+   "scene": "ch08",
+   "id": "08.05",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "कर्ण ने कहा, मुझे बस तुम्हारी मित्रता चाहिए, और अर्जुन से एक द्वंद्व।",
+   "cap": "Karna said: I want only your friendship, and a duel with Arjuna.",
+   "scene": "ch08",
+   "id": "08.06",
+   "mood": "+0%",
+   "pause_after": 1.0
+  },
+  {
+   "say": "अर्जुन ने कहा, जो बिन बुलाए आता है, वह मेरे हाथों मारा जाएगा।",
+   "cap": "Arjuna said: whoever comes uninvited will be struck down by my hand.",
+   "scene": "ch09",
+   "id": "09.01",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "कर्ण ने कहा, रंगभूमि सबके लिए है, सिर्फ़ तुम्हारे लिए नहीं।",
+   "cap": "Karna said: the arena is for all, not for you alone.",
+   "scene": "ch09",
+   "id": "09.02",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "क्षत्रिय बल को मानता है।",
+   "cap": "A warrior honours strength.",
+   "scene": "ch09",
+   "id": "09.02a",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "बहस कमज़ोरों का काम है। तीरों से बात करो।",
+   "cap": "Argument is for the weak. Speak in arrows.",
+   "scene": "ch09",
+   "id": "09.03",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "तभी बादल घिरे, बिजली कौंधी, और इंद्रधनुष चमका।",
+   "cap": "Then clouds gathered, lightning flashed, and a rainbow shone.",
+   "scene": "ch09",
+   "id": "09.04",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "इंद्र बेटे के प्रेम से देख रहे थे, तो सूर्य ने अपने बेटे के ऊपर से बादल हटा दिए।",
+   "cap": "Indra watched out of love for his son, so the Sun cleared the clouds above his own.",
+   "scene": "ch09",
+   "id": "09.05",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "अर्जुन छाया में रहा, और कर्ण धूप में चमकता रहा।",
+   "cap": "Arjuna stayed in shade; Karna shone in the sunlight.",
+   "scene": "ch09",
+   "id": "09.06",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "सभा दो हिस्सों में बँट गई, और कुंती सब समझकर बेहोश हो गईं।",
+   "cap": "The assembly split in two, and Kunti, understanding everything, fainted.",
+   "scene": "ch09",
+   "id": "09.07",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "विदुर ने चंदन-जल छिड़का, तब उन्हें होश आया।",
+   "cap": "Vidura sprinkled sandal-scented water, and she came to.",
+   "scene": "ch09",
+   "id": "09.08",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "आँख खुली, तो दोनों बेटे कवच पहने आमने-सामने थे, और वे कुछ नहीं कर सकती थीं।",
+   "cap": "She saw both sons in armour, face to face, and she could do nothing.",
+   "scene": "ch09",
+   "id": "09.09",
+   "mood": "+0%",
+   "pause_after": 1.0
+  },
+  {
+   "say": "तब कृपाचार्य आगे आए, जो द्वंद्व के नियम जानते थे।",
+   "cap": "Then Kripa stepped forward; he knew the rules of single combat.",
+   "scene": "ch10",
+   "id": "10.01",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "उन्होंने कहा, अर्जुन कुरु वंश का है।",
+   "cap": "He said: Arjuna is of the Kuru line.",
+   "scene": "ch10",
+   "id": "10.02",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "तुम भी बताओ, तुम्हारे माता-पिता कौन हैं, और तुम किस राजवंश की शोभा हो?",
+   "cap": "You too must tell us who your parents are, and which royal line you adorn.",
+   "scene": "ch10",
+   "id": "10.03",
+   "mood": "+0%",
+   "pause_after": 0.85
+  },
+  {
+   "say": "तब अर्जुन तय करेगा कि लड़े या नहीं।",
+   "cap": "Then Arjuna will decide whether to fight.",
+   "scene": "ch10",
+   "id": "10.04",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "उन्होंने यह भी कहा, राजाओं के बेटे हीन कुल वालों से नहीं लड़ते।",
+   "cap": "He added: sons of kings do not fight men of inglorious lineage.",
+   "scene": "ch10",
+   "id": "10.05",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "कर्ण का सिर झुक गया, और चेहरा बारिश में भीगे, झुके कमल जैसा हो गया।",
+   "cap": "Karna's head bowed, and his face became like a lotus drooping in the rain.",
+   "scene": "ch10",
+   "id": "10.06",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "कथा में उसका कोई जवाब दर्ज नहीं है।",
+   "cap": "The text records no answer from him.",
+   "scene": "ch10",
+   "id": "10.07",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "हमारी नज़र में, उसके पास हुनर था, कवच था, पर जो पहचान सभा माँग रही थी, वह नहीं थी।",
+   "cap": "In our view, he had skill and armour, but not the identity the assembly demanded.",
+   "scene": "ch10",
+   "id": "10.08",
+   "mood": "+0%",
+   "pause_after": 1.0
+  },
+  {
+   "say": "तभी दुर्योधन आगे आया।",
+   "cap": "Then Duryodhan stepped forward.",
+   "scene": "ch11",
+   "id": "11.01",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "उसने कहा, शास्त्रों में तीन तरह के लोग राजा हो सकते हैं।",
+   "cap": "He said: the scriptures name three kinds of people who may claim kingship.",
+   "scene": "ch11",
+   "id": "11.02",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "जो राजवंश में जन्मे हों, जो वीर हों, और जो सेना को आगे ले जाएँ।",
+   "cap": "Those born in a royal line, the brave, and those who lead armies.",
+   "scene": "ch11",
+   "id": "11.03",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "अगर अर्जुन सिर्फ़ राजा से लड़ेगा, तो मैं कर्ण को अंग देश का राजा बनाता हूँ।",
+   "cap": "If Arjuna will fight only a king, then I make Karna king of Anga.",
+   "scene": "ch11",
+   "id": "11.04",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "उसी क्षण कर्ण सोने के आसन पर बैठा, और ब्राह्मणों ने मंत्रों से उसका अभिषेक किया।",
+   "cap": "At that moment Karna sat on a golden seat, and Brahmins anointed him with mantras.",
+   "scene": "ch11",
+   "id": "11.05",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "अभिषेक के लिए भुना धान, फूल, जल के कलश और ढेर सारा सोना लाया गया।",
+   "cap": "Parched grain, flowers, water pots and plenty of gold were brought for the anointing.",
+   "scene": "ch11",
+   "id": "11.05a",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "सिर पर छत्र तना, चँवर डुलने लगे, और जयकार गूँज उठी।",
+   "cap": "The royal umbrella rose over his head, fans waved, and cheers rang out.",
+   "scene": "ch11",
+   "id": "11.06",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "जिस सभा ने अभी उसका कुल पूछा था, उसी के सामने वह राजा बन गया।",
+   "cap": "The same assembly that had just asked his lineage now saw him a king.",
+   "scene": "ch11",
+   "id": "11.07",
+   "mood": "+0%",
+   "pause_after": 1.0
+  },
+  {
+   "say": "कर्ण ने पूछा, इस राज्य के बदले मैं क्या दूँ? जो कहो, करूँगा।",
+   "cap": "Karna asked: what can I give you for a kingdom? I will do whatever you say.",
+   "scene": "ch12",
+   "id": "12.01",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "दुर्योधन ने कहा, मुझे बस तुम्हारी मित्रता चाहिए।",
+   "cap": "Duryodhan said: I want only your friendship.",
+   "scene": "ch12",
+   "id": "12.02",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "कर्ण ने कहा, ऐसा ही हो।",
+   "cap": "Karna said: so be it.",
+   "scene": "ch12",
+   "id": "12.03",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "दोनों ने गले लगाया, और दोनों को बहुत सुख मिला।",
+   "cap": "They embraced, and both felt great joy.",
+   "scene": "ch12",
+   "id": "12.04",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "तभी अधिरथ आए, वही सारथी जिन्होंने कर्ण को पाला था।",
+   "cap": "Then Adhiratha came in, the charioteer who had raised Karna.",
+   "scene": "ch12",
+   "id": "12.05",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "वे पसीने में भीगे थे, और लाठी के सहारे काँप रहे थे।",
+   "cap": "He was drenched in sweat, trembling, leaning on a staff.",
+   "scene": "ch12",
+   "id": "12.06",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "कर्ण ने धनुष रख दिया, और अभिषेक के जल से भीगा अपना सिर झुकाया।",
+   "cap": "Karna put down his bow and bowed his head, still wet from the anointing.",
+   "scene": "ch12",
+   "id": "12.07",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "अधिरथ ने जल्दी से पाँव ढक लिए, और उसे बेटा कहकर पुकारा।",
+   "cap": "Adhiratha hurriedly covered his feet and called him son.",
+   "scene": "ch12",
+   "id": "12.08",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "फिर वे उसे गले लगाकर रो पड़े, और उनके आँसू कर्ण के सिर पर गिरे।",
+   "cap": "Then he embraced him and wept, and his tears fell on Karna's head.",
+   "scene": "ch12",
+   "id": "12.09",
+   "mood": "+0%",
+   "pause_after": 1.0
+  },
+  {
+   "say": "यह देखकर भीम ने कर्ण को सारथी का बेटा समझा, और हँसकर ताना मारा।",
+   "cap": "Seeing this, Bhima took Karna for a charioteer's son and mocked him, laughing.",
+   "scene": "ch13",
+   "id": "13.01",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "बोला, तुम अर्जुन के हाथों मरने के भी लायक नहीं, सूतपुत्र।",
+   "cap": "He said: charioteer's son, you do not even deserve to die at Arjuna's hand.",
+   "scene": "ch13",
+   "id": "13.02",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "अपने कुल के हिसाब से चाबुक थामो।",
+   "cap": "Take up the whip that suits your family.",
+   "scene": "ch13",
+   "id": "13.03",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "अंग का राज्य भी तुम्हें नहीं सजता, जैसे यज्ञ के घी पर कुत्ते का हक़ नहीं।",
+   "cap": "Nor does a kingdom suit you, as a dog has no right to the ghee of a sacrifice.",
+   "scene": "ch13",
+   "id": "13.04",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "कर्ण के होंठ काँपे। उसने गहरी साँस ली, और सूरज की ओर देखा।",
+   "cap": "Karna's lips quivered. He drew a deep breath and looked up at the sun.",
+   "scene": "ch13",
+   "id": "13.05",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "तब दुर्योधन मतवाले हाथी की तरह क्रोध से उठा, और बोला, भीम, ऐसी बात तुम्हें शोभा नहीं देती।",
+   "cap": "Duryodhan rose in anger like a rutting elephant: Bhima, such words do not befit you.",
+   "scene": "ch13",
+   "id": "13.06",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "वीरों का जन्म और नदियों का उद्गम, दोनों जानना कठिन है।",
+   "cap": "The origins of heroes and of rivers are both hard to know.",
+   "scene": "ch13",
+   "id": "13.07",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "द्रोण घड़े से जन्मे, और कृपाचार्य सरकंडों के झुंड से।",
+   "cap": "Drona was born from a pot, and Kripa from a clump of reeds.",
+   "scene": "ch13",
+   "id": "13.07a",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "क्या हिरनी ऐसे बाघ को जन्म देगी, जो कवच-कुंडल के साथ सूर्य जैसा चमके?",
+   "cap": "Would a doe give birth to a tiger that shines like the sun, with armour and earrings?",
+   "scene": "ch13",
+   "id": "13.08",
+   "mood": "+0%",
+   "pause_after": 0.85
+  },
+  {
+   "say": "यह तो पूरी पृथ्वी के राज्य के लायक है, सिर्फ़ अंग के नहीं।",
+   "cap": "He deserves the kingdom of the whole earth, not Anga alone.",
+   "scene": "ch13",
+   "id": "13.09",
+   "mood": "+0%",
+   "pause_after": 1.0
+  },
+  {
+   "say": "तभी सूरज ढल गया।",
+   "cap": "Then the sun set.",
+   "scene": "ch14",
+   "id": "14.01",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "दुर्योधन कर्ण का हाथ थामे, उसे दीपों से जगमगाती रंगभूमि से बाहर ले गया।",
+   "cap": "Duryodhan, holding Karna's hand, led him out of the lamp-lit arena.",
+   "scene": "ch14",
+   "id": "14.02",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "पांडव भी द्रोण, कृपा और भीष्म के साथ अपने घर लौट गए।",
+   "cap": "The Pandavas also went home, with Drona, Kripa and Bhishma.",
+   "scene": "ch14",
+   "id": "14.02a",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "लौटते हुए लोग किसी का नाम ले रहे थे, कोई अर्जुन का, कोई कर्ण का, कोई दुर्योधन का।",
+   "cap": "Leaving, people named the winner of the day: some Arjuna, some Karna, some Duryodhan.",
+   "scene": "ch14",
+   "id": "14.02b",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "कुंती ने शुभ चिह्नों से अपने बेटे को पहचान लिया, और उसे राजा देखकर प्रसन्न हुईं।",
+   "cap": "Kunti recognised her son by his marks, and was pleased to see him a king.",
+   "scene": "ch14",
+   "id": "14.03",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "दुर्योधन का अर्जुन से जो डर था, वह कर्ण को पाकर मिट गया।",
+   "cap": "Duryodhan's fear of Arjuna vanished once he had Karna.",
+   "scene": "ch14",
+   "id": "14.04",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "युधिष्ठिर को लगने लगा कि धरती पर कर्ण जैसा धनुर्धर कोई नहीं।",
+   "cap": "Yudhishthira came to believe no archer on earth was like Karna.",
+   "scene": "ch14",
+   "id": "14.05",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "उस दिन कर्ण को राज्य मिला, और मित्र भी। पर अर्जुन से द्वंद्व अधूरा रहा।",
+   "cap": "That day Karna won a kingdom, and a friend. But the duel with Arjuna was left unfinished.",
+   "scene": "ch14",
+   "id": "14.06",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "और वह सवाल, तुम किसके बेटे हो, शायद उसके मन में रह गया।",
+   "cap": "And that question, whose son are you, perhaps stayed in his mind.",
+   "scene": "ch14",
+   "id": "14.07",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "अगर कहानी अच्छी लगी, तो चैनल को सब्सक्राइब कर लीजिए।",
+   "cap": "If you liked the story, please subscribe to the channel.",
+   "scene": "ch14",
+   "id": "14.08",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "फिर मिलेंगे, एक और कथा के साथ।",
+   "cap": "We will meet again with another tale.",
+   "scene": "ch14",
+   "id": "14.09",
+   "mood": "+0%",
+   "pause_after": 0.5
+  }
+ ],
+ "features": {}
+}
