@@ -95,23 +95,33 @@ export const Dust: React.FC<{n?: number}> = ({n = 60}) => {
 };
 
 // Screen-space overlay: vignette (always) and the theatre curtains + valance (film only). open: 0 closed .. 1 open.
+// Closed = the two drapes meet in the middle and cover the whole picture (they widen as they close).
 export const ScreenOverlay: React.FC<{width: number; height: number; curtains: boolean; open: number}> = ({width, height, curtains, open}) => {
-  const cw = (width * 0.1) * (1 - open * 0.0) ; // drape width at rest
-  const closedShift = (1 - open) * (width * 0.5 - cw + 4);
+  const f = useCurrentFrame();
+  const e = open * open * (3 - 2 * open);                       // smooth open/close
+  const cw = width * 0.1;
+  const p = cw + (1 - e) * (width / 2 + 30 - cw);               // drape width: narrow when open, half the screen when closed
+  const bend = e;                                               // inner edge is curved only when open
+  const sway = (1 - e) * 0 + Math.sin(f / 40) * 3 * e;
+  const h = height;
+  const left = `M0 0 H${p} C${p - cw * 0.3 * bend} ${h * 0.35} ${p + cw * 0.1 * bend} ${h * 0.7} ${p - cw * 0.2 * bend + sway} ${h} H0 Z`;
+  const right = `M${width} 0 H${width - p} C${width - p + cw * 0.3 * bend} ${h * 0.35} ${width - p - cw * 0.1 * bend} ${h * 0.7} ${width - p + cw * 0.2 * bend - sway} ${h} H${width} Z`;
+  const folds = (x0: number, dir: 1 | -1) => Array.from({length: Math.max(3, Math.round(p / 60))}).map((_, i, a) => {
+    const k = (i + 0.6) / (a.length + 0.2);
+    const x = x0 + dir * p * k;
+    return <path key={i} d={`M${x} 0 C${x - dir * 14} ${h * 0.4} ${x + dir * 22} ${h * 0.7} ${x - dir * 6} ${h}`} stroke={C.velvetDeep} strokeWidth={7} fill="none" opacity={0.55} />;
+  });
   return (
     <svg width={width} height={height} viewBox={`0 0 ${width} ${height}`} style={{position: 'absolute', left: 0, top: 0}}>
       <Defs />
       <rect width={width} height={height} fill="url(#vignette)" />
       {curtains && (
         <g>
-          <g transform={`translate(${closedShift} 0)`}>
-            <path d={`M0 0 H${cw} C${cw * 0.7} ${height * 0.35} ${cw * 1.1} ${height * 0.7} ${cw * 0.8} ${height} H0 Z`} fill="url(#velvet)" stroke={C.ink} strokeWidth={4} />
-            {[0.2, 0.45, 0.7].map((k) => <path key={k} d={`M${cw * k} 0 C${cw * (k - 0.05)} ${height * 0.4} ${cw * (k + 0.1)} ${height * 0.7} ${cw * (k - 0.02)} ${height}`} stroke={C.velvetDeep} strokeWidth={6} fill="none" opacity={0.6} />)}
-          </g>
-          <g transform={`translate(${width - cw - closedShift} 0)`}>
-            <path d={`M${cw} 0 H0 C${cw * 0.3} ${height * 0.35} ${-cw * 0.1} ${height * 0.7} ${cw * 0.2} ${height} H${cw} Z`} fill="url(#velvet)" stroke={C.ink} strokeWidth={4} />
-            {[0.3, 0.55, 0.8].map((k) => <path key={k} d={`M${cw * k} 0 C${cw * (k - 0.05)} ${height * 0.4} ${cw * (k + 0.1)} ${height * 0.7} ${cw * (k - 0.02)} ${height}`} stroke={C.velvetDeep} strokeWidth={6} fill="none" opacity={0.6} />)}
-          </g>
+          <path d={left} fill="url(#velvet)" stroke={C.ink} strokeWidth={4} />
+          {folds(0, 1)}
+          <path d={right} fill="url(#velvet)" stroke={C.ink} strokeWidth={4} />
+          {folds(width, -1)}
+          {e < 0.02 && <rect x={width / 2 - 3} y={0} width={6} height={height} fill={C.velvetDeep} />}
           {/* valance */}
           <path d={`M0 0 H${width} V${height * 0.07} ${Array.from({length: 14}).map((_, i) => `Q${width * (14 - i - 0.5) / 14} ${height * 0.13} ${width * (14 - i - 1) / 14} ${height * 0.07}`).join(' ')} Z`} fill="url(#velvet)" stroke={C.ink} strokeWidth={4} />
           <rect x={0} y={height * 0.075} width={width} height={6} fill={C.gold} opacity={0.9} />

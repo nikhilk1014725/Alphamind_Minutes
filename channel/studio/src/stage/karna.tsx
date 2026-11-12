@@ -53,9 +53,9 @@ export const KARNA_SHOTS: ShotDef[] = [
   {
     id: 'S14', t0: 106.0, set: 'akh', g: 1,
     puppets: [
-      {id: 'arj', ...ARJ, x: 880, y: 950, scale: 0.95, pose: 'guard', poseTo: 'rest', poseWin: [4, 6], mood: 'smile', look: -0.5},
-      {id: 'kar', ...KAR, x: 1330, y: 905, scale: 1.1, flip: true, pose: 'folded', head: -4, mood: 'angry', look: 1},
-      {id: 'dur', ...DUR, x: 1560, y: 870, scale: 0.86, flip: true, pose: 'rest', lean: 5, head: -5, mood: 'smirk', look: 1},
+      {id: 'arj', ...ARJ, x: 880, y: 950, scale: 0.95, pose: 'guard', poseTo: 'rest', poseWin: [4, 6], mood: 'smile', watch: 'dro'},
+      {id: 'kar', ...KAR, x: 1330, y: 905, scale: 1.1, flip: true, pose: 'folded', head: -4, mood: 'angry', watch: 'arj', beats: [3.5]},
+      {id: 'dur', ...DUR, x: 1560, y: 870, scale: 0.86, flip: true, pose: 'rest', lean: 5, head: -5, mood: 'smirk', watch: 'arj', beats: [4.2, 8]},
       {id: 'dro', ...DRO, x: 520, y: 880, scale: 0.9, pose: 'point'},
     ],
     cam: [{x: 760, y: 560, zoom: 1.0}, {x: 1300, y: 560, zoom: 1.12}],
@@ -97,7 +97,7 @@ export const KARNA_SHOTS: ShotDef[] = [
   {
     id: 'S17', t0: 136.8, set: 'akh', g: 1,
     puppets: [{id: 'dro', ...DRO, x: 960, y: 1010, scale: 1.05, pose: 'stiff', head: -3, mood: 'wonder', sweat: true}],
-    cam: [{x: 960, y: 640, zoom: 2.2}, {x: 960, y: 620, zoom: 2.5}],
+    cam: [{x: 960, y: 610, zoom: 1.9}, {x: 960, y: 600, zoom: 2.15}],
     extra: ({f}) => (
       <g stroke={C.goldPale} strokeWidth={4} strokeLinecap="round">
         {[0, 1, 2, 3, 4, 5, 6, 7].map((i) => {
@@ -125,9 +125,9 @@ export const KARNA_SHOTS: ShotDef[] = [
   {
     id: 'S19', t0: 142.4, set: 'akh', g: [1.4, 2],
     puppets: [
-      {id: 'dro', ...DRO, x: 620, y: 930, scale: 0.95, pose: 'heart', mood: 'smile'},
-      {id: 'arj', ...ARJ, x: 950, y: 965, scale: 0.95, pose: 'rest', head: -3, mood: 'smile', look: 0.6},
-      {id: 'kar', ...KAR, x: 1480, y: 700, scale: 0.7, flip: true, pose: 'folded', glow: false, mood: 'sad', look: 1},
+      {id: 'dro', ...DRO, x: 620, y: 930, scale: 0.95, pose: 'heart', mood: 'smile', watch: 'arj'},
+      {id: 'arj', ...ARJ, x: 950, y: 965, scale: 0.95, pose: 'rest', head: -3, mood: 'smile', watch: 'dro', beats: [1.2]},
+      {id: 'kar', ...KAR, x: 1480, y: 700, scale: 0.7, flip: true, pose: 'folded', glow: false, mood: 'sad', watch: 'arj'},
     ],
     cam: [{x: 900, y: 560, zoom: 1.0}, {x: 1250, y: 600, zoom: 1.22}],
   },

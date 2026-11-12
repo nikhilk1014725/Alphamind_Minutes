@@ -1,5 +1,6 @@
 import React from 'react';
-import {C, W, H} from './theme';
+import {useCurrentFrame} from 'remotion';
+import {C, W, H, rand} from './theme';
 import {Stars, HangingLamp, HangingCloud, Flame} from './fx';
 import {Layer} from './Stage';
 import {gradeAt} from './grade';
@@ -79,19 +80,60 @@ export const SabhaFront: React.FC = () => (
 );
 
 
-// Akhada (the tournament arena) by day: sun, far hills, two tiered galleries with striped canopies, pennants, sand floor.
-const Gallery: React.FC<{x: number; flip?: boolean}> = ({x, flip}) => (
-  <g transform={`translate(${x} 0) scale(${flip ? -1 : 1} 1)`}>
-    {[0, 1, 2].map((i) => <rect key={i} x={-i * 50} y={430 + i * 70} width={420 + i * 50} height={70} fill={i % 2 ? C.stone : C.wallLit} stroke={C.ink} strokeWidth={3} />)}
-    {/* canopy */}
-    <path d="M-80 400 L430 400 L470 330 L-40 330 Z" fill={C.saffron} stroke={C.ink} strokeWidth={3} />
-    {[0, 1, 2, 3, 4, 5].map((i) => <path key={i} d={`M${-40 + i * 85} 330 L${-80 + i * 85} 400 L${-40 + i * 85 + 40} 400 L${i * 85 - 0} 330 Z`} fill={i % 2 ? C.cream : C.teal} opacity={0.9} />)}
-    {[0, 1, 2, 3, 4, 5, 6, 7].map((i) => <circle key={i} cx={-20 + i * 55} cy={470 + (i % 3) * 8} r={20} fill={['#2b1a30', '#4a2b3c', '#5a3a2a'][i % 3]} stroke={C.ink} strokeWidth={3} />)}
-    {[0, 1].map((i) => <g key={i}><line x1={20 + i * 330} y1={330} x2={20 + i * 330} y2={230} stroke={C.ink} strokeWidth={3} /><path d={`M${20 + i * 330} 232 L${20 + i * 330 + 70} 252 L${20 + i * 330} 276 Z`} fill={C.velvetLit} stroke={C.ink} strokeWidth={3} /></g>)}
-  </g>
-);
+// Akhada (the tournament arena) by day: sun, far hills, two tiered galleries full of people, striped canopies, bunting, waving pennants, sand floor.
+const TONES = ['#c98a4b', '#b87a3c', '#d9a068', '#8f5a2c', '#e0a868'];
+const DRESS = ['#a8344f', '#2b6f6c', '#d9772b', '#7d1418', '#e7b24c', '#4a3a7a', '#f0dcae', '#3f6a38'];
+const Crowd: React.FC<{seed: number; cheer: number}> = ({seed, cheer}) => {
+  const f = useCurrentFrame();
+  return (
+    <g>
+      {[0, 1, 2].map((i) => (
+        <g key={i}>
+          <rect x={-i * 50} y={430 + i * 70} width={420 + i * 50} height={70} fill={i % 2 ? C.stone : C.wallLit} stroke={C.ink} strokeWidth={3} />
+          {Array.from({length: 10 + i}).map((_, j) => {
+            const r = rand(seed + i * 31 + j * 7);
+            const x = -i * 50 + 26 + j * (400 / (9 + i)) + (rand(seed + j + i * 3) - 0.5) * 8;
+            const by = 498 + i * 70;
+            const up = cheer > 0 && ((f / 40 + r * 9) % 6) < 1.4 * cheer;
+            const bob = Math.sin((f + j * 9 + i * 5) / (13 + r * 6)) * (up ? 4 : 1.6) - (up ? 7 : 0);
+            const dress = DRESS[Math.floor(r * 8) % 8], tone = TONES[Math.floor(rand(seed + j * 13 + i) * 5)];
+            return (
+              <g key={j} transform={`translate(${x} ${by + bob})`}>
+                <path d="M-17 0 C-18 -24 -10 -34 0 -34 C10 -34 18 -24 17 0 Z" fill={dress} stroke={C.ink} strokeWidth={2.5} />
+                {up && <><path d="M-14 -26 L-24 -52" stroke={tone} strokeWidth={6} strokeLinecap="round" /><path d="M14 -26 L24 -52" stroke={tone} strokeWidth={6} strokeLinecap="round" /></>}
+                <circle cx={0} cy={-44} r={12} fill={tone} stroke={C.ink} strokeWidth={2.5} />
+                {r > 0.55 ? <path d="M-13 -48 C-12 -62 12 -62 13 -48 C6 -54 -6 -54 -13 -48 Z" fill={r > 0.8 ? C.saffron : C.cream} stroke={C.ink} strokeWidth={2} /> : <path d="M-12 -48 C-12 -60 12 -60 12 -48 C6 -53 -6 -53 -12 -48 Z" fill="#1a0e0c" />}
+                <circle cx={-4} cy={-44} r={1.6} fill={C.ink} /><circle cx={4} cy={-44} r={1.6} fill={C.ink} />
+              </g>
+            );
+          })}
+        </g>
+      ))}
+    </g>
+  );
+};
 
-export const ArenaBack: React.FC<{g?: number; pole?: boolean}> = ({g = 1, pole = true}) => {
+const Gallery: React.FC<{x: number; flip?: boolean; seed?: number; cheer?: number}> = ({x, flip, seed = 1, cheer = 0}) => {
+  const f = useCurrentFrame();
+  const wave = (i: number) => Math.sin((f + i * 17) / 9) * 7;
+  return (
+    <g transform={`translate(${x} 0) scale(${flip ? -1 : 1} 1)`}>
+      <Crowd seed={seed} cheer={cheer} />
+      {/* canopy */}
+      <path d="M-80 400 L430 400 L470 330 L-40 330 Z" fill={C.saffron} stroke={C.ink} strokeWidth={3} />
+      {[0, 1, 2, 3, 4, 5].map((i) => <path key={i} d={`M${-40 + i * 85} 330 L${-80 + i * 85} 400 L${-40 + i * 85 + 40} 400 L${i * 85 - 0} 330 Z`} fill={i % 2 ? C.cream : C.teal} opacity={0.9} />)}
+      {/* bunting along the canopy edge */}
+      <path d="M-80 402 Q190 440 430 402" fill="none" stroke={C.goldDeep} strokeWidth={2.5} />
+      {Array.from({length: 12}).map((_, i) => { const px = -70 + i * 30, py = 402 + Math.sin((i / 11) * Math.PI) * 24; return <path key={i} d={`M${px} ${py} L${px + 14} ${py} L${px + 7} ${py + 18 + Math.sin((f + i * 5) / 12) * 2} Z`} fill={[C.velvetLit, C.gold, C.teal, C.cream][i % 4]} stroke={C.ink} strokeWidth={1.5} />; })}
+      {[0, 1].map((i) => {
+        const px = 20 + i * 330, w = wave(i);
+        return <g key={i}><line x1={px} y1={330} x2={px} y2={226} stroke={C.ink} strokeWidth={4} /><path d={`M${px} 230 Q${px + 36} ${232 + w} ${px + 74} ${252 + w * 0.6} Q${px + 36} ${262 - w * 0.5} ${px} 278 Z`} fill={C.velvetLit} stroke={C.ink} strokeWidth={2.5} /></g>;
+      })}
+    </g>
+  );
+};
+
+export const ArenaBack: React.FC<{g?: number; pole?: boolean; cheer?: number}> = ({g = 1, pole = true, cheer = 0}) => {
   const k = gradeAt(g);
   return (
   <g>
@@ -107,12 +149,16 @@ export const ArenaBack: React.FC<{g?: number; pole?: boolean}> = ({g = 1, pole =
       <path d="M-300 640 L100 450 L420 560 L760 400 L1100 560 L1440 430 L1800 560 L2200 640 Z" fill={k.hill} stroke={C.ink} strokeWidth={3} opacity={0.85} />
     </Layer>
     <Layer depth={0.7}>
-      <Gallery x={-10} /><Gallery x={1930} flip />
+      <Gallery x={-10} seed={3} cheer={cheer} /><Gallery x={1930} flip seed={11} cheer={cheer} />
       <rect x={-300} y={620} width={W + 600} height={30} fill={C.stone} stroke={C.ink} strokeWidth={3} />
     </Layer>
     <Layer depth={1}>
       <rect x={-300} y={640} width={W + 600} height={H - 560} fill="url(#sand)" />
       <path d="M-300 650 H2200" stroke={C.goldDeep} strokeWidth={4} opacity={0.6} />
+      {Array.from({length: 46}).map((_, i) => { const x = -200 + rand(i + 50) * 2300, y = 700 + rand(i + 60) * 380, w = 60 + rand(i + 70) * 160; return <path key={i} d={`M${x} ${y} q${w / 2} ${-6 - rand(i) * 8} ${w} 0`} fill="none" stroke="#7a4a22" strokeWidth={2.5} opacity={0.16} strokeLinecap="round" />; })}
+      {Array.from({length: 14}).map((_, i) => <ellipse key={i} cx={-100 + rand(i + 90) * 2200} cy={720 + rand(i + 95) * 340} rx={6 + rand(i) * 9} ry={3 + rand(i) * 4} fill="#8a5a30" opacity={0.35} />)}
+      {/* rope barrier along the stands */}
+      {Array.from({length: 22}).map((_, i) => <g key={i}><line x1={-100 + i * 100} y1={640} x2={-100 + i * 100} y2={672} stroke={C.goldDeep} strokeWidth={5} /><path d={`M${-100 + i * 100} 650 Q${-50 + i * 100} 664 ${i * 100} 650`} fill="none" stroke={C.velvetLit} strokeWidth={3} /></g>)}
       {pole && <g>
       <rect x={1590} y={420} width={14} height={260} fill={C.goldDeep} stroke={C.ink} strokeWidth={3} />
       <circle cx={1597} cy={410} r={34} fill={C.cream} stroke={C.ink} strokeWidth={3} /><circle cx={1597} cy={410} r={20} fill={C.velvetLit} /><circle cx={1597} cy={410} r={8} fill={C.ink} />
@@ -122,5 +168,22 @@ export const ArenaBack: React.FC<{g?: number; pole?: boolean}> = ({g = 1, pole =
       <rect x={740} y={574} width={440} height={34} fill={C.gold} stroke={C.ink} strokeWidth={3} />
     </Layer>
   </g>
+  );
+};
+
+// Foreground of the akhada (drawn last, moves faster than the stage plane): tall pennant poles and grass at the edges.
+export const ArenaFront: React.FC<{g?: number}> = ({g = 1}) => {
+  const f = useCurrentFrame();
+  const dark = g > 3 ? '#1d1320' : '#2a1a10';
+  return (
+    <Layer depth={1.25}>
+      {[-60, 1980].map((x, k) => (
+        <g key={x}>
+          <line x1={x} y1={1100} x2={x} y2={120} stroke={dark} strokeWidth={14} />
+          <path d={`M${x} 140 Q${x + (k ? -60 : 60)} ${150 + Math.sin(f / 9 + k) * 12} ${x + (k ? -130 : 130)} ${190 + Math.sin(f / 9 + k) * 10} Q${x + (k ? -60 : 60)} ${220 - Math.sin(f / 9 + k) * 8} ${x} 250 Z`} fill={C.velvetLit} stroke={dark} strokeWidth={4} />
+        </g>
+      ))}
+      {Array.from({length: 26}).map((_, i) => { const x = -80 + i * 82 + rand(i) * 30; const h = 26 + rand(i + 3) * 30; const sw = Math.sin(f / 22 + i) * 5; return <path key={i} d={`M${x} 1110 Q${x + sw} ${1110 - h} ${x + sw * 2 + 8} ${1100 - h * 1.3} M${x + 10} 1110 Q${x + 14 + sw} ${1110 - h * 0.8} ${x + 24 + sw} ${1104 - h}`} fill="none" stroke={dark} strokeWidth={5} strokeLinecap="round" opacity={0.85} />; })}
+    </Layer>
   );
 };

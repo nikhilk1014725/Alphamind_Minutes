@@ -15,25 +15,30 @@ export type Pose = {
   mouth: number;          // 0 closed .. 1 wide open
   blink: number;          // 0 open .. 1 shut
   sway: number;           // skirt/dhoti sway degrees
+  turn: number;           // face turn on screen, -1 (looks left) .. 1 (looks right); features slide and squash a little
+  bob: number;            // breathing lift in px
 };
 
-export const REST: Pose = {armL: [8, 6], armR: [8, 6], head: 0, lean: 0, mouth: 0, blink: 0, sway: 0};
+export const REST: Pose = {armL: [8, 6], armR: [8, 6], head: 0, lean: 0, mouth: 0, blink: 0, sway: 0, turn: 0, bob: 0};
 
-// Idle life: breathing, small arm drift, blinks. frame in frames, seed per character.
+// Idle life: breathing, weight shift, small arm drift, head wander, glances, blinks. frame in frames, seed per character.
 export const idle = (frame: number, seed: number, base: Partial<Pose> = {}): Pose => {
   const t = frame / 30 + seed * 1.7;
-  const breathe = Math.sin(t * 1.9) * 1.2;
-  const blinkCycle = (frame + seed * 37) % 110;
-  const blink = blinkCycle < 5 ? Math.sin((blinkCycle / 5) * Math.PI) : 0;
+  const breathe = Math.sin(t * 2.1);
+  const blinkCycle = (frame + seed * 37) % 96;
+  const blink = blinkCycle < 5 ? Math.sin((blinkCycle / 5) * Math.PI) : (blinkCycle > 40 && blinkCycle < 44 && seed % 2 ? Math.sin(((blinkCycle - 40) / 4) * Math.PI) : 0);
   const b = {...REST, ...base};
+  const glance = Math.sin(t * 0.55 + seed) * 0.28 + Math.sin(t * 1.7) * 0.08;
   return {
-    armL: [b.armL[0] + breathe * 1.5, b.armL[1] + Math.sin(t * 1.3) * 2],
-    armR: [b.armR[0] - breathe * 1.5, b.armR[1] + Math.sin(t * 1.1 + 1) * 2],
-    head: b.head + Math.sin(t * 0.8) * 1.2,
-    lean: b.lean + breathe * 0.4,
+    armL: [b.armL[0] + breathe * 2 + Math.sin(t * 0.9 + 1) * 3.5, b.armL[1] + Math.sin(t * 1.3) * 4.5],
+    armR: [b.armR[0] - breathe * 2 + Math.sin(t * 0.8 + 2) * 3.5, b.armR[1] + Math.sin(t * 1.1 + 1) * 4.5],
+    head: b.head + Math.sin(t * 0.8) * 2.2 + Math.sin(t * 2.3) * 0.7,
+    lean: b.lean + breathe * 0.6 + Math.sin(t * 0.6) * 1.4,
     mouth: b.mouth,
     blink: Math.max(b.blink, blink),
-    sway: b.sway + Math.sin(t * 1.2) * 1.2,
+    sway: b.sway + Math.sin(t * 1.2) * 1.8,
+    turn: b.turn !== 0 ? b.turn + glance * 0.2 : glance,
+    bob: breathe * 2.4,
   };
 };
 
@@ -274,7 +279,7 @@ export const Puppet: React.FC<PuppetProps> = ({kind, x, y, scale = 1, flip, pose
       </g>
       {kind === 'warrior' && bowPos === 'shoulder' && <g transform="translate(0 -300)"><path d="M72 -190 C150 -80 150 40 72 150" fill="none" stroke={C.goldDeep} strokeWidth={10} strokeLinecap="round" /><path d="M72 -190 C150 -80 150 40 72 150" fill="none" stroke={INK} strokeWidth={1.5} /><line x1={72} y1={-190} x2={72} y2={150} stroke={C.cream} strokeWidth={1.5} /></g>}
       {/* upper body */}
-      <g transform={`rotate(${pose.lean} 0 -300)`}>
+      <g transform={`translate(0 ${-pose.bob}) rotate(${pose.lean} 0 -300)`}>
         <Arm x={-62} side={1} a={pose.armL} skin={k.skin} band={C.gold} staff={false} />
         {/* torso */}
         <path d={torso} fill={kind === 'queen' ? k.cloth : k.skin} {...OUT} />
@@ -329,7 +334,9 @@ export const Puppet: React.FC<PuppetProps> = ({kind, x, y, scale = 1, flip, pose
         <circle cx={0} cy={-304} r={6} fill={C.velvetLit} {...THIN} />
         <Arm x={62} side={-1} a={pose.armR} skin={k.skin} band={C.gold} staff={kind === 'sage'} bow={kind === 'warrior' && bowPos === 'hand'} mace={mace} />
         <g transform={`translate(0 -496) rotate(${pose.head} 0 30)`}>
-          <Head kind={kind} skin={k.skin} accent={k.accent} mouth={pose.mouth} blink={pose.blink} ex={ex} />
+          <g transform={`translate(${pose.turn * (flip ? -1 : 1) * 7} 0) skewX(${-pose.turn * (flip ? -1 : 1) * 4})`}>
+          <Head kind={kind} skin={k.skin} accent={k.accent} mouth={pose.mouth} blink={pose.blink} ex={{...ex, look: (ex.look ?? 0) + pose.turn * 1.3 * (flip ? -1 : 1)}} />
+          </g>
         </g>
       </g>
     </g>

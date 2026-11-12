@@ -2,7 +2,7 @@ import React from 'react';
 import {AbsoluteFill, Easing, Sequence, interpolate, useCurrentFrame, useVideoConfig} from 'remotion';
 import {World, Cam} from './Stage';
 import {Defs, Dust, ScreenOverlay} from './fx';
-import {SabhaBack, SabhaFront, ArenaBack} from './sets';
+import {SabhaBack, SabhaFront, ArenaBack, ArenaFront} from './sets';
 import {gradeAt} from './grade';
 import {C} from './theme';
 import {Puppet, idle, talk, POSES, Kind, Look} from './Puppet';
@@ -18,13 +18,15 @@ export type PSpec = {
   lean?: number; head?: number; talk?: [number, number];          // local seconds the mouth moves (voice is off screen, so rare)
   walk?: {dx: number; t0: number; t1: number};                    // glide-walk: slide with a rock and a bob
   sil?: boolean; seed?: number;
+  watch?: string;                 // id of another puppet this one looks at
+  beats?: number[];               // local seconds: a nod + hand pulse (a reaction)
   width?: number; kavach?: boolean; bowPos?: 'hand' | 'shoulder' | 'none'; mace?: boolean;
 } & Look;
 export type ShotCtx = {t: number; f: number; T: number};
 export type ShotDef = {
   id: string; t0: number; set: 'akh' | 'sab'; g?: number | [number, number];
   puppets: PSpec[]; cam: [Cam, Cam]; ease?: 'slow' | 'whip'; shake?: number;
-  noPole?: boolean;
+  noPole?: boolean; cheer?: number;
   extra?: (c: ShotCtx) => React.ReactNode;     // world-space props drawn above the puppets (tree, arrow, rings)
   overlay?: (c: ShotCtx) => React.ReactNode;   // world-space drawn above everything in the world (vision ring mask)
 };
@@ -34,8 +36,8 @@ const refPose = (p: PoseRef | undefined) => {
   return {armL: b.armL as unknown as [number, number], armR: b.armR as unknown as [number, number], lean: (b as {lean?: number}).lean ?? 0, head: (b as {head?: number}).head ?? 0};
 };
 
-const PuppetAt: React.FC<{p: PSpec; t: number; f: number}> = ({p, t, f}) => {
-  const {id: _i, kind: _k, x: _x, y: _y, scale: _s, flip: _f, cloth: _c, cloth2: _c2, accent: _a, glow: _g, pose: _p, poseTo: _pt, poseWin: _pw, lean: _l, head: _h, talk: _t, walk: _w, sil: _si, seed: _sd, ...cast} = p;
+const PuppetAt: React.FC<{p: PSpec; t: number; f: number; xs: Record<string, number>}> = ({p, t, f, xs}) => {
+  const {id: _i, watch: _wa, beats: _be, kind: _k, x: _x, y: _y, scale: _s, flip: _f, cloth: _c, cloth2: _c2, accent: _a, glow: _g, pose: _p, poseTo: _pt, poseWin: _pw, lean: _l, head: _h, talk: _t, walk: _w, sil: _si, seed: _sd, ...cast} = p;
   const a = refPose(p.pose);
   let armL = a.armL, armR = a.armR, lean = a.lean + (p.lean ?? 0), head = a.head + (p.head ?? 0);
   if (p.poseTo && p.poseWin) {
@@ -52,7 +54,16 @@ const PuppetAt: React.FC<{p: PSpec; t: number; f: number}> = ({p, t, f}) => {
     if (t > w.t0 && t < w.t1) { y -= Math.abs(Math.sin(f / 4.2)) * 7; sway = Math.sin(f / 4.2) * 1.6; }
   }
   const mouth = p.talk ? talk(Math.round(t * 30) + 0, Math.round(p.talk[0] * 30), Math.round(p.talk[1] * 30)) : 0;
-  const pose = idle(f, p.seed ?? p.id.length, {armL, armR, lean, head, mouth});
+  let turn = 0;
+  if (p.watch && xs[p.watch] !== undefined) turn = Math.max(-1, Math.min(1, (xs[p.watch] - p.x) / 450)) * 0.85;
+  for (const b of p.beats ?? []) {          // reaction: nod, lean in, hand pulse, decays in about a second
+    if (t > b) { const k = Math.exp(-(t - b) * 3.2); head += 9 * k * Math.sin((t - b) * 9); lean += 3 * k; armL = [armL[0] + 10 * k, armL[1]]; armR = [armR[0] + 10 * k, armR[1]]; }
+  }
+  if (p.talk && t > p.talk[0] && t < p.talk[1]) {   // talking: gesture with the free hand and nod on stress
+    const g = Math.sin(t * 3.1) * 0.5 + 0.5;
+    armR = [armR[0] + 14 * g, armR[1] + 20 * g]; head += Math.sin(t * 5.3) * 2.4;
+  }
+  const pose = idle(f, p.seed ?? p.id.length, {armL, armR, lean, head, mouth, turn});
   pose.sway += sway;
   const el = <Puppet kind={p.kind} x={x} y={y} scale={p.scale} flip={p.flip} pose={pose} cloth={p.cloth} cloth2={p.cloth2} accent={p.accent} glow={p.glow ?? true} {...cast} />;
   return p.sil ? <g style={{filter: 'brightness(0)'}} opacity={0.94}>{el}</g> : el;
@@ -75,16 +86,19 @@ export const ShotView: React.FC<{shot: ShotDef; dur: number}> = ({shot, dur}) =>
   const g = gArr[0] + (gArr[1] - gArr[0]) * u;
   const grade = gradeAt(g);
   const ctx = {t, f, T};
+  const xs: Record<string, number> = {};
+  shot.puppets.forEach((q) => { xs[q.id] = q.x + (q.walk ? q.walk.dx * Math.max(0, Math.min(1, (t - q.walk.t0) / (q.walk.t1 - q.walk.t0))) : 0); });
   const ordered = [...shot.puppets].sort((a, b) => a.y - b.y);   // back to front
   return (
     <AbsoluteFill style={{background: grade.top}}>
       <World width={width} height={height} cam={cam}>
         <Defs />
-        {shot.set === 'akh' ? <ArenaBack g={g} pole={!shot.noPole} /> : <SabhaBack />}
-        {ordered.map((p) => <PuppetAt key={p.id} p={p} t={t} f={f} />)}
+        {shot.set === 'akh' ? <ArenaBack g={g} pole={!shot.noPole} cheer={shot.cheer ?? 0} /> : <SabhaBack />}
+        {ordered.map((p) => <PuppetAt key={p.id} p={p} t={t} f={f} xs={xs} />)}
         {shot.extra?.(ctx)}
         <Dust n={30} />
         {shot.set === 'sab' && <SabhaFront />}
+        {shot.set === 'akh' && <ArenaFront g={g} />}
         {shot.overlay?.(ctx)}
       </World>
       {shot.set === 'akh' && <AbsoluteFill style={{background: grade.tint}} />}
