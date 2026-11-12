@@ -6,7 +6,7 @@ import {C} from './theme';
 // Jointed leather-puppet rig. Origin = centre of the feet, up is negative y. Own designs: king, queen, sage.
 export type Kind = 'king' | 'queen' | 'sage' | 'warrior';
 export type Mood = 'neutral' | 'angry' | 'sad' | 'wonder' | 'smile' | 'smirk' | 'fear';
-export type Look = {mood?: Mood; look?: number; tear?: boolean; sweat?: boolean; brow?: number; stache?: boolean; kundal?: boolean; hair?: 'bun' | 'long'; crown?: boolean};
+export type Look = {blind?: boolean; mood?: Mood; look?: number; tear?: boolean; sweat?: boolean; brow?: number; stache?: boolean; kundal?: boolean; hair?: 'bun' | 'long'; crown?: boolean};
 export type Pose = {
   armL: [number, number]; // [shoulder, elbow] degrees, 0 = hanging down, positive = swing outward
   armR: [number, number];
@@ -69,12 +69,14 @@ export const POSES = {
   guard: {armL: [30, 95], armR: [20, 40]},
   heart: {armL: [10, 130], armR: [10, 10]},
   cheer: {armL: [150, 10], armR: [150, 10]},
-  open: {armL: [80, 10], armR: [80, 10]},
+  open: {armL: [62, 30], armR: [62, 30]},
   folded: {armL: [30, 125], armR: [30, 125]},
   stiff: {armL: [18, 4], armR: [18, 4]},
   up: {armL: [8, 6], armR: [150, 8]},
   draw: {armL: [88, 4], armR: [62, 150]},
   slap: {armL: [25, 115], armR: [25, 115]},
+  fists: {armL: [22, 118], armR: [22, 118]},
+  hug: {armL: [52, 70], armR: [64, 60]},
 } as const;
 
 const INK = '#2a140c';
@@ -151,6 +153,7 @@ const Head: React.FC<{kind: Kind; skin: string; accent: string; mouth: number; b
         <path d="M-11 0 Q0 -10 11 0" stroke={INK} strokeWidth={2.8} fill="none" transform={`translate(0 ${blink * 3})`} />
       </g>
     ))}
+    {ex.blind && <rect x={-27} y={-14} width={54} height={15} rx={5} fill="#f0dcae" stroke={INK} strokeWidth={2.5} />}
     {[-1, 1].map((s) => <Brow key={s} kind={kind} s={s} mood={mood} w={ex.brow ?? 1} />)}
     {ex.tear && <path d="M-13 6 Q-16 16 -13 20 Q-10 16 -13 6 Z" fill="#cfe8ff" stroke={INK} strokeWidth={1.2} opacity={0.9} />}
     {ex.sweat && <path d="M27 -30 Q23 -22 27 -18 Q31 -22 27 -30 Z" fill="#cfe8ff" stroke={INK} strokeWidth={1.2} opacity={0.9} />}
@@ -233,9 +236,9 @@ const Head: React.FC<{kind: Kind; skin: string; accent: string; mouth: number; b
   );
 };
 
-export type PuppetProps = {kind: Kind; x: number; y: number; scale?: number; flip?: boolean; pose: Pose; cloth?: string; cloth2?: string; accent?: string; glow?: boolean; width?: number; kavach?: boolean; bowPos?: 'hand' | 'shoulder' | 'none'; mace?: boolean} & Look;
+export type PuppetProps = {kind: Kind; x: number; y: number; scale?: number; flip?: boolean; pose: Pose; cloth?: string; cloth2?: string; accent?: string; glow?: boolean; width?: number; kavach?: boolean; bowPos?: 'hand' | 'shoulder' | 'none'; mace?: boolean; staff?: boolean} & Look;
 
-export const Puppet: React.FC<PuppetProps> = ({kind, x, y, scale = 1, flip, pose, cloth, cloth2, accent, glow = true, width = 1, kavach, bowPos = 'hand', mace, ...ex}) => {
+export const Puppet: React.FC<PuppetProps> = ({kind, x, y, scale = 1, flip, pose, cloth, cloth2, accent, glow = true, width = 1, kavach, bowPos = 'hand', mace, staff = true, ...ex}) => {
   const k = {
     king: {skin: C.skin, cloth: cloth ?? C.saffron, cloth2: cloth2 ?? C.velvetLit, accent: accent ?? C.teal},
     queen: {skin: C.skinPale, cloth: cloth ?? C.teal, cloth2: cloth2 ?? C.rose, accent: accent ?? C.rose},
@@ -332,7 +335,7 @@ export const Puppet: React.FC<PuppetProps> = ({kind, x, y, scale = 1, flip, pose
         <path d={`M${-half + 4} -318 Q0 -308 ${half - 4} -318 L${half - 6} -298 Q0 -288 ${-half + 6} -298 Z`} fill={C.gold} {...OUT} />
         <path d={`M${-half + 4} -318 Q0 -308 ${half - 4} -318 L${half - 6} -298 Q0 -288 ${-half + 6} -298 Z`} fill="url(#clothShade)" />
         <circle cx={0} cy={-304} r={6} fill={C.velvetLit} {...THIN} />
-        <Arm x={62} side={-1} a={pose.armR} skin={k.skin} band={C.gold} staff={kind === 'sage'} bow={kind === 'warrior' && bowPos === 'hand'} mace={mace} />
+        <Arm x={62} side={-1} a={pose.armR} skin={k.skin} band={C.gold} staff={kind === 'sage' && staff} bow={kind === 'warrior' && bowPos === 'hand'} mace={mace} />
         <g transform={`translate(0 -496) rotate(${pose.head} 0 30)`}>
           <g transform={`translate(${pose.turn * (flip ? -1 : 1) * 7} 0) skewX(${-pose.turn * (flip ? -1 : 1) * 4})`}>
           <Head kind={kind} skin={k.skin} accent={k.accent} mouth={pose.mouth} blink={pose.blink} ex={{...ex, look: (ex.look ?? 0) + pose.turn * 1.3 * (flip ? -1 : 1)}} />

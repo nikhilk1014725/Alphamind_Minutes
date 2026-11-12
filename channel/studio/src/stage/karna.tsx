@@ -48,7 +48,13 @@ const Tree: React.FC<{x: number; y: number; birdGone?: number}> = ({x, y, birdGo
 
 const ease = (a: number, b: number, t: number) => Math.max(0, Math.min(1, (t - a) / (b - a)));
 
+import {SHOTS_A} from './karna-a';
+import {SHOTS_B} from './karna-b';
+import {SHOTS_C} from './karna-c';
 export const KARNA_SHOTS: ShotDef[] = [
+  ...SHOTS_A,
+  ...SHOTS_B,
+  ...SHOTS_C,
   // ---- chapter 4: Pupils and Rivals ----
   {
     id: 'S14', t0: 106.0, set: 'akh', g: 1,

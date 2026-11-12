@@ -143,6 +143,7 @@ export const ArenaBack: React.FC<{g?: number; pole?: boolean; cheer?: number}> =
     <Layer depth={0.15}>
       <rect x={-900} y={-400} width={W + 1800} height={H + 800} fill="url(#skyG)" />
       <circle cx={960} cy={k.sunY} r={230} fill="url(#sunGlow)" /><circle cx={960} cy={k.sunY} r={64} fill={k.sun} />
+      {g > 5 && <g opacity={Math.min(1, g - 5)}><Stars n={50} /></g>}
       <g opacity={0.16}>{[-34, -20, -8, 6, 20, 34].map((a, i) => <path key={a} d={`M960 ${k.sunY} L${960 + Math.tan((a - 2 + i) * Math.PI / 180) * 900 - 40} ${k.sunY + 900} L${960 + Math.tan((a + 4 + i) * Math.PI / 180) * 900 + 40} ${k.sunY + 900} Z`} fill={k.sun} />)}</g>
     </Layer>
     <Layer depth={0.35}>
@@ -177,6 +178,7 @@ export const ArenaFront: React.FC<{g?: number}> = ({g = 1}) => {
   const dark = g > 3 ? '#1d1320' : '#2a1a10';
   return (
     <Layer depth={1.25}>
+      {gradeAt(g).lamps > 0 && [260, 1660].map((x) => <g key={x} opacity={gradeAt(g).lamps}><line x1={x} y1={1100} x2={x} y2={900} stroke={dark} strokeWidth={10} /><ellipse cx={x} cy={896} rx={48} ry={12} fill={C.goldDeep} stroke={C.ink} strokeWidth={3} /><Flame x={x} y={890} s={1.3} seed={x % 7} /></g>)}
       {[-60, 1980].map((x, k) => (
         <g key={x}>
           <line x1={x} y1={1100} x2={x} y2={120} stroke={dark} strokeWidth={14} />
