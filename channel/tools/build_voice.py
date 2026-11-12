@@ -41,7 +41,8 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 RATE = 48000
 LEAD_IN = 0.35            # silence before the first line
 TAIL = 0.9                # hold after the last line
-BASE_RATE = 8             # edge-tts base speed, percent
+BASE_RATE = int(os.environ.get("EDGE_BASE_RATE", "8"))   # edge-tts base speed, percent (epic films: EDGE_BASE_RATE=-8, slower and graver)
+EDGE_PITCH = os.environ.get("EDGE_PITCH", "-2")           # Hz (epic films: EDGE_PITCH=-4)
 CLEANUP = ",".join([
     "highpass=f=70",
     "equalizer=f=250:t=q:w=1:g=-2",        # less boxy
@@ -70,7 +71,7 @@ def pause_after(line, nxt):
 
 def speak_edge(text, voice, mood, out_mp3):
     rate = BASE_RATE + int(mood.rstrip("%") or 0)
-    subprocess.run(["edge-tts", "--voice", voice, f"--rate={rate:+d}%", "--pitch=-2Hz",
+    subprocess.run(["edge-tts", "--voice", voice, f"--rate={rate:+d}%", f"--pitch={EDGE_PITCH}Hz",
                     "--text", text, "--write-media", str(out_mp3)], check=True)
 
 

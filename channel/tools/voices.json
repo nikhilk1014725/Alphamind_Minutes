@@ -34,10 +34,7 @@
 },
 "epic": {
 "voice": "en-us-cruz",
-"style": "Commanding with rich vocal modulation and dramatic pauses. A solemn epic narrator, speak in Hindi."
-},
-"epic-film": {
-"voice": "en-us-cruz",
-"style": "Commanding with rich vocal modulation and dramatic pauses. A solemn epic narrator, speak in Hindi."
+"style": "Commanding with rich vocal modulation and dramatic pauses. A solemn epic narrator, speak in Hindi.",
+"_status": "LATER, paid tier (owner 2026-11-12). For now epic films use Edge: engine edge, voice hi-IN-MadhurNeural, EDGE_BASE_RATE=-8 EDGE_PITCH=-4 (the sample A-edge-madhur.mp3)."
 }
 }
