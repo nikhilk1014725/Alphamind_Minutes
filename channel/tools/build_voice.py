@@ -69,9 +69,26 @@ def pause_after(line, nxt):
     return gap
 
 
-def speak_edge(text, voice, mood, out_mp3):
+# Delivery styles for Edge (added 2026-11-12, "viral style guide"): a line may carry "style": one of these.
+# (rate delta %, pitch delta Hz, volume %). dread = slow, low, heavy; whisper = quiet and slow; roar = loud, low, a touch fast;
+# hush = soft after a shock; punch = short sharp one-word beat. No style = the base voice.
+EDGE_STYLES = {
+    "dread":   (-16, -9, "-0%"),
+    "whisper": (-12, -4, "-38%"),
+    "roar":    (4, -7, "+30%"),
+    "hush":    (-10, 2, "-22%"),
+    "punch":   (-6, -3, "+12%"),
+}
+
+
+def speak_edge(text, voice, mood, out_mp3, style=None):
     rate = BASE_RATE + int(mood.rstrip("%") or 0)
-    subprocess.run(["edge-tts", "--voice", voice, f"--rate={rate:+d}%", f"--pitch={EDGE_PITCH}Hz",
+    pitch, vol = int(EDGE_PITCH), "+0%"
+    if style in EDGE_STYLES:
+        dr, dp, vol = EDGE_STYLES[style]
+        rate += dr
+        pitch += dp
+    subprocess.run(["edge-tts", "--voice", voice, f"--rate={rate:+d}%", f"--pitch={pitch:+d}Hz", f"--volume={vol}",
                     "--text", text, "--write-media", str(out_mp3)], check=True)
 
 
@@ -344,7 +361,7 @@ def main():
         for i, line in enumerate(lines):
             raw = tmp / f"raw_{i:02d}"
             if engine == "edge":
-                speak_edge(line["say"], voice, line.get("mood", "+0%"), raw.with_suffix(".mp3"))
+                speak_edge(line["say"], voice, line.get("mood", "+0%"), raw.with_suffix(".mp3"), line.get("style"))
                 src = raw.with_suffix(".mp3")
             elif engine == "gemini":
                 src = gem_segs[i]

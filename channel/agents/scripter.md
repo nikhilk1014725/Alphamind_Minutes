@@ -72,3 +72,6 @@ The brief slot says `CTA goal: follow | comment | save | share | none` (default 
 ## Voice field (D22)
 
 When the winning script is turned into JSON, set `"voice": {"engine": "gemini_or_edge", "name": "auto", "fallback": "hi-IN-MadhurNeural"}`. Keep `say` in Devanagari and `cap` in Roman Hinglish as before. Gemini gets the whole script in one request, so do not add extra lines after the audit.
+
+## Viral style guide (owner, 2026-11-12) wins over older style lines
+Read `channel/agents/viral-style-guide.md` first. Films and Shorts follow its script rules (frame question in 25 s, a beat every 40 s, seeds that pay off, refrain, numbers, short lines, dread beats with voice `style`, breath gaps, closed loop). The script-auditor scores its section 6 checklist before anything else.

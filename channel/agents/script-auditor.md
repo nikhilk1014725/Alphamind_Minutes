@@ -43,3 +43,6 @@ The owner can say "use draft N" at any time before the voice build. Then copy th
 - You edit only inside `channel/scripts/drafts/<id>/` and append to `channel/stats/script-picks.md`. No voice, render or ffmpeg (16 GB Mac). Never publish or change a setting.
 - No invented scores to look decisive: if two drafts are close, say so in the verdict.
 - A new owner rule goes into `PRINCIPLES.md`, `audit.py` and `agents/auditor.md` the same day; you propose it, you do not edit them.
+
+## Viral style guide (owner, 2026-11-12)
+Score `channel/agents/viral-style-guide.md` section 6 first (10 checks). A film that fails check 1 (question in 25 s), 3 (seeds paid) or 9 (loop closed) goes back to the scripter with the failing line numbers.
