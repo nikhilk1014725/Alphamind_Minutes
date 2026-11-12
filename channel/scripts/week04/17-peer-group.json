@@ -1,0 +1,108 @@
+{
+  "id": "17-peer-group",
+  "title": "Akele Mat Seekhiye",
+  "topic": "self-growth",
+  "idea": "Find a small group on a similar journey and share what you learn (FO376 wide-pass #26 and #25, bank #13, our own words)",
+  "facts": "Idea from FO376: a small group on the same road helps you keep going. Worded as 'aksar' (often). No numbers beyond the three steps shown, no studies cited. This is everyday advice, not science.",
+  "music": "brand/music/calm.wav",
+  "voice": {
+    "engine": "edge",
+    "name": "hi-IN-MadhurNeural"
+  },
+  "lines": [
+    {
+      "say": "तीन कदम में बनाइए अपना सीखने वाला ग्रुप।",
+      "cap": "Teen kadam mein banaiye apna seekhne wala group.",
+      "scene": "room",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "lone_dot_three_steps"
+      },
+      "mood": "+10%",
+      "visual": "One dot alone on a dark page, three footprints appear leading away from it."
+    },
+    {
+      "say": "पहला: उसी रास्ते पर चल रहे दो-तीन लोग ढूँढिए।",
+      "cap": "Pehla: usi raaste par chal rahe do-teen log dhoondhiye.",
+      "scene": "city",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "peers_connect_dots"
+      },
+      "mood": "+4%",
+      "visual": "Three small phone-chat dots drift towards the first dot and join with thin lines."
+    },
+    {
+      "say": "दूसरा: हफ़्ते में एक बार, सीखी हुई एक बात बाँटिए।",
+      "cap": "Doosra: hafte mein ek baar, seekhi hui ek baat baantiye.",
+      "scene": "room",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "weekly_note_bubble"
+      },
+      "mood": "+4%",
+      "visual": "A chat bubble labelled Is hafte ki ek baat, with a small lightbulb that pops out and lands in everyone's chat."
+    },
+    {
+      "say": "तीसरा: किसी एक की अटकी बात सुलझाने में मदद कीजिए।",
+      "cap": "Teesra: kisi ek ki atki baat suljhane mein madad kijiye.",
+      "scene": "studio",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "two_hands_untie_knot"
+      },
+      "mood": "+4%",
+      "visual": "A tangled knot of string; two hands from different sides loosen it together."
+    },
+    {
+      "say": "अक्सर गिरने पर यही लोग उठने में मदद करते हैं।",
+      "cap": "Aksar girne par yahi log uthne mein madad karte hain.",
+      "scene": "sunrise",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "group_lifts_fallen_dot"
+      },
+      "mood": "+6%",
+      "visual": "One dot slips down a slope; the other three dots reach out and lift it back up."
+    },
+    {
+      "say": "Tip: आज एक दोस्त को मैसेज कीजिए।",
+      "cap": "Tip: aaj ek dost ko message kijiye.",
+      "scene": "sunrise",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "message_sent_tick"
+      },
+      "mood": "+6%",
+      "visual": "A phone screen with a short message typed and sent, a single tick appears."
+    },
+    {
+      "say": "रोज़ एक मिनट। कल से बेहतर।",
+      "cap": "Roz 1 minute. Kal se behtar.",
+      "scene": "sunrise",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "endcard"
+      },
+      "mood": "+22%",
+      "visual": "End card."
+    }
+  ],
+  "visual_tags": [
+    "peer-group"
+  ]
+}

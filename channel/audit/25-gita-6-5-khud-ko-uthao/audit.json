@@ -1,0 +1,104 @@
+{
+ "id": "25-gita-6-5-khud-ko-uthao",
+ "video": "/Users/nikhilkumar/Projects/AplhaMinds/channel/out/week06/25 - Alarm Baje Toh Gita 6.5 Yaad Rakhiye v3.mp4",
+ "audited_at": "2026-11-02 22:08:36",
+ "render_mtime": 1793637346.143542,
+ "facts": {
+  "duration": 33.92,
+  "lufs": -16.7,
+  "true_peak": -4.2,
+  "closing_chars_per_s": 16.94,
+  "median_chars_per_s": 14.17,
+  "features": {
+   "frame0": true
+  },
+  "frame0_fill": 0.551,
+  "line0_fill": 0.552,
+  "pop_scan": {
+   "events": 10,
+   "unexplained": 0,
+   "last_frame_jump": false
+  }
+ },
+ "sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/25-gita-6-5-khud-ko-uthao/sheet.jpg",
+ "beats_sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/25-gita-6-5-khud-ko-uthao/beats.jpg",
+ "nudges": 2,
+ "frame_review": "done",
+ "verdict": "PASS",
+ "frame_review_checked": [
+  "frame 0 full size (card drawn, alarm, bed, so ja bubble, Mitra, WISDOM chip)",
+  "midpoint and card-settled frame for lines 0 to 6 (line 0 settled = frame 0)",
+  "line 7 midpoint and last frame (33.85 s)",
+  "uthao hop at 12.95 s (vertical, about 48 px)",
+  "caption swaps at 21.45 s and 25.30 s",
+  "card landed on kaam at 24.95 s",
+  "freezedetect run on full render (n=0.003, d=0.6 s)",
+  "ig-caption lint on metadata entry 25 (report only)"
+ ],
+ "issues": [
+  {
+   "severity": "warn",
+   "check": "thumbnail",
+   "fix": "thumbnail",
+   "time": null,
+   "line": null,
+   "message": "No thumbnail at thumbs/25-gita-6-5-khud-ko-uthao.png. Add a headline for this id to SPEC in tools/make_thumbs.py and run it. No video goes on YouTube without a captioned thumbnail. Note: thumbnail rule is paused by owner (2026-11-01), so this stays a warning."
+  },
+  {
+   "severity": "warn",
+   "check": "frame0",
+   "fix": "voice",
+   "time": 0.0,
+   "line": 0,
+   "message": "features.frame0 is on but line 0 starts at 0.35s (lead-in 0.35s). First caption and voice should start by 0.3 s. Frame 0 itself is fine: card drawn, alarm, bed, so ja bubble and Mitra all visible (cover test passes)."
+  },
+  {
+   "severity": "warn",
+   "check": "hold",
+   "fix": "scene",
+   "time": 28.4,
+   "line": 6,
+   "message": "Still picture for 2.3 s (28.4 to 30.7 s, freezedetect) on line 6 'paani piyo, bas wahin se shuru'. Only the small start-line glow changes at 29.6 s. Fix: add a small motion inside the card on that hold (e.g. Mitra nod or ball bob, the ball is already on the line), or cut the hold shorter so no still runs past 0.6 s before the EndCard."
+  },
+  {
+   "severity": "warn",
+   "check": "hold",
+   "fix": "scene",
+   "time": 19.9,
+   "line": 4,
+   "message": "Still picture for 0.7 s (19.9 to 20.6 s) on line 4 before the red ball drop at 21.67 s. Line 4 may run long by the editor's note, so this is a note, not a fix. Check it when the scale motion is tuned."
+  },
+  {
+   "severity": "warn",
+   "check": "overlap",
+   "fix": "scene",
+   "time": 6.43,
+   "line": 1,
+   "message": "Mitra stands on the seam and covers the bottom edges of both panels (about x 470 to 610 px, y 1040 to 1200 px at 1080 wide). Face is clear. Fix: move Mitra so the panel bottoms and seam are not behind his arms, or raise the panels a little so he docks under them."
+  },
+  {
+   "severity": "warn",
+   "check": "stray",
+   "fix": "scene",
+   "time": 6.43,
+   "line": 1,
+   "message": "Small brown tab sits outside the card at the right edge (about x 1020 to 1045 px, y 1055 to 1090 px) on lines 0, 1, 3, 5 and 6 (seen in the frames checked; not on line 2; line 4 not confirmed). It is not part of the card and does not match any element in the visual plan. Fix: find the element that draws it and remove it, or confirm it is intended scenery."
+  },
+  {
+   "severity": "warn",
+   "check": "scene",
+   "fix": "scene",
+   "time": 23.88,
+   "line": 5,
+   "message": "Line 5 backdrop is flat pale blue, no room drawn (plan says scene room; the editor's deviation says city to room). Next to line 0 (warm room wall and window) it reads as blank. Fix: draw the room set on line 5 as the plan says, or accept the flat backdrop and say so in the visual plan. Line 3 has the same flat backdrop."
+  },
+  {
+   "severity": "warn",
+   "check": "delivery",
+   "fix": "render",
+   "time": null,
+   "line": null,
+   "message": "The ready copy 'Movies/AlphaMind - Shorts/ready/Alarm Baje Toh Gita 6.5 Yaad Rakhiye.mp4' is the v2 file (5965765 bytes, 14:19). The audited render is v3 (5910326 bytes, 22:05). metadata/week06.md entry 25 says 'built v2 ... copied to ready/'. Fix: copy the v3 render to ready/ under the ready name and update the metadata status, or the upload uses the old v2 video."
+  }
+ ]
+}

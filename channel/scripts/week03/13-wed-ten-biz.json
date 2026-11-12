@@ -1,0 +1,123 @@
+{
+  "id": "13-wed-ten-biz",
+  "title": "Ek Bada Ya Kai Chhote",
+  "topic": "money",
+  "idea": "One big business vs several small copied ones (FO376 wide-pass #12, our own words)",
+  "facts": "Idea from FO376: copying a business model that already works, in several small places, may be easier than building one very large business. It is an opinion about risk; the script words it as what tends to happen, with no figures. No revenue numbers, no company names. The tea-stall example is our own.",
+  "music": "brand/music/upbeat.wav",
+  "voice": {
+    "engine": "edge",
+    "name": "hi-IN-MadhurNeural"
+  },
+  "lines": [
+    {
+      "say": "एक बड़ा business, या कई छोटे?",
+      "cap": "Ek bada business, ya kai chhote?",
+      "scene": "market",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "tower_vs_stalls"
+      },
+      "mood": "+10%",
+      "visual": "One tall tower on the left, a group of small tea stalls on the right."
+    },
+    {
+      "say": "बड़ा business बनने में अक्सर सालों लगते हैं, और जोखिम भी बड़ा होता है।",
+      "cap": "Bada business banne mein aksar saalon lagte hain, jokhim bhi bada.",
+      "scene": "city",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "tower_building"
+      },
+      "mood": "+4%",
+      "visual": "A tower being built brick by brick, a big clock and a red risk flag."
+    },
+    {
+      "say": "जो चाय का ठेला एक मोहल्ले में चला, वो दूसरे में भी चल सकता है।",
+      "cap": "Jo chai ka thela ek mohalle mein chala, wo doosre mein bhi chal sakta hai.",
+      "scene": "market",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "thela_copy"
+      },
+      "mood": "+4%",
+      "visual": "A tea stall in Mohalla A and the same stall appearing in Mohalla B."
+    },
+    {
+      "say": "छोटे business में गलती अक्सर सस्ती पड़ती है।",
+      "cap": "Chhote business mein galti aksar sasti padti hai.",
+      "scene": "city",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "cheap_mistake"
+      },
+      "mood": "+4%",
+      "visual": "A small stall wobbling safely next to a big tower crashing down."
+    },
+    {
+      "say": "एक बंद हो भी जाए, तो बाकी चलते रहते हैं।",
+      "cap": "Ek band ho bhi jaye, to baaki chalte rehte hain.",
+      "scene": "room",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "one_goes_dark"
+      },
+      "mood": "+4%",
+      "visual": "A grid of ten lit windows where one goes dark and the rest keep glowing."
+    },
+    {
+      "say": "AI से पहला version जल्दी बनवाइए: menu, poster, सूचना।",
+      "cap": "AI se pehla version jaldi banwaiye: menu, poster, soochna.",
+      "scene": "lab",
+      "cast": [
+        "narrator",
+        "robot"
+      ],
+      "show": {
+        "kind": "bot_first_draft"
+      },
+      "mood": "+4%",
+      "visual": "Bolt happy next to a menu board and a poster it just drafted."
+    },
+    {
+      "say": "Tip: जो चीज़ कहीं चल रही है, उसे अपने मोहल्ले के हिसाब से बदलिए।",
+      "cap": "Tip: jo cheez kahin chal rahi hai, use apne mohalle ke hisaab se badliye.",
+      "scene": "sunrise",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "local_twist_map"
+      },
+      "mood": "+6%",
+      "visual": "A neighbourhood map with a bouncing red pin, caption bar about changing it for your area."
+    },
+    {
+      "say": "रोज़ एक मिनट। कल से बेहतर।",
+      "cap": "Roz 1 minute. Kal se behtar.",
+      "scene": "sunrise",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "endcard"
+      },
+      "mood": "+22%",
+      "visual": "End card."
+    }
+  ],
+  "visual_tags": [
+    "tenbiz",
+    "ai"
+  ]
+}

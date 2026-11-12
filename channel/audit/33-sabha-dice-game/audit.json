@@ -1,0 +1,47 @@
+{
+  "id": "33-sabha-dice-game",
+  "video": "/Users/nikhilkumar/Projects/AplhaMinds/channel/out/week07/33 - Draupadi Ne Teesra Vardaan Kyun Nahi Maanga Sabha Parva v2.mp4",
+  "audited_at": "2026-11-10 10:18:17",
+  "render_mtime": 1794286033.4138076,
+  "facts": {
+    "duration": 57.11,
+    "lufs": -16.6,
+    "true_peak": -4.3,
+    "closing_chars_per_s": 12.35,
+    "median_chars_per_s": 14.79,
+    "features": {
+      "frame0": true
+    },
+    "frame0_fill": 0.8,
+    "line0_fill": 0.788,
+    "pop_scan": {
+      "events": 15,
+      "unexplained": 1,
+      "last_frame_jump": false
+    }
+  },
+  "sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/33-sabha-dice-game/sheet.jpg",
+  "beats_sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/33-sabha-dice-game/beats.jpg",
+  "nudges": 1,
+  "frame_review": "done",
+  "verdict": "PASS",
+  "issues": [
+    {
+      "severity": "warn",
+      "check": "frame0",
+      "fix": "voice",
+      "time": 0.0,
+      "line": 0,
+      "message": "features.frame0 is on but line 0 starts at 0.35s (lead-in 0.35s). First caption and voice should start by 0.3 s."
+    },
+    {
+      "severity": "warn",
+      "check": "pop-scan",
+      "fix": "render",
+      "time": 48.9,
+      "line": null,
+      "message": "Unexplained sudden change at 48.90-48.90s (change 2.7, 2.9x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 33-sabha-dice-game`."
+    }
+  ],
+  "frame_review_notes": "Fresh review of v2. Shakuni (10.5 s full size): open visible eyes, flat mouth, higher turban, firm and neutral, not sly. Duryodhan firm, Vidur, Yudhishthir ok. Restraint ok: Draupadi upright, clothed, hair coiled, untouched, no mockery; four faceless brothers with bows; recap line shot; three-lamp tray; dice prop only. Pop-scan 48.90 s = caption change plus a blink: false flag. No Devanagari; EndCard last; thumbnail ok. Audio levels measured, not heard."
+}

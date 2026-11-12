@@ -1,0 +1,69 @@
+{
+  "id": "38-chhath-usha-arghya",
+  "draft": 5,
+  "angle": "one question, answered step by step",
+  "hook_type": "question",
+  "hook_alt": [
+    "Chauthe din ka vrat kab khulega, yeh ek sawaal hai.",
+    "Ek sawaal, teen kadam, aur seedha jawab."
+  ],
+  "title": "Chhath din 4: vrat kab khulega?",
+  "topic": "wisdom",
+  "goal": "none",
+  "cta": "",
+  "idea": "One question (when does the day 4 fast end?) answered in numbered steps from the two sources (topic approved in chat 2026-11-03). Angle: one question, answered step by step.",
+  "facts": "Sahapedia (https://www.sahapedia.org/chhath-puja, read 2026-11-03): day 4 is the Usha arghya, the morning offering to the rising sun; the fast is broken only after this puja. Day 2: women fast all day and break it after sunset. Owner-supplied list (source not named; not verified from an official page): Day 4 Usha Arghya and Parana, Monday 16 November 2026: offerings to the rising sun at dawn, followed by breaking the fast. Numbers used: 1 and 2 and 3 (step numbers, and day 2), 4 (day 4), 16 and 2026 (16 November 2026, Monday, from the owner-supplied list only). Plain word meanings, not sourced: arghya = offering to the sun, parana = breaking the fast, Usha = dawn. No health claim, no origin story, no verse, no quote, no other number. Soop, ghat and riverside scenes are visual only; the step cards are a teaching device, not a ritual manual.",
+  "features": {
+    "frame0": true
+  },
+  "lines": [
+    {
+      "say": "छठ के चौथे दिन का व्रत कब खुलेगा? एक-एक कदम देखते हैं।",
+      "cap": "Chauthe din ka vrat kab khulega? Ek-ek kadam dekhte hain.",
+      "visual": "Frame 0 premise: a big question mark drawn in the sky over a dawn river; a faint sun on the horizon; a magnifier over a calendar tile 'Din 4'. Text: Kab khulega?",
+      "beat_word": "kab"
+    },
+    {
+      "say": "कदम एक: सोमवार, सोलह नवंबर, सुबह।",
+      "cap": "Kadam 1: Monday, 16 November, subah.",
+      "visual": "Calendar tile 'Din 4' with Monday 16 Nov; the sun rising behind the tile; step card 1 lit.",
+      "beat_word": "subah"
+    },
+    {
+      "say": "कदम दो: घाट पर, उगते सूरज को अर्घ्य।",
+      "cap": "Kadam 2: ghaat par, ugte suraj ko arghya.",
+      "visual": "Dawn river; the woman lifts the soop toward the rising sun; step card 2 lit with a ring on the disc.",
+      "beat_word": "arghya"
+    },
+    {
+      "say": "कदम तीन: अर्घ्य पूरा होने पर ही पारण।",
+      "cap": "Kadam 3: arghya poora hone par hi parana.",
+      "visual": "Step card 3: a plate and a lamp set on the steps after the arghya; full sun above the river.",
+      "beat_word": "parana"
+    },
+    {
+      "say": "क्योंकि सहापीडिया के अनुसार, पारण इसी पूजा के बाद होता है।",
+      "cap": "Kyun? Sahapedia ke mutabik, parana is puja ke baad hota hai.",
+      "visual": "Source chip 'Sahapedia' beside the step cards; a gold tick on 'is puja ke baad'.",
+      "beat_word": "baad"
+    },
+    {
+      "say": "दूसरे दिन शाम, चौथे दिन सुबह: यह फ़र्क याद रखिए।",
+      "cap": "Din 2 shaam, Din 4 subah. Yeh farq yaad rakhiye.",
+      "visual": "Two tiles side by side: 'Din 2' with a dusk sun, 'Din 4' with a dawn sun; a gold line under 'subah'.",
+      "beat_word": "farq"
+    },
+    {
+      "say": "तो जवाब: सुबह का अर्घ्य, फिर पारण।",
+      "cap": "Toh jawab: subah ka arghya, phir parana.",
+      "visual": "Big type 'Subah ka arghya', then 'phir parana' with the sun clearing the river; tick chip on 'parana'.",
+      "beat_word": "phir"
+    },
+    {
+      "say": "रोज़ एक मिनट। कल से बेहतर।",
+      "cap": "Roz 1 minute. Kal se behtar.",
+      "visual": "Four day tiles in a row, day 4 lit, full sun over the river; shared end card on top, unchanged.",
+      "beat_word": "behtar"
+    }
+  ]
+}

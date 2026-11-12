@@ -1,0 +1,74 @@
+{
+ "id": "42-roz-50-bachao",
+ "draft": 2,
+ "angle": "myth versus true",
+ "hook_type": "promise",
+ "hook_alt": [
+  "Roz Rs 50 bachane se saal mein Rs 18,250 ban sakte hain.",
+  "Kya sirf Rs 50 roz bachane se saal bhar mein kuch banta hai?"
+ ],
+ "title": "Roz Rs 50 bachaiye: Rs 18,250 saal mein, sach hai",
+ "topic": "money",
+ "goal": "none",
+ "cta": "",
+ "idea": "Research 2026-11-09 #6: plain saving arithmetic, Rs 50 a day over a year. Audience bank item 9 'paise kaise bachaye'.",
+ "facts": "50 x 365 = 18,250 (our own arithmetic, 365 days, assumes the same Rs 50 saved every day). No returns, no interest, no investing claim; plain saving only.",
+ "features": {
+  "frame0": true
+ },
+ "lines": [
+  {
+   "say": "रोज़ सिर्फ़ पचास रुपये बचाइए। साल भर में कितना होगा?",
+   "cap": "Roz sirf Rs 50 bachaiye. Saal bhar mein kitna hoga?",
+   "visual": "A Rs 50 note in a hand next to a thought bubble with a small coin, glass jar below.",
+   "beat_word": "hoga"
+  },
+  {
+   "say": "लोग कहते हैं, पचास रुपये से क्या होगा?",
+   "cap": "Log kehte hain, Rs 50 se kya hoga?",
+   "visual": "A thought bubble with a shrugging face next to a single Rs 50 note.",
+   "beat_word": "kya"
+  },
+  {
+   "say": "एक दिन में सच में कुछ नहीं होता।",
+   "cap": "Ek din mein sach mein kuch nahin hota.",
+   "visual": "One coin lying alone at the bottom of an almost empty jar, one calendar day circled.",
+   "beat_word": "nahin"
+  },
+  {
+   "say": "पर रोज़ का पचास, रोज़ जमा होता है।",
+   "cap": "Par roz ka Rs 50, roz jama hota hai.",
+   "visual": "Coins dropping into the jar day after day while calendar pages flip.",
+   "beat_word": "jama"
+  },
+  {
+   "say": "पचास गुणा तीन सौ पैंसठ, यानी अठारह हज़ार दो सौ पचास।",
+   "cap": "50 x 365 yaani Rs 18,250.",
+   "visual": "A simple card reading 50 x 365 = 18,250 beside the filling jar.",
+   "beat_word": "18,250"
+  },
+  {
+   "say": "यह तब, जब रोज़ एक जैसा बचा पाएँ।",
+   "cap": "Yeh tab, jab roz ek jaisa bacha paayein.",
+   "visual": "A calendar with one skipped day crossed in red, the jar slightly lower than full.",
+   "beat_word": "jaisa"
+  },
+  {
+   "say": "मतलब छोटी रकम भी साल में गिनने लायक बनती है।",
+   "cap": "Matlab chhoti rakam bhi saal mein ginne laayak banti hai.",
+   "visual": "The full jar with a hand counting notes beside it on a table.",
+   "beat_word": "ginne"
+  },
+  {
+   "say": "रोज़ 1 मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "Shared end card over the same coin jar on a shelf, a small lamp glow on the jar; card text 'Roz 1 minute'; narrator on the shared EndCard default.",
+   "beat_word": "behtar"
+  }
+ ],
+ "voice": {
+  "engine": "gemini_or_edge",
+  "name": "auto",
+  "fallback": "hi-IN-MadhurNeural"
+ }
+}

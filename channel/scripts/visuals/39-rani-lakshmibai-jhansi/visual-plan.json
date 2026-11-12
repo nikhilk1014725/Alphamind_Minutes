@@ -1,0 +1,127 @@
+{
+ "id": "39-rani-lakshmibai-jhansi",
+ "one_idea": "Remember Jhansi ki rani through three dates: 1842, 22 March 1858, 1858.",
+ "persistent_object": "THE THREE CARVED STEPS: one stone staircase, stage 960x1140 at x 60, y 240, years carved on the faces from frame 0; each line lights one step; never a second staircase.",
+ "frame0": "Full stage drawn at t=0, no scale-in: dusk-gold sky, fort gate on top, 3 stone steps with years carved (1842 / 22 Mar 1858 / 1858). Text 'Teen kadam' 110 px at y 110-230. Narrator bottom about 300 px. No empty boxes.",
+ "fixes": {
+  "L2_voice": "say 1842 slowly and clearly",
+  "L3": "22 March 1858, Jhansi par goliyaari shuru.",
+  "L6": "bina badhe-chadhe kisson ke."
+ },
+ "lines": [
+  {
+   "i": 0,
+   "composition": "wide",
+   "hero": "Full staircase with 3 carved years rising to the fort gate",
+   "key_word": "kadam",
+   "card_text": [
+    "Teen kadam"
+   ],
+   "narrator": "Foot of stairs, looks up, open palm",
+   "camera": "push",
+   "new_to_build": [
+    "ThreeSteps stage (new): staircase, carved years, fort gate, dusk sky, finished at t=0"
+   ],
+   "score": 13
+  },
+  {
+   "i": 1,
+   "composition": "macro",
+   "hero": "Step 1 fills stage, 1842 carved huge, red dupatta falls onto it",
+   "key_word": "1842",
+   "card_text": [
+    "1842",
+    "Shaadi"
+   ],
+   "narrator": "Smile, hands joined, slow nod",
+   "camera": "punch",
+   "new_to_build": [
+    "Dupatta drop motion (new)",
+    "Step-1 carve glow"
+   ],
+   "score": 14
+  },
+  {
+   "i": 2,
+   "composition": "diagram",
+   "hero": "Step 2 face (carved date) under the fort; faceless troop silhouettes; cannon flashes pop on walls",
+   "key_word": "goliyaari",
+   "card_text": [
+    "22 March 1858",
+    "Goliyaari shuru"
+   ],
+   "narrator": "Serious, steps back, eyes follow flashes",
+   "camera": "drift",
+   "new_to_build": [
+    "Faceless troop silhouettes (new, no blood)",
+    "Flash pops on fort walls (new)"
+   ],
+   "score": 13
+  },
+  {
+   "i": 3,
+   "composition": "transform",
+   "hero": "Step 3 fills frame from low angle, 1858 carved, lone sword stands and flag rises",
+   "key_word": "ladin",
+   "card_text": [
+    "1858",
+    "Aakhir tak"
+   ],
+   "narrator": "Firm, chin up, fist at chest",
+   "camera": "push",
+   "new_to_build": [
+    "Sword and flag rise (new)",
+    "Low-angle camera on step 3"
+   ],
+   "score": 14
+  },
+  {
+   "i": 4,
+   "composition": "macro",
+   "hero": "Finger traces the three carved years, each glows on touch",
+   "key_word": "yaad",
+   "card_text": [
+    "1842 1858 1858"
+   ],
+   "narrator": "Points to stairs, speaks along, eyes on finger",
+   "camera": "drift",
+   "new_to_build": [
+    "Finger trace path (new)",
+    "Three-step glow sequence"
+   ],
+   "score": 14
+  },
+  {
+   "i": 5,
+   "composition": "transform",
+   "hero": "Dupatta, flag, troops, flashes fade off; bare stone in morning light",
+   "key_word": "seedhi",
+   "card_text": [
+    "Sirf tareekhein"
+   ],
+   "narrator": "Calm, palms down",
+   "camera": "none",
+   "new_to_build": [
+    "Strip-off fade (new)",
+    "Morning-light grade"
+   ],
+   "score": 14
+  },
+  {
+   "i": 6,
+   "composition": "wide",
+   "hero": "Shared EndCard over the same staircase top, one diya, sunrise behind fort wall",
+   "key_word": "behtar",
+   "card_text": [
+    "Roz 1 minute"
+   ],
+   "narrator": "EndCard default",
+   "camera": "none",
+   "new_to_build": [
+    "Diya on top step (new)",
+    "Use shared EndCard"
+   ],
+   "score": 13
+  }
+ ]
+}

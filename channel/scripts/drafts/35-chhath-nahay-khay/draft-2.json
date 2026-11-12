@@ -1,0 +1,78 @@
+{
+  "id": "35-chhath-nahay-khay",
+  "draft": 2,
+  "angle": "myth versus what is true",
+  "hook_type": "question",
+  "hook_alt": [
+    "Chhath ke pehle din poora upvaas nahi hota, ek bhojan hota hai.",
+    "Ek minute mein Nahay Khay ka sach."
+  ],
+  "title": "Nahay Khay: kya pehle din bhi upvaas hota hai?",
+  "topic": "wisdom",
+  "goal": "none",
+  "cta": "",
+  "idea": "Common doubt: does Chhath fasting start on day 1? (our framing, opinion wording; Sahapedia says day 1 has one meal, fast is day 2).",
+  "facts": "Date: Nahay Khay Friday 13 Nov 2026 per calendar sites (hindutone.com, smartpuja.com, bankbazaar.com, dekhopanchang.com, all four days 13-16 Nov; Manyavar and Wanderon are outliers; no official calendar checked). Sahapedia (https://www.sahapedia.org/chhath-puja, read 2026-11-06): day 1 Nahai Khai, devotees dip in a river or pond in the morning, carry home water from it to prepare prasad, have only one meal; the page says nothing about food items or vegetarian. Kaddu-bhaat, chana dal, no onion or garlic, home cleaning: news and festival sites (gaonconnection.com, newsx.com, ianslive.in, indiatvnews.com, searched 2026-11-06), worded as parampara and 'aksar'. Numbers: 13 Nov 2026, one meal. No origin story, no health claim, no verse, no quote. Family and river scenes are made-up everyday pictures.",
+  "features": {
+    "frame0": true
+  },
+  "lines": [
+    {
+      "say": "क्या छठ के पहले दिन भी पूरा उपवास होता है?",
+      "cap": "Kya Chhath ke pehle din bhi poora upvaas hota hai?",
+      "visual": "Finished picture: split card, Myth left with an empty plate crossed out, Sach right with one plate of rice and dal; river dawn behind.",
+      "beat_word": "upvaas"
+    },
+    {
+      "say": "अक्सर लोग यही सोचते हैं, पर पहला दिन अलग है।",
+      "cap": "Aksar log yahi sochte hain, par pehla din alag hai.",
+      "visual": "Thought bubble with an empty plate, then it pops.",
+      "beat_word": "alag"
+    },
+    {
+      "say": "परंपरा में इस दिन एक ही बार खाना खाया जाता है।",
+      "cap": "Parampara mein is din ek hi baar khana khaya jaata hai.",
+      "visual": "One plate lit on a cloth; a small tick chip Ek baar lands on the beat.",
+      "beat_word": "ek"
+    },
+    {
+      "say": "सच: नहाय खाय, यानी नहाना और खाना।",
+      "cap": "Sach: Nahay Khay, yaani nahana aur khana.",
+      "visual": "Two word tiles Nahana and Khana joined by a plus over the river steps.",
+      "beat_word": "khana"
+    },
+    {
+      "say": "सुबह नदी या तालाब में स्नान, और वहीं से पानी घर तक।",
+      "cap": "Subah nadi ya talaab mein snaan, aur wahin se paani ghar tak.",
+      "visual": "Dawn dip in the river, then a pot of water carried up the steps.",
+      "beat_word": "snaan"
+    },
+    {
+      "say": "खाना सादा और शाकाहारी: अक्सर कद्दू-भात और चना दाल।",
+      "cap": "Khana saada aur shakahari: aksar kaddu-bhaat aur chana dal.",
+      "visual": "Plate with bottle gourd, rice and chana dal; no onion or garlic drawn. Text: Kaddu-bhaat.",
+      "beat_word": "kaddu-bhaat"
+    },
+    {
+      "say": "तारीख़: तेरह नवंबर दो हज़ार छब्बीस, शुक्रवार।",
+      "cap": "Tareekh: 13 November 2026, Friday.",
+      "visual": "Date pill 13 Nov Friday on the river line, Din 1 tile lit.",
+      "beat_word": "Friday"
+    },
+    {
+      "say": "रोज़ एक मिनट। कल से बेहतर।",
+      "cap": "Roz 1 minute. Kal se behtar.",
+      "visual": "Four small tiles lit in a row, Din 1 glowing, river at dawn behind; shared end card on top, unchanged.",
+      "beat_word": "behtar"
+    }
+  ],
+  "music": "brand/music/calm.wav",
+  "voice": {
+    "engine": "gemini_or_edge",
+    "name": "auto",
+    "fallback": "hi-IN-MadhurNeural"
+  },
+  "visual_tags": [
+    "chhath"
+  ]
+}

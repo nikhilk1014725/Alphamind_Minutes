@@ -1,0 +1,69 @@
+{
+ "id": "44-ai-seekhne-ke-5-kadam",
+ "draft": 3,
+ "angle": "one question answered step by step",
+ "hook_type": "question",
+ "hook_alt": [
+  "Meri raay mein AI seekhne ka pehla kadam ek hi hai: tools se khelna.",
+  "Aaj se AI seekhna ho toh paanch kadam kaafi hain."
+ ],
+ "title": "Aaj se AI seekhna ho toh pehle kya karein?",
+ "topic": "ai",
+ "goal": "none",
+ "cta": "",
+ "idea": "AI seekhne ka ek seedha raasta, paanch kadam, meri raay ke roop mein (bank #4, FO376, our own words)",
+ "facts": "no numbers, no income promise, no tool names; the five steps are the channel's own opinion path (bank #4, FO376 idea in our words), worded as 'meri raay mein'. Nothing to verify.",
+ "features": {
+  "frame0": true
+ },
+ "lines": [
+  {
+   "say": "अगर आज से AI सीखना हो, तो पहला कदम क्या होगा?",
+   "cap": "Agar aaj se AI seekhna ho, toh pehla kadam kya hoga?",
+   "visual": "Calendar page showing today circled, a person with a laptop looking ready.",
+   "beat_word": "pehla"
+  },
+  {
+   "say": "मेरी राय में, एक सीढ़ी, पाँच कदम।",
+   "cap": "Meri raay mein, ek seedhi, paanch kadam.",
+   "visual": "Small five-step staircase drawn on a whiteboard, person at the bottom.",
+   "beat_word": "kadam"
+  },
+  {
+   "say": "एक: टूल्स से खेलिए।",
+   "cap": "Ek: tools se khelo, bas dekho kya karte hain.",
+   "visual": "Person on step one trying a tool, a reply bubble appearing.",
+   "beat_word": "khelo"
+  },
+  {
+   "say": "दो: समझिए, वे कैसे चलते हैं।",
+   "cap": "Do: samjho ki woh kaise chalte hain.",
+   "visual": "Person on step two beside a simple in-box-out diagram.",
+   "beat_word": "chalte"
+  },
+  {
+   "say": "तीन: साफ़ लिखना सीखिए।",
+   "cap": "Teen: prompting, matlab saaf likhna seekho.",
+   "visual": "Third step lit up, a clear message on a screen.",
+   "beat_word": "likhna"
+  },
+  {
+   "say": "चार: इमेज, वीडियो, ऑडियो बनाइए।",
+   "cap": "Chaar: image, video aur audio banao.",
+   "visual": "Fourth step with a picture, a clip and a sound wave.",
+   "beat_word": "audio"
+  },
+  {
+   "say": "पाँच: अपना छोटा प्रोडक्ट बनाइए, रोज़ थोड़ा।",
+   "cap": "Paanch: apna chhota product banao, roz thoda.",
+   "visual": "Person at the top of the stairs holding a small finished app.",
+   "beat_word": "product"
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "Small desk lamp glowing beside a closed laptop and a tidy notebook, calm night.",
+   "beat_word": "behtar"
+  }
+ ]
+}

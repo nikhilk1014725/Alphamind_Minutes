@@ -1,0 +1,138 @@
+[
+ {
+  "boundary": 0,
+  "expected": 3.578,
+  "cut": 3.798,
+  "silence_s": 1.752,
+  "forced": false,
+  "weak": false
+ },
+ {
+  "boundary": 1,
+  "expected": 7.496,
+  "cut": 7.299,
+  "silence_s": 0.695,
+  "forced": false,
+  "weak": false
+ },
+ {
+  "boundary": 2,
+  "expected": 11.875,
+  "cut": 10.704,
+  "silence_s": 0.764,
+  "forced": false,
+  "weak": false
+ },
+ {
+  "boundary": 3,
+  "expected": 14.871,
+  "cut": 13.724,
+  "silence_s": 0.961,
+  "forced": false,
+  "weak": false
+ },
+ {
+  "boundary": 4,
+  "expected": 17.636,
+  "cut": 16.248,
+  "silence_s": 1.088,
+  "forced": false,
+  "weak": false
+ },
+ {
+  "boundary": 5,
+  "expected": 22.246,
+  "cut": 20.928,
+  "silence_s": 1.051,
+  "forced": false,
+  "weak": false
+ },
+ {
+  "boundary": 6,
+  "expected": 26.855,
+  "cut": 25.113,
+  "silence_s": 0.903,
+  "forced": false,
+  "weak": false
+ },
+ {
+  "boundary": 7,
+  "expected": 31.003,
+  "cut": 29.369,
+  "silence_s": 1.01,
+  "forced": false,
+  "weak": false
+ },
+ {
+  "boundary": 8,
+  "expected": 33.308,
+  "cut": 31.954,
+  "silence_s": 0.779,
+  "forced": false,
+  "weak": false
+ },
+ {
+  "boundary": 9,
+  "expected": 38.608,
+  "cut": 37.337,
+  "silence_s": 1.422,
+  "forced": false,
+  "weak": false
+ },
+ {
+  "boundary": 10,
+  "expected": 40.913,
+  "cut": 40.022,
+  "silence_s": 0.836,
+  "forced": false,
+  "weak": false
+ },
+ {
+  "boundary": 11,
+  "expected": 44.14,
+  "cut": 43.561,
+  "silence_s": 0.991,
+  "forced": false,
+  "weak": false
+ },
+ {
+  "boundary": 12,
+  "expected": 48.518,
+  "cut": 48.431,
+  "silence_s": 1.023,
+  "forced": false,
+  "weak": false
+ },
+ {
+  "boundary": 13,
+  "expected": 51.284,
+  "cut": 50.921,
+  "silence_s": 0.587,
+  "forced": false,
+  "weak": false
+ },
+ {
+  "boundary": 14,
+  "expected": 55.202,
+  "cut": 54.221,
+  "silence_s": 0.892,
+  "forced": false,
+  "weak": false
+ },
+ {
+  "boundary": 15,
+  "expected": 58.889,
+  "cut": 57.826,
+  "silence_s": 1.26,
+  "forced": false,
+  "weak": false
+ },
+ {
+  "boundary": 16,
+  "expected": 62.577,
+  "cut": 61.885,
+  "silence_s": 0.99,
+  "forced": false,
+  "weak": false
+ }
+]

@@ -1,0 +1,69 @@
+{
+ "id": "44-ai-seekhne-ke-5-kadam",
+ "hook_type": "question",
+ "topic": "ai",
+ "goal": "none",
+ "cta": "",
+ "features": {
+  "frame0": true
+ },
+ "draft": 2,
+ "angle": "common beginner mistakes",
+ "hook_alt": [
+  "AI seekhne mein sabse badi galti ek naya tool download karna hai.",
+  "Teen galtiyan jo AI seekhne waale aksar karte hain."
+ ],
+ "title": "AI seekhne ki 3 galtiyan jo log aksar karte hain",
+ "idea": "AI seekhne ki raah mein beginners ki teen aam galtiyan, meri raay mein (bank #4 topic, new content, our own words)",
+ "facts": "no numbers except 'teen' (our own list of three, opinion); no tool names, no income promise. Nothing to verify.",
+ "lines": [
+  {
+   "say": "AI सीखने में सबसे बड़ी गलती कौन सी है?",
+   "cap": "AI seekhne mein sabse badi galti kaunsi hai?",
+   "visual": "Student at a laptop with a big question mark above and a puzzled face.",
+   "beat_word": "galti"
+  },
+  {
+   "say": "मेरी राय में, तीन गलतियाँ अक्सर होती हैं।",
+   "cap": "Meri raay mein, teen galtiyan aksar hoti hain.",
+   "visual": "Three red cross marks lined up on a notebook page.",
+   "beat_word": "teen"
+  },
+  {
+   "say": "पहली: हर हफ़्ते नया टूल डाउनलोड करना।",
+   "cap": "Pehli: har hafte naya tool download karna.",
+   "visual": "Phone home screen packed with new unopened app icons, calendar pages flipping.",
+   "beat_word": "karna"
+  },
+  {
+   "say": "दूसरी: पहला जवाब बिना जाँचे मान लेना।",
+   "cap": "Doosri: pehla jawab bina jaanche maan lena.",
+   "visual": "Screen answer with a student nodding fast, a tick left unchecked.",
+   "beat_word": "lena"
+  },
+  {
+   "say": "तीसरी: सिर्फ़ वीडियो देखना, खुद कुछ न चलाना।",
+   "cap": "Teesri: sirf videos dekhna, khud kuch na chalana.",
+   "visual": "Student watching a video on a tablet while a laptop beside it sits closed.",
+   "beat_word": "chalana"
+  },
+  {
+   "say": "तीनों का इलाज एक ही है: एक टूल, एक छोटा काम।",
+   "cap": "Teeno ka ilaaj ek hi hai: ek tool, ek chhota kaam.",
+   "visual": "One chat window open with one small task checked off on a sticky note.",
+   "beat_word": "kaam"
+  },
+  {
+   "say": "धीरे चलिए, पर रोज़ कुछ खुद करके देखिए।",
+   "cap": "Dheere chaliye, par roz kuch khud karke dekhiye.",
+   "visual": "Student typing at the laptop with a small plant growing on the desk.",
+   "beat_word": "khud"
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "Small desk lamp glowing beside a closed laptop and a tidy notebook, calm night.",
+   "beat_word": "behtar"
+  }
+ ]
+}

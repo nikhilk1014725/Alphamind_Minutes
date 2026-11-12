@@ -1,0 +1,96 @@
+{
+ "id": "22-cv-raman",
+ "video": "/Users/nikhilkumar/Projects/AplhaMinds/channel/out/week06/22 - Samundar Neela Kyun v5.mp4",
+ "audited_at": "2026-11-02 21:40:21",
+ "render_mtime": 1793635672.0854187,
+ "facts": {
+  "duration": 29.55,
+  "lufs": -16.1,
+  "true_peak": -4.4,
+  "closing_chars_per_s": 18.42,
+  "median_chars_per_s": 14.57,
+  "features": {
+   "frame0": true
+  },
+  "frame0_fill": 0.516,
+  "line0_fill": 0.517,
+  "pop_scan": {
+   "events": 16,
+   "unexplained": 3,
+   "last_frame_jump": false
+  }
+ },
+ "sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/22-cv-raman/sheet.jpg",
+ "beats_sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/22-cv-raman/beats.jpg",
+ "nudges": 2,
+ "frame_review": "done",
+ "verdict": "PASS",
+ "issues": [
+  {
+   "severity": "warn",
+   "check": "thumbnail",
+   "fix": "thumbnail",
+   "time": null,
+   "line": null,
+   "message": "Script changed after the thumbnail was made. Check the headline still fits the video, then re-run make_thumbs.py."
+  },
+  {
+   "severity": "warn",
+   "check": "visual-brief",
+   "fix": "script",
+   "time": 26.719,
+   "line": 7,
+   "message": "Line 7 has no `visual` note (what the picture shows, in words)."
+  },
+  {
+   "severity": "warn",
+   "check": "frame0",
+   "fix": "voice",
+   "time": 0.0,
+   "line": 0,
+   "message": "features.frame0 is on but line 0 starts at 0.35s (lead-in 0.35s). First caption and voice should start by 0.3 s."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 5.7,
+   "line": null,
+   "message": "Unexplained sudden change at 5.70-5.70s (change 6.5, 5.1x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 22-cv-raman`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 7.133333,
+   "line": null,
+   "message": "Unexplained sudden change at 7.13-7.13s (change 4.0, 8.1x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 22-cv-raman`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 23.966667,
+   "line": null,
+   "message": "Unexplained sudden change at 23.97-23.97s (change 2.6, 7.8x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 22-cv-raman`."
+  },
+  {
+   "severity": "warn",
+   "check": "thumbnail-text",
+   "fix": "thumbnail",
+   "time": null,
+   "line": null,
+   "message": "Thumbnail (thumbs/22-cv-raman.png): the text 'sirf aasman ka nahi' runs to the right edge of its white pill and the last letters touch the border. Fix: shorten the text or widen the pill, then re-run make_thumbs.py (same re-run as the stale-thumbnail warning)."
+  },
+  {
+   "severity": "warn",
+   "check": "frame-review",
+   "fix": "card",
+   "time": 24.5,
+   "line": 6,
+   "message": "Line 6: the narrator's hair sits about 10 px from the medal rim at 24.5 s, and the sparkle at 26.6 s sits about 10 px from his head. The face is not covered. Optional fix: move the medal or the narrator about 20 px so there is a clear gap."
+  }
+ ],
+ "frame_review_at": "2026-11-02 22:42",
+ "verdict_basis": "measured checks + frame review (full-size frames); no blocker found"
+}

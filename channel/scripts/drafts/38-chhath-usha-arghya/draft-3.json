@@ -1,0 +1,75 @@
+{
+  "id": "38-chhath-usha-arghya",
+  "draft": 3,
+  "angle": "three small steps",
+  "hook_type": "question",
+  "hook_alt": [
+    "Parana se pehle teen kadam hain, aur teeno ek hi subah mein.",
+    "Chhath ke chauthe din ke teen kadam, ek-ek karke."
+  ],
+  "title": "Chhath din 4: parana se pehle teen kadam",
+  "topic": "wisdom",
+  "goal": "none",
+  "cta": "",
+  "idea": "The day 4 order of the morning as three small steps: the ghat at dawn, the arghya, then the parana (topic approved in chat 2026-11-03). Angle: three small steps.",
+  "facts": "Sahapedia (https://www.sahapedia.org/chhath-puja, read 2026-11-03): day 4 is the Usha arghya, the morning offering to the rising sun; the fast is broken only after this puja. Day 2: women fast all day and break it after sunset. Owner-supplied list (source not named; not verified from an official page): Day 4 Usha Arghya and Parana, Monday 16 November 2026: offerings to the rising sun at dawn, followed by breaking the fast. The three steps are the order of the morning from these two sources (ghat at dawn, arghya, then parana), not a ritual manual. Numbers used: 3 (three steps, a count of the steps in this script), 4 (day 4), 16 and 2026 (16 November 2026, Monday, from the owner-supplied list only), 1 and 2 (step numbers). Plain word meanings, not sourced: arghya = offering to the sun, parana = breaking the fast, Usha = dawn. No health claim, no origin story, no verse, no quote, no other number. Soop, ghat and riverside scenes are visual only; the woman is a made-up everyday example.",
+  "features": {
+    "frame0": true
+  },
+  "lines": [
+    {
+      "say": "छठ के चौथे दिन, पारण से पहले क्या करना है?",
+      "cap": "Chhath ke chauthe din, parana se pehle kya karna hai?",
+      "visual": "Frame 0 premise: a stair of three ghat steps rising to a dawn sun; each step carries a small picture (a soop, a river, a plate); a bamboo soop at the bottom. Text: Teen kadam.",
+      "beat_word": "pehle"
+    },
+    {
+      "say": "तीन छोटे कदम, एक के बाद एक।",
+      "cap": "Teen chhote kadam, ek ke baad ek.",
+      "visual": "The stair draws in step by step, each rung lighting on the beat; a small gold number 1 appears on the first rung.",
+      "beat_word": "kadam"
+    },
+    {
+      "say": "पहला कदम: सुबह घाट पर पहुँचना।",
+      "cap": "Pehla kadam: subah ghaat par pahunchna.",
+      "visual": "Dawn at the ghat: the woman walks down the steps with a soop, grey-blue light; rung 1 lit.",
+      "beat_word": "ghaat"
+    },
+    {
+      "say": "दूसरा कदम: उगते सूरज को अर्घ्य।",
+      "cap": "Doosra kadam: ugte suraj ko arghya.",
+      "visual": "The sun clears the river line; the woman raises the soop toward it; rung 2 lights with a ring on the disc.",
+      "beat_word": "arghya"
+    },
+    {
+      "say": "तीसरा कदम: अर्घ्य के बाद ही पारण।",
+      "cap": "Teesra kadam: arghya ke baad hi parana.",
+      "visual": "Rung 3: a plate and a lamp set on the step after the arghya; full sun above the river.",
+      "beat_word": "parana"
+    },
+    {
+      "say": "तीनों कदम एक ही सुबह में होते हैं।",
+      "cap": "Teeno kadam ek hi subah mein hote hain.",
+      "visual": "All three rungs lit in one frame, the sun rising behind them; one dawn light across the whole stair.",
+      "beat_word": "subah"
+    },
+    {
+      "say": "सहापीडिया के अनुसार, इसी पूजा के बाद व्रत खुलता है।",
+      "cap": "Sahapedia ke hisaab se: puja ke baad hi vrat khulta hai.",
+      "visual": "Source chip 'Sahapedia' with a gold tick under 'puja ke baad'; the chip sits beside the stair.",
+      "beat_word": "baad"
+    },
+    {
+      "say": "यह चौथा दिन है: सोमवार, सोलह नवंबर, दो हज़ार छब्बीस।",
+      "cap": "Din 4: Monday, 16 November 2026.",
+      "visual": "Calendar tile 'Din 4' with 'Monday 16 Nov 2026' docked beside the stair.",
+      "beat_word": "Monday"
+    },
+    {
+      "say": "रोज़ एक मिनट। कल से बेहतर।",
+      "cap": "Roz 1 minute. Kal se behtar.",
+      "visual": "Four day tiles in a row, day 4 lit, full sun over the river; shared end card on top, unchanged.",
+      "beat_word": "behtar"
+    }
+  ]
+}

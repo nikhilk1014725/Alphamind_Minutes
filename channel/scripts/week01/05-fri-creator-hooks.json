@@ -1,0 +1,141 @@
+{
+  "id": "05-fri-creator-hooks",
+  "title": "Ek Video Paanch Hook",
+  "topic": "creator",
+  "idea": "One video body with five different hooks, tested before posting (FO376, about 46-47 min) - written fresh in our words",
+  "facts": "Idea from FO376: each piece of content has one body and five hooks; the hooks are tried on dummy profiles and compared on first-three-second views, retention and view-to-share rate; the best hook is posted. The guest says this check is manual. No other numbers used.",
+  "music": "brand/music/modern.wav",
+  "voice": {
+    "engine": "edge",
+    "name": "hi-IN-MadhurNeural"
+  },
+  "lines": [
+    {
+      "say": "एक ही video, अलग-अलग शुरुआत। कौन सी चलेगी?",
+      "cap": "Ek hi video, alag-alag shuruaat. Kaun si chalegi?",
+      "scene": "studio",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "film_strip_hooks"
+      },
+      "mood": "+10%",
+      "visual": "Two film strips with the same body but different first frames, Hook A and Hook B."
+    },
+    {
+      "say": "कुछ creators एक ही video के पाँच अलग hook बनाते हैं।",
+      "cap": "Kuch creators ek hi video ke paanch alag hook banate hain.",
+      "scene": "studio",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "hook_five"
+      },
+      "mood": "+4%",
+      "visual": "Five different hook frames A to E feeding into one video strip."
+    },
+    {
+      "say": "फिर हर hook को छोटे test account पर डालते हैं।",
+      "cap": "Phir har hook ko chhote test account par dalte hain.",
+      "scene": "studio",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "phones_test"
+      },
+      "mood": "+4%",
+      "visual": "Five small test phones, one hook on each."
+    },
+    {
+      "say": "देखते हैं: पहले तीन second में लोग रुके या नहीं।",
+      "cap": "Dekhte hain: pehle teen second mein log ruke ya nahi.",
+      "scene": "studio",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "stopwatch_3s"
+      },
+      "mood": "+4%",
+      "visual": "Stopwatch sweeping the first seconds while viewer dots stay or swipe away."
+    },
+    {
+      "say": "Retention कैसी रही, और share कितने हुए।",
+      "cap": "Retention kaisi rahi, aur share kitne hue.",
+      "scene": "studio",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "metrics_bars",
+        "items": [
+          "Pehli jhalak",
+          "Retention",
+          "Share"
+        ]
+      },
+      "mood": "+4%",
+      "visual": "Three bars growing: first glance, retention, share."
+    },
+    {
+      "say": "जो hook सबसे आगे निकले, वही सबको दिखाते हैं।",
+      "cap": "Jo hook sabse aage nikle, wahi sabko dikhate hain.",
+      "scene": "studio",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "trophy_hook"
+      },
+      "mood": "+6%",
+      "visual": "Podium with Hook C on top and a trophy."
+    },
+    {
+      "say": "आपको पाँच की ज़रूरत नहीं। दो hook बनाइए, और देखिए।",
+      "cap": "Aapko paanch ki zaroorat nahi. Do hook banaiye, aur dekhiye.",
+      "scene": "studio",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "ab_phones"
+      },
+      "mood": "+6%",
+      "visual": "Two phones A and B side by side, a tick on the winner."
+    },
+    {
+      "say": "अंदाज़ा नहीं, नतीजा देखिए।",
+      "cap": "Andaza nahi, nateeja dekhiye.",
+      "scene": "studio",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "chart_lens"
+      },
+      "mood": "+4%",
+      "visual": "Rising chart with a magnifier on the latest point."
+    },
+    {
+      "say": "रोज़ एक मिनट। कल से बेहतर।",
+      "cap": "Roz 1 minute. Kal se behtar.",
+      "scene": "sunrise",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "endcard"
+      },
+      "mood": "+30%",
+      "visual": "End card."
+    }
+  ],
+  "visual_tags": [
+    "creator",
+    "video",
+    "hook"
+  ]
+}

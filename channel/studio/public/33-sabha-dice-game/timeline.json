@@ -1,0 +1,253 @@
+{
+ "id": "33-sabha-dice-game",
+ "title": "Draupadi ne teesra vardaan kyun nahi maanga? Sabha Parva",
+ "topic": "mahabharat",
+ "features": {
+  "frame0": true
+ },
+ "voice_engine": "gemini",
+ "pops": [],
+ "duration": 57.092,
+ "lines": [
+  {
+   "say": "द्रौपदी ने तीसरा वरदान क्यों नहीं माँगा?",
+   "cap": "Draupadi ne teesra vardaan kyun nahi maanga?",
+   "visual": "Frame 0 cover: Hastinapur sabha at dusk; Draupadi front-centre, emerald saree, coiled hair, calm, right palm raised flat in decline; brass tray with three dark diyas and an untouched gold heap at her feet; Dhritarashtra on a plain gold seat at the right edge, eyes closed, palm open. Plaque: Teesra vardaan. Card text: Teesra vardaan.",
+   "beat_word": "teesra",
+   "scene": "sabha",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 0,
+   "start": 0.35,
+   "end": 3.269,
+   "next": 3.689
+  },
+  {
+   "say": "डाइस के खेल में युधिष्ठिर सब हार चुके थे, भाई, ख़ुद, और द्रौपदी भी।",
+   "cap": "Dice ke khel mein Yudhishthir sab haar chuke the, bhai, khud, aur Draupadi bhi.",
+   "visual": "Dice table: stake tokens (casket, bow, crown, lotus) slide off the edge one by one; two dice rest in the middle; Yudhishthir sits bowed, hands on knees, sad, no tears.",
+   "beat_word": "haar",
+   "scene": "sabha",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 1,
+   "start": 3.689,
+   "end": 8.903,
+   "next": 9.123
+  },
+  {
+   "say": "दुर्योधन ने शकुनि को खेल के लिए आगे किया, और युधिष्ठिर ने मान लिया।",
+   "cap": "Duryodhan ne Shakuni ko khel ke liye aage kiya, aur Yudhishthir ne maan liya.",
+   "visual": "Three in a row: Duryodhan firm, open palm toward Shakuni; Shakuni holds dice, neutral face; Yudhishthir nods once and lifts his palm on 'maan'. No smiles.",
+   "beat_word": "maan",
+   "scene": "sabha",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 2,
+   "start": 9.123,
+   "end": 13.22,
+   "next": 13.44
+  },
+  {
+   "say": "द्रौपदी ने सभा में सवाल पूछा, पर उसका जवाब साफ़ नहीं मिला।",
+   "cap": "Draupadi ne sabha mein sawaal poochha, par uska jawab saaf nahi mila.",
+   "visual": "Macro: Draupadi half-length, lifts her right hand, pleading calm; a gold question mark crosses rows of faceless elder silhouettes, then fades unanswered. Card text: Sawaal?",
+   "beat_word": "sawaal",
+   "scene": "sabha",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 3,
+   "start": 13.44,
+   "end": 17.496,
+   "next": 17.716
+  },
+  {
+   "say": "तभी शगुन हुए, और धृतराष्ट्र घबरा गए।",
+   "cap": "Tabhi shagun hue, aur Dhritarashtra ghabra gaye.",
+   "visual": "Arch window with a dark flock of birds; Dhritarashtra on the seat, eyes closed, head turns toward the window, alarmed; Vidur leans in beside him.",
+   "beat_word": "shagun",
+   "scene": "sabha",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 4,
+   "start": 17.716,
+   "end": 20.201,
+   "next": 20.421
+  },
+  {
+   "say": "विदुर ने कहा, जो ख़ुद को हार चुका, उसका दाँव सपने की जीत जैसा है।",
+   "cap": "Vidur ne kaha, jo khud ko haar chuka, uska daaon sapne ki jeet jaisa hai.",
+   "visual": "Vidur stands, right palm raised, stern then sad; a pale dream cloud above with a gold heap that thins away. Plaque: Sapne ki jeet. Card text: Sapne ki jeet.",
+   "beat_word": "sapne",
+   "scene": "sabha",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 5,
+   "start": 20.421,
+   "end": 24.118,
+   "next": 24.338
+  },
+  {
+   "say": "उन्होंने द्रौपदी से कहा, जो चाहो माँगो।",
+   "cap": "Unhone Draupadi se kaha, jo chaaho maango.",
+   "visual": "Dhritarashtra on the seat, open palm turned toward Draupadi, slow; Draupadi palms joined, head bowed a little; three dark lamps on the tray between them. Card text: Jo chaaho maango.",
+   "beat_word": "maango",
+   "scene": "sabha",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 6,
+   "start": 24.338,
+   "end": 26.548,
+   "next": 26.768
+  },
+  {
+   "say": "पहले वरदान में उसने युधिष्ठिर की आज़ादी माँगी, ताकि उसके बेटे को दासी-पुत्र न कहा जाए।",
+   "cap": "Pehle vardaan mein usne Yudhishthir ki azaadi maangi, taaki uske bete ko dasi-putra na kaha jaye.",
+   "visual": "Draupadi in namaste, calm; lamp 1 lights from the tray; Yudhishthir rises slowly behind her, relief on his face. Plaque: Pehla vardaan. Card text: Pehla vardaan.",
+   "beat_word": "azaadi",
+   "scene": "sabha",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 7,
+   "start": 26.768,
+   "end": 31.692,
+   "next": 31.912
+  },
+  {
+   "say": "दूसरे में बाक़ी चारों भाइयों की आज़ादी, उनके रथ और धनुष के साथ।",
+   "cap": "Doosre mein baaki chaaron bhaiyon ki azaadi, unke rath aur dhanush ke saath.",
+   "visual": "Four faceless silhouettes in a row, each with a gold-rimmed bow lifted one by one; a chariot wheel at the right; lamp 2 lights on the tray. Card text: Doosra vardaan.",
+   "beat_word": "chaaron",
+   "scene": "sabha",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 8,
+   "start": 31.912,
+   "end": 36.461,
+   "next": 36.681
+  },
+  {
+   "say": "धृतराष्ट्र ने तीसरा माँगने को कहा, पर उसने मना कर दिया।",
+   "cap": "Dhritarashtra ne teesra maangne ko kaha, par usne mana kar diya.",
+   "visual": "Macro: Draupadi half-length, lowers her palm over dark lamp 3, small shake of the head, calm, no smile, does not look at the gold; gold heap in the foreground, the king's palm blurred behind. Plaque: Teesra nahi. Card text: Teesra nahi.",
+   "beat_word": "mana",
+   "scene": "sabha",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 9,
+   "start": 36.681,
+   "end": 43.384,
+   "next": 43.604
+  },
+  {
+   "say": "उसने कहा, लालच धर्म को नष्ट करता है।",
+   "cap": "Usne kaha, lalach dharma ko nasht karta hai.",
+   "visual": "Transform: the gold heap collapses to grey dust; a diya burns steady beside it; Draupadi still, one slow blink; the heap fills about 60 percent of the frame. Plaque: Lalach. Card text: Lalach.",
+   "beat_word": "lalach",
+   "scene": "sabha",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 10,
+   "start": 43.604,
+   "end": 45.293,
+   "next": 45.513
+  },
+  {
+   "say": "फिर धृतराष्ट्र ने सब लौटा दिया।",
+   "cap": "Phir Dhritarashtra ne sab lauta diya.",
+   "visual": "Overhead of the dice board: the stake tokens glide back home in reverse order; Dhritarashtra's raised hand at the top, then a long breath out; no person on the board. Card text: Sab lauta diya.",
+   "beat_word": "lauta",
+   "scene": "sabha",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 11,
+   "start": 45.513,
+   "end": 47.334,
+   "next": 47.554
+  },
+  {
+   "say": "मेरे लिए यह संयम की मिसाल है, और लालच के आगे न झुकने का सबक भी।",
+   "cap": "Mere liye yeh sayam ki misaal hai, aur lalach ke aage na jhukne ka sabak bhi.",
+   "visual": "Draupadi walks slowly at the centre; Yudhishthir and four faceless silhouettes a half step behind, toward an arch of light; two lit lamps behind them. Card text: Sayam.",
+   "beat_word": "sayam",
+   "scene": "sabha",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 12,
+   "start": 47.554,
+   "end": 50.656,
+   "next": 50.876
+  },
+  {
+   "say": "उसने दो वरदान लिए, और तीसरा छोड़ दिया।",
+   "cap": "Usne do vardaan liye, aur teesra chhod diya.",
+   "visual": "Recap, still: Draupadi at the brass tray, two diyas lit, the third dark, gold heap gone to dust at the side. No text card.",
+   "beat_word": "chhod",
+   "scene": "sabha",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 13,
+   "start": 50.876,
+   "end": 53.396,
+   "next": 53.736
+  },
+  {
+   "say": "रोज़ 1 मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "No people. One lit diya on the sabha floor, two dice resting beside it, hall dim behind; the shared EndCard holds the top.",
+   "beat_word": "behtar",
+   "scene": "dusk",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+32%",
+   "i": 14,
+   "start": 53.736,
+   "end": 56.192,
+   "next": 57.092
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "21-student-ka-pehla-ai-kaam",
+ "draft": 5,
+ "angle": "small chat on a phone",
+ "hook_type": "claim",
+ "hook_alt": [
+  "Pehle kaam ke liye bada course zaroori nahi.",
+  "Teen kadam mein apna pehla chhota AI kaam shuru kijiye."
+ ],
+ "title": "Pehla Chhota Message, Aise Sambhaliye",
+ "topic": "ai",
+ "idea": "Student ka pehla AI wala chhota kaam: ek chhoti skill, ek namuna, ek insaan. Steps, not money (research-2026-10-31 3B, our words).",
+ "facts": "No numbers, no income or earning claim. Idea from research-2026-10-31 section 3B; steps are our own opinion, worded as opinion ('aksar', 'meri raay'). Examples (notes to slides, poster text) are made-up everyday examples, not real cases. Not verified against any outside source.",
+ "lines": [
+  {
+   "say": "पहला काम अक्सर एक छोटे संदेश से शुरू होता है।",
+   "cap": "Pehla kaam aksar ek chhote sandesh se shuru hota hai.",
+   "visual": "A phone on a desk lighting up with a short chat bubble, the student looking at it.",
+   "beat_word": "sandesh"
+  },
+  {
+   "say": "मान लीजिए किसी ने पूछा: क्या आप मेरे नोट्स साफ़ कर देंगे?",
+   "cap": "Maan lijiye kisi ne poocha: kya aap mere notes saaf kar denge?",
+   "visual": "The chat bubble on the phone shows exactly that question in Roman letters.",
+   "beat_word": "poocha"
+  },
+  {
+   "say": "पहला: साफ़ बताइए कि आप क्या करेंगे और क्या नहीं।",
+   "cap": "Pehla: saaf bataiye ki aap kya karenge aur kya nahi.",
+   "visual": "Student typing a short reply, Bolt pointing at two lines: Haan and Nahi.",
+   "beat_word": "saaf"
+  },
+  {
+   "say": "दूसरा: AI से पहला मसौदा बनवाइए, फिर ख़ुद जाँचिए।",
+   "cap": "Doosra: AI se pehla masauda banwaiye, phir khud jaanchiye.",
+   "visual": "Bolt hands over a draft page; the student checks it with a pencil.",
+   "beat_word": "jaanchiye"
+  },
+  {
+   "say": "तीसरा: समय बताइए और सीधे भेज दीजिए।",
+   "cap": "Teesra: samay bataiye aur seedhe bhej dijiye.",
+   "visual": "A small clock on the screen and a send arrow on the phone.",
+   "beat_word": "bhej"
+  },
+  {
+   "say": "छोटा, साफ़ जवाब सामने वाले को भरोसा देता है।",
+   "cap": "Chhota, saaf jawab saamne wale ko bharosa deta hai.",
+   "visual": "The other person's reply bubble appears with a thumbs up.",
+   "beat_word": "bharosa"
+  },
+  {
+   "say": "Tip: एक ऐसा जवाब आज ही लिखकर रख लीजिए।",
+   "cap": "Tip: ek aisa jawab aaj hi likhkar rakh lijiye.",
+   "visual": "A note saved on the phone titled Mera pehla jawab.",
+   "beat_word": "jawab"
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "End card.",
+   "beat_word": "behtar"
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+  "id": "30-sita-agni-pariksha",
+  "video": "/Users/nikhilkumar/Projects/AplhaMinds/channel/out/week07/30 - Sita Ne Aag Mein Kadam Kyun Rakha Valmiki Ka Jawab v3.mp4",
+  "audited_at": "2026-11-05 12:56:37",
+  "render_mtime": 1793863543.8174753,
+  "facts": {
+    "duration": 66.99,
+    "lufs": -16.4,
+    "true_peak": -4.2,
+    "closing_chars_per_s": 12.8,
+    "median_chars_per_s": 14.47,
+    "features": {
+      "frame0": true
+    },
+    "frame0_fill": 0.646,
+    "line0_fill": 0.647,
+    "pop_scan": {
+      "events": 14,
+      "unexplained": 5,
+      "last_frame_jump": false
+    }
+  },
+  "sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/30-sita-agni-pariksha/sheet.jpg",
+  "beats_sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/30-sita-agni-pariksha/beats.jpg",
+  "nudges": 2,
+  "frame_review": "done",
+  "verdict": "PASS (frame review: 0 blockers)",
+  "issues": [
+    {
+      "severity": "warn",
+      "check": "delivery",
+      "fix": "copy",
+      "time": null,
+      "line": null,
+      "message": "Not in /Users/nikhilkumar/Movies/AlphaMind - Shorts/ready or /uploaded. Rule 5: every finished video goes to ready/, and moves to uploaded/ once it is on YouTube and Instagram."
+    },
+    {
+      "severity": "warn",
+      "check": "pacing",
+      "fix": "voice",
+      "time": 60.9,
+      "line": 8,
+      "message": "Pause after line 8 is 2.6s, long."
+    },
+    {
+      "severity": "warn",
+      "check": "frame0",
+      "fix": "voice",
+      "time": 0.0,
+      "line": 0,
+      "message": "features.frame0 is on but line 0 starts at 0.35s (lead-in 0.35s). First caption and voice should start by 0.3 s."
+    },
+    {
+      "severity": "warn",
+      "check": "pop-scan",
+      "fix": "render",
+      "time": 34.2,
+      "line": null,
+      "message": "Unexplained sudden change at 34.20-34.20s (change 4.9, 5.3x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 30-sita-agni-pariksha`."
+    },
+    {
+      "severity": "warn",
+      "check": "pop-scan",
+      "fix": "render",
+      "time": 36.1,
+      "line": null,
+      "message": "Unexplained sudden change at 36.10-36.10s (change 2.6, 9.8x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 30-sita-agni-pariksha`."
+    },
+    {
+      "severity": "warn",
+      "check": "pop-scan",
+      "fix": "render",
+      "time": 46.0,
+      "line": null,
+      "message": "Unexplained sudden change at 46.00-46.00s (change 2.8, 10.8x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 30-sita-agni-pariksha`."
+    },
+    {
+      "severity": "warn",
+      "check": "pop-scan",
+      "fix": "render",
+      "time": 53.066667,
+      "line": null,
+      "message": "Unexplained sudden change at 53.07-53.07s (change 2.8, 40.6x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 30-sita-agni-pariksha`."
+    },
+    {
+      "severity": "warn",
+      "check": "pop-scan",
+      "fix": "render",
+      "time": 53.6,
+      "line": null,
+      "message": "Unexplained sudden change at 53.60-53.60s (change 2.5, 34.1x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 30-sita-agni-pariksha`."
+    },
+    {
+      "severity": "warn",
+      "check": "hand-in-fire",
+      "fix": "scene",
+      "time": "44.0s to 48.0s (also 45.95s)",
+      "line": "7",
+      "message": "Ram's raised hand (the speech gesture) sits over the left edge of the flame at 44 to 48 s, so it reads as his hand in the fire. No harm shown. Fix: move the fire 20 to 30 px right or pull Ram's hand back so it stays clear of the flame; keep the gold-dot trail at hand height."
+    },
+    {
+      "severity": "warn",
+      "check": "overlap",
+      "fix": "scene",
+      "time": "44.0s to 48.0s",
+      "line": "7",
+      "message": "The flame's right edge covers Sita's left arm and hair braid at 44 to 48 s. Same kind of miss as 34.7 s, smaller. Fix: move Sita 15 to 20 px right, staying inside the 40 px border margin."
+    },
+    {
+      "severity": "warn",
+      "check": "cheek-marks",
+      "fix": "render",
+      "time": "44.0s, 48.0s, 50.6s, 53.3s, 58.0s",
+      "line": "7 to 8",
+      "message": "Two small pale translucent squares sit on Ram's cheeks (about x 300-340 and 400-440, y 820-850 of 1080x1920). Not a ring or halo, but they look like a stray overlay or blush patch. Fix: check the layer; remove it unless it is meant to be there."
+    },
+    {
+      "severity": "warn",
+      "check": "moon-caption",
+      "fix": "caption",
+      "time": "58.0s",
+      "line": "8",
+      "message": "The moon's glow touches the right end of the caption box 'Par teeno lokon'. Caption is readable and no face is covered. Fix: nudge the moon 20 px down or left, or shrink its glow."
+    },
+    {
+      "severity": "warn",
+      "check": "fire-pillars",
+      "fix": "scene",
+      "time": "39.0s",
+      "line": "5",
+      "message": "Two fire pillars stand on both sides of Sita at hip-to-knee height, with a row of small flames at her feet. Top of the pillars is well below her head, so no head-height ring. Weak: it boxes her in and may read as a fire ring. Owner judgment: keep for the ordeal, or shorten the side pillars."
+    },
+    {
+      "severity": "warn",
+      "check": "flame-edge",
+      "fix": "scene",
+      "time": 46.5,
+      "line": 7,
+      "message": "Flame edge touches Ram's hand and Sita's arm at 44-48 s; Ram's brow looks stern on Agni's 'no sin' line. Move fire or cast 20 px; soften Ram's brow."
+    },
+    {
+      "severity": "warn",
+      "check": "walk-ghost",
+      "fix": "render",
+      "time": 34.0,
+      "line": 5,
+      "message": "Pale translucent shape near Sita's rear leg while she walks (34 s, the 5.3x pop at 34.2). Reads as a walk-cycle artefact, not a face or head cover."
+    }
+  ],
+  "frame_review_by": "auditor round 3 (Haiku 5.5), frames at 0.0, 4.5, 6.3, 7.0, 27.0, 34.7, 39.0, 44.0, 45.95, 48.0, 50.6, 53.3, 58.0, 65.0 s plus sheet.jpg and beats.jpg",
+  "frame_review_note": "Round 4 fresh auditor 2026-11-05: read sheet.jpg, beats.jpg, thumbnail; full-size frames 34.0 and 46.5 s. No blocker: no head ring/halo, faces show feeling, no face covered, end card on last line, all text Roman Hinglish, story length 67 s (50-100). Thumbnail exists 1080x1920 (earlier 'missing' warn was stale). Pop events 36.1, 46.0, 53.1, 53.6 s not opened at full size. Sound and phone not heard."
+}

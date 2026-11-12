@@ -1,0 +1,121 @@
+{
+  "id": "14-thu-kickstart",
+  "title": "Mood Ka Intezaar Mat Kijiye",
+  "topic": "self-growth",
+  "idea": "The kickstart problem: excitement often comes after starting (FO376 wide-pass #23, our own words)",
+  "facts": "Idea from FO376: motivation often follows action instead of coming first. Common everyday observation, worded as 'aksar' (often). No numbers, no studies cited, no claims about science.",
+  "music": "brand/music/calm.wav",
+  "voice": {
+    "engine": "edge",
+    "name": "hi-IN-MadhurNeural"
+  },
+  "lines": [
+    {
+      "say": "मूड बनने का इंतज़ार कर रहे हैं?",
+      "cap": "Mood banne ka intezaar kar rahe hain?",
+      "scene": "room",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "waiting_sofa"
+      },
+      "mood": "+10%",
+      "visual": "Someone on a sofa watching an almost empty Mood meter, a faint thought cloud."
+    },
+    {
+      "say": "अक्सर जोश शुरू करने के बाद आता है, पहले नहीं।",
+      "cap": "Aksar josh shuru karne ke baad aata hai, pehle nahi.",
+      "scene": "city",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "excite_after_start"
+      },
+      "mood": "+4%",
+      "visual": "A line chart that stays flat until a Start flag, then climbs."
+    },
+    {
+      "say": "पहला धक्का सबसे भारी लगता है, फिर गाड़ी खुद चलने लगती है।",
+      "cap": "Pehla dhakka sabse bhaari lagta hai, phir gaadi chalne lagti hai.",
+      "scene": "city",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "push_car"
+      },
+      "mood": "+4%",
+      "visual": "A person pushing a car that gets easier to push as it starts rolling."
+    },
+    {
+      "say": "काम को इतना छोटा कीजिए कि मना करना मुश्किल हो।",
+      "cap": "Kaam ko itna chhota kijiye ki mana karna mushkil ho.",
+      "scene": "stage",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "tiny_task_gate"
+      },
+      "mood": "+4%",
+      "visual": "A big mountain shrinking into a small pebble next to a person."
+    },
+    {
+      "say": "शुरू होते ही अक्सर मन लगने लगता है।",
+      "cap": "Shuru hote hi aksar mann lagne lagta hai.",
+      "scene": "room",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "brain_click"
+      },
+      "mood": "+4%",
+      "visual": "A head with a gear that spins and clicks into place, text Shuru karo, mann lagega."
+    },
+    {
+      "say": "आज बस पहली लाइन लिखिए, पहला कदम उठाइए।",
+      "cap": "Aaj bas pehli line likhiye, pehla kadam uthaiye.",
+      "scene": "city",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "first_line_page"
+      },
+      "mood": "+4%",
+      "visual": "A blank lined page where only the first line is being typed."
+    },
+    {
+      "say": "Tip: timer लगाइए, शुरू कीजिए, मूड को बाद में आने दीजिए।",
+      "cap": "Tip: timer lagaiye, shuru kijiye, mood ko baad mein aane dijiye.",
+      "scene": "sunrise",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "timer_then_mood"
+      },
+      "mood": "+6%",
+      "visual": "A running timer first, then a little Mood train arriving late."
+    },
+    {
+      "say": "रोज़ एक मिनट। कल से बेहतर।",
+      "cap": "Roz 1 minute. Kal se behtar.",
+      "scene": "sunrise",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "endcard"
+      },
+      "mood": "+22%",
+      "visual": "End card."
+    }
+  ],
+  "visual_tags": [
+    "kickstart"
+  ]
+}

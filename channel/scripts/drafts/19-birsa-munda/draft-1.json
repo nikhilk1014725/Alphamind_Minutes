@@ -1,0 +1,64 @@
+{
+ "id": "19-birsa-munda",
+ "draft": 1,
+ "angle": "everyday scene",
+ "hook_type": "claim",
+ "hook_alt": [
+  "15 November sirf ek tareekh nahi hai. Kiski?",
+  "Ek minute mein jaaniye, 15 November ka matlab."
+ ],
+ "title": "15 November: Janjatiya Gaurav Divas Kyun?",
+ "topic": "heroes",
+ "idea": "Research 2026-10-31 row 1, hook-bank #3 shape, our own scene of a school notice board",
+ "facts": "Cabinet declared 15 Nov as Janjatiya Gaurav Divas on 10 Nov 2021, Birsa Munda's birth anniversary (PM India Cabinet page; the page returned 403 to my fetch, so the content was read through search results and the 10 Nov 2021 date through a Tribune report). Purpose: remember tribal freedom fighters, part of 75 years of Independence (Drishti IAS, 11 Nov 2021). Birth 15 Nov 1875 (Drishti IAS; Jharkhand Tourism gives Ulihatu; Wikipedia notes some sources say 1872 and another village, so the script says 'maana jaata hai', not as certain). His movement against British rule: Drishti IAS calls it a tribal movement during British rule. No other life details, no quotes, no numbers beyond these.",
+ "lines": [
+  {
+   "say": "एक तारीख़ को पूरा देश जनजातीय गौरव दिवस मनाता है।",
+   "cap": "Ek tareekh ko poora desh Janjatiya Gaurav Divas manata hai.",
+   "visual": "Wall calendar with the page 15 November circled in red.",
+   "beat_word": "tareekh"
+  },
+  {
+   "say": "स्कूल के नोटिस बोर्ड पर यही नाम दिखेगा।",
+   "cap": "School ke notice board par yahi naam dikhega.",
+   "visual": "A school notice board with a paper reading Janjatiya Gaurav Divas, 15 November.",
+   "beat_word": "naam"
+  },
+  {
+   "say": "यह दिन बिरसा मुंडा के जन्मदिन पर रखा गया है।",
+   "cap": "Yeh din Birsa Munda ke janmdin par rakha gaya hai.",
+   "visual": "Portrait sketch of Birsa Munda beside the calendar page.",
+   "beat_word": "Birsa"
+  },
+  {
+   "say": "कैबिनेट ने 10 नवंबर 2021 को इसे मंज़ूरी दी।",
+   "cap": "Cabinet ne 10 November 2021 ko ise manzoori di.",
+   "visual": "A government file stamped 10 Nov 2021 on a table.",
+   "beat_word": "2021"
+  },
+  {
+   "say": "जन्म 1875 में झारखंड के उलिहातू में माना जाता है।",
+   "cap": "Janm 1875 mein Jharkhand ke Ulihatu mein maana jaata hai.",
+   "visual": "Map of India with a pin on Jharkhand, label Ulihatu, 1875.",
+   "beat_word": "1875"
+  },
+  {
+   "say": "वह मुंडा समाज के थे, उनका आंदोलन अंग्रेज़ी राज में चला।",
+   "cap": "Woh Munda samaj ke the, unka aandolan angrezi raj mein chala.",
+   "visual": "A forest village of the Munda people, a crowd gathered under a tree.",
+   "beat_word": "aandolan"
+  },
+  {
+   "say": "यह दिन ऐसे जनजातीय वीरों को याद करने का है।",
+   "cap": "Yeh din aise janjatiya veeron ko yaad karne ka hai.",
+   "visual": "A row of diyas lit under a tricolour flag.",
+   "beat_word": "veeron"
+  },
+  {
+   "say": "रोज़ 1 मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "End card.",
+   "beat_word": "behtar"
+  }
+ ]
+}

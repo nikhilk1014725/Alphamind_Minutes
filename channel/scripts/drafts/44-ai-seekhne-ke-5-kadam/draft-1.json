@@ -1,0 +1,69 @@
+{
+ "id": "44-ai-seekhne-ke-5-kadam",
+ "hook_type": "question",
+ "topic": "ai",
+ "goal": "none",
+ "cta": "",
+ "features": {
+  "frame0": true
+ },
+ "draft": 1,
+ "angle": "one first step in depth: a 10-minute task",
+ "hook_alt": [
+  "Pehle AI se wahi poochiye jo aap pehle se jaante hain.",
+  "Das minute ka ek kaam, AI seekhne ki sahi shuruaat."
+ ],
+ "title": "AI seekhna hai? Pehle 10 minute ka ye ek kaam",
+ "idea": "AI seekhne ka pehla kadam sirf ek: apni jaani hui cheez par AI ko parkhna (bank #4 topic, new content, our own words)",
+ "facts": "no numbers except 'dus minute' as a suggested time; opinion ('aksar'); no tool names, no income promise. Nothing to verify.",
+ "lines": [
+  {
+   "say": "AI सीखना है? पहले वो पूछिए जो आप जानते हैं।",
+   "cap": "AI seekhna hai? Pehle woh poochiye jo aap jaante hain.",
+   "visual": "Student at a desk with a chat window open and a favourite cricket notebook beside it, curious look.",
+   "beat_word": "jaante"
+  },
+  {
+   "say": "एक विषय चुनिए, जिसमें आप थोड़े पक्के हैं।",
+   "cap": "Ek vishay chuniye, jisme aap thode pakke hain.",
+   "visual": "Student circling one subject on a list of hobbies and school topics.",
+   "beat_word": "pakke"
+  },
+  {
+   "say": "पहला: AI से उसे दो लाइन में समझाने को कहिए।",
+   "cap": "Pehla: AI se use do line mein samjhane ko kahiye.",
+   "visual": "Chat box with a short two-line answer appearing under the student's question.",
+   "beat_word": "kahiye"
+  },
+  {
+   "say": "दूसरा: अपना जवाब साथ रखकर दोनों पढ़िए।",
+   "cap": "Doosra: apna jawab saath mein rakhkar dono padhiye.",
+   "visual": "Student's handwritten answer placed next to the screen answer, two columns.",
+   "beat_word": "padhiye"
+  },
+  {
+   "say": "तीसरा: जहाँ फ़र्क दिखे, गलती किसकी, ये ढूँढिए।",
+   "cap": "Teesra: jahan farak dikhe, galti kiski, yeh dhoondhiye.",
+   "visual": "Magnifying glass over one line that differs between the two answers.",
+   "beat_word": "dhoondhiye"
+  },
+  {
+   "say": "ऐसे दस मिनट में AI की हद समझ आने लगती है।",
+   "cap": "Aise dus minute mein AI ki hadd samajh aane lagti hai.",
+   "visual": "Clock showing ten minutes with a small fence marking the edge of what AI knows.",
+   "beat_word": "hadd"
+  },
+  {
+   "say": "अक्सर यहीं से सही भरोसा बनता है।",
+   "cap": "Aksar yahin se sahi bharosa banta hai.",
+   "visual": "Student giving a calm thumbs up beside a tick on the screen.",
+   "beat_word": "bharosa"
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "Small desk lamp glowing beside a closed laptop and a tidy notebook, calm night.",
+   "beat_word": "behtar"
+  }
+ ]
+}

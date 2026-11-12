@@ -1,0 +1,108 @@
+{
+ "id": "08-mon-career-proof",
+ "video": "/Users/nikhilkumar/Projects/AplhaMinds/channel/out/week02/08 - Degree Ya Kaam Ka Saboot v4.mp4",
+ "audited_at": "2026-11-02 13:49:35",
+ "render_mtime": 1793351926.2087424,
+ "facts": {
+  "duration": 28.67,
+  "lufs": -16.0,
+  "true_peak": -4.3,
+  "closing_chars_per_s": 16.67,
+  "median_chars_per_s": 14.02,
+  "features": {},
+  "frame0_fill": 0.34,
+  "line0_fill": 0.783,
+  "pop_scan": {
+   "events": 15,
+   "unexplained": 6,
+   "last_frame_jump": true
+  }
+ },
+ "sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/08-mon-career-proof/sheet.jpg",
+ "beats_sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/08-mon-career-proof/beats.jpg",
+ "nudges": 2,
+ "frame_review": "done",
+ "verdict": "PASS",
+ "issues": [
+  {
+   "severity": "warn",
+   "check": "cover",
+   "fix": "script",
+   "time": 0.0,
+   "line": 0,
+   "message": "features.frame0 is off. New videos set `\"features\": {\"frame0\": true}` so frame 0 shows the premise as the Instagram cover (PRINCIPLES 16)."
+  },
+  {
+   "severity": "warn",
+   "check": "last-frame",
+   "fix": "render",
+   "time": 28.633333,
+   "line": null,
+   "message": "Hard jump on the last frame (change 108.4, 1522.1x local median at 28.6s). The Short should end on a held frame or one that loops back to frame 0, not a cut. Check the last frame in beats.jpg."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 1.233333,
+   "line": null,
+   "message": "Unexplained sudden change at 1.23-1.23s (change 3.2, 15.2x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 08-mon-career-proof`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 3.833333,
+   "line": null,
+   "message": "Unexplained sudden change at 3.83-3.83s (change 2.6, 11.5x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 08-mon-career-proof`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 5.7,
+   "line": null,
+   "message": "Unexplained sudden change at 5.70-6.00s (change 2.6, 14.5x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 08-mon-career-proof`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 13.766667,
+   "line": null,
+   "message": "Unexplained sudden change at 13.77-14.13s (change 3.3, 35.5x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 08-mon-career-proof`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 16.333333,
+   "line": null,
+   "message": "Unexplained sudden change at 16.33-16.33s (change 2.7, 47.2x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 08-mon-career-proof`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 18.233333,
+   "line": null,
+   "message": "Unexplained sudden change at 18.23-18.23s (change 3.6, 7.4x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 08-mon-career-proof`."
+  },
+  {
+   "severity": "warn",
+   "check": "frame-review",
+   "fix": "card",
+   "time": null,
+   "line": 1,
+   "message": "Scale labels 'Degree' and 'Kaam ka saboot' are drawn over the beam line and are tiny. Move labels off the beam and enlarge."
+  },
+  {
+   "severity": "warn",
+   "check": "frame-review",
+   "fix": "card",
+   "time": null,
+   "line": 2,
+   "message": "Label 'Mushkil entry' sits on top of the dark gate shape, hard to read. Move it beside or below the gate."
+  }
+ ]
+}

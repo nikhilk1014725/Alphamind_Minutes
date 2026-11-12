@@ -1,0 +1,208 @@
+{
+ "id": "06-sat-money",
+ "title": "800 Log = 1 Crore",
+ "topic": "money",
+ "duration": 41.995,
+ "lines": [
+  {
+   "say": "1 करोड़ कमाने के लिए, लाखों followers नहीं चाहिए।",
+   "cap": "1 crore kamane ke liye, lakhon followers nahi chahiye.",
+   "scene": "city",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "followers"
+   },
+   "mood": "+12%",
+   "i": 0,
+   "start": 0.35,
+   "end": 3.301,
+   "next": 3.521
+  },
+  {
+   "say": "सिर्फ़ आठ सौ लोग चाहिए।",
+   "cap": "Sirf 800 log chahiye.",
+   "scene": "city",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "eight_hundred_grid"
+   },
+   "mood": "+0%",
+   "i": 1,
+   "start": 3.521,
+   "end": 5.216,
+   "next": 5.556
+  },
+  {
+   "say": "सोचिए, आठ सौ लोग, हर महीने आपको एक हज़ार रुपये दें।",
+   "cap": "Sochiye, 800 log, har mahine aapko ₹1,000 dein.",
+   "scene": "market",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "rupee_stream",
+    "label": "₹1,000 / mahina"
+   },
+   "mood": "+6%",
+   "i": 2,
+   "start": 5.556,
+   "end": 9.178,
+   "next": 9.398
+  },
+  {
+   "say": "यानी हर महीने, आठ लाख रुपये!",
+   "cap": "Yaani har mahine, ₹8 lakh!",
+   "scene": "market",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "lakh_stack",
+    "from": 0,
+    "to": 800000,
+    "suffix": "/ mahina"
+   },
+   "mood": "+4%",
+   "i": 3,
+   "start": 9.398,
+   "end": 11.459,
+   "next": 11.879
+  },
+  {
+   "say": "और साल भर में? लगभग एक करोड़।",
+   "cap": "Aur saal bhar mein? Lagbhag ₹1 crore.",
+   "scene": "market",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "year_crore",
+    "to": 9600000
+   },
+   "mood": "+0%",
+   "i": 4,
+   "start": 11.879,
+   "end": 14.678,
+   "next": 15.018
+  },
+  {
+   "say": "हम सोचते हैं, बड़ा बनने के लिए सबको खुश करना पड़ेगा।",
+   "cap": "Hum sochte hain, bada banne ke liye sabko khush karna padega.",
+   "scene": "stage",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "please_all"
+   },
+   "mood": "+8%",
+   "i": 5,
+   "start": 15.018,
+   "end": 18.396,
+   "next": 18.616
+  },
+  {
+   "say": "पर असली मौका, एक छोटे से group में छुपा है।",
+   "cap": "Par asli mauka, ek chhote se group mein chhupa hai.",
+   "scene": "stage",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "small_group_ring"
+   },
+   "mood": "-4%",
+   "i": 6,
+   "start": 18.616,
+   "end": 21.656,
+   "next": 21.996
+  },
+  {
+   "say": "ऐसे लोग चुनिए, जिनकी problem आप सच में समझते हैं।",
+   "cap": "Aise log chuniye, jinki problem aap sach mein samajhte hain.",
+   "scene": "city",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "find_problem"
+   },
+   "mood": "+4%",
+   "i": 7,
+   "start": 21.996,
+   "end": 25.443,
+   "next": 25.783
+  },
+  {
+   "say": "जैसे दुकानदार, teacher, या gym trainer.",
+   "cap": "Jaise dukaandaar, teacher, ya gym trainer.",
+   "scene": "market",
+   "cast": [
+    "shopkeeper",
+    "teacher",
+    "trainer"
+   ],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+6%",
+   "i": 8,
+   "start": 25.783,
+   "end": 28.166,
+   "next": 28.386
+  },
+  {
+   "say": "उनकी एक problem इतने अच्छे से solve कीजिए, कि वो खुशी से हर महीने पैसे दें।",
+   "cap": "Unki ek problem itne achhe se solve kijiye, ki woh khushi se har mahine paise dein.",
+   "scene": "market",
+   "cast": [
+    "shopkeeper"
+   ],
+   "show": {
+    "kind": "happy_customer"
+   },
+   "mood": "+6%",
+   "i": 9,
+   "start": 28.386,
+   "end": 33.356,
+   "next": 33.696
+  },
+  {
+   "say": "आज ही एक कागज़ पर लिखिए, मैं किन आठ सौ लोगों की मदद कर सकता हूँ?",
+   "cap": "Aaj hi ek kaagaz par likhiye: main kin 800 logon ki madad kar sakta hoon?",
+   "scene": "room",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "sticky_board",
+    "text": "Main kin 800 logon ki madad kar sakta hoon?"
+   },
+   "mood": "+0%",
+   "i": 10,
+   "start": 33.696,
+   "end": 38.315,
+   "next": 38.855
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "scene": "sunrise",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "endcard"
+   },
+   "mood": "+22%",
+   "i": 11,
+   "start": 38.855,
+   "end": 41.095,
+   "next": 41.995
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+  "id": "35-chhath-nahay-khay",
+  "video": "/Users/nikhilkumar/Projects/AplhaMinds/channel/out/week08/35 - Nahay Khay 13 Nov Chhath ki pehli subah v1.mp4",
+  "audited_at": "2026-11-10 10:31:04",
+  "render_mtime": 1794286530.5602417,
+  "facts": {
+    "duration": 28.12,
+    "lufs": -16.5,
+    "true_peak": -4.3,
+    "closing_chars_per_s": 16.41,
+    "median_chars_per_s": 12.81,
+    "features": {
+      "frame0": true
+    },
+    "frame0_fill": 0.615,
+    "line0_fill": 0.594,
+    "pop_scan": {
+      "events": 12,
+      "unexplained": 6,
+      "last_frame_jump": false
+    }
+  },
+  "sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/35-chhath-nahay-khay/sheet.jpg",
+  "beats_sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/35-chhath-nahay-khay/beats.jpg",
+  "nudges": 2,
+  "frame_review": "done",
+  "verdict": "PASS",
+  "issues": [
+    {
+      "severity": "warn",
+      "check": "delivery",
+      "fix": "copy",
+      "time": null,
+      "line": null,
+      "message": "Not yet in ready/. Copy the render there after the owner yes."
+    },
+    {
+      "severity": "warn",
+      "check": "frame0",
+      "fix": "voice",
+      "time": 0.0,
+      "line": null,
+      "message": "Line 0 starts at 0.35 s, not by 0.3 s. Frame 0 itself is fine: river, family on ghat, lota, 'Pehli subah' text are all visible."
+    },
+    {
+      "severity": "warn",
+      "check": "pop-scan",
+      "fix": "render",
+      "time": 1.4,
+      "line": null,
+      "message": "Checked frame at 1.6 s: cast and card already settled, no ghost or jitter. Judged a false flag (settle after the opening pop-in)."
+    },
+    {
+      "severity": "warn",
+      "check": "pop-scan",
+      "fix": "render",
+      "time": 12.3,
+      "line": null,
+      "message": "Checked frame at 12.6 s: lota water level and rim ring rising on 'paani'. Intended animation from the visual plan. Real but fine. Small note: water-rim ellipse sticks out slightly past the lota outline."
+    },
+    {
+      "severity": "warn",
+      "check": "pop-scan",
+      "fix": "render",
+      "time": 9.67,
+      "line": null,
+      "message": "Single-frame, small change (3.1). Not opened separately: lies between line 1 and 2 caption words. Likely a caption word swap. Not confirmed by full-size frame."
+    },
+    {
+      "severity": "warn",
+      "check": "pop-scan",
+      "fix": "render",
+      "time": 11.6,
+      "line": null,
+      "message": "Single-frame, small change (2.6). Same as 9.7 s: likely caption word swap, not opened."
+    },
+    {
+      "severity": "warn",
+      "check": "pop-scan",
+      "fix": "render",
+      "time": 13.87,
+      "line": null,
+      "message": "Single-frame, small change (3.0). Likely caption word swap, not opened."
+    },
+    {
+      "severity": "warn",
+      "check": "pop-scan",
+      "fix": "render",
+      "time": 22.53,
+      "line": null,
+      "message": "Single-frame, small change (2.8). Likely caption word swap, not opened."
+    },
+    {
+      "severity": "warn",
+      "check": "faces",
+      "fix": "scene",
+      "time": 1.6,
+      "line": null,
+      "message": "Family figures on the ghat and the bather in the dubki card have blank faces (no eyes or mouth), so they show no feeling. Respectful, nothing covered. Ideal: a calm small smile or closed eyes. Narrator face is clear and shows feeling on every line."
+    },
+    {
+      "severity": "warn",
+      "check": "fact",
+      "fix": "script",
+      "time": 16.0,
+      "line": null,
+      "message": "Line 5 'saada, shakahari': Sahapedia (the main source) says nothing about vegetarian; only news sites say parampara. Caption states it as plain fact. Consider 'aksar saada, shakahari'. Date 13 Nov 2026 comes from calendar sites, not an official calendar: risk, not a block."
+    },
+    {
+      "severity": "warn",
+      "check": "endcard",
+      "fix": "card",
+      "time": 25.5,
+      "line": null,
+      "message": "Last line shows the shared EndCard (AlphaMind Minutes, Subscribe). Caption 'Roz 1 minute. Kal se behtar.' sits over the day tiles and Subscribe pill. Shared card, not changed, so only noted."
+    },
+    {
+      "severity": "warn",
+      "check": "thumbnail",
+      "fix": "thumbnail",
+      "time": null,
+      "line": null,
+      "message": "AM logo and 'AlphaMind Minutes' sit over the lota and family; card bottom is cropped (4th figure cut). Headline readable, Roman Hinglish. Thumbnails paused by owner: warning only."
+    }
+  ],
+  "notes": "Frame review done. Respectful Chhath depiction (no gods, no mockery). No Devanagari seen. Sound levels measured (-16.5 LUFS, peak -4.3 dBFS), not heard: owner does final listen."
+}

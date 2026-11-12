@@ -1,0 +1,69 @@
+{
+ "id": "26-interview-kamra-awaaz",
+ "draft": 1,
+ "angle": "everyday scene",
+ "hook_type": "promise",
+ "hook_alt": [
+  "Interview mein aap kaise dikhte aur sunayi dete hain?",
+  "Interview mein pehle kamra aur awaaz bolte hain."
+ ],
+ "title": "Interview se pehle 3 minute: kamra aur awaaz dekhiye 🎤",
+ "topic": "career",
+ "goal": "none",
+ "cta": "",
+ "idea": "Idea R4 (ideas/bank.md, research-2026-10-31.md item C): online interview mein kamra aur awaaz, a 3 minute checklist. Search phrases 'interview tips hindi', 'online interview tips' [S] (audience-bank.md, list 3 item 10). Different angle from video 02 (AI interview rehearsal). Our own words.",
+ "facts": "No statistics. 'Teen minute' and 'teen cheezein' are the size of our own checklist, not a measured number. The tips (camera at eye level, light in front of the face, quiet room with earphones) are common video-call advice, worded as opinion ('mere hisaab se', 'shayad', 'aksar'); not verified against a named source in this run. No claim about what interviewers or companies decide. Scenes are made-up everyday examples, not real cases.",
+ "features": {
+  "frame0": true
+ },
+ "lines": [
+  {
+   "say": "इंटरव्यू से पहले तीन मिनट: ये तीन चीज़ें देख लीजिए।",
+   "cap": "Interview se pehle teen minute: yeh teen cheezein dekh lijiye.",
+   "visual": "A laptop on a desk showing a video-call waiting room, a small three-minute timer beside it and a person seated in front.",
+   "beat_word": "teen"
+  },
+  {
+   "say": "लिंक खुलने वाला है, आप लैपटॉप के सामने बैठे हैं।",
+   "cap": "Link khulne wala hai, aap laptop ke saamne baithe hain.",
+   "visual": "Over-the-shoulder view of a person at a laptop, the call link button about to be pressed.",
+   "beat_word": "laptop"
+  },
+  {
+   "say": "पहले कैमरा: लेंस को बिल्कुल आँखों के बराबर रखिए।",
+   "cap": "Pehle kamera: lens ko rakhiye bilkul aankhon ke barabar.",
+   "visual": "The laptop propped on a stack of books so the lens sits level with the face on screen, a small arrow from lens to eyes.",
+   "beat_word": "aankhon"
+  },
+  {
+   "say": "फिर रोशनी: लैंप या खिड़की आपके चेहरे के सामने रखिए।",
+   "cap": "Phir roshni: lamp ya khidki aapke chehre ke saamne rakhiye.",
+   "visual": "A desk lamp placed in front of the person, lighting their face on the laptop screen evenly.",
+   "beat_word": "roshni"
+  },
+  {
+   "say": "फिर आवाज़: इयरफ़ोन लगाइए और अपनी आवाज़ एक बार सुन लीजिए।",
+   "cap": "Phir awaaz: earphone lagaiye aur apni awaaz ek baar sun lijiye.",
+   "visual": "Earphones plugged in, a small sound wave on a recording screen with a play button.",
+   "beat_word": "awaaz"
+  },
+  {
+   "say": "मेरे हिसाब से यही तीन चीज़ें पहला असर बनाती हैं।",
+   "cap": "Mere hisaab se yahi teen cheezein pehla asar banati hain.",
+   "visual": "Three icons, camera, lamp and earphone, each getting a tick one after the other on the screen.",
+   "beat_word": "asar"
+  },
+  {
+   "say": "अब बस जवाब पर ध्यान दीजिए, कमरे पर नहीं।",
+   "cap": "Ab bas jawab par dhyaan dijiye, kamre par nahi.",
+   "visual": "The person smiling at the lens, the call window open and the timer at zero.",
+   "beat_word": "jawab"
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "Sunrise end card with a small laptop and a desk lamp, quiet and finished.",
+   "beat_word": "behtar"
+  }
+ ]
+}

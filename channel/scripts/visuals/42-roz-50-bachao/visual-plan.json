@@ -1,0 +1,133 @@
+{
+ "id": "42-roz-50-bachao",
+ "one_idea": "Rs 50 in a jar every evening for 365 days adds up to Rs 18,250.",
+ "persistent_object": "Glass jar on a wooden shelf with a wall calendar beside it, in frame 0 and on lines 1,2,3,5,6,7 (calendar grid on line 4).",
+ "frame0": "Shelf in evening light, glass jar (a few coins) centre about 65% of frame height, a big hand above it holding a folded Rs 50 note, wall calendar behind; gold text 'Roz Rs 50' on top and small 'Saal bhar mein?' at bottom. Reads as a thumbnail.",
+ "lines": [
+  {
+   "i": 0,
+   "composition": "wide",
+   "hero": "glass jar on shelf, hand with Rs 50 note above it, wall calendar behind",
+   "key_word": "hoga",
+   "card_text": [
+    "Roz Rs 50",
+    "Saal bhar mein?"
+   ],
+   "narrator": "stands at shelf holding note up, curious, head tilt on 'hoga'",
+   "camera": "none",
+   "new_to_build": [
+    "bj_shelf_hand scene: shelf, jar, hand with note, calendar edge, evening light",
+    "'?' pop"
+   ],
+   "score": 12
+  },
+  {
+   "i": 1,
+   "composition": "macro",
+   "hero": "folded Rs 50 note falling into jar mouth, evening window light",
+   "key_word": "note",
+   "card_text": [
+    "Roz shaam"
+   ],
+   "narrator": "watches the drop, small nod, leans in",
+   "camera": "punch",
+   "new_to_build": [
+    "bj_drop macro: note slide and flutter, light shaft"
+   ],
+   "score": 14
+  },
+  {
+   "i": 2,
+   "composition": "diagram",
+   "hero": "7-box calendar page ticking, each tick drops a note, jar rises to low line",
+   "key_word": "350",
+   "card_text": [
+    "7 din",
+    "Rs 350"
+   ],
+   "narrator": "counts on fingers, 7 taps, nods",
+   "camera": "none",
+   "new_to_build": [
+    "bj_week diagram: 7 boxes, tick-to-drop link, jar level line, tag"
+   ],
+   "score": 13
+  },
+  {
+   "i": 3,
+   "composition": "split",
+   "hero": "left 30 crossed-off boxes, right jar one third full",
+   "key_word": "1,500",
+   "card_text": [
+    "30 din",
+    "Rs 1,500"
+   ],
+   "narrator": "arms wider, brows up, half step closer",
+   "camera": "push",
+   "new_to_build": [
+    "bj_month split: 30-box grid, jar third full, tag (never 'mahina', no x12)"
+   ],
+   "score": 13
+  },
+  {
+   "i": 4,
+   "composition": "big-word",
+   "hero": "giant '50 x 365' over a full 365-cell year calendar ticking to fully ticked",
+   "key_word": "365",
+   "card_text": [
+    "50 x 365",
+    "365 din"
+   ],
+   "narrator": "points to grid, eyes sweep with the ticks",
+   "camera": "none",
+   "new_to_build": [
+    "bj_year grid: 365 cells (about 19x20) single sweep tick"
+   ],
+   "score": 13
+  },
+  {
+   "i": 5,
+   "composition": "transform",
+   "hero": "jar fills to brim, 18,250 counts up big, equation underneath",
+   "key_word": "18,250",
+   "card_text": [
+    "Rs 18,250",
+    "50 x 365 = 18,250"
+   ],
+   "narrator": "eyes wide, punch-in, pleased smile",
+   "camera": "punch",
+   "new_to_build": [
+    "bj_full jar: brim fill, number count-up, equation line"
+   ],
+   "score": 14
+  },
+  {
+   "i": 6,
+   "composition": "wide",
+   "hero": "narrator at shelf drops last coin into full jar, ticked calendar behind",
+   "key_word": "aadat",
+   "card_text": [
+    "Roz ki aadat"
+   ],
+   "narrator": "calm, drops coin, warm smile, relaxed shoulders",
+   "camera": "drift",
+   "new_to_build": [
+    "bj_shelf_end scene reusing bj_shelf_hand pieces, lamp glow"
+   ],
+   "score": 14
+  },
+  {
+   "i": 7,
+   "composition": "big-word",
+   "hero": "shared EndCard over lamp-lit jar",
+   "key_word": "behtar",
+   "card_text": [
+    "Roz 1 minute",
+    "Kal se behtar"
+   ],
+   "narrator": "shared EndCard default",
+   "camera": "none",
+   "new_to_build": [],
+   "score": 14
+  }
+ ]
+}

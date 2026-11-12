@@ -1,0 +1,64 @@
+{
+ "id": "21-student-ka-pehla-ai-kaam",
+ "draft": 2,
+ "angle": "myth versus true",
+ "hook_type": "claim",
+ "hook_alt": [
+  "Pehle kaam ke liye bada course zaroori nahi.",
+  "Teen kadam mein apna pehla chhota AI kaam shuru kijiye."
+ ],
+ "title": "Pehle Kaam Ke Liye Bada Course Nahi",
+ "topic": "ai",
+ "idea": "Student ka pehla AI wala chhota kaam: ek chhoti skill, ek namuna, ek insaan. Steps, not money (research-2026-10-31 3B, our words).",
+ "facts": "No numbers, no income or earning claim. Idea from research-2026-10-31 section 3B; steps are our own opinion, worded as opinion ('aksar', 'meri raay'). Examples (notes to slides, poster text) are made-up everyday examples, not real cases. Not verified against any outside source.",
+ "lines": [
+  {
+   "say": "पहले काम के लिए बड़ा कोर्स ज़रूरी नहीं है।",
+   "cap": "Pehle kaam ke liye bada course zaroori nahi hai.",
+   "visual": "A student at a laptop beside a tall pile of course books, Bolt shaking his head.",
+   "beat_word": "zaroori"
+  },
+  {
+   "say": "मिथ: जब तक सब सीख न लूँ, कुछ नहीं कर सकता।",
+   "cap": "Myth: jab tak sab seekh na lun, kuch nahi kar sakta.",
+   "visual": "A thought bubble over the student showing a huge staircase going out of the frame.",
+   "beat_word": "Myth"
+  },
+  {
+   "say": "सच यह है कि कोई एक छोटी चीज़ भी काफ़ी हो सकती है।",
+   "cap": "Sach ye hai ki ek chhoti cheez bhi kaafi ho sakti hai.",
+   "visual": "The big staircase shrinks to one single step with a small tick on it.",
+   "beat_word": "chhoti"
+  },
+  {
+   "say": "जैसे हाथ के नोट्स को साफ़ टाइप किया हुआ पन्ना बनाना।",
+   "cap": "Jaise haath ke notes ka saaf typed panna.",
+   "visual": "Handwritten notes on the left, a clean typed page on the right, Bolt in between.",
+   "beat_word": "saaf"
+  },
+  {
+   "say": "दूसरी बात: काम दिखना चाहिए, इसलिए एक नमूना बना लीजिए।",
+   "cap": "Doosri baat: kaam dikhna chahiye, toh ek namuna banaiye.",
+   "visual": "The clean page placed on a small board labelled Namuna.",
+   "beat_word": "namuna"
+  },
+  {
+   "say": "तीसरी बात: बताइए कि इसमें आपने क्या किया।",
+   "cap": "Teesri baat: bataiye aapne isme kya kiya.",
+   "visual": "Three small lines on a board: Maine ye kiya, AI ne ye, maine jaancha.",
+   "beat_word": "kiya"
+  },
+  {
+   "say": "मेरी राय में, छोटा और साफ़ काम ही भरोसा बनाता है।",
+   "cap": "Meri raay mein, chhota aur saaf kaam hi bharosa banata hai.",
+   "visual": "A small clean page stands out on a table among scribbled ones.",
+   "beat_word": "bharosa"
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "End card.",
+   "beat_word": "behtar"
+  }
+ ]
+}

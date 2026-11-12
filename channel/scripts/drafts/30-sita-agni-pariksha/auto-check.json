@@ -1,0 +1,61 @@
+[
+ {
+  "file": "/Users/nikhilkumar/Projects/AplhaMinds/channel/scripts/drafts/30-sita-agni-pariksha/draft-1.json",
+  "draft": 1,
+  "angle": "everyday scene: one courtyard, one woman, one answer",
+  "hook_type": "question",
+  "words": 123,
+  "lines": 10,
+  "blockers": 0,
+  "warns": 1,
+  "findings": [
+   {
+    "severity": "warn",
+    "check": "length",
+    "message": "123 caption words (band 55 to 80, aim 60 to 75; closing line included)."
+   }
+  ],
+  "auto_ok": true
+ },
+ {
+  "file": "/Users/nikhilkumar/Projects/AplhaMinds/channel/scripts/drafts/30-sita-agni-pariksha/draft-2.json",
+  "draft": 2,
+  "angle": "myth versus what the text says",
+  "hook_type": "question",
+  "words": 112,
+  "lines": 10,
+  "blockers": 0,
+  "warns": 1,
+  "findings": [
+   {
+    "severity": "warn",
+    "check": "length",
+    "message": "112 caption words (band 55 to 80, aim 60 to 75; closing line included)."
+   }
+  ],
+  "auto_ok": true
+ },
+ {
+  "file": "/Users/nikhilkumar/Projects/AplhaMinds/channel/scripts/drafts/30-sita-agni-pariksha/draft-3.json",
+  "draft": 3,
+  "angle": "three small steps: three witnesses",
+  "hook_type": "question",
+  "words": 124,
+  "lines": 10,
+  "blockers": 0,
+  "warns": 2,
+  "findings": [
+   {
+    "severity": "warn",
+    "check": "length",
+    "message": "124 caption words (band 55 to 80, aim 60 to 75; closing line included)."
+   },
+   {
+    "severity": "warn",
+    "check": "line-length",
+    "message": "Line 7 has 17 words (more than 16 is hard to say in one breath)."
+   }
+  ],
+  "auto_ok": true
+ }
+]

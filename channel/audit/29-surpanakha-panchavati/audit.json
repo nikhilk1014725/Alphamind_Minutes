@@ -1,0 +1,102 @@
+{
+ "id": "29-surpanakha-panchavati",
+ "video": "/Users/nikhilkumar/Projects/AplhaMinds/channel/out/week07/29 - Surpanakha Ka Gussa Kitni Door Gaya v2.mp4",
+ "audited_at": "2026-11-05 11:07:16",
+ "render_mtime": 1793856941.2820947,
+ "facts": {
+  "duration": 52.59,
+  "lufs": -16.7,
+  "true_peak": -4.2,
+  "closing_chars_per_s": 12.8,
+  "median_chars_per_s": 14.72,
+  "features": {
+   "frame0": true
+  },
+  "frame0_fill": 0.419,
+  "line0_fill": 0.41,
+  "pop_scan": {
+   "events": 15,
+   "unexplained": 6,
+   "last_frame_jump": false
+  }
+ },
+ "sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/29-surpanakha-panchavati/sheet.jpg",
+ "beats_sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/29-surpanakha-panchavati/beats.jpg",
+ "nudges": 2,
+ "frame_review": "done",
+ "verdict": "PASS",
+ "issues": [
+  {
+   "severity": "warn",
+   "check": "thumbnail",
+   "fix": "thumbnail",
+   "time": null,
+   "line": null,
+   "message": "Script changed after the thumbnail was made. Check the headline still fits the video, then re-run make_thumbs.py."
+  },
+  {
+   "severity": "warn",
+   "check": "frame0",
+   "fix": "voice",
+   "time": 0.0,
+   "line": 0,
+   "message": "features.frame0 is on but line 0 starts at 0.35s (lead-in 0.35s). First caption and voice should start by 0.3 s."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 19.833333,
+   "line": null,
+   "message": "Unexplained sudden change at 19.83-19.87s (change 5.5, 20.9x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 29-surpanakha-panchavati`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 20.633333,
+   "line": null,
+   "message": "Unexplained sudden change at 20.63-20.63s (change 8.0, 3.0x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 29-surpanakha-panchavati`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 39.766667,
+   "line": null,
+   "message": "Unexplained sudden change at 39.77-39.77s (change 3.3, 14.2x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 29-surpanakha-panchavati`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 40.5,
+   "line": null,
+   "message": "Unexplained sudden change at 40.50-40.50s (change 2.8, 13.1x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 29-surpanakha-panchavati`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 40.933333,
+   "line": null,
+   "message": "Unexplained sudden change at 40.93-40.93s (change 3.3, 14.6x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 29-surpanakha-panchavati`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 46.2,
+   "line": null,
+   "message": "Unexplained sudden change at 46.20-46.60s (change 10.9, 91.7x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 29-surpanakha-panchavati`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 46.2,
+   "line": null,
+   "message": "Frame review: at 46.1-46.6s a second caption chip ('Mere hisaab se') sits half see-through under the real one for a few frames while the arch window slides up. Intended slide is fine; the double chip is a small ghost. Right result: one chip only."
+  }
+ ]
+}

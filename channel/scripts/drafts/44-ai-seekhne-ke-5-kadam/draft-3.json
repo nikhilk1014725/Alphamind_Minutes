@@ -1,0 +1,69 @@
+{
+ "id": "44-ai-seekhne-ke-5-kadam",
+ "hook_type": "question",
+ "topic": "ai",
+ "goal": "none",
+ "cta": "",
+ "features": {
+  "frame0": true
+ },
+ "draft": 3,
+ "angle": "what to skip",
+ "hook_alt": [
+  "AI seekhne mein teen cheezein abhi chhod dena theek hai.",
+  "Sab kuch seekhne ki zaroorat nahi, bas ek tool chuniye."
+ ],
+ "title": "AI seekhna hai? Ye 3 cheezein abhi chhod dijiye",
+ "idea": "AI seekhne waale ke liye 'kya chhod dein' ki list, meri raay mein (bank #4 topic, new content, our own words)",
+ "facts": "no numbers except 'teen' (our own list of three, opinion); no tool names, no income promise; worded as 'meri raay mein'. Nothing to verify.",
+ "lines": [
+  {
+   "say": "AI सीखने में क्या छोड़ देना ठीक है?",
+   "cap": "AI seekhne mein kya chhod dena theek hai?",
+   "visual": "Student at a desk pushing a pile of books and gadgets off to the side.",
+   "beat_word": "chhod"
+  },
+  {
+   "say": "मेरी राय में, तीन चीज़ें अभी छोड़ी जा सकती हैं।",
+   "cap": "Meri raay mein, teen cheezein abhi chhodi ja sakti hain.",
+   "visual": "A short checklist with three items being crossed out.",
+   "beat_word": "teen"
+  },
+  {
+   "say": "पहली: हर नए टूल की ख़बर।",
+   "cap": "Pehli: har naye tool ki khabar.",
+   "visual": "Phone flooded with news pop-ups, student swiping them away.",
+   "beat_word": "khabar"
+  },
+  {
+   "say": "दूसरी: कोडिंग और मैथ्स, पहले ही दिन से।",
+   "cap": "Doosri: coding aur maths, pehle hi din se.",
+   "visual": "Thick code book and maths formulas on a shelf, student walking past.",
+   "beat_word": "din"
+  },
+  {
+   "say": "तीसरी: टूल्स की तुलना, कौन सबसे बेस्ट।",
+   "cap": "Teesri: tools ki tulna, kaun sabse best.",
+   "visual": "Scoreboard comparing blank tool logos with a big question mark over it.",
+   "beat_word": "best"
+  },
+  {
+   "say": "एक टूल चुनिए और उसे रोज़ थोड़ा चलाइए।",
+   "cap": "Ek tool chuniye aur use roz thoda chalaiye.",
+   "visual": "One chat window open with a calm student typing a short message.",
+   "beat_word": "chalaiye"
+  },
+  {
+   "say": "बाकी सब बाद में भी सीखा जा सकता है।",
+   "cap": "Baaki sab baad mein bhi seekha ja sakta hai.",
+   "visual": "Closed door labelled Baad Mein with a small light under it.",
+   "beat_word": "baad"
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "Small desk lamp glowing beside a closed laptop and a tidy notebook, calm night.",
+   "beat_word": "behtar"
+  }
+ ]
+}

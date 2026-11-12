@@ -1,0 +1,69 @@
+{
+ "id": "24-ai-quiz-khud-ko",
+ "draft": 5,
+ "angle": "one question answered",
+ "hook_type": "question",
+ "hook_alt": [
+  "AI jawab de dega, par yaad aapko hi rakhna hai.",
+  "Ek sawaal, ek chhota prompt: AI se khud ko quiz karwaiye."
+ ],
+ "title": "AI Jawab De Dega, Yaad Aapko Rakhna Hai",
+ "topic": "ai",
+ "goal": "none",
+ "cta": "",
+ "idea": "AI se jawab maangne ki jagah AI se sawaal maangna: khud ko quiz karwana (research-2026-11-01 C, idea R8, bank #8, our words)",
+ "facts": "No numbers. Opinion, worded as 'aksar' (often). Idea from research-2026-11-01 section C, ideas/research R8, bank #8 and H49 (our words). Scenes and examples are made-up everyday ones, not real cases. Not verified against any outside study.",
+ "features": {
+  "frame0": true
+ },
+ "lines": [
+  {
+   "say": "AI से जवाब माँगोगे, तो याद कौन रखेगा?",
+   "cap": "AI se jawab maangoge, toh yaad kaun rakhega?",
+   "visual": "A student pointing at a phone full of AI answers, Bolt the robot tilting its head, a question mark above.",
+   "beat_word": "yaad"
+  },
+  {
+   "say": "जवाब AI दे देगा, पर याद आपको ही रखना है।",
+   "cap": "Jawab AI de dega, par yaad aapko hi rakhna hai.",
+   "visual": "The phone full of answers on one side, the student's empty notebook on the other.",
+   "beat_word": "aapko"
+  },
+  {
+   "say": "तो AI को काम दीजिए सवाल पूछने का।",
+   "cap": "Toh AI ko kaam dijiye sawaal poochhne ka.",
+   "visual": "Bolt behind a small teacher desk holding a question card.",
+   "beat_word": "sawaal"
+  },
+  {
+   "say": "एक छोटा प्रॉम्प्ट काफ़ी है: इस टॉपिक पर पाँच सवाल पूछो।",
+   "cap": "Ek chhota prompt kaafi hai: is topic par paanch sawaal poochho.",
+   "visual": "A short one line prompt written on a board, five question cards below it.",
+   "beat_word": "prompt"
+  },
+  {
+   "say": "आप जवाब दें, और AI बताए कहाँ चूक हुई।",
+   "cap": "Aap jawab dein, aur AI bataye kahan chook hui.",
+   "visual": "The student writing an answer, Bolt pointing at one missed word with a pen.",
+   "beat_word": "chook"
+  },
+  {
+   "say": "इससे दिखता है कि आपको सच में क्या आता है।",
+   "cap": "Isse dikhta hai ki aapko sach mein kya aata hai.",
+   "visual": "A self-test sheet with ticks and crosses, a magnifier over one cross.",
+   "beat_word": "sach"
+  },
+  {
+   "say": "अक्सर यही सबसे ईमानदार टेस्ट होता है।",
+   "cap": "Aksar yahi sabse imaandaar test hota hai.",
+   "visual": "The student holding the checked sheet calmly, the notebook beside it.",
+   "beat_word": "imaandaar"
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "End card.",
+   "beat_word": "Kal"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "21-student-ka-pehla-ai-kaam",
+ "draft": 3,
+ "angle": "three small steps on a board",
+ "hook_type": "claim",
+ "hook_alt": [
+  "Pehle kaam ke liye bada course zaroori nahi.",
+  "Teen kadam mein apna pehla chhota AI kaam shuru kijiye."
+ ],
+ "title": "Teen Kadam Mein Pehla Kaam",
+ "topic": "ai",
+ "idea": "Student ka pehla AI wala chhota kaam: ek chhoti skill, ek namuna, ek insaan. Steps, not money (research-2026-10-31 3B, our words).",
+ "facts": "No numbers, no income or earning claim. Idea from research-2026-10-31 section 3B; steps are our own opinion, worded as opinion ('aksar', 'meri raay'). Examples (notes to slides, poster text) are made-up everyday examples, not real cases. Not verified against any outside source.",
+ "lines": [
+  {
+   "say": "एक छोटी स्किल आपका पहला काम बन सकती है।",
+   "cap": "Ek chhoti skill aapka pehla kaam ban sakti hai.",
+   "visual": "Bolt at a board with the title Pehla kaam and three empty boxes.",
+   "beat_word": "skill"
+  },
+  {
+   "say": "पहला कदम: एक स्किल चुनिए, जैसे लिखना, साफ़ करना या सारांश।",
+   "cap": "Pehla kadam: ek skill chuniye, jaise likhna, saaf karna ya saransh.",
+   "visual": "Box one on the board fills with a pencil, a broom and a short list icon; one is circled.",
+   "beat_word": "chuniye"
+  },
+  {
+   "say": "AI से पूछिए: इसका आसान तरीका क्या है?",
+   "cap": "AI se poochiye: iska aasan tareeka kya hai?",
+   "visual": "The student types the question at the laptop; Bolt reads along.",
+   "beat_word": "tareeka"
+  },
+  {
+   "say": "दूसरा कदम: एक असली नमूना बनाइए।",
+   "cap": "Doosra kadam: ek asli namuna banaiye.",
+   "visual": "Box two fills with one finished sample page.",
+   "beat_word": "namuna"
+  },
+  {
+   "say": "तीसरा कदम: उसे किसी एक इंसान को भेजिए।",
+   "cap": "Teesra kadam: use kisi ek insaan ko bhejiye.",
+   "visual": "Box three fills with a phone showing a message being sent to one person.",
+   "beat_word": "insaan"
+  },
+  {
+   "say": "बोर्ड पर तीनों खाने भर गए, यानी पहला काम तैयार है।",
+   "cap": "Board par teeno khane bhar gaye, yaani pehla kaam taiyaar hai.",
+   "visual": "All three boxes ticked on the board, Bolt claps softly.",
+   "beat_word": "taiyaar"
+  },
+  {
+   "say": "Tip: आज सिर्फ़ पहला खाना भर दीजिए।",
+   "cap": "Tip: aaj sirf pehla khana bhar dijiye.",
+   "visual": "A hand filling box one of the board with a marker.",
+   "beat_word": "pehla"
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "End card.",
+   "beat_word": "behtar"
+  }
+ ]
+}

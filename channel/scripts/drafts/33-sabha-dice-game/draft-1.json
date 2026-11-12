@@ -1,0 +1,112 @@
+{
+ "id": "33-sabha-dice-game",
+ "draft": 1,
+ "angle": "everyday scene: one question in a silent hall",
+ "hook_type": "question",
+ "hook_alt": [
+  "Draupadi ne sabha se ek sawaal poochha, aur kisi ke paas jawab nahi tha.",
+  "Ek khel, ek sawaal, aur ek lambi chuppi."
+ ],
+ "title": "Draupadi ka sawaal sabha mein kisi ne kyun nahi suljhaya?",
+ "topic": "mahabharat",
+ "lane": "Epic stories",
+ "goal": "none",
+ "cta": "",
+ "idea": "Epic stories tracker M07 (Sabha Parva): the dice game told through Draupadi's one question. Owner approved 2026-11-03.",
+ "facts": "Sources read by scripter 2026-11-06: Mahabharata Sabha Parva (Dyuta Parva) in K.M. Ganguli's translation, wisdomlib.org Sabha Parva sec. LXX (doc6215): Karna/Bhima/Duryodhana speeches, Vidura says a stake by one who no longer owns himself is like winning in a dream, Arjuna's reply, omens, Dhritarashtra offers boons; Draupadi asks (1) Yudhishthir freed and her son not called a slave's son, (2) the other four brothers freed with chariots and bows, declines a third saying greed ruins dharma. Stake order (riches, then brothers, then himself, then Draupadi) and Draupadi's question 'which did he stake first' from Mehendale's essay 'Draupadi's Question' and the crackpot.substack.com dyuta-parva commentary (secondary). 'Dharma is subtle' attributed to Bhishma: secondary source only, worded 'kaha jaata hai'. NOT VERIFIED: Krishna's protection / the cloth that does not end: no scholarly source read; the critical edition (BORI, Sabha Parva ch. 61-72) not checked; script words it as 'parampara mein kaha jaata hai'. Number of boons differs by edition (Ganguli has a third offered and declined; some retellings differ), script says two and a declined third per Ganguli. Humiliation shown only as 'apmaan', no detail. No numbers other than boons. ",
+ "features": {
+  "frame0": true
+ },
+ "lines": [
+  {
+   "say": "द्रौपदी का सवाल सभा में किसी ने क्यों नहीं सुलझाया?",
+   "cap": "Draupadi ka sawaal sabha mein kisi ne kyun nahi suljhaya?",
+   "visual": "Frame 0: Draupadi standing straight in the sabha hall, head high, hands folded, courtiers seated around her in a half circle, dice board on the floor",
+   "beat_word": "sawaal"
+  },
+  {
+   "say": "हस्तिनापुर की सभा में शकुनि पासे चल रहा था, दुर्योधन की तरफ़ से।",
+   "cap": "Hastinapur ki sabha mein Shakuni dice chal raha tha, Duryodhan ki taraf se.",
+   "visual": "Wide Hastinapur hall: Shakuni rolling dice on a low board, Duryodhan watching, Yudhishthir sitting across",
+   "beat_word": "Shakuni"
+  },
+  {
+   "say": "दुर्योधन ने यह खेल शकुनि के ज़रिए खेलने को कहा, और युधिष्ठिर मान गए।",
+   "cap": "Duryodhan ne yeh khel Shakuni ke zariye khelne ko kaha, aur Yudhishthir maan gaye.",
+   "visual": "Duryodhan pointing to Shakuni, Yudhishthir nodding at the invitation",
+   "beat_word": "maan"
+  },
+  {
+   "say": "युधिष्ठिर ने पहले धन हारा, फिर अपने भाई, फिर ख़ुद को।",
+   "cap": "Yudhishthir ne pehle dhan haara, phir apne bhai, phir khud ko.",
+   "visual": "Four Pandav brothers standing with heads lowered behind Yudhishthir, the gold chest closed",
+   "beat_word": "bhai"
+  },
+  {
+   "say": "आख़िर में द्रौपदी को भी दाँव पर लगा दिया।",
+   "cap": "Aakhir mein Draupadi ko bhi daaon par laga diya.",
+   "visual": "Yudhishthir's hand over the board, the last stake token placed, shadow falling on the hall",
+   "beat_word": "Draupadi"
+  },
+  {
+   "say": "द्रौपदी ने पूछा, पहले उसने ख़ुद को हारा था, या मुझे?",
+   "cap": "Draupadi ne poochha, pehle usne khud ko haara tha, ya mujhe?",
+   "visual": "Draupadi facing the elders, one hand raised in question, her face calm and steady",
+   "beat_word": "poochha"
+  },
+  {
+   "say": "कहा जाता है, भीष्म ने बस इतना कहा कि धर्म का रास्ता सूक्ष्म है।",
+   "cap": "Kaha jaata hai, Bhishm ne bas itna kaha ki dharma ka rasta sookshm hai.",
+   "visual": "Bhishm seated, white beard, eyes lowered, hands on knees, hall silent",
+   "beat_word": "sookshm"
+  },
+  {
+   "say": "इस अपमान के बीच भी द्रौपदी ने अपनी गरिमा नहीं छोड़ी।",
+   "cap": "Is apmaan ke beech bhi Draupadi ne apni garima nahi chhodi.",
+   "visual": "Close shot of Draupadi's face, composed, a single lamp light on her",
+   "beat_word": "garima"
+  },
+  {
+   "say": "अर्जुन ने कहा, बड़े भाई तब तक मालिक थे, जब तक ख़ुद को नहीं हारा।",
+   "cap": "Arjun ne kaha, bade bhai tab tak malik the, jab tak khud ko nahi haara.",
+   "visual": "Bhim clenching his fist, Arjun speaking calmly beside him",
+   "beat_word": "malik"
+  },
+  {
+   "say": "परंपरा में कहा जाता है, कृष्ण ने उसकी लाज बचाई।",
+   "cap": "Parampara mein kaha jaata hai, Krishna ne uski laaj bachayi.",
+   "visual": "Soft blue light over Draupadi, a small Krishna silhouette above, protecting glow, no detail of harm",
+   "beat_word": "Krishna"
+  },
+  {
+   "say": "फिर धृतराष्ट्र ने उसे वरदान माँगने को कहा।",
+   "cap": "Phir Dhritarashtra ne use vardaan maangne ko kaha.",
+   "visual": "Dhritarashtra seated on the throne, hand extended in offer, Gandhari beside him",
+   "beat_word": "vardaan"
+  },
+  {
+   "say": "उसने पतियों की आज़ादी माँगी, और लालच से दूर रही।",
+   "cap": "Usne pati ki azaadi maangi, aur lalach se door rahi.",
+   "visual": "Draupadi with joined palms, the five brothers freed and standing behind her",
+   "beat_word": "azaadi"
+  },
+  {
+   "say": "धृतराष्ट्र ने सब कुछ लौटा दिया, और पांडव खुले आसमान के नीचे चल दिए।",
+   "cap": "Dhritarashtra ne sab kuch lauta diya, aur Pandav khule aasmaan ke neeche chal diye.",
+   "visual": "Pandavs walking out through the great gate into open morning",
+   "beat_word": "lauta"
+  },
+  {
+   "say": "चुप रहना आसान होता है, सवाल पूछना हिम्मत।",
+   "cap": "Chup rehna aasaan hota hai, sawaal poochna himmat.",
+   "visual": "Draupadi in the doorway of the hall, morning light ahead, lamp behind",
+   "beat_word": "himmat"
+  },
+  {
+   "say": "रोज़ 1 मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "End card: the Epic Miniature hall of Hastinapur at dusk, dice on the floor, one lamp lit",
+   "beat_word": "behtar"
+  }
+ ]
+}

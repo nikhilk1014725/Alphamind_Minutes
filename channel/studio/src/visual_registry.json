@@ -1,0 +1,1061 @@
+{
+ "_doc": "Hard rule (owner, 2026-10-30): visuals must be created for the script's own topic and keywords, never recycled. tools/audit.py enforces this file. Each topic-specific card kind lists tags; a script lists visual_tags; a card is allowed only if its tags overlap the script's visual_tags. Generic kinds may fill at most 25% of a video's lines. A non-generic kind used by more than 2 videos is flagged as recycled.",
+ "generic": [
+  "none",
+  "swap",
+  "recap",
+  "paper",
+  "spotlight",
+  "focus",
+  "magnifier",
+  "worry",
+  "steps",
+  "start",
+  "seed",
+  "crowd",
+  "badge",
+  "timer",
+  "coin",
+  "people",
+  "counter",
+  "calendar",
+  "solved",
+  "control"
+ ],
+ "shared": [
+  "endcard"
+ ],
+ "kinds": {
+  "st5_room": ["start5"],
+  "st5_timer": ["start5"],
+  "st5_plan": ["start5", "phone"],
+  "st5_page": ["start5"],
+  "st5_diagram": ["start5"],
+  "st5_ring": ["start5"],
+  "st5_door": ["start5"],
+  "st5_end": ["start5"],
+  "rm_route_map": ["ramayan"],
+  "rm_route_end": ["ramayan"],
+  "rm_hut_walk": ["ramayan"],
+  "rm_faces_no": ["ramayan"],
+  "rm_lunge_sita": ["ramayan"],
+  "rm_run_into_trees": ["ramayan"],
+  "rm_janasthan_march": ["ramayan"],
+  "rm_fallen_army": ["ramayan"],
+  "rm_lanka_court": ["ramayan"],
+  "rm_hut_dusk": ["ramayan"],
+  "dw_split_match": [
+   "diwali-diya",
+   "wisdom"
+  ],
+  "dw_night_house": [
+   "diwali-diya",
+   "wisdom"
+  ],
+  "dw_match_light": [
+   "diwali-diya",
+   "wisdom"
+  ],
+  "dw_lane_plan": [
+   "diwali-diya",
+   "wisdom"
+  ],
+  "dw_step_row": [
+   "diwali-diya",
+   "wisdom"
+  ],
+  "dw_house_lit": [
+   "diwali-diya",
+   "wisdom"
+  ],
+  "dw_parent_child": [
+   "diwali-diya",
+   "wisdom"
+  ],
+  "dw_dawn_diya": [
+   "diwali-diya",
+   "wisdom"
+  ],
+  "streak": [
+   "habit"
+  ],
+  "newspaper": [
+   "kalam",
+   "hero"
+  ],
+  "report": [
+   "kalam",
+   "hero"
+  ],
+  "rank": [
+   "kalam",
+   "hero"
+  ],
+  "broken": [
+   "kalam",
+   "hero",
+   "habit"
+  ],
+  "rocket": [
+   "kalam",
+   "hero",
+   "space"
+  ],
+  "orbit": [
+   "kalam",
+   "hero",
+   "space"
+  ],
+  "doors": [
+   "kalam",
+   "hero",
+   "wisdom"
+  ],
+  "verse": [
+   "gita",
+   "wisdom"
+  ],
+  "followers": [
+   "money",
+   "creator"
+  ],
+  "solved": [
+   "money"
+  ],
+  "calendar": [
+   "money"
+  ],
+  "nervous_heart": [
+   "interview",
+   "career"
+  ],
+  "rehearsal_ticks": [
+   "interview",
+   "career"
+  ],
+  "bot_prompt": [
+   "ai",
+   "interview"
+  ],
+  "bot_briefing": [
+   "ai",
+   "interview"
+  ],
+  "bot_questions": [
+   "ai",
+   "interview"
+  ],
+  "bot_feedback": [
+   "ai",
+   "interview"
+  ],
+  "reps_loop": [
+   "ai",
+   "interview"
+  ],
+  "voice_wave": [
+   "ai",
+   "interview",
+   "voice"
+  ],
+  "bot_confused": [
+   "ai"
+  ],
+  "window_frame": [
+   "ai"
+  ],
+  "window_meter": [
+   "ai"
+  ],
+  "bot_brain_slots": [
+   "ai"
+  ],
+  "doc_fits": [
+   "ai"
+  ],
+  "doc_overflow": [
+   "ai"
+  ],
+  "window_grow": [
+   "ai"
+  ],
+  "doc_split": [
+   "ai"
+  ],
+  "film_strip_hooks": [
+   "creator",
+   "video",
+   "hook"
+  ],
+  "hook_five": [
+   "creator",
+   "video",
+   "hook"
+  ],
+  "phones_test": [
+   "creator",
+   "video",
+   "hook"
+  ],
+  "stopwatch_3s": [
+   "creator",
+   "video",
+   "hook"
+  ],
+  "metrics_bars": [
+   "creator",
+   "video",
+   "hook"
+  ],
+  "trophy_hook": [
+   "creator",
+   "video",
+   "hook"
+  ],
+  "ab_phones": [
+   "creator",
+   "video",
+   "hook"
+  ],
+  "chart_lens": [
+   "creator",
+   "video",
+   "hook"
+  ],
+  "cap_vs_toolbox": [
+   "career",
+   "degree"
+  ],
+  "gate_crowd": [
+   "career",
+   "degree"
+  ],
+  "desk_build": [
+   "career",
+   "degree"
+  ],
+  "tool_cards": [
+   "career",
+   "degree"
+  ],
+  "portfolio_door": [
+   "career",
+   "degree"
+  ],
+  "certificate": [
+   "degree"
+  ],
+  "bot_helper_build": [
+   "ai",
+   "career",
+   "degree"
+  ],
+  "shop_sign": [
+   "shop",
+   "phone"
+  ],
+  "wa_channel": [
+   "shop",
+   "phone"
+  ],
+  "wa_join": [
+   "shop",
+   "phone"
+  ],
+  "wa_broadcast": [
+   "shop",
+   "phone"
+  ],
+  "seed_to_group": [
+   "shop",
+   "phone"
+  ],
+  "mind_bubble": [
+   "shop"
+  ],
+  "bot_writes_menu": [
+   "shop",
+   "ai",
+   "phone"
+  ],
+  "voice_to_text": [
+   "shop",
+   "ai",
+   "phone"
+  ],
+  "two_minute_ring": [
+   "habit"
+  ],
+  "tiny_start_bar": [
+   "habit"
+  ],
+  "book_page": [
+   "habit"
+  ],
+  "gym_shoes": [
+   "habit"
+  ],
+  "notes_open": [
+   "habit"
+  ],
+  "seed_to_tree": [
+   "habit"
+  ],
+  "start_line": [
+   "habit"
+  ],
+  "momentum_ball": [
+   "habit"
+  ],
+  "note_card": [
+   "habit"
+  ],
+  "kalam_purse": [
+   "kalam",
+   "hero"
+  ],
+  "pilot_dream": [
+   "kalam",
+   "hero"
+  ],
+  "india_missile": [
+   "kalam",
+   "hero"
+  ],
+  "president_chair": [
+   "kalam",
+   "hero"
+  ],
+  "worry_mind": [
+   "gita",
+   "wisdom"
+  ],
+  "karm_phal": [
+   "gita",
+   "wisdom"
+  ],
+  "result_sheet": [
+   "gita",
+   "wisdom"
+  ],
+  "study_desk": [
+   "gita",
+   "wisdom"
+  ],
+  "arrow_target": [
+   "gita",
+   "wisdom"
+  ],
+  "weight_off": [
+   "gita",
+   "wisdom"
+  ],
+  "open_hands": [
+   "gita",
+   "wisdom"
+  ],
+  "eight_hundred_grid": [
+   "money"
+  ],
+  "rupee_stream": [
+   "money"
+  ],
+  "lakh_stack": [
+   "money"
+  ],
+  "year_crore": [
+   "money"
+  ],
+  "please_all": [
+   "money"
+  ],
+  "small_group_ring": [
+   "money"
+  ],
+  "find_problem": [
+   "money"
+  ],
+  "happy_customer": [
+   "money"
+  ],
+  "week_posters": [
+   "recap"
+  ],
+  "sticky_board": [
+   "money"
+  ],
+  "dream_shatter": [
+   "kalam",
+   "hero"
+  ],
+  "one_tool_lane": [
+   "generalist"
+  ],
+  "four_hats": [
+   "generalist",
+   "ai"
+  ],
+  "wide_skill_bar": [
+   "generalist"
+  ],
+  "skill_basket": [
+   "generalist"
+  ],
+  "bot_first_step": [
+   "generalist",
+   "ai"
+  ],
+  "problem_toolkit": [
+   "generalist"
+  ],
+  "problem_start_end": [
+   "generalist"
+  ],
+  "copy_vs_new": [
+   "original"
+  ],
+  "template_stamp": [
+   "original",
+   "ai"
+  ],
+  "odd_one_out": [
+   "original",
+   "ai"
+  ],
+  "risk_meter": [
+   "original"
+  ],
+  "think_then_ask": [
+   "original",
+   "ai"
+  ],
+  "own_fingerprint": [
+   "original"
+  ],
+  "template_twist": [
+   "original"
+  ],
+  "tower_vs_stalls": [
+   "tenbiz"
+  ],
+  "tower_building": [
+   "tenbiz"
+  ],
+  "thela_copy": [
+   "tenbiz"
+  ],
+  "cheap_mistake": [
+   "tenbiz"
+  ],
+  "one_goes_dark": [
+   "tenbiz"
+  ],
+  "bot_first_draft": [
+   "tenbiz",
+   "ai"
+  ],
+  "local_twist_map": [
+   "tenbiz"
+  ],
+  "waiting_sofa": [
+   "kickstart"
+  ],
+  "excite_after_start": [
+   "kickstart"
+  ],
+  "push_car": [
+   "kickstart"
+  ],
+  "tiny_task_gate": [
+   "kickstart"
+  ],
+  "brain_click": [
+   "kickstart"
+  ],
+  "first_line_page": [
+   "kickstart"
+  ],
+  "timer_then_mood": [
+   "kickstart"
+  ],
+  "stair_five": [
+   "levels",
+   "ai"
+  ],
+  "lvl_play": [
+   "levels",
+   "ai"
+  ],
+  "lvl_understand": [
+   "levels",
+   "ai"
+  ],
+  "lvl_prompt": [
+   "levels",
+   "ai"
+  ],
+  "lvl_media": [
+   "levels",
+   "ai"
+  ],
+  "lvl_build": [
+   "levels",
+   "ai"
+  ],
+  "you_are_here": [
+   "levels",
+   "ai"
+  ],
+  "giant_skips_pebble": [
+   "micro-niche"
+  ],
+  "gap_in_big_wall": [
+   "micro-niche"
+  ],
+  "annoyance_notebook": [
+   "micro-niche"
+  ],
+  "bolt_builds_fix": [
+   "micro-niche",
+   "ai"
+  ],
+  "few_people_try_tool": [
+   "micro-niche"
+  ],
+  "pebble_turns_gold": [
+   "micro-niche"
+  ],
+  "one_line_pen": [
+   "micro-niche"
+  ],
+  "lone_dot_three_steps": [
+   "peer-group"
+  ],
+  "peers_connect_dots": [
+   "peer-group"
+  ],
+  "weekly_note_bubble": [
+   "peer-group"
+  ],
+  "two_hands_untie_knot": [
+   "peer-group"
+  ],
+  "group_lifts_fallen_dot": [
+   "peer-group"
+  ],
+  "message_sent_tick": [
+   "peer-group",
+   "phone"
+  ],
+  "two_boxes_empty": [
+   "clear-brief"
+  ],
+  "left_prompt_plain": [
+   "clear-brief"
+  ],
+  "grey_answer_block": [
+   "clear-brief"
+  ],
+  "right_prompt_rich": [
+   "clear-brief"
+  ],
+  "dadi_avatar_glow": [
+   "clear-brief"
+  ],
+  "three_gift_list": [
+   "clear-brief"
+  ],
+  "side_by_side_brief": [
+   "clear-brief",
+   "ai"
+  ],
+  "calendar_nov15": [
+   "birsa-gaurav",
+   "hero"
+  ],
+  "calendar_before": [
+   "birsa-gaurav",
+   "hero"
+  ],
+  "timeline_1875": [
+   "birsa-gaurav",
+   "hero"
+  ],
+  "cabinet_stamp": [
+   "birsa-gaurav",
+   "hero"
+  ],
+  "banner_gaurav": [
+   "birsa-gaurav",
+   "hero"
+  ],
+  "tribal_figures": [
+   "birsa-gaurav",
+   "hero"
+  ],
+  "shelf_unsure": [
+   "reading-choice",
+   "habit"
+  ],
+  "myth_galat_stamp": [
+   "reading-choice",
+   "habit"
+  ],
+  "book_magnet": [
+   "reading-choice",
+   "habit"
+  ],
+  "dull_book_down": [
+   "reading-choice",
+   "habit"
+  ],
+  "story_comic_mag": [
+   "reading-choice",
+   "habit"
+  ],
+  "pages_flip_glow": [
+   "reading-choice",
+   "habit"
+  ],
+  "library_pick": [
+   "reading-choice",
+   "habit"
+  ],
+  "phone_ping_chat": [
+   "first-ai-task",
+   "ai"
+  ],
+  "chat_notes_question": [
+   "first-ai-task",
+   "ai"
+  ],
+  "haan_nahi_reply": [
+   "first-ai-task",
+   "ai"
+  ],
+  "draft_check_pencil": [
+   "first-ai-task",
+   "ai"
+  ],
+  "clock_send_arrow": [
+   "first-ai-task",
+   "ai"
+  ],
+  "reply_thumbs_up": [
+   "first-ai-task",
+   "ai"
+  ],
+  "saved_note_reply": [
+   "first-ai-task",
+   "ai"
+  ],
+  "fai_chat_banner": [
+   "first-ai-task"
+  ],
+  "fai_question_plan": [
+   "first-ai-task"
+  ],
+  "fai_haan_nahi_split": [
+   "first-ai-task"
+  ],
+  "fai_draft_check": [
+   "first-ai-task",
+   "ai"
+  ],
+  "fai_send_clock": [
+   "first-ai-task"
+  ],
+  "fai_trust_thumbs": [
+   "first-ai-task"
+  ],
+  "fai_note_transform": [
+   "first-ai-task"
+  ],
+  "fai_minute_ring": [
+   "first-ai-task"
+  ],
+  "sea_sky_bands": [
+   "raman-sea",
+   "hero"
+  ],
+  "ship_deck_1921": [
+   "raman-sea",
+   "hero"
+  ],
+  "mirror_cross": [
+   "raman-sea",
+   "hero"
+  ],
+  "letter_nature": [
+   "raman-sea",
+   "hero"
+  ],
+  "anu_scatter": [
+   "raman-sea",
+   "hero"
+  ],
+  "sea_turns_blue": [
+   "raman-sea",
+   "hero"
+  ],
+  "nobel_medal_1930": [
+   "raman-sea",
+   "hero"
+  ],
+  "ram_sea_premise": [
+   "raman-sea",
+   "hero"
+  ],
+  "ram_ship_voyage": [
+   "raman-sea",
+   "hero"
+  ],
+  "ram_mirror_test": [
+   "raman-sea",
+   "hero"
+  ],
+  "ram_deck_plan": [
+   "raman-sea",
+   "hero"
+  ],
+  "ram_split_scatter": [
+   "raman-sea",
+   "hero"
+  ],
+  "ram_sea_fills_blue": [
+   "raman-sea",
+   "hero"
+  ],
+  "ram_medal_1930": [
+   "raman-sea",
+   "hero"
+  ],
+  "ram_sunrise_end": [
+   "raman-sea",
+   "hero"
+  ],
+  "doorway_split": [
+   "diwali-diya",
+   "wisdom"
+  ],
+  "amavasya_dark_door": [
+   "diwali-diya",
+   "wisdom"
+  ],
+  "match_diya_glow": [
+   "diwali-diya",
+   "wisdom"
+  ],
+  "glow_path_lane": [
+   "diwali-diya",
+   "wisdom"
+  ],
+  "diya_row_chain": [
+   "diwali-diya",
+   "wisdom"
+  ],
+  "house_outline_diyas": [
+   "diwali-diya",
+   "wisdom"
+  ],
+  "parent_child_diya": [
+   "diwali-diya",
+   "wisdom"
+  ],
+  "quiz_answer_phone": [
+   "quiz-self-test",
+   "ai"
+  ],
+  "quiz_nod_tick": [
+   "quiz-self-test",
+   "ai"
+  ],
+  "quiz_flip_card": [
+   "quiz-self-test",
+   "ai"
+  ],
+  "quiz_prompt_board": [
+   "quiz-self-test",
+   "ai"
+  ],
+  "quiz_write_check": [
+   "quiz-self-test",
+   "ai"
+  ],
+  "quiz_wrong_circle": [
+   "quiz-self-test",
+   "ai"
+  ],
+  "quiz_smile_sheet": [
+   "quiz-self-test",
+   "ai"
+  ],
+  "qz_answer_sheet": ["quiz-self-test", "ai"],
+  "qz_read_tick": ["quiz-self-test", "ai"],
+  "qz_flip_question": ["quiz-self-test", "ai"],
+  "qz_five_deal": ["quiz-self-test", "ai"],
+  "qz_pen_split": ["quiz-self-test", "ai"],
+  "qz_wrong_next": ["quiz-self-test", "ai"],
+  "qz_own_ink": ["quiz-self-test", "ai"],
+  "qz_stack_end": ["quiz-self-test", "ai"],
+  "uthao_alarm_bed": [
+   "uthao-self",
+   "wisdom"
+  ],
+  "uthao_two_voices": [
+   "uthao-self",
+   "wisdom"
+  ],
+  "uthao_gita_lift": [
+   "uthao-self",
+   "wisdom"
+  ],
+  "uthao_look_bubble": [
+   "uthao-self",
+   "wisdom"
+  ],
+  "uthao_friend_foe_scale": [
+   "uthao-self",
+   "wisdom"
+  ],
+  "uthao_task_card": [
+   "uthao-self",
+   "wisdom"
+  ],
+  "uthao_feet_water": [
+   "uthao-self",
+   "wisdom"
+  ],
+  "uv2_bedside_premise": [
+   "uthao-self",
+   "wisdom"
+  ],
+  "uv2_two_halves": [
+   "uthao-self",
+   "wisdom"
+  ],
+  "uv2_verse_lift": [
+   "uthao-self",
+   "wisdom"
+  ],
+  "uv2_spot_bubble": [
+   "uthao-self",
+   "wisdom"
+  ],
+  "uv2_mind_scale": [
+   "uthao-self",
+   "wisdom"
+  ],
+  "uv2_task_gift": [
+   "uthao-self",
+   "wisdom"
+  ],
+  "uv2_plan_feet": [
+   "uthao-self",
+   "wisdom"
+  ],
+  "uv2_sun_rise": [
+   "uthao-self",
+   "wisdom"
+  ],
+  "iv_call_open": [
+   "interview-call"
+  ],
+  "iv_eye_ear": [
+   "interview-call"
+  ],
+  "iv_room_wide": [
+   "interview-call"
+  ],
+  "iv_laptop_books": [
+   "interview-call"
+  ],
+  "iv_lamp_plan": [
+   "interview-call"
+  ],
+  "iv_wave_plug": [
+   "interview-call"
+  ],
+  "iv_fixed_chips": [
+   "interview-call"
+  ],
+  "iv_sunrise_steps": [
+   "interview-call"
+  ],
+  "pd_thick_book": [
+   "reading-choice"
+  ],
+  "pd_myth_queue": [
+   "reading-choice"
+  ],
+  "pd_magnet_pick": [
+   "reading-choice"
+  ],
+  "pd_dull_down": [
+   "reading-choice"
+  ],
+  "pd_flat_three": [
+   "reading-choice"
+  ],
+  "pd_pages_glow": [
+   "reading-choice"
+  ],
+  "pd_shop_pick": [
+   "reading-choice"
+  ],
+  "pd_sunrise_book": [
+   "reading-choice"
+  ],
+  "bv2_premise_day": ["birsa-v2", "hero"],
+  "bv2_three_deal": ["birsa-v2", "hero"],
+  "bv2_name_fly": ["birsa-v2", "hero"],
+  "bv2_cabinet_arrow": ["birsa-v2", "hero"],
+  "bv2_bow_grow": ["birsa-v2", "hero"],
+  "bv2_table_wide": ["birsa-v2", "hero"],
+  "bv2_merge_day": ["birsa-v2", "hero"],
+  "en_premise_card": ["english"],
+  "en_day_ring": ["english"],
+  "en_two_moments": ["english"],
+  "en_pencil_line": ["english"],
+  "en_word_slide": ["english"],
+  "en_say_out": ["english"],
+  "en_stair_cards": ["english"],
+  "ch_premise_split": ["chhath"],
+  "ch_ghat_plan": ["chhath"],
+  "ch_nahay_macro": ["chhath"],
+  "ch_vrat_arc": ["chhath"],
+  "ch_doobte_wide": ["chhath"],
+  "ch_ugte_rise": ["chhath"],
+  "ch_usha_big": ["chhath"],
+  "ch_strip_end": ["chhath"],
+  "cs_premise_stairs": ["sandhya"],
+  "cs_thought_slide": ["sandhya"],
+  "cs_myth_sach": ["sandhya"],
+  "cs_soop_dusk": ["sandhya"],
+  "cs_date_main": ["sandhya"],
+  "cs_ghat_steps": ["sandhya"],
+  "cs_three_labels": ["sandhya"],
+  "cs_sun_under_end": ["sandhya"],
+  "nk_premise_river": ["nahay"],
+  "nk_dubki_macro": ["nahay"],
+  "nk_lota_fill": ["nahay"],
+  "nk_kitchen_plan": ["nahay"],
+  "nk_plate_macro": ["nahay"],
+  "nk_din1_big": ["nahay"],
+  "nk_three_tiles": ["nahay"],
+  "nk_day_tiles_end": ["nahay"],
+  "cu_premise_split": ["usha"],
+  "cu_macro_chal": ["usha"],
+  "cu_wide_bhent": ["usha"],
+  "cu_plan_parana": ["usha"],
+  "cu_source_baad": ["usha"],
+  "cu_din4_big": ["usha"],
+  "cu_seam_arghya": ["usha"],
+  "cu_day_row_end": ["usha"],
+  "ck_premise_pot": ["kharna"],
+  "ck_pot_fill": ["kharna"],
+  "ck_flame_macro": ["kharna"],
+  "ck_sun_lift": ["kharna"],
+  "ck_first_bite": ["kharna"],
+  "ck_gate_plan": ["kharna"],
+  "ck_date_calendar": ["kharna"],
+  "ck_day_tiles_end": ["kharna"],
+  "jh_premise_steps": ["jhansi"],
+  "jh_step1_dupatta": ["jhansi"],
+  "jh_step2_firing": ["jhansi"],
+  "jh_step3_sword_flag": ["jhansi"],
+  "jh_trace_years": ["jhansi"],
+  "jh_strip_morning": ["jhansi"],
+  "jh_diya_end": ["jhansi"],
+  "gn_shop_dusk": ["guru_nanak"],
+  "gn_name_light": ["guru_nanak"],
+  "gn_page": ["guru_nanak"],
+  "gn_roti_split": ["guru_nanak"],
+  "gn_counter_plan": ["guru_nanak"],
+  "gn_door_hands": ["guru_nanak"],
+  "gn_lit_road": ["guru_nanak"],
+  "gn_gift_sunrise": ["guru_nanak"],
+  "sa_stones_intro": ["salimali", "birds"],
+  "sa_calendar_bino": ["salimali", "birds"],
+  "sa_landscape_walk": ["salimali"],
+  "sa_india_dots": ["salimali"],
+  "sa_book_sparrow": ["salimali", "birds"],
+  "sa_stones_glow": ["salimali"],
+  "bj_shelf_hand": ["bachat-jar"],
+  "bj_drop": ["bachat-jar"],
+  "bj_week": ["bachat-jar"],
+  "bj_month": ["bachat-jar"],
+  "bj_year": ["bachat-jar"],
+  "bj_full": ["bachat-jar"],
+  "bj_shelf_end": ["bachat-jar"],
+  "skip_rucksack_premise": ["ai", "ai_skip"],
+  "skip_three_out": ["ai", "ai_skip"],
+  "skip_news_swipe": ["ai", "ai_skip"],
+  "skip_din_pocket": ["ai", "ai_skip"],
+  "skip_seesaw_question": ["ai", "ai_skip"],
+  "skip_one_tile": ["ai", "ai_skip"],
+  "skip_baad_door": ["ai", "ai_skip"],
+  "skip_lamp_end": ["ai", "ai_skip"]
+ },
+ "scenes": {
+  "city": [],
+  "market": [
+   "shop",
+   "money"
+  ],
+  "stage": [],
+  "room": [],
+  "sunrise": [],
+  "coast": [],
+  "sky": [],
+  "launchpad": [
+   "space"
+  ],
+  "kurukshetra": [
+   "gita"
+  ],
+  "interview": [
+   "ai",
+   "interview",
+   "career"
+  ],
+  "lab": [
+   "ai"
+  ],
+  "studio": [
+   "creator",
+   "video"
+  ],
+  "workshop": [
+   "career",
+   "degree"
+  ]
+ },
+ "cast": {
+  "robot": [
+   "ai"
+  ],
+  "shopkeeper": [
+   "shop"
+  ],
+  "kalam": [
+   "kalam"
+  ],
+  "kalam_young": [
+   "kalam"
+  ],
+  "krishna": [
+   "gita"
+  ],
+  "arjuna": [
+   "gita"
+  ]
+ },
+ "keywords": {
+  "ai": "\\b(ai|a\\.i\\.|bot|robot|chatgpt|model|models|artificial|machine)\\b",
+  "phone": "\\b(whatsapp|phone|message|messages)\\b",
+  "creator": "\\b(hook|hooks|reel|reels|creator|creators|retention)\\b",
+  "degree": "\\b(degree|certificate|institutes|college)\\b",
+  "shop": "\\b(dukaan|shop|customer|customers|discount)\\b"
+ }
+}

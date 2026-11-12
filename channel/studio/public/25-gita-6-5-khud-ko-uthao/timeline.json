@@ -1,0 +1,215 @@
+{
+ "id": "25-gita-6-5-khud-ko-uthao",
+ "title": "Alarm Baje Toh Gita 6.5 Yaad Rakhiye",
+ "topic": "wisdom",
+ "features": {
+  "frame0": true
+ },
+ "voice_engine": "gemini",
+ "pops": [
+  {
+   "t": 3.1,
+   "why": "so ja bubble bumps on the key word (in-card, intended)"
+  },
+  {
+   "t": 5.2,
+   "why": "thread lights up on aapki (in-card, intended)"
+  },
+  {
+   "t": 12.73,
+   "why": "Mitra hops on uthao, ball rises with him (in-card, intended)"
+  },
+  {
+   "t": 13.33,
+   "why": "Mitra lands from the hop (in-card, intended)"
+  },
+  {
+   "t": 15.47,
+   "why": "spotlight ring draws on pehchaan, bubble shrinks (in-card, intended)"
+  },
+  {
+   "t": 21.3,
+   "why": "caption chunk swap (dost hai, to mann hi dushman.), checked on frames, not a card event"
+  },
+  {
+   "t": 21.67,
+   "why": "red dushman ball drops onto the right pan (in-card, intended)"
+  },
+  {
+   "t": 21.97,
+   "why": "beam tips right and bounces (in-card, intended)"
+  },
+  {
+   "t": 24.5,
+   "why": "task card drops onto the gold ball on kaam (in-card, intended)"
+  },
+  {
+   "t": 24.57,
+   "why": "gold ball squash and impact ring (in-card, intended)"
+  },
+  {
+   "t": 25.1,
+   "why": "caption chunk swap (chhota kaam de to do.), checked on frames, not a card event"
+  },
+  {
+   "t": 26.53,
+   "why": "left foot steps off the bed (in-card, intended)"
+  },
+  {
+   "t": 26.87,
+   "why": "right foot steps off the bed (in-card, intended)"
+  },
+  {
+   "t": 29.6,
+   "why": "start line lights on shuru (in-card, intended)"
+  }
+ ],
+ "duration": 33.873,
+ "lines": [
+  {
+   "say": "अलार्म बजे तो अंदर से कौन कहता है, और सो जा?",
+   "cap": "Alarm baje toh andar se kaun kehta hai, aur so ja?",
+   "visual": "Bedside close-up: rumpled bed and pillow; big alarm clock at the right with bell lines buzzing; the dim mann ball over the pillow with a so ja bubble that bumps on so ja; Mitra at bottom-left, doubtful tilt, sweat drops beside his head.",
+   "beat_word": "so ja",
+   "scene": "room",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "uv2_bedside_premise"
+   },
+   "mood": "+10%",
+   "i": 0,
+   "start": 0.35,
+   "end": 3.527,
+   "next": 3.947
+  },
+  {
+   "say": "वो आवाज़ भी आपकी है, और उठाने वाली आवाज़ भी।",
+   "cap": "Wo awaaz bhi aapki hai, aur uthane wali awaaz bhi.",
+   "visual": "Two panels with a seam: left dim (shut eyes, so ja), right gold (open eyes, uthao); one bright thread joins the two balls and lights up on aapki; Mitra docked bottom-centre, two small nods.",
+   "beat_word": "aapki",
+   "scene": "room",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "uv2_two_halves"
+   },
+   "mood": "+4%",
+   "i": 1,
+   "start": 3.947,
+   "end": 8.903,
+   "next": 9.243
+  },
+  {
+   "say": "गीता 6.5 कहती है: खुद को अपने मन से उठाओ।",
+   "cap": "Gita 6.5 kehti hai: khud ko apne mann se uthao.",
+   "visual": "Tall verse page with a giant gold 6.5 and a gold light beam from the bottom; the gold mann ball rests above Mitra; on uthao Mitra squashes and hops up 90 px, the ball rises with him; chip Khud ko uthao at the top of the page.",
+   "beat_word": "uthao",
+   "scene": "sunrise",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "uv2_verse_lift"
+   },
+   "mood": "+4%",
+   "i": 2,
+   "start": 9.243,
+   "end": 13.35,
+   "next": 13.69
+  },
+  {
+   "say": "गिराने वाली आवाज़ को पहचान लेना ही पहला कदम है।",
+   "cap": "Girane wali awaaz ko pehchaan lena hi pehla kadam hai.",
+   "visual": "Macro: dim mann ball (squint, looking at) beside its so ja bubble; an ink spotlight ring draws on around the bubble on pehchaan; the bubble shrinks to 0.8 and stops wobbling; Mitra docked bottom-left, one slow nod.",
+   "beat_word": "pehchaan",
+   "scene": "room",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "uv2_spot_bubble"
+   },
+   "mood": "+4%",
+   "i": 3,
+   "start": 13.69,
+   "end": 18.316,
+   "next": 18.656
+  },
+  {
+   "say": "श्लोक के हिसाब से मन ही दोस्त है, मन ही दुश्मन।",
+   "cap": "Shlok ke hisaab se mann hi dost hai, mann hi dushman.",
+   "visual": "Balance scale: the gold mann ball on the pivot; teal dost ball (happy) on the left pan; on dushman the red angry ball drops onto the right pan, the beam tips right and bounces; Mitra bottom-right sways with the beam.",
+   "beat_word": "dushman",
+   "scene": "sky",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "uv2_mind_scale"
+   },
+   "mood": "+4%",
+   "i": 4,
+   "start": 18.656,
+   "end": 22.25,
+   "next": 22.59
+  },
+  {
+   "say": "आज दोस्त वाली आवाज़ को एक छोटा काम दे दो।",
+   "cap": "Aaj dost wali awaaz ko ek chhota kaam de do.",
+   "visual": "Gold mann ball (happy) at centre-left; a big white task card pops in on kaam and drops onto the ball's top; the ball squashes, impact ring, sparkle on the card; Mitra at right, small hop.",
+   "beat_word": "kaam",
+   "scene": "room",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "uv2_task_gift"
+   },
+   "mood": "+4%",
+   "i": 5,
+   "start": 22.59,
+   "end": 25.173,
+   "next": 25.393
+  },
+  {
+   "say": "बिस्तर छोड़ो, पानी पियो, बस वहीं से शुरू।",
+   "cap": "Bistar chhodo, paani piyo, bas wahin se shuru.",
+   "visual": "Overhead plan: the bed from above with blanket pulled to one side; two bare feet (no face, no arms) step off the bed edge onto the tile floor; glass of water beside them; gold start line lights on shuru; the small gold ball rests on the line; Mitra bottom-left.",
+   "beat_word": "shuru",
+   "scene": "room",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "uv2_plan_feet"
+   },
+   "mood": "+6%",
+   "i": 6,
+   "start": 25.393,
+   "end": 30.324,
+   "next": 30.664
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "Dawn sky and hills; the gold mann ball grows from the horizon into the sun on behtar (rays turn); Mitra in front bottom-left; shared EndCard on top.",
+   "beat_word": "behtar",
+   "scene": "sunrise",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "uv2_sun_rise",
+    "castFront": true
+   },
+   "mood": "+32%",
+   "i": 7,
+   "start": 30.664,
+   "end": 32.973,
+   "next": 33.873
+  }
+ ]
+}

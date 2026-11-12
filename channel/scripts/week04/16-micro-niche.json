@@ -1,0 +1,121 @@
+{
+  "id": "16-micro-niche",
+  "title": "Chhoti Problem, Bada Mauka",
+  "topic": "money",
+  "idea": "Problems too small for big companies suit one person with AI (FO376 wide-pass #13, bank #15 and #16, our own words)",
+  "facts": "Idea from FO376: small, narrow problems are often ignored by big firms. Worded as 'aksar' (often). No numbers, no revenue claims, no named companies or tools. The examples on cards are made-up everyday examples, not real cases.",
+  "music": "brand/music/calm.wav",
+  "voice": {
+    "engine": "edge",
+    "name": "hi-IN-MadhurNeural"
+  },
+  "lines": [
+    {
+      "say": "अक्सर बड़ी कंपनियाँ छोटी प्रॉब्लम छोड़ देती हैं।",
+      "cap": "Aksar badi companies chhoti problem chhod deti hain.",
+      "scene": "city",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "giant_skips_pebble"
+      },
+      "mood": "+10%",
+      "visual": "A giant stepping over a row of tiny pebbles on a road, one pebble faintly glowing."
+    },
+    {
+      "say": "वहीं आपके लिए मौका है।",
+      "cap": "Wahin aapke liye mauka hai.",
+      "scene": "market",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "gap_in_big_wall"
+      },
+      "mood": "+4%",
+      "visual": "A tall wall of plain blocks with one small gap; a person steps through the gap."
+    },
+    {
+      "say": "पहला: रोज़ की एक छोटी परेशानी ढूँढिए।",
+      "cap": "Pehla: roz ki ek chhoti pareshani dhoondhiye.",
+      "scene": "room",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "annoyance_notebook"
+      },
+      "mood": "+4%",
+      "visual": "A notebook page where three small annoyances are jotted: Fees ka hisaab, Order yaad rakhna, Ghar ka saman. One gets a circle."
+    },
+    {
+      "say": "दूसरा: AI से उसका सीधा हल बनवाइए।",
+      "cap": "Doosra: AI se uska seedha hal banwaiye.",
+      "scene": "workshop",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "bolt_builds_fix"
+      },
+      "mood": "+4%",
+      "visual": "Bolt the robot at a workbench handing over a tiny finished tool that fits the circled annoyance."
+    },
+    {
+      "say": "तीसरा: वही परेशानी झेलने वाले कुछ लोगों को दिखाइए।",
+      "cap": "Teesra: wahi pareshani jhelne wale kuch logon ko dikhaiye.",
+      "scene": "studio",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "few_people_try_tool"
+      },
+      "mood": "+4%",
+      "visual": "Three small people each tapping the tiny tool; each gets a small tick."
+    },
+    {
+      "say": "छोटी समस्या में अक्सर पक्के ग्राहक मिलते हैं।",
+      "cap": "Chhoti samasya mein aksar pakke grahak milte hain.",
+      "scene": "city",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "pebble_turns_gold"
+      },
+      "mood": "+4%",
+      "visual": "The glowing pebble from the first card slowly turns into a gold bar."
+    },
+    {
+      "say": "Tip: आज सिर्फ़ एक छोटी परेशानी लिख लीजिए।",
+      "cap": "Tip: aaj sirf ek chhoti pareshani likh lijiye.",
+      "scene": "sunrise",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "one_line_pen"
+      },
+      "mood": "+6%",
+      "visual": "A hand writing one single line in a notebook at sunrise."
+    },
+    {
+      "say": "रोज़ एक मिनट। कल से बेहतर।",
+      "cap": "Roz 1 minute. Kal se behtar.",
+      "scene": "sunrise",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "endcard"
+      },
+      "mood": "+22%",
+      "visual": "End card."
+    }
+  ],
+  "visual_tags": [
+    "micro-niche"
+  ]
+}

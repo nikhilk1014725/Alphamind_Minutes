@@ -1,0 +1,16 @@
+{"id":"22-cv-raman","draft":4,"angle":"before and after: the reflection idea, then Raman's answer","hook_type":"claim",
+ "hook_alt":["Samundar ka neela rang aakhir kiska kaam hai?","Ek minute mein samundar ke rang ka pehle aur baad ka jawab."],
+ "title":"Samundar Ka Rang Paani Ka Hai: C. V. Raman, 1921","topic":"heroes",
+ "goal":"none","cta":"",
+ "idea":"Before: the sky-reflection idea; after: Raman's scattering answer (research-2026-11-01 row 2, week06 slot 22); our own words.",
+ "facts":"Born 7 Nov 1888, Tiruchirappalli (nobelprize.org biography https://www.nobelprize.org/prizes/physics/1930/raman/biographical/). 1921: return voyage London to Bombay on SS Narkunda, about 15 days, through the Mediterranean; he did not accept that the sea's blue is only the sky's reflection; sent a note to Nature when the ship reached Bombay; later showed the colour comes from sunlight scattered by water molecules (ACS landmark https://www.acs.org/education/whatischemistry/landmarks/ramaneffect.html ; ISTI gov portal https://indiascienceandtechnology.gov.in/listingpage/remembering-asias-1st-nobel-laureate-who-explained-why-sea-looks-blue). Raman Effect 1928; Nobel Prize in Physics 1930 (nobelprize.org; ISTI portal). Facts as read by the manager in the brief; the scripter did not re-open the pages. 'Pehle ki soch' is the idea Raman did not accept; how widely it was held is not claimed. 'anu' = molecules. No face of Raman is drawn.",
+ "lines":[
+  {"say":"समुंदर का नीला रंग पानी का ख़ुद का काम है।","cap":"Samundar ka neela rang paani ka khud ka kaam hai.","visual":"A sea card with the tag 'Paani khud' and a small sunbeam going into the water.","beat_word":"khud"},
+  {"say":"पहले की सोच: पानी बस ऊपर का आसमान दिखाता है।","cap":"Pehle ki soch: paani bas upar ka aasman dikhata hai.","visual":"Tag 'Pehle'; the sea drawn as a mirror copying the sky above it.","beat_word":"aasman"},
+  {"say":"1921, जहाज़ पर सी. वी. रमन ने यह नहीं माना।","cap":"1921, jahaz par C. V. Raman ne yeh nahi maana.","visual":"A steamship on a blue sea; a figure from behind at the rail; the 'Pehle' mirror tag gets a question mark.","beat_word":"maana"},
+  {"say":"बॉम्बे पहुँचते ही उन्होंने नेचर को लिख भेजा।","cap":"Bombay pahunchte hi unhone Nature ko likh bheja.","visual":"Bombay harbour; an envelope marked 'Nature' leaves the docked ship.","beat_word":"bheja"},
+  {"say":"बाद की समझ: पानी के अणु धूप को बिखेरते हैं।","cap":"Baad ki samajh: paani ke anu dhoop ko bikherte hain.","visual":"Tag 'Baad'; a sunbeam in the water, tiny dots labelled 'anu' sending the light out in many directions.","beat_word":"bikherte"},
+  {"say":"इसलिए नीला रंग पानी से आता है, सिर्फ़ आसमान से नहीं।","cap":"Isliye neela rang paani se aata hai, sirf aasman se nahi.","visual":"Before and after side by side: 'Pehle' mirror sea on the left, 'Baad' sea glowing blue from inside on the right.","beat_word":"nahi"},
+  {"say":"फिर 1928 में रमन इफ़ेक्ट, और 1930 में नोबेल।","cap":"Phir 1928 mein Raman Effect, aur 1930 mein Nobel.","visual":"Two date tags, '1928 Raman Effect' and '1930', then a plain gold medal card 'Nobel'.","beat_word":"Nobel"},
+  {"say":"रोज़ एक मिनट। कल से बेहतर।","cap":"Roz 1 minute. Kal se behtar.","visual":"End card.","beat_word":"behtar"}
+ ]}

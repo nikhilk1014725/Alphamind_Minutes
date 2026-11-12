@@ -1,0 +1,64 @@
+{
+ "id": "20-padhne-ki-habit",
+ "draft": 2,
+ "angle": "anchor to an existing habit",
+ "hook_type": "claim",
+ "hook_alt": [
+  "Padhne ki habit kitaab dikhne se shuru hoti hai.",
+  "Ek chhota badlav, aur kitaab khud khulne lagegi."
+ ],
+ "title": "Chai Ke Saath Kitaab",
+ "topic": "self-growth",
+ "idea": "Idea: tie reading to something already done daily (anchor); our own words, opinion.",
+ "facts": "no numbers; worded as opinion (bank R2, research-2026-10-31 row 2)",
+ "lines": [
+  {
+   "say": "पढ़ने का वक़्त ढूँढने से किताब अक्सर नहीं पढ़ी जाती।",
+   "cap": "Padhne ka waqt dhoondhne se aksar kitaab nahi padhi jaati.",
+   "visual": "Someone scrolling a calendar full of busy slots, a book left unopened beside it.",
+   "beat_word": "dhoondhne"
+  },
+  {
+   "say": "अक्सर वक़्त नहीं, एक तय मौक़ा चाहिए होता है।",
+   "cap": "Aksar waqt nahi, ek tay mauka chahiye hota hai.",
+   "visual": "A clock fading while one glowing slot on a day strip stays bright.",
+   "beat_word": "mauka"
+  },
+  {
+   "say": "पहले से चलती आदत चुनिए, जैसे चाय या ब्रश।",
+   "cap": "Pehle se chalti aadat chuniye, jaise chai ya brush.",
+   "visual": "Two daily habit icons, a chai cup and a toothbrush, one circled.",
+   "beat_word": "chuniye"
+  },
+  {
+   "say": "चाय बने, तो किताब खुले।",
+   "cap": "Chai bane, toh kitaab khule.",
+   "visual": "A kettle whistling and a book opening at the same moment.",
+   "beat_word": "khule"
+  },
+  {
+   "say": "पुरानी आदत के पीछे नई आदत, याद नहीं रखनी पड़ती।",
+   "cap": "Purani aadat ke peeche nayi aadat, yaad nahi rakhni padti.",
+   "visual": "A small train, the old habit engine pulling a new book carriage.",
+   "beat_word": "peeche"
+  },
+  {
+   "say": "धीरे धीरे ये मौक़ा अपना बन जाता है।",
+   "cap": "Dheere dheere ye mauka apna ban jaata hai.",
+   "visual": "The glowing slot on the day strip turning into a warm sunrise.",
+   "beat_word": "apna"
+  },
+  {
+   "say": "Tip: आज एक मौक़ा चुनिए और कल वही दोहराइए।",
+   "cap": "Tip: aaj ek mauka chuniye aur kal wahi dohraiye.",
+   "visual": "A hand circling one moment on a daily routine card.",
+   "beat_word": "dohraiye"
+  },
+  {
+   "say": "रोज़ 1 मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "End card.",
+   "beat_word": "behtar"
+  }
+ ]
+}

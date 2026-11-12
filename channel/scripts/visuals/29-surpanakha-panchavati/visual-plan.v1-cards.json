@@ -1,0 +1,160 @@
+{
+  "id": "29-surpanakha-panchavati",
+  "one_idea": "Surpanakha's anger travelled three places, from the Panchavati hut to Janasthan and on to Lanka, and she paid for it (the script's opinion, marked as one).",
+  "persistent_object": "THE ROUTE MAP: three places (Panchavati hut, Janasthan, Lanka across the sea) joined by one gold dotted line, with a small gold dot for the anger. Full size on lines 0 and 8; a slim strip across the top of the stage on lines 1 to 7 with the current place lit. Drawn once, reused.",
+  "frame0": "Full stage (960x1140 at x 60, y 240), everything drawn at t=0, no scale-in. A map: pale ground, ink forest patches at top-left, a wavy sea band at bottom-right. A leaf hut with a gold lamp at upper-left (Panchavati). A dot mid-left on the route (Janasthan). A small fort on an island at lower-right across the sea (Lanka). One gold dotted line from the hut through Janasthan to Lanka; the gold dot sits on the hut. Card text at the top of the stage: 'Ek gussa, kitni door?'. Labels Panchavati, Janasthan and Lanka beside the three dots. Mitra small (about 260 px) docked bottom-left, clear of the Lanka dot.",
+  "lines": [
+    {
+      "i": 0,
+      "composition": "plan",
+      "hero": "THE ROUTE MAP at full size: hut, Janasthan dot, Lanka island, one gold dotted line",
+      "key_word": "door",
+      "card_text": ["Ek gussa, kitni door?", "Panchavati", "Janasthan", "Lanka"],
+      "narrator": "Mitra docked bottom-left, about 260 px, calm, slight head tilt; talks on 'door'.",
+      "camera": "drift",
+      "new_to_build": [
+        "kind: rm_route_map (new card). Ink map: pale ground, forest patches, sea band with ink waves, leaf hut with lamp, Lanka fort on an island, three dots, dashed gold route, gold dot on the hut.",
+        "On 'door' the gold dot travels from the hut to Lanka along the route (about 2 s). The frame is complete before that, so it works as the cover."
+      ],
+      "score": 14
+    },
+    {
+      "i": 1,
+      "composition": "wide",
+      "hero": "Surpanakha walking in from the left to Ram, seated at the hut door",
+      "key_word": "maangi",
+      "card_text": ["Seedha shaadi maangi"],
+      "narrator": "Mitra docked bottom-left, one small nod on 'maangi'; neutral, explaining.",
+      "camera": "push",
+      "new_to_build": [
+        "kind: rm_hut_walk (new card). Panchavati clearing: leaf hut with lamp at the right third, ink tree trunks at the edges. Ram seated at the door, calm, gentle face.",
+        "Surpanakha figure (new, from the shared figure rig): walks in from the left edge, stops mid-frame, one palm opens toward Ram on 'maangi'.",
+        "Route strip across the top of the stage with Panchavati lit."
+      ],
+      "score": 13
+    },
+    {
+      "i": 2,
+      "composition": "macro",
+      "hero": "Ram's and Lakshman's faces, large and calm",
+      "key_word": "diya",
+      "card_text": ["Main shaadishuda", "Lakshman ne mana"],
+      "narrator": "Mitra docked bottom-left, soft closed-mouth smile on 'muskurakar'; one nod on 'diya'.",
+      "camera": "punch",
+      "new_to_build": [
+        "kind: rm_faces_no (new card). Two faces side by side at about 75% of the stage height: Ram (left, calm smile, eyes open), Lakshman (right, steady eyes).",
+        "ACTION (auditor note on the 'line 3' picture): Lakshman shakes his head once on 'diya' (about 0.4 s). Ram stays still. This is the only motion on this line.",
+        "Tone: no smug, sly or comic moods on Ram or Lakshman."
+      ],
+      "score": 14
+    },
+    {
+      "i": 3,
+      "composition": "wide",
+      "hero": "Surpanakha lunging across the clearing toward Sita; Sita steps back; Ram points to Lakshman",
+      "key_word": "sikhao",
+      "card_text": ["Sabak sikhao"],
+      "narrator": "Mitra leans in about 3 degrees on 'jhapti', brows up (concern); steady on 'sikhao'.",
+      "camera": "drift",
+      "new_to_build": [
+        "kind: rm_lunge_sita (new card). Same clearing and hut as line 1, new camera. No new scene.",
+        "Surpanakha lunge: a wind-up (squash 0.9 for about 0.2 s), then a fast move across the frame toward Sita (about 0.6 s). Cause first, then effect.",
+        "Sita (new figure): hands together, steps back into the hut's shade on the lunge. Calm face. She is not pointed at and not shown as the cause.",
+        "Ram rises and turns his open palm toward Lakshman on 'sikhao'. Lakshman stands at the right edge with no weapon in view."
+      ],
+      "score": 13
+    },
+    {
+      "i": 4,
+      "composition": "transform",
+      "hero": "the calm clearing turns into shaken trees, then Surpanakha runs into the trees with one hand at her face",
+      "key_word": "bhaagi",
+      "card_text": ["Jungle mein bhaagi"],
+      "narrator": "Mitra turns slightly away, eyes lowered, serious on 'kaat diye', no smile; looks back up on 'bhaagi'.",
+      "camera": "push",
+      "new_to_build": [
+        "kind: rm_run_into_trees (new card). Stage starts as the calm clearing. On 'kaat diye' a gold-white sword flash at the far left edge: the off-screen cut shows only the flash arc at the edge, no body, no wound.",
+        "Leaves shake off the trees (the cause), then a 0.3 s cut to the empty clearing.",
+        "Surpanakha (figure rig, new pose): runs from the centre toward the left forest, cloth flying, one hand at her cheek, head turned away. At the peak she is about 55% of the stage height.",
+        "Trees thicken as ink strokes while she runs."
+      ],
+      "score": 12
+    },
+    {
+      "i": 5,
+      "composition": "diagram",
+      "hero": "Khara seated at Janasthan; 14 small figures stand and march along the route band",
+      "key_word": "bheje",
+      "card_text": ["Janasthan: Khara", "Chaudah rakshas bheje"],
+      "narrator": "Mitra opens one palm toward the Janasthan dot on 'Janasthan', explaining; calm.",
+      "camera": "none",
+      "new_to_build": [
+        "kind: rm_janasthan_march (new card). Route strip enlarged to a band across the upper stage; the Janasthan dot lit gold.",
+        "Khara (new figure): seated on a stone, dark ink, three band silhouettes around him. No grotesque faces. He lifts one hand (the order) on 'bheje', so he is not frozen.",
+        "Fourteen small silhouettes (one parametric figure, looped 14 times) stand one by one after the order and march in a row along the dotted route band toward Panchavati.",
+        "Only the row and Khara's hand move; no other figure is still for more than about 0.6 s."
+      ],
+      "score": 13
+    },
+    {
+      "i": 6,
+      "composition": "transform",
+      "hero": "the 14 fall, a crowd of 14,000 rises behind them, then Khara and Dushan fall",
+      "key_word": "aayi",
+      "card_text": ["Chaudah hazaar", "Khara, Dushan maare gaye"],
+      "narrator": "Mitra sober: slow head shake on 'teeron se maare', no smile; watches the screen on 'aayi'.",
+      "camera": "punch",
+      "new_to_build": [
+        "kind: rm_fallen_army (new card). The 14 small silhouettes fall one by one (squash-stretch drop, about 0.2 s each), arrows stuck upright in the ground. No blood, no wounds.",
+        "On 'aayi' a dense crowd of small silhouettes rises behind the fallen row (one crowd shape, not counted figures).",
+        "FIX 1 (script audit; the editor adds the line 'और खर व दूषण भी मारे गए।' to this line): on 'bhi maare gaye' two larger dark silhouettes, labelled Khara and Dushan, drop with a squash-fall and lie still. Do not fade them (editor playbook section 2, item 7: no cross-fades).",
+        "Busiest line: three beats in about 6 s. If timing is tight, keep the crowd and the Khara/Dushan fall; cut the fallen-row beat first. If fix 1 is not applied, drop the Khara/Dushan beat and its card text."
+      ],
+      "score": 13
+    },
+    {
+      "i": 7,
+      "composition": "wide",
+      "hero": "Ravan's court in Lanka: Surpanakha speaking at the edge, ministers turning to her",
+      "key_word": "sunayi",
+      "card_text": ["Lanka: Ravan ka darbaar"],
+      "narrator": "Mitra leans toward the screen, a quiet listening pose on 'darbaar'; calm.",
+      "camera": "push",
+      "new_to_build": [
+        "kind: rm_lanka_court (new card). Court hall: ink pillars, a high seat with Ravan seated, calm, a simple crown shape (no multiple heads), ministers as a half-ring of simple silhouettes.",
+        "Surpanakha (figure rig): stands at the left third of the court, one hand raised as she speaks on 'sunayi', with a small speech arc.",
+        "The ministers' heads turn toward her (cause: she speaks; effect: they look).",
+        "Route strip at the top with the Lanka dot lit gold."
+      ],
+      "score": 13
+    },
+    {
+      "i": 8,
+      "composition": "plan",
+      "hero": "THE ROUTE MAP end state: the gold line glows from the hut across Janasthan to Lanka; the hut dot dims",
+      "key_word": "chukayi",
+      "card_text": ["Mere hisaab se", "Keemat usne khud chukayi"],
+      "narrator": "Mitra opens one palm up on 'Mere hisaab se' (as I see it), then one slow nod on 'khud'; thoughtful, no judgement.",
+      "camera": "drift",
+      "new_to_build": [
+        "kind: rm_route_map in state 'end' (same card as line 0, no new drawing): the gold route glows from the hut to Lanka (the cause), the hut dot dims on 'chukayi' (the effect). The gold dot rests on Lanka.",
+        "The opinion is marked in the card text 'Mere hisaab se' (PRINCIPLES 6). The hut lamp stays as it is; nothing here harms Ram's household."
+      ],
+      "score": 14
+    },
+    {
+      "i": 9,
+      "composition": "big-word",
+      "hero": "shared EndCard over the Panchavati hut at dusk, lamp lit",
+      "key_word": "behtar",
+      "card_text": [],
+      "narrator": "Mitra docked bottom-left, about 260 px, a warm nod; the endcard's default wave only, no bespoke pose.",
+      "camera": "none",
+      "new_to_build": [
+        "Shared EndCard (studio/src/visuals.tsx, EndCard): no change and no bespoke Subscribe layout (owner rule 2026-11-02). Its tag line 'Roz 1 minute. Kal se behtar.' is the shared text.",
+        "kind: rm_hut_dusk (new card, background only): the line 1 hut at dusk, lamp lit, pale sky. Keep the hut clear of the EndCard block (top 330)."
+      ],
+      "score": 11
+    }
+  ]
+}

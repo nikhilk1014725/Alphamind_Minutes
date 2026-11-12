@@ -1,0 +1,24 @@
+{
+ "id": "27-birsa-munda-v2",
+ "draft": 1,
+ "angle": "everyday scene (phone calendar)",
+ "hook_type": "question",
+ "hook_alt": ["2021 mein Cabinet ne is tareekh ko ek naya naam diya.", "Ek minute mein batate hain: 15 November ka matlab."],
+ "title": "15 November par kis ka din hai? Birsa Munda",
+ "topic": "heroes",
+ "goal": "none",
+ "cta": "",
+ "idea": "Remake of video 19 (Birsa Munda, Janjatiya Gaurav Divas) with a question hook (owner order 2026-11-02, decision.md). Angle: a phone calendar scene; not 19's before-and-after.",
+ "facts": "Cabinet declared 15 Nov as Janjatiya Gaurav Divas. Union Cabinet decision on Wednesday 10 Nov 2021 (Organiser, article dated 11 Nov 2021, read through search and fetch; the PM India Cabinet page returned 403 and was NOT opened, so a human must confirm it there). The day is Birsa Munda's birth anniversary (Organiser). Stated purpose, Organiser's words: 'dedicated to the memory of brave tribal freedom fighters so that coming generations could know about their sacrifices'. Part of 75 years of Independence (Drishti IAS, 11 Nov 2021, from video 19's facts). Birsa Munda's movement against British rule: a tribal movement during British rule (Drishti IAS, from video 19's facts). Birth year 1875 is not used in any line (video 19's facts: Wikipedia notes some sources say 1872). Birthplace not used. Word meanings are basic Hindi, no web page read. No other numbers, quotes or claims.",
+ "features": {"frame0": true},
+ "lines": [
+  {"say": "आपके फ़ोन के कैलेंडर में 15 नवंबर पर क्या लिखा है?", "cap": "Aapke phone ke calendar mein 15 November par kya likha hai?", "visual": "Frame 0 cover: a phone screen on a calendar month view, the 15 November box circled in orange, and a small tag reading Janjatiya Gaurav Divas. No face.", "beat_word": "calendar"},
+  {"say": "शायद नाम याद न हो। चलिए, देखते हैं।", "cap": "Shayad naam yaad na ho. Chaliye, dekhte hain.", "visual": "A thumb scrolls the calendar; a small question mark floats above the 15 box.", "beat_word": "dekhte"},
+  {"say": "इस दिन का नाम है जनजातीय गौरव दिवस।", "cap": "Is din ka naam hai Janjatiya Gaurav Divas.", "visual": "The 15 box opens into a banner label reading Janjatiya Gaurav Divas.", "beat_word": "Divas"},
+  {"say": "यूनियन कैबिनेट ने 10 नवंबर 2021 को यह फ़ैसला लिया।", "cap": "Union Cabinet ne 10 November 2021 ko yeh faisla liya.", "visual": "A Cabinet table seen from above; a file with a date stamp reading 10 Nov 2021. No faces.", "beat_word": "faisla"},
+  {"say": "यह दिन बिरसा मुंडा के जन्मदिन से जुड़ा है।", "cap": "Yeh din Birsa Munda ke janmdin se judta hai.", "visual": "A name tag reading Birsa Munda is pinned onto the 15 box. No portrait.", "beat_word": "janmdin"},
+  {"say": "मक़सद सीधा है: आज़ादी की लड़ाई में आदिवासी वीरों को याद रखना।", "cap": "Maqsad simple hai: aazadi ki ladai mein aadivasi veeron ko yaad rakhna.", "visual": "Simple silhouettes of many people standing in a row, each holding a small lamp. No faces.", "beat_word": "yaad"},
+  {"say": "अगली बार 15 नवंबर पर यह नाम याद रखिए।", "cap": "Agli baar 15 November par yeh naam yaad rakhiye.", "visual": "The phone calendar again; the 15 box glows and the banner label stays beside it.", "beat_word": "naam"},
+  {"say": "रोज़ 1 मिनट। कल से बेहतर।", "cap": "Roz 1 minute. Kal se behtar.", "visual": "End card.", "beat_word": "behtar"}
+ ]
+}

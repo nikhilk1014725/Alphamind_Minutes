@@ -1,0 +1,78 @@
+{
+  "id": "35-chhath-nahay-khay",
+  "draft": 3,
+  "angle": "three small steps",
+  "hook_type": "question",
+  "hook_alt": [
+    "Chhath ka pehla din teen kaam mein ek minute mein.",
+    "Nahay Khay: nahana, paani, ek bhojan."
+  ],
+  "title": "Nahay Khay in 3 kaam: Chhath ka pehla din",
+  "topic": "wisdom",
+  "goal": "none",
+  "cta": "",
+  "idea": "Day 1 as three small things a family does (Sahapedia plus festival sites).",
+  "facts": "Date: Nahay Khay Friday 13 Nov 2026 per calendar sites (hindutone.com, smartpuja.com, bankbazaar.com, dekhopanchang.com, all four days 13-16 Nov; Manyavar and Wanderon are outliers; no official calendar checked). Sahapedia (https://www.sahapedia.org/chhath-puja, read 2026-11-06): day 1 Nahai Khai, devotees dip in a river or pond in the morning, carry home water from it to prepare prasad, have only one meal; the page says nothing about food items or vegetarian. Kaddu-bhaat, chana dal, no onion or garlic, home cleaning: news and festival sites (gaonconnection.com, newsx.com, ianslive.in, indiatvnews.com, searched 2026-11-06), worded as parampara and 'aksar'. Numbers: 13 Nov 2026, one meal. No origin story, no health claim, no verse, no quote. Family and river scenes are made-up everyday pictures.",
+  "features": {
+    "frame0": true
+  },
+  "lines": [
+    {
+      "say": "छठ का पहला दिन तीन कामों में कैसे समझें?",
+      "cap": "Chhath ka pehla din teen kaamon mein kaise samjhein?",
+      "visual": "Finished picture: three lit tiles in a row over the dawn river: dip, pot, plate. Text: Din 1: teen kaam.",
+      "beat_word": "teen"
+    },
+    {
+      "say": "पहला: सुबह नदी या तालाब में स्नान।",
+      "cap": "Pehla: subah nadi ya talaab mein snaan.",
+      "visual": "Figure in the shallows cupping water, ripple on the beat.",
+      "beat_word": "snaan"
+    },
+    {
+      "say": "दूसरा: वहीं से घर के लिए पानी लाना।",
+      "cap": "Doosra: wahin se ghar ke liye paani lana.",
+      "visual": "Brass pot filled at the river edge, carried up the steps.",
+      "beat_word": "paani"
+    },
+    {
+      "say": "तीसरा: पूरे दिन में एक ही सादा, शाकाहारी भोजन।",
+      "cap": "Teesra: poore din mein ek hi saada, shakahari bhojan.",
+      "visual": "One plate of rice and dal on a cloth, steam rising.",
+      "beat_word": "bhojan"
+    },
+    {
+      "say": "घर की सफ़ाई भी इस दिन की परंपरा मानी जाती है।",
+      "cap": "Ghar ki safai bhi is din ki parampara maani jaati hai.",
+      "visual": "Broom and cloth on a clean doorstep, a small lamp beside them.",
+      "beat_word": "safai"
+    },
+    {
+      "say": "इसी को नहाय खाय कहते हैं: नहाना और खाना।",
+      "cap": "Isi ko Nahay Khay kehte hain: nahana aur khana.",
+      "visual": "Two word tiles Nahana plus Khana over the river steps.",
+      "beat_word": "Khay"
+    },
+    {
+      "say": "पहला दिन, तेरह नवंबर दो हज़ार छब्बीस, शुक्रवार।",
+      "cap": "Pehla din, 13 November 2026, Friday.",
+      "visual": "Date pill 13 Nov Friday; Din 1 tile lit.",
+      "beat_word": "Friday"
+    },
+    {
+      "say": "रोज़ एक मिनट। कल से बेहतर।",
+      "cap": "Roz 1 minute. Kal se behtar.",
+      "visual": "Four small tiles lit in a row, Din 1 glowing, river at dawn behind; shared end card on top, unchanged.",
+      "beat_word": "behtar"
+    }
+  ],
+  "music": "brand/music/calm.wav",
+  "voice": {
+    "engine": "gemini_or_edge",
+    "name": "auto",
+    "fallback": "hi-IN-MadhurNeural"
+  },
+  "visual_tags": [
+    "chhath"
+  ]
+}

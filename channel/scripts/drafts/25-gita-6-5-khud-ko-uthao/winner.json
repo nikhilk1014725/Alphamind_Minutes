@@ -1,0 +1,69 @@
+{
+ "id": "25-gita-6-5-khud-ko-uthao",
+ "draft": 1,
+ "angle": "everyday scene",
+ "hook_type": "question",
+ "hook_alt": [
+  "Gita ki ek line aapki subah badal sakti hai.",
+  "Gita 6.5 se khud ko uthana ek line mein seekhiye."
+ ],
+ "title": "Alarm Baje Toh Gita 6.5 Yaad Rakhiye",
+ "topic": "wisdom",
+ "goal": "none",
+ "cta": "",
+ "idea": "Idea R10 (ideas/bank.md): Gita 6.5, khud ko khud hi uthana hai, one clear meaning. Our own words.",
+ "facts": "Verse BG 6.5 checked in one edition: Swami Mukundananda, 'Bhagavad Gita: The Song of God' (JKYog), holy-bhagavad-gita.org/chapter/6/verse/5/en, read 2026-11-02. Sanskrit (Roman): uddhared atmanatmanam natmanam avasadayet / atmaiva hy atmano bandhur atmaiva ripur atmanah. Meaning in that edition: one should lift oneself up by one's own mind and not degrade oneself; the mind alone is a person's friend and also their enemy. No numbers. Daily-life scenes are made-up everyday examples, not real cases. Applications are worded as our reading, not as a claim of the verse. Speaker (Shri Krishna to Arjun) not re-verified on the page; script does not name the speaker.",
+ "features": {
+  "frame0": true
+ },
+ "lines": [
+  {
+   "say": "अलार्म बजे तो अंदर से कौन कहता है, और सो जा?",
+   "cap": "Alarm baje toh andar se kaun kehta hai, aur so ja?",
+   "visual": "A person in bed at dawn, hand on a ringing alarm clock, two small thought bubbles above: so ja and utho.",
+   "beat_word": "so ja"
+  },
+  {
+   "say": "वो आवाज़ भी आपकी है, और उठाने वाली आवाज़ भी।",
+   "cap": "Wo awaaz bhi aapki hai, aur uthane wali awaaz bhi.",
+   "visual": "The same person with two thought bubbles joined by one thread, both labelled aapki awaaz.",
+   "beat_word": "aapki"
+  },
+  {
+   "say": "गीता 6.5 कहती है: खुद को अपने मन से उठाओ।",
+   "cap": "Gita 6.5 kehti hai: khud ko apne mann se uthao.",
+   "visual": "A glowing Gita page, verse 6.5, with a hand lifting the reader by the collar of light.",
+   "beat_word": "uthao"
+  },
+  {
+   "say": "गिराने वाली आवाज़ को बस पहचान लेना काफ़ी है।",
+   "cap": "Girane wali awaaz ko bas pehchaan lena kaafi hai.",
+   "visual": "A thought bubble reading so ja, gently outlined and looked at, not fought.",
+   "beat_word": "pehchaan"
+  },
+  {
+   "say": "श्लोक के हिसाब से मन ही दोस्त है, मन ही दुश्मन।",
+   "cap": "Shlok ke hisaab se mann hi dost hai, mann hi dushman.",
+   "visual": "A scale with a friend figure on one side and an enemy figure on the other, one mind in the middle.",
+   "beat_word": "dushman"
+  },
+  {
+   "say": "आज दोस्त वाली आवाज़ को एक छोटा काम दे दो।",
+   "cap": "Aaj dost wali awaaz ko ek chhota kaam de do.",
+   "visual": "A small bright bubble given a tiny task card: ek chhota kaam.",
+   "beat_word": "kaam"
+  },
+  {
+   "say": "बिस्तर छोड़ो, पानी पियो, बस वहीं से शुरू।",
+   "cap": "Bistar chhodo, paani piyo, bas wahin se shuru.",
+   "visual": "Feet leaving the bed onto the floor, a glass of water beside it.",
+   "beat_word": "shuru"
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "Sunrise end card with a small diya.",
+   "beat_word": "behtar"
+  }
+ ]
+}

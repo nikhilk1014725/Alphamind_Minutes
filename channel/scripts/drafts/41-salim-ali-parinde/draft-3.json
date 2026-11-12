@@ -1,0 +1,63 @@
+{
+ "id": "41-salim-ali-parinde",
+ "draft": 3,
+ "angle": "three small steps",
+ "hook_type": "claim",
+ "hook_alt": [
+  "Kya ek aadmi poore Hindustan ke parinde jaan sakta hai?",
+  "Salim Ali ki kahani teen kadam mein yaad ho jaati hai."
+ ],
+ "title": "Salim Ali: Dekho, Likho, Batao, 12 November",
+ "topic": "heroes",
+ "goal": "none",
+ "cta": "",
+ "idea": "Three steps from his work: look, record, share. Dated video for 12 Nov (his birthday).",
+ "facts": "Born 12 Nov 1896 (SACON profile sacon.in/salim-ali-profile; Wikipedia Salim Ali, read 2026-11-10). Nickname 'Birdman of India' (SACON). Proposed regional bird surveys of little-studied areas, mainly princely states, for BNHS, and travelled the subcontinent about two decades (SACON). The Book of Indian Birds first published 1941 and still a key reference for learners (Wikipedia, SACON). No bird counts, no quotes, no awards used (SACON says Padma Shri, Wikipedia says Padma Bhushan 1958: sources differ, not used).",
+ "features": {
+  "frame0": true
+ },
+ "lines": [
+  {
+   "say": "सलीम अली का काम तीन छोटे क़दमों में समझ आता है।",
+   "cap": "Salim Ali ka kaam teen chhote kadam mein samajh aata hai.",
+   "visual": "Frame 0: drawn Salim Ali with binoculars on a field, three flat stepping stones in front of him labelled 'Dekho', 'Likho', 'Batao', a sparrow on the first one.",
+   "beat_word": "kadam"
+  },
+  {
+   "say": "पहला क़दम: बारह नवंबर अठारह सौ छियानवे को जन्मे, उन्होंने परिंदे देखना चुना।",
+   "cap": "Pehla kadam: 12 November 1896 ko jame, unhone parinde dekhna chuna.",
+   "visual": "Calendar card '12 November 1896', then binoculars rising to the eyes, kingfisher in view.",
+   "beat_word": "dekhna"
+  },
+  {
+   "say": "दूसरा क़दम: दो दशक के क़रीब उपमहाद्वीप घूमकर इलाक़े खंगाले।",
+   "cap": "Doosra kadam: lagbhag do dashak upmahadweep ghoom kar ilaake khangaale.",
+   "visual": "Map of India, a path of dots travels across it, small tent and notebook drawn.",
+   "beat_word": "ilaake"
+  },
+  {
+   "say": "उन्होंने ऐसे इलाक़ों के सर्वे का प्रस्ताव रखा जिन पर कम काम हुआ था।",
+   "cap": "Unhone aise ilaakon ke survey ka prastaav rakha jin par kam kaam hua tha.",
+   "visual": "Dots light up in less-known regions on the map; a pencil ticks a plain notebook line.",
+   "beat_word": "kam"
+  },
+  {
+   "say": "तीसरा क़दम: लिखकर बताया। Book of Indian Birds आज भी हवाला है।",
+   "cap": "Teesra kadam: likh kar bataya. Book of Indian Birds aaj bhi hawala hai.",
+   "visual": "Drawn book with a bird on its cover opens, a sparrow hops onto the page.",
+   "beat_word": "hawala"
+  },
+  {
+   "say": "देखो, लिखो, बताओ। इसीलिए वो बर्डमैन ऑफ़ इंडिया कहलाए।",
+   "cap": "Dekho, likho, batao. Isiliye woh Birdman of India kehlaye.",
+   "visual": "Three stones glow in order; man smiles; band 'Birdman of India'.",
+   "beat_word": "batao"
+  },
+  {
+   "say": "रोज़ 1 मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "Shared end card over the field at sunrise; text 'Roz 1 minute'.",
+   "beat_word": "behtar"
+  }
+ ]
+}

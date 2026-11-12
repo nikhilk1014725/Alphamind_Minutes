@@ -1,0 +1,69 @@
+{
+  "id": "37-chhath-sandhya-arghya",
+  "draft": 2,
+  "angle": "myth versus what is true",
+  "hook_type": "question",
+  "hook_alt": [
+    "Chhath ka teesra din subah nahi, shaam ka hai.",
+    "Ek minute mein Chhath ke teesre din ka sach aur myth."
+  ],
+  "title": "15 Nov: Chhath mein arghya sirf subah ka? Teesra din alag",
+  "topic": "wisdom",
+  "goal": "none",
+  "cta": "",
+  "idea": "Owner topic 2026-11-03 (Chhath Day 3, Sandhya Arghya), research 2026-11-03 row 1. Angle: a common belief first (opinion wording), then what day 3 is.",
+  "facts": "Owner-supplied list (source not named; not verified from an official page): Day 3 Sandhya Arghya, Sunday 15 November 2026: the main festival day; offerings are made to the setting sun at river ghats. Sahapedia (https://www.sahapedia.org/chhath-puja, read 2026-11-03) does NOT describe day 3 and does not name Sandhya Arghya, so it is not a source for any line. Numbers used: 3 (day 3), 15 and 2026 (date from the owner list). The myth line ('sirf subah', 'aksar log yahi sochte hain') is opinion wording, not sourced: it says what people often think. 'Shaam' (evening) is our word for the setting-sun time. No origin story, no health claim about the fast, no quote, no verse, no other number. Pictures are visual only.",
+  "features": {
+    "frame0": true
+  },
+  "lines": [
+    {
+      "say": "क्या छठ में अर्घ्य सिर्फ़ सुबह का होता है?",
+      "cap": "Kya Chhath mein arghya sirf subah ka hota hai?",
+      "visual": "Frame 0 premise: split frame; left, a sunrise over a river with a question mark; right, a dusk river with a setting sun and a tick. Text: Sirf subah?",
+      "beat_word": "subah"
+    },
+    {
+      "say": "अक्सर लोग यही सोचते हैं, पर तीसरा दिन अलग है।",
+      "cap": "Aksar log yahi sochte hain, par teesra din alag hai.",
+      "visual": "Left half: a thought bubble with a small sunrise, fading. Right: the same river at dusk; the bubble is crossed out.",
+      "beat_word": "alag"
+    },
+    {
+      "say": "मिथक: सिर्फ़ सुबह। सच: तीसरा दिन, संध्या अर्घ्य, शाम का।",
+      "cap": "Myth: sirf subah. Sach: Din 3, Sandhya Arghya, shaam ka.",
+      "visual": "Two tiles: a MYTH tile dims over a sunrise; a SACH tile lights with 'Din 3, Sandhya Arghya' over a setting sun. Text: Myth / Sach.",
+      "beat_word": "sach"
+    },
+    {
+      "say": "यह अर्घ्य डूबते सूरज को दिया जाता है।",
+      "cap": "Yeh arghya doobte suraj ko diya jaata hai.",
+      "visual": "Setting sun sits on the water line; a brass pot tilts toward it; ripple on the beat. Text: Doobta suraj.",
+      "beat_word": "doobte"
+    },
+    {
+      "say": "तारीख़ पंद्रह नवंबर, दो हज़ार छब्बीस, रविवार: छठ का मुख्य दिन।",
+      "cap": "Tareekh 15 November 2026, Sunday: Chhath ka main din.",
+      "visual": "Calendar tile: 15 gold-ringed; Sunday label; a 'Main din' chip beside it.",
+      "beat_word": "main"
+    },
+    {
+      "say": "जगह: नदी का घाट, जहाँ सीढ़ियाँ पानी तक जाती हैं।",
+      "cap": "Jagah: nadi ka ghat, seedhiyan paani tak.",
+      "visual": "Ghat steps running down to the water, drawn as bands; one figure stands at the bottom. Text: Ghat.",
+      "beat_word": "ghat"
+    },
+    {
+      "say": "इसलिए तीसरा दिन शाम का है: डूबता सूरज, घाट, पानी।",
+      "cap": "Isliye teesra din shaam ka hai: doobta suraj, ghat, paani.",
+      "visual": "Three labels stack over the dusk river: doobta suraj, ghat, paani; the sun sits on the water line.",
+      "beat_word": "shaam"
+    },
+    {
+      "say": "रोज़ एक मिनट। कल से बेहतर।",
+      "cap": "Roz 1 minute. Kal se behtar.",
+      "visual": "The myth tile fades out; shared end card on top, unchanged.",
+      "beat_word": "behtar"
+    }
+  ]
+}

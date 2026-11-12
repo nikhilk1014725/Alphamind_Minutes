@@ -1,0 +1,38 @@
+[
+ {
+  "file": "/Users/nikhilkumar/Projects/AplhaMinds/channel/scripts/drafts/40-padhai-man-nahi-lagta/draft-1.json",
+  "draft": 1,
+  "angle": "scene",
+  "hook_type": "question",
+  "words": 65,
+  "lines": 8,
+  "blockers": 0,
+  "warns": 0,
+  "findings": [],
+  "auto_ok": true
+ },
+ {
+  "file": "/Users/nikhilkumar/Projects/AplhaMinds/channel/scripts/drafts/40-padhai-man-nahi-lagta/draft-2.json",
+  "draft": 2,
+  "angle": "myth vs true",
+  "hook_type": "question",
+  "words": 62,
+  "lines": 8,
+  "blockers": 0,
+  "warns": 0,
+  "findings": [],
+  "auto_ok": true
+ },
+ {
+  "file": "/Users/nikhilkumar/Projects/AplhaMinds/channel/scripts/drafts/40-padhai-man-nahi-lagta/draft-3.json",
+  "draft": 3,
+  "angle": "before and after",
+  "hook_type": "question",
+  "words": 67,
+  "lines": 8,
+  "blockers": 0,
+  "warns": 0,
+  "findings": [],
+  "auto_ok": true
+ }
+]

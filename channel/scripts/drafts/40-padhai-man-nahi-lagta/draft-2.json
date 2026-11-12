@@ -1,0 +1,69 @@
+{
+ "id": "40-padhai-man-nahi-lagta",
+ "draft": 2,
+ "angle": "myth vs true",
+ "hook_type": "question",
+ "hook_alt": [
+  "Kya man lagne ke baad hi padhai shuru hoti hai?",
+  "Man na lage toh bhi 5 minute ka ek tareeka"
+ ],
+ "title": "Kya Man Lagne Ke Baad Hi Padhai Shuru Hoti Hai?",
+ "topic": "study",
+ "goal": "none",
+ "cta": "",
+ "idea": "Research 2026-11-09 #5: what to do in the first 5 minutes when padhai mein man nahi lagta. About starting, not the daily habit of video 20.",
+ "facts": "no numbers; worded as opinion (our own steps, no study-result claims). Timer length of 5 minutes is our own suggestion, not a measured figure.",
+ "features": {
+  "frame0": true
+ },
+ "lines": [
+  {
+   "say": "क्या मन लगने के बाद ही पढ़ाई शुरू होती है?",
+   "cap": "Kya man lagne ke baad hi padhai shuru hoti hai?",
+   "visual": "A student staring at a closed book, a thought bubble with a smiling heart waiting above it.",
+   "beat_word": "man"
+  },
+  {
+   "say": "अक्सर लोग यही सोचते हैं: पहले मन, फिर पढ़ाई।",
+   "cap": "Aksar log yahi sochte hain: pehle man, phir padhai.",
+   "visual": "Two signs on a road: Pehle man, then Phir padhai; an arrow joins them in that order.",
+   "beat_word": "pehle"
+  },
+  {
+   "say": "मुझे उल्टा लगता है: पहले छोटा काम, फिर मन।",
+   "cap": "Mujhe ulta lagta hai: pehle chhota kaam, phir man.",
+   "visual": "The same two signs swapped: Chhota kaam first, Man second, the arrow flipped.",
+   "beat_word": "ulta"
+  },
+  {
+   "say": "इसलिए पाँच मिनट का टाइमर लगाइए।",
+   "cap": "Isliye paanch minute ka timer lagaiye.",
+   "visual": "A round kitchen-style timer turned to five on the study desk.",
+   "beat_word": "timer"
+  },
+  {
+   "say": "फ़ोन दूर रखिए, सिर्फ़ एक पन्ना खोलिए।",
+   "cap": "Phone door rakhiye, sirf ek panna kholiye.",
+   "visual": "A phone placed far across the desk, one single page open on the book.",
+   "beat_word": "panna"
+  },
+  {
+   "say": "उस पन्ने की पहली तीन लाइनें पढ़िए।",
+   "cap": "Us panne ki pehli teen lines padhiye.",
+   "visual": "Three lines at the top of the page highlighted in yellow.",
+   "beat_word": "teen"
+  },
+  {
+   "say": "पाँच मिनट बाद रुकना चाहें, तो रुक जाइए।",
+   "cap": "Paanch minute baad rukna chahein, toh ruk jaiye.",
+   "visual": "The student holding the closed book with the timer at zero, relaxed shoulders.",
+   "beat_word": "ruk"
+  },
+  {
+   "say": "रोज़ 1 मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "End card.",
+   "beat_word": "behtar"
+  }
+ ]
+}

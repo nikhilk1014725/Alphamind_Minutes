@@ -1,0 +1,62 @@
+{
+  "id": "32-ekalavya-guru-dakshina",
+  "video": "/Users/nikhilkumar/Projects/AplhaMinds/channel/out/week07/32 - Ekalavya Ne Mitti Ke Guru Se Kya Seekha Mahabharat v2.mp4",
+  "audited_at": "2026-11-06 07:52:58",
+  "render_mtime": 1793931747.0791316,
+  "facts": {
+    "duration": 52.18,
+    "lufs": -16.3,
+    "true_peak": -4.3,
+    "closing_chars_per_s": 17.21,
+    "median_chars_per_s": 15.49,
+    "features": {
+      "frame0": true
+    },
+    "frame0_fill": 0.748,
+    "line0_fill": 0.74,
+    "pop_scan": {
+      "events": 17,
+      "unexplained": 0,
+      "last_frame_jump": false
+    }
+  },
+  "sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/32-ekalavya-guru-dakshina/sheet.jpg",
+  "beats_sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/32-ekalavya-guru-dakshina/beats.jpg",
+  "nudges": 2,
+  "frame_review": "done",
+  "verdict": "PASS",
+  "issues": [
+    {
+      "severity": "warn",
+      "check": "delivery",
+      "fix": "copy",
+      "time": null,
+      "line": null,
+      "message": "Not in /Users/nikhilkumar/Movies/AlphaMind - Shorts/ready or /uploaded. Rule 5: every finished video goes to ready/, and moves to uploaded/ once it is on YouTube and Instagram."
+    },
+    {
+      "severity": "warn",
+      "check": "frame0",
+      "fix": "voice",
+      "time": 0.0,
+      "line": 0,
+      "message": "features.frame0 is on but line 0 starts at 0.35s (lead-in 0.35s). First caption and voice should start by 0.3 s."
+    },
+    {
+      "severity": "warn",
+      "check": "frame-review",
+      "fix": "scene",
+      "time": "36.5",
+      "line": "agar mere",
+      "message": "Drona brows still slope down toward the nose and mouth is a down-turned frown: reads stern/grim, not clearly sorrowful. Not sly, no smile, not villainous. Raising the inner brow ends would read as sorrow."
+    },
+    {
+      "severity": "warn",
+      "check": "frame-review",
+      "fix": "scene",
+      "time": "39.6",
+      "line": "haath ka",
+      "message": "Palm crease on the hand macro curves like a smile under a floating face. Hand has 4 fingers plus thumb, no wound or blood. Optional: straighten crease."
+    }
+  ]
+}

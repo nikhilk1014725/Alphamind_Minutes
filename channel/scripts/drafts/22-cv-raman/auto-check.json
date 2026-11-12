@@ -1,0 +1,62 @@
+[
+ {
+  "file": "/Users/nikhilkumar/Projects/AplhaMinds/channel/scripts/drafts/22-cv-raman/draft-1.json",
+  "draft": 1,
+  "angle": "everyday scene: Raman on the ship deck, 1921",
+  "hook_type": "claim",
+  "words": 74,
+  "lines": 8,
+  "blockers": 0,
+  "warns": 0,
+  "findings": [],
+  "auto_ok": true
+ },
+ {
+  "file": "/Users/nikhilkumar/Projects/AplhaMinds/channel/scripts/drafts/22-cv-raman/draft-2.json",
+  "draft": 2,
+  "angle": "myth versus what is true",
+  "hook_type": "claim",
+  "words": 74,
+  "lines": 8,
+  "blockers": 0,
+  "warns": 0,
+  "findings": [],
+  "auto_ok": true
+ },
+ {
+  "file": "/Users/nikhilkumar/Projects/AplhaMinds/channel/scripts/drafts/22-cv-raman/draft-3.json",
+  "draft": 3,
+  "angle": "three small steps Raman took (looked, doubted, wrote)",
+  "hook_type": "claim",
+  "words": 73,
+  "lines": 8,
+  "blockers": 0,
+  "warns": 0,
+  "findings": [],
+  "auto_ok": true
+ },
+ {
+  "file": "/Users/nikhilkumar/Projects/AplhaMinds/channel/scripts/drafts/22-cv-raman/draft-4.json",
+  "draft": 4,
+  "angle": "before and after: the reflection idea, then Raman's answer",
+  "hook_type": "claim",
+  "words": 74,
+  "lines": 8,
+  "blockers": 0,
+  "warns": 0,
+  "findings": [],
+  "auto_ok": true
+ },
+ {
+  "file": "/Users/nikhilkumar/Projects/AplhaMinds/channel/scripts/drafts/22-cv-raman/draft-5.json",
+  "draft": 5,
+  "angle": "one question (where does the blue come from), answered step by step",
+  "hook_type": "claim",
+  "words": 74,
+  "lines": 9,
+  "blockers": 0,
+  "warns": 0,
+  "findings": [],
+  "auto_ok": true
+ }
+]

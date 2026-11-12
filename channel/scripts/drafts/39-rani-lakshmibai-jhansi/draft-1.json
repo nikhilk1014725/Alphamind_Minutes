@@ -1,0 +1,60 @@
+{
+ "id": "39-rani-lakshmibai-jhansi",
+ "draft": 1,
+ "angle": "everyday scene",
+ "hook_type": "claim",
+ "hook_alt": "",
+ "title": "Jhansi ki Rani: 3 Tareekhein Jo Yaad Rahein",
+ "topic": "history",
+ "goal": "none",
+ "cta": "",
+ "idea": "Ek student notebook mein teen sachchi tareekhein likhta hai; dated 19 Nov, Indian heroes lane",
+ "facts": "Marriage 1842, siege of Jhansi 22 Mar 1858, she fought on and died fighting in 1858 (owner brief, read on Wikipedia 2026-11-10). No birth year, no exact death day (sources differ), no legends. Dates only. 19 Nov is the date on the brief (Jhansi lane), used only as the day to remember her.",
+ "features": {
+  "frame0": true
+ },
+ "lines": [
+  {
+   "say": "एक नोटबुक में तीन तारीखें, और एक रानी की पूरी कहानी।",
+   "cap": "Ek notebook mein teen tareekhein, aur ek rani ki poori kahani.",
+   "visual": "A student's notebook open on a desk, three dates inked in a column, a Jhansi fort sketch beside them",
+   "beat_word": "tareekhein"
+  },
+  {
+   "say": "पहली तारीख, 1842: शादी हुई और वो झाँसी की रानी बनीं।",
+   "cap": "Pehli tareekh, 1842: shaadi hui aur woh Jhansi ki rani banin.",
+   "visual": "Notebook line '1842' with a small drawing of a bride in a red dupatta at a Jhansi palace gate",
+   "beat_word": "banin"
+  },
+  {
+   "say": "दूसरी, 22 मार्च 1858: झाँसी को अंग्रेज़ी फ़ौज ने घेर लिया।",
+   "cap": "Doosri, 22 March 1858: Jhansi ko angrezi fauj ne gher liya.",
+   "visual": "Notebook line '22 March 1858' with the Jhansi fort ringed by tiny faceless soldiers",
+   "beat_word": "gher liya"
+  },
+  {
+   "say": "तीसरी, 1858: वो लड़ते हुए दुनिया से गईं, पीछे नहीं हटीं।",
+   "cap": "Teesri, 1858: woh ladte hue gayin, peeche nahi hatin.",
+   "visual": "Notebook line '1858' with a lone sword and a flag, calm and plain, no blood",
+   "beat_word": "hatin"
+  },
+  {
+   "say": "किस्से बाद में जुड़ते गए, पर पक्की तारीखें यही हैं।",
+   "cap": "Kisse baad mein jud gaye, par tay tareekhein yehi hain.",
+   "visual": "A page of loose story scraps pinned away from the three inked dates",
+   "beat_word": "tay"
+  },
+  {
+   "say": "19 नवंबर आए, तो ये तीन तारीखें याद कर लीजिए।",
+   "cap": "19 November aaye, toh yeh teen tareekhein yaad kar lijiye.",
+   "visual": "Calendar page 19 November with the notebook and a pen on it",
+   "beat_word": "yaad"
+  },
+  {
+   "say": "रोज़ 1 मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "a calm sunrise over the Jhansi fort wall, one small diya on the stone",
+   "beat_word": "behtar"
+  }
+ ]
+}

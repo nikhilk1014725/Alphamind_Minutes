@@ -1,0 +1,127 @@
+{
+  "id": "35-chhath-nahay-khay",
+  "draft": 1,
+  "angle": "everyday scene",
+  "hook_type": "question",
+  "hook_alt": [
+    "Chhath ke pehle din vrati nadi par jaakar sabse pehle kya karte hain?",
+    "Ek minute mein Chhath ke pehle din ki poori baat."
+  ],
+  "title": "Nahay Khay 13 Nov: Chhath ki pehli subah",
+  "topic": "wisdom",
+  "goal": "none",
+  "cta": "",
+  "idea": "Chhath day 1 as one quiet riverside morning (owner set 34-38; Sahapedia day 1).",
+  "facts": "Date: Nahay Khay Friday 13 Nov 2026 per calendar sites (hindutone.com, smartpuja.com, bankbazaar.com, dekhopanchang.com, all four days 13-16 Nov; Manyavar and Wanderon are outliers; no official calendar checked). Sahapedia (https://www.sahapedia.org/chhath-puja, read 2026-11-06): day 1 Nahai Khai, devotees dip in a river or pond in the morning, carry home water from it to prepare prasad, have only one meal; the page says nothing about food items or vegetarian. Kaddu-bhaat, chana dal, no onion or garlic, home cleaning: news and festival sites (gaonconnection.com, newsx.com, ianslive.in, indiatvnews.com, searched 2026-11-06), worded as parampara and 'aksar'. Numbers: 13 Nov 2026, one meal. No origin story, no health claim, no verse, no quote. Family and river scenes are made-up everyday pictures.",
+  "features": {
+    "frame0": true
+  },
+  "lines": [
+    {
+      "say": "छठ की पहली सुबह, नदी पर लोग क्या करते हैं?",
+      "cap": "Chhath ki pehli subah, nadi par log kya karte hain?",
+      "visual": "Frame 0 premise: pale dawn river, four family members on the stone ghat steps, big brass lota and bamboo soop at the front. Text band: Pehli subah.",
+      "beat_word": "nadi",
+      "scene": "coast",
+      "cast": [],
+      "show": {
+        "kind": "nk_premise_river"
+      },
+      "mood": "+4%"
+    },
+    {
+      "say": "माना जाता है, व्रती पहले नदी या तालाब में डुबकी लगाते हैं।",
+      "cap": "Maana jaata hai, vrati pehle nadi ya talaab mein dubki lagate hain.",
+      "visual": "Macro: one bather shoulders-up in the pale water, low sun on the water line; two ripple rings on the dubki beat. Text: Dubki.",
+      "beat_word": "dubki",
+      "scene": "coast",
+      "cast": [],
+      "show": {
+        "kind": "nk_dubki_macro"
+      },
+      "mood": "+4%"
+    },
+    {
+      "say": "फिर वहीं से घर के लिए पानी भर लेते हैं।",
+      "cap": "Phir wahin se ghar ke liye paani bhar lete hain.",
+      "visual": "Brass lota stands in the shallows; its water level rises on paani; three drops fall from the mouth back to the river. Text: Paani bharo.",
+      "beat_word": "paani",
+      "scene": "coast",
+      "cast": [],
+      "show": {
+        "kind": "nk_lota_fill"
+      },
+      "mood": "+4%"
+    },
+    {
+      "say": "इसी पानी से प्रसाद बनाने की परंपरा है।",
+      "cap": "Isi paani se prasad banane ki parampara hai.",
+      "visual": "Plan view of a home kitchen: clay stove with the lota on it, flames light on prasad, steam rises; soop at the right. Text: Isi paani se.",
+      "beat_word": "prasad",
+      "scene": "coast",
+      "cast": [],
+      "show": {
+        "kind": "nk_kitchen_plan"
+      },
+      "mood": "+4%"
+    },
+    {
+      "say": "घर में बस एक बार खाना बनता है: सादा, शाकाहारी।",
+      "cap": "Ghar mein bas ek baar khana banta hai: saada, shakahari.",
+      "visual": "Macro: one steel plate of rice and dal on a clean cloth, empty lota behind; ring on saada. Text: Ek bhojan.",
+      "beat_word": "saada",
+      "scene": "coast",
+      "cast": [],
+      "show": {
+        "kind": "nk_plate_macro"
+      },
+      "mood": "+4%"
+    },
+    {
+      "say": "यह दिन है नहाय खाय, तेरह नवंबर दो हज़ार छब्बीस, शुक्रवार।",
+      "cap": "Yeh din hai Nahay Khay, 13 November 2026, Friday.",
+      "visual": "Huge Din 1 with Nahay Khay under it, faint river strip and lota behind; date pill 13 Nov, Friday pops on the beat. Narrator points up.",
+      "beat_word": "Friday",
+      "scene": "coast",
+      "cast": [],
+      "show": {
+        "kind": "nk_din1_big"
+      },
+      "mood": "+4%"
+    },
+    {
+      "say": "मतलब: नहाना, पानी भरना, एक सादा भोजन।",
+      "cap": "Matlab: nahana, paani bharna, ek saada bhojan.",
+      "visual": "Three icon tiles light one by one on their words: dip (nahana), lota (paani), plate (bhojan). Text: Matlab.",
+      "beat_word": "bhojan",
+      "scene": "coast",
+      "cast": [],
+      "show": {
+        "kind": "nk_three_tiles"
+      },
+      "mood": "+4%"
+    },
+    {
+      "say": "रोज़ एक मिनट। कल से बेहतर।",
+      "cap": "Roz 1 minute. Kal se behtar.",
+      "visual": "Four day tiles in a row over the dawn river, the first glows; shared end card on top, unchanged.",
+      "beat_word": "behtar",
+      "scene": "coast",
+      "cast": [],
+      "show": {
+        "kind": "nk_day_tiles_end"
+      },
+      "mood": "+22%"
+    }
+  ],
+  "music": "brand/music/calm.wav",
+  "voice": {
+    "engine": "gemini_or_edge",
+    "name": "en-us-knox",
+    "style": "Warm and neutral delivery with micro-pauses",
+    "fallback": "hi-IN-MadhurNeural"
+  },
+  "visual_tags": [
+    "nahay"
+  ]
+}

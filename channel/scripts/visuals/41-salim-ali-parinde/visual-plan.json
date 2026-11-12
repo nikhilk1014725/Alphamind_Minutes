@@ -1,0 +1,128 @@
+{
+ "id": "41-salim-ali-parinde",
+ "one_idea": "Salim Ali's work is easy to remember in three small steps: dekho, likho, batao (our framing, not his method).",
+ "persistent_object": "Three flat labelled stepping stones (Dekho, Likho, Batao) on a golden-hour field path, with a generic drawn birdwatcher with binoculars.",
+ "frame0": "Finished golden-hour field at t=0: big calendar card '12 November 1896' with small 'Salim Ali' nameplate on top, three labelled stones along a path, sparrow on stone 1, drawn man with binoculars bottom, kingfisher on a reed right. Date card clears after about 1.5 s.",
+ "lines": [
+  {
+   "i": 0,
+   "composition": "wide",
+   "hero": "three flat stones on field path with drawn birdwatcher, sparrow on stone 1",
+   "key_word": "kadam",
+   "card_text": [
+    "Teen kadam"
+   ],
+   "narrator": "raised foot, looks at the stones, hops onto stone 1 on 'kadam'",
+   "camera": "push",
+   "new_to_build": [
+    "field at golden hour",
+    "three labelled stones",
+    "generic man with binoculars",
+    "calendar sheet card for frame 0",
+    "sparrow and kingfisher"
+   ],
+   "score": 13
+  },
+  {
+   "i": 1,
+   "composition": "macro",
+   "hero": "calendar sheet '12 November 1896' fills frame, flips, binoculars rise, kingfisher in focus",
+   "key_word": "dekhne",
+   "card_text": [
+    "12 November 1896",
+    "Dekho"
+   ],
+   "narrator": "bows head, raises binoculars on 'dekhne', holds 0.6 s, small smile",
+   "camera": "punch",
+   "new_to_build": [
+    "calendar flip",
+    "binoculars rise animation",
+    "kingfisher perch"
+   ],
+   "score": 13
+  },
+  {
+   "i": 2,
+   "composition": "wide",
+   "hero": "parallax scroll of hills, river, desert, tent; man walks across; sun-moon swing",
+   "key_word": "ghoom",
+   "card_text": [
+    "Doosra kadam"
+   ],
+   "narrator": "walks, bag on shoulder, wipes brow once, leans forward",
+   "camera": "drift",
+   "new_to_build": [
+    "3-layer landscape scroll",
+    "tent",
+    "sun-moon swing",
+    "stone 2 marker"
+   ],
+   "score": 12
+  },
+  {
+   "i": 3,
+   "composition": "plan",
+   "hero": "India outline fills frame, plain regions, dots light up in dim regions, pencil tick; no counts, no borders",
+   "key_word": "kam",
+   "card_text": [
+    "Kam kaam hua"
+   ],
+   "narrator": "small side figure taps map with pencil",
+   "camera": "push",
+   "new_to_build": [
+    "India outline silhouette without borders",
+    "sequential dot light-up",
+    "pencil tick"
+   ],
+   "score": 13
+  },
+  {
+   "i": 4,
+   "composition": "macro",
+   "hero": "drawn book with bird on cover fills frame, opens, sparrow hops on page",
+   "key_word": "hawala",
+   "card_text": [
+    "Book of Indian Birds"
+   ],
+   "narrator": "holds book open, turns page, delighted as sparrow lands",
+   "camera": "punch",
+   "new_to_build": [
+    "book open animation",
+    "cover bird",
+    "sparrow hop"
+   ],
+   "score": 13
+  },
+  {
+   "i": 5,
+   "composition": "transform",
+   "hero": "three stones glow in order on dekho likho batao; band 'Birdman of India' slides in",
+   "key_word": "batao",
+   "card_text": [
+    "Dekho Likho Batao",
+    "Birdman of India"
+   ],
+   "narrator": "hops stone to stone, hands on hips on last stone, proud smile on band",
+   "camera": "punch",
+   "new_to_build": [
+    "stone glow sequence",
+    "name band slide"
+   ],
+   "score": 14
+  },
+  {
+   "i": 6,
+   "composition": "big-word",
+   "hero": "shared EndCard over field sunrise",
+   "key_word": "behtar",
+   "card_text": [
+    "Roz 1 minute",
+    "Kal se behtar"
+   ],
+   "narrator": "walks into sunrise",
+   "camera": "none",
+   "new_to_build": [],
+   "score": 13
+  }
+ ]
+}

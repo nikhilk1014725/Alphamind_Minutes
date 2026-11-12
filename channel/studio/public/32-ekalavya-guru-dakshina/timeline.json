@@ -1,0 +1,301 @@
+{
+ "id": "32-ekalavya-guru-dakshina",
+ "title": "Ekalavya ne mitti ke guru se kya seekha? Mahabharat",
+ "topic": "mahabharat",
+ "features": {
+  "frame0": true
+ },
+ "voice_engine": "gemini",
+ "pops": [],
+ "duration": 52.166,
+ "lines": [
+  {
+   "say": "एकलव्य ने मिट्टी के गुरु से क्या सीखा?",
+   "cap": "Ekalavya ne mitti ke guru se kya seekha?",
+   "visual": "Frame 0 cover: Ekalavya, young, in a forest clearing, bow lowered in his left hand, right hand in a small pranam at his chest; clay Drona on a mound at the right, closed calm eyes, wild-flower garland; soft dawn light. Plaque: Mitti ke guru. Card text: Mitti ke guru.",
+   "beat_word": "seekha",
+   "scene": "forest",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 0,
+   "start": 0.35,
+   "end": 2.918,
+   "next": 3.338
+  },
+  {
+   "say": "यह कहानी महाभारत के आदि पर्व में आती है।",
+   "cap": "Yeh kahani Mahabharat ke Adi Parva mein aati hai.",
+   "visual": "An open palm-leaf book, a bow and a tiny clay figure drawn on its page. Plaque: Adi Parva. Card text: Adi Parva.",
+   "beat_word": "aati",
+   "scene": "forest",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 1,
+   "start": 3.338,
+   "end": 5.606,
+   "next": 5.826
+  },
+  {
+   "say": "एकलव्य निषादों के राजा हिरण्यधनु का बेटा था।",
+   "cap": "Ekalavya Nishadon ke raja Hiranyadhanu ka beta tha.",
+   "visual": "Two arched windows: Hiranyadhanu, the Nishad king, in one; young Ekalavya in the other; a thin gold thread between them on the word beta. Card text: Nishad raja ka beta.",
+   "beat_word": "beta",
+   "scene": "forest",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 2,
+   "start": 5.826,
+   "end": 8.493,
+   "next": 8.713
+  },
+  {
+   "say": "वह द्रोण से धनुर्विद्या सीखना चाहता था।",
+   "cap": "Wo Drona se dhanurvidya seekhna chahta tha.",
+   "visual": "Ashram under a big tree: Drona seated on a mat, calm and listening; Ekalavya standing with palms joined. Card text: Drona se vidya.",
+   "beat_word": "chahta",
+   "scene": "forest",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 3,
+   "start": 8.713,
+   "end": 10.842,
+   "next": 11.062
+  },
+  {
+   "say": "द्रोण ने उसे शिष्य नहीं बनाया।",
+   "cap": "Drona ne use shishya nahi banaya.",
+   "visual": "Close, two faces: Drona in profile turning away with quiet sorrow; Ekalavya large at the right, eyes lowered, no anger. Card text: Shishya nahi.",
+   "beat_word": "banaya",
+   "scene": "forest",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 4,
+   "start": 11.062,
+   "end": 12.557,
+   "next": 12.777
+  },
+  {
+   "say": "मेरे हिसाब से, उसने शिकायत नहीं की, बस लगन नहीं छोड़ी।",
+   "cap": "Mere hisaab se, usne shikayat nahi ki, bas lagan nahi chhodi.",
+   "visual": "Ekalavya walks into the forest on a gold path, shoulders steady, the ashram shrinking behind him. Card text: Lagan.",
+   "beat_word": "chhodi",
+   "scene": "forest",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 5,
+   "start": 12.777,
+   "end": 16.382,
+   "next": 16.602
+  },
+  {
+   "say": "एकलव्य जंगल गया और मिट्टी से द्रोण की मूर्ति बनाई।",
+   "cap": "Ekalavya jungle gaya aur mitti se Drona ki murti banayi.",
+   "visual": "Ekalavya's hands work wet clay: a lump grows into a seated clay Drona in three stages. Card text: Mitti ki murti.",
+   "beat_word": "murti",
+   "scene": "forest",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 6,
+   "start": 16.602,
+   "end": 19.807,
+   "next": 20.027
+  },
+  {
+   "say": "वह मूर्ति को प्रणाम करके अभ्यास करता था, फिर तीर चलाता।",
+   "cap": "Wo murti ko pranam karke abhyaas karta tha, phir teer chalata.",
+   "visual": "Ekalavya bows to the clay figure, then draws his bow at a target on a tree; the sun moves across three times as time passes. Card text: Abhyaas.",
+   "beat_word": "chalata",
+   "scene": "forest",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 7,
+   "start": 20.027,
+   "end": 23.321,
+   "next": 23.541
+  },
+  {
+   "say": "एक दिन पांडवों का कुत्ता भौंका।",
+   "cap": "Ek din Pandavon ka kutta bhaunka.",
+   "visual": "A small dog barks at the forest edge; three Pandava princes far back on the path. Card text: Kutta bhaunka.",
+   "beat_word": "bhaunka",
+   "scene": "forest",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 8,
+   "start": 23.541,
+   "end": 25.231,
+   "next": 25.451
+  },
+  {
+   "say": "एकलव्य ने उसके खुले मुँह में सात तीर भर दिए, उसे चोट नहीं लगी।",
+   "cap": "Ekalavya ne uske khule munh mein saat teer bhar diye, use chot nahi lagi.",
+   "visual": "Seven arrows in a neat line in the dog's open mouth, dog calm and unhurt, tail wagging. No blood. Card text: Saat teer.",
+   "beat_word": "lagi",
+   "scene": "forest",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 9,
+   "start": 25.451,
+   "end": 29.727,
+   "next": 29.947
+  },
+  {
+   "say": "पांडव यह देखकर हैरान रह गए।",
+   "cap": "Pandav yeh dekhkar hairan reh gaye.",
+   "visual": "Three Pandava princes in the front lane, mouths open in surprise, bows lowered; Arjun nearest; the dog trots to them. Card text: Pandav hairan.",
+   "beat_word": "gaye",
+   "scene": "forest",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 10,
+   "start": 29.947,
+   "end": 31.466,
+   "next": 31.686
+  },
+  {
+   "say": "एकलव्य ने कहा, मेरे गुरु द्रोण हैं।",
+   "cap": "Ekalavya ne kaha, mere guru Drona hain.",
+   "visual": "Two-shot at the clay mound: Ekalavya with an open palm toward the clay Drona; Arjun listens at the far right. Card text: Mere guru Drona.",
+   "beat_word": "hain",
+   "scene": "forest",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 11,
+   "start": 31.686,
+   "end": 34.291,
+   "next": 34.511
+  },
+  {
+   "say": "द्रोण आए, और बोले, अगर मेरे शिष्य हो, तो दक्षिणा दो।",
+   "cap": "Drona aaye, aur bole, agar mere shishya ho, toh dakshina do.",
+   "visual": "Low wide: Drona big in the front lane, palm held out, grave face, not angry; Ekalavya mid lane, head bowed, palms joined; clay Drona in the back in late copper light. Card text: Dakshina do.",
+   "beat_word": "do",
+   "scene": "forest",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 12,
+   "start": 34.511,
+   "end": 38.347,
+   "next": 38.567
+  },
+  {
+   "say": "उन्होंने दाएँ हाथ का अँगूठा माँगा।",
+   "cap": "Unhone daaye haath ka angootha maanga.",
+   "visual": "Macro on Ekalavya's right hand, open palm up, thumb straight, softly lit; a small calm-eyes roundel at the top. Card text: Daaya angootha.",
+   "beat_word": "maanga",
+   "scene": "forest",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 13,
+   "start": 38.567,
+   "end": 40.243,
+   "next": 40.463
+  },
+  {
+   "say": "एकलव्य ने बिना रुके अँगूठा काटकर दे दिया।",
+   "cap": "Ekalavya ne bina ruke angootha kaatkar de diya.",
+   "visual": "Ekalavya kneels with the bow laid on the grass, both palms raised holding a folded leaf-cup with a cream cloth; calm eyes on Drona; Drona stands with a hand on his heart, moved. The cut is never shown. Card text: Bina ruke.",
+   "beat_word": "diya",
+   "scene": "forest",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 14,
+   "start": 40.463,
+   "end": 42.996,
+   "next": 43.216
+  },
+  {
+   "say": "इसके बाद उसके तीर पहले जैसे हल्के नहीं चले।",
+   "cap": "Iske baad uske teer pehle jaise halke nahi chale.",
+   "visual": "Ekalavya draws the bow with four fingers, a plain cream wrap on the right hand; a pale ghost trail shows the old fast arrow, the real arrow flies slower with a soft dip. Card text: Pehle jaisa nahi.",
+   "beat_word": "chale",
+   "scene": "forest",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 15,
+   "start": 43.216,
+   "end": 45.741,
+   "next": 45.961
+  },
+  {
+   "say": "मेरे हिसाब से, यह भक्ति की कीमत की कहानी है।",
+   "cap": "Mere hisaab se, yeh bhakti ki keemat ki kahani hai.",
+   "visual": "The clay Drona alone on its mound in the forest, one lit diya at its feet, wild flowers, no people. Card text: Bhakti ki keemat.",
+   "beat_word": "keemat",
+   "scene": "forest",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 16,
+   "start": 45.961,
+   "end": 48.888,
+   "next": 49.228
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "No people. A small diya on a stone ledge at dawn, below the shared EndCard block (clear y 560 to 1080). No card text.",
+   "beat_word": "behtar",
+   "scene": "sunrise",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+32%",
+   "i": 17,
+   "start": 49.228,
+   "end": 51.266,
+   "next": 52.166
+  }
+ ]
+}

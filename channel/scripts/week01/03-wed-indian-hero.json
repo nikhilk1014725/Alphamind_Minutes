@@ -1,0 +1,208 @@
+{
+  "id": "03-wed-indian-hero",
+  "title": "Kalam: Seat Nahi Mili, Phir Bhi",
+  "topic": "heroes",
+  "idea": "Life of Dr. A. P. J. Abdul Kalam - lesson: when one door closes, find the next",
+  "facts": "All from https://en.wikipedia.org/wiki/A._P._J._Abdul_Kalam : born 15 Oct 1931, Rameswaram; delivered newspapers as a boy to support the family; average grades but hours on mathematics; placed ninth in IAF fighter-pilot qualifiers with only eight positions; project director of India's first satellite launch vehicle (SLV), which put Rohini in near-earth orbit in July 1980; popularly 'Missile Man of India'; President of India 2002-2007.",
+  "music": "brand/music/cinematic.wav",
+  "voice": {
+    "engine": "edge",
+    "name": "hi-IN-MadhurNeural"
+  },
+  "lines": [
+    {
+      "say": "रामेश्वरम का एक लड़का, जो सुबह-सुबह अख़बार बाँटता था।",
+      "cap": "Rameswaram ka ek ladka, jo subah-subah akhbaar baantta tha.",
+      "scene": "coast",
+      "cast": [
+        "kalam_young"
+      ],
+      "show": {
+        "kind": "newspaper"
+      },
+      "mood": "+4%",
+      "visual": "Existing topic card."
+    },
+    {
+      "say": "क्योंकि घर में पैसों की तंगी थी।",
+      "cap": "Kyunki ghar mein paison ki tangi thi.",
+      "scene": "coast",
+      "cast": [
+        "kalam_young"
+      ],
+      "show": {
+        "kind": "kalam_purse"
+      },
+      "mood": "-2%",
+      "visual": "An empty wallet with a question mark, coins falling past."
+    },
+    {
+      "say": "School में marks average थे, पर maths के लिए घंटों मेहनत करता था।",
+      "cap": "School mein marks average the, par maths ke liye ghanton mehnat karta tha.",
+      "scene": "room",
+      "cast": [
+        "kalam_young"
+      ],
+      "show": {
+        "kind": "report"
+      },
+      "mood": "+6%",
+      "visual": "Existing topic card."
+    },
+    {
+      "say": "बड़े होकर सपना था, fighter pilot बनना।",
+      "cap": "Bade hokar sapna tha, fighter pilot banna.",
+      "scene": "sky",
+      "cast": [
+        "kalam"
+      ],
+      "show": {
+        "kind": "pilot_dream"
+      },
+      "mood": "+4%",
+      "visual": "A fighter plane flying in a dream sky."
+    },
+    {
+      "say": "Selection में वो नौवें नंबर पर आए, और seats सिर्फ़ आठ थीं।",
+      "cap": "Selection mein woh nauve number par aaye, aur seats sirf 8 thi.",
+      "scene": "sky",
+      "cast": [
+        "kalam"
+      ],
+      "show": {
+        "kind": "rank",
+        "count": 9,
+        "highlight": 9
+      },
+      "mood": "+0%",
+      "visual": "Existing topic card."
+    },
+    {
+      "say": "सपना टूट गया। पर उन्होंने रुकना नहीं चुना।",
+      "cap": "Sapna toot gaya. Par unhone rukna nahi chuna.",
+      "scene": "sunrise",
+      "cast": [
+        "kalam"
+      ],
+      "show": {
+        "kind": "dream_shatter"
+      },
+      "mood": "-4%",
+      "visual": "A dream cloud with a plane that cracks into falling shards."
+    },
+    {
+      "say": "उन्होंने rockets पर काम शुरू किया।",
+      "cap": "Unhone rockets par kaam shuru kiya.",
+      "scene": "launchpad",
+      "cast": [
+        "kalam"
+      ],
+      "show": {
+        "kind": "rocket"
+      },
+      "mood": "+6%",
+      "visual": "Existing topic card."
+    },
+    {
+      "say": "और भारत के पहले satellite launch vehicle के project director बने।",
+      "cap": "Aur Bharat ke pehle satellite launch vehicle ke project director bane.",
+      "scene": "launchpad",
+      "cast": [
+        "kalam"
+      ],
+      "show": {
+        "kind": "rocket",
+        "launch": true,
+        "label": "SLV-3"
+      },
+      "mood": "+6%",
+      "visual": "Existing topic card."
+    },
+    {
+      "say": "July उन्नीस सौ अस्सी में, उस rocket ने Rohini satellite को अंतरिक्ष में पहुँचाया।",
+      "cap": "July 1980 mein, us rocket ne Rohini satellite ko antariksh mein pahunchaya.",
+      "scene": "launchpad",
+      "cast": [
+        "kalam"
+      ],
+      "show": {
+        "kind": "orbit",
+        "label": "Rohini, 1980"
+      },
+      "mood": "+6%",
+      "visual": "Existing topic card."
+    },
+    {
+      "say": "लोगों ने उन्हें नाम दिया, Missile Man of India.",
+      "cap": "Logon ne unhe naam diya, Missile Man of India.",
+      "scene": "city",
+      "cast": [
+        "kalam"
+      ],
+      "show": {
+        "kind": "india_missile",
+        "label": "Missile Man of India"
+      },
+      "mood": "+4%",
+      "visual": "A missile crossing a tricolour band, label Missile Man of India."
+    },
+    {
+      "say": "और दो हज़ार दो में, वो भारत के राष्ट्रपति बने।",
+      "cap": "Aur 2002 mein, woh Bharat ke Rashtrapati bane.",
+      "scene": "city",
+      "cast": [
+        "kalam"
+      ],
+      "show": {
+        "kind": "president_chair",
+        "label": "Rashtrapati",
+        "sub": "2002 - 2007"
+      },
+      "mood": "+4%",
+      "visual": "A presidential chair in front of a domed building with the years."
+    },
+    {
+      "say": "डॉक्टर ए पी जे अब्दुल कलाम।",
+      "cap": "Dr. A. P. J. Abdul Kalam.",
+      "scene": "sunrise",
+      "cast": [
+        "kalam"
+      ],
+      "show": {
+        "kind": "none"
+      },
+      "mood": "-6%",
+      "visual": "Existing topic card."
+    },
+    {
+      "say": "सबक? एक दरवाज़ा बंद हो, तो रुकिए मत। अगला दरवाज़ा ढूँढिए।",
+      "cap": "Sabak? Ek darwaaza band ho, to rukiye mat. Agla darwaaza dhoondhiye.",
+      "scene": "city",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "doors"
+      },
+      "mood": "+4%",
+      "visual": "Existing topic card."
+    },
+    {
+      "say": "रोज़ एक मिनट। कल से बेहतर।",
+      "cap": "Roz 1 minute. Kal se behtar.",
+      "scene": "sunrise",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "endcard"
+      },
+      "mood": "+22%",
+      "visual": "End card."
+    }
+  ],
+  "visual_tags": [
+    "kalam",
+    "hero"
+  ]
+}

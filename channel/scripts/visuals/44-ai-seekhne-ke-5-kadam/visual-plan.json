@@ -1,0 +1,134 @@
+{
+ "id": "44-ai-seekhne-ke-5-kadam",
+ "one_idea": "To learn AI you can drop three things for now and keep one tool, a little each day.",
+ "persistent_object": "A fat canvas school rucksack: stuffed in frame 0, items pulled out line by line, one glowing tile left. Never a chat thread or a sheet.",
+ "frame0": "Dusk desk, stuffed rucksack 70% frame width with news corner, thick book, scoreboard slab and phone sticking out; puzzled student; text 'Kya chhodein?'.",
+ "line_text_fixes": {
+  "1": "Meri raay mein, teen cheezein abhi chhod do.",
+  "4": "Teesri: tools ki tulna, kaun sabse acha."
+ },
+ "lines": [
+  {
+   "i": 0,
+   "composition": "wide",
+   "hero": "stuffed rucksack on desk, items sticking out",
+   "key_word": "chhod",
+   "card_text": [
+    "Kya chhodein?"
+   ],
+   "narrator": "puzzled, hands on hips, head tilt",
+   "camera": "none",
+   "new_to_build": [
+    "rucksack with news corner, thick book, scoreboard slab, phone"
+   ],
+   "score": 13
+  },
+  {
+   "i": 1,
+   "composition": "plan",
+   "hero": "overhead open bag, three items lifted onto desk, red crosses",
+   "key_word": "teen",
+   "card_text": [
+    "3",
+    "Abhi chhod do"
+   ],
+   "narrator": "firm nod, points at three items",
+   "camera": "punch",
+   "new_to_build": [
+    "overhead desk and bag, cross stamps, big 3"
+   ],
+   "score": 14
+  },
+  {
+   "i": 2,
+   "composition": "macro",
+   "hero": "phone full frame, blank news bubbles swiped into bin",
+   "key_word": "khabar",
+   "card_text": [
+    "Naye tool ki khabar"
+   ],
+   "narrator": "swipes with thumb, relieved",
+   "camera": "none",
+   "new_to_build": [
+    "phone with blank bubbles, swipe motion"
+   ],
+   "score": 13
+  },
+  {
+   "i": 3,
+   "composition": "diagram",
+   "hero": "calendar page Din 1, thick book and formula tags slide into pocket, zip closes",
+   "key_word": "din",
+   "card_text": [
+    "Din 1 nahi",
+    "Coding, maths"
+   ],
+   "narrator": "zips pocket, shrug",
+   "camera": "none",
+   "new_to_build": [
+    "calendar page, book, formula tags, zip"
+   ],
+   "score": 13
+  },
+  {
+   "i": 4,
+   "composition": "split",
+   "hero": "two blank tiles on a see-saw, big question mark lands, tiles shuffle",
+   "key_word": "acha",
+   "card_text": [
+    "Kaun sabse acha?"
+   ],
+   "narrator": "both hands up, shakes head",
+   "camera": "punch",
+   "new_to_build": [
+    "see-saw, two blank rounded tiles, big ?"
+   ],
+   "score": 14
+  },
+  {
+   "i": 5,
+   "composition": "big-word",
+   "hero": "empty light bag, one glowing tile rises and sits big, one pulse",
+   "key_word": "chalaiye",
+   "card_text": [
+    "Ek tool"
+   ],
+   "narrator": "smiles, holds tile close",
+   "camera": "push",
+   "new_to_build": [
+    "glowing rounded tile, empty bag"
+   ],
+   "score": 14
+  },
+  {
+   "i": 6,
+   "composition": "wide",
+   "hero": "closed door plaque Baad mein, light under it, three items on shelf",
+   "key_word": "baad",
+   "card_text": [
+    "Baad mein"
+   ],
+   "narrator": "relaxed, leans on shelf, glances at door",
+   "camera": "drift",
+   "new_to_build": [
+    "door, plaque, shelf"
+   ],
+   "score": 14
+  },
+  {
+   "i": 7,
+   "composition": "big-word",
+   "hero": "shared EndCard over lamp-lit desk with light bag",
+   "key_word": "behtar",
+   "card_text": [
+    "Roz 1 minute. Kal se behtar."
+   ],
+   "narrator": "shared EndCard pose",
+   "camera": "none",
+   "new_to_build": [
+    "shared EndCard"
+   ],
+   "score": 12
+  }
+ ]
+}

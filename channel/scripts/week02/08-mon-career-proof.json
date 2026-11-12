@@ -1,0 +1,131 @@
+{
+  "id": "08-mon-career-proof",
+  "title": "Degree Ya Kaam Ka Saboot",
+  "topic": "money",
+  "idea": "Degree vs proof of work (FO376, about 28-31 min) - written fresh in our words",
+  "facts": "Idea from FO376, the guest's opinion: top institutes stay valuable because getting in is very hard; for everyone else, build things and use AI to learn and build; to join a company, make a few small tools for it (examples he gives: writing captions, new script ideas from past episodes) as proof of work. Five is the number of tools he mentions. Presented as one view, not a fact.",
+  "music": "brand/music/cinematic.wav",
+  "voice": {
+    "engine": "edge",
+    "name": "hi-IN-MadhurNeural"
+  },
+  "lines": [
+    {
+      "say": "Degree ज़रूरी है, या काम का सबूत?",
+      "cap": "Degree zaroori hai, ya kaam ka saboot?",
+      "scene": "workshop",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "cap_vs_toolbox"
+      },
+      "mood": "+10%",
+      "visual": "Balance scale: graduation cap and degree on one side, laptop with proof of work on the other."
+    },
+    {
+      "say": "एक सोच ये है: बड़े institutes की value इसलिए है, क्योंकि वहाँ पहुँचना मुश्किल है।",
+      "cap": "Ek soch ye hai: bade institutes ki value isliye hai, kyunki wahan pahunchna mushkil hai.",
+      "scene": "city",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "gate_crowd",
+        "label": "Mushkil entry"
+      },
+      "mood": "+4%",
+      "visual": "Crowd at a narrow gate, only one person gets through."
+    },
+    {
+      "say": "उनका कहना है, बाकी जगह सिर्फ़ काग़ज़ काफ़ी नहीं।",
+      "cap": "Unka kehna hai, baaki jagah sirf kaagaz kaafi nahi.",
+      "scene": "workshop",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "certificate",
+        "text": "Degree"
+      },
+      "mood": "+4%",
+      "visual": "A certificate with a seal, label 'Sirf kaagaz'."
+    },
+    {
+      "say": "Degree लीजिए, कोई मना नहीं है। पर अपना समय बनाने में भी लगाइए।",
+      "cap": "Degree lijiye, koi mana nahi hai. Par apna samay banane mein bhi lagaiye.",
+      "scene": "workshop",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "desk_build"
+      },
+      "mood": "+4%",
+      "visual": "Desk with a degree on one side and a laptop building app blocks on the other."
+    },
+    {
+      "say": "जिस company में जाना है, उसके लिए कुछ छोटे tool बनाइए।",
+      "cap": "Jis company mein jana hai, uske liye kuch chhote tool banaiye.",
+      "scene": "workshop",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "tool_cards",
+        "items": [
+          "Caption tool",
+          "Script idea tool",
+          "Apna idea"
+        ]
+      },
+      "mood": "+4%",
+      "visual": "Three small app tiles popping in: caption tool, script idea tool, own idea."
+    },
+    {
+      "say": "AI से सीखिए, और AI से बनाइए।",
+      "cap": "AI se seekhiye, aur AI se banaiye.",
+      "scene": "workshop",
+      "cast": [
+        "narrator",
+        "robot"
+      ],
+      "show": {
+        "kind": "bot_helper_build"
+      },
+      "mood": "+6%",
+      "visual": "Bolt the robot helping assemble app blocks on a laptop."
+    },
+    {
+      "say": "काम दिखेगा, तो बात बनेगी।",
+      "cap": "Kaam dikhega, to baat banegi.",
+      "scene": "workshop",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "portfolio_door"
+      },
+      "mood": "+6%",
+      "visual": "A company building door opening to a folder labelled Kaam."
+    },
+    {
+      "say": "रोज़ एक मिनट। कल से बेहतर।",
+      "cap": "Roz 1 minute. Kal se behtar.",
+      "scene": "sunrise",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "endcard"
+      },
+      "mood": "+30%",
+      "visual": "End card."
+    }
+  ],
+  "visual_tags": [
+    "career",
+    "degree",
+    "ai"
+  ]
+}

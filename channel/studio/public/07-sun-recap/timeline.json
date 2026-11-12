@@ -1,0 +1,140 @@
+{
+ "id": "07-sun-recap",
+ "title": "Is Hafte Ki 4 Baatein",
+ "topic": "recap",
+ "duration": 30.55,
+ "lines": [
+  {
+   "say": "इस हफ़्ते की चार बड़ी बातें, एक मिनट में।",
+   "cap": "Is hafte ki 4 badi baatein, 1 minute mein.",
+   "scene": "city",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "week_posters",
+    "items": [
+     "2 minute rule",
+     "Agla darwaaza",
+     "Karm, phal nahi",
+     "Sirf 800 log"
+    ],
+    "highlight": -1
+   },
+   "mood": "+10%",
+   "i": 0,
+   "start": 0.35,
+   "end": 2.91,
+   "next": 3.25
+  },
+  {
+   "say": "पहली। नई आदत, बस दो मिनट से शुरू कीजिए।",
+   "cap": "Pehli. Nayi aadat, bas 2 minute se shuru kijiye.",
+   "scene": "room",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "two_minute_ring"
+   },
+   "mood": "+6%",
+   "i": 1,
+   "start": 3.25,
+   "end": 6.899,
+   "next": 7.239
+  },
+  {
+   "say": "दूसरी। एक दरवाज़ा बंद हो, तो अगला ढूँढिए। जैसे कलाम साहब ने किया।",
+   "cap": "Doosri. Ek darwaaza band ho, to agla dhoondhiye. Jaise Kalam sahab ne kiya.",
+   "scene": "launchpad",
+   "cast": [
+    "kalam"
+   ],
+   "show": {
+    "kind": "doors"
+   },
+   "mood": "+6%",
+   "i": 2,
+   "start": 7.239,
+   "end": 13.447,
+   "next": 13.787
+  },
+  {
+   "say": "तीसरी। फल की चिंता छोड़िए, अपने कर्म पर ध्यान दीजिए।",
+   "cap": "Teesri. Phal ki chinta chhodiye, apne karm par dhyaan dijiye.",
+   "scene": "kurukshetra",
+   "cast": [
+    "krishna",
+    "arjuna"
+   ],
+   "show": {
+    "kind": "karm_phal",
+    "items": [
+     "Phal",
+     "Karm"
+    ],
+    "highlight": 1
+   },
+   "mood": "+4%",
+   "i": 3,
+   "start": 13.787,
+   "end": 17.978,
+   "next": 18.318
+  },
+  {
+   "say": "चौथी। करोड़ों लोग नहीं, सही आठ सौ लोग काफ़ी हैं।",
+   "cap": "Chauthi. Crore log nahi, sahi 800 log kaafi hain.",
+   "scene": "market",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "eight_hundred_grid"
+   },
+   "mood": "+6%",
+   "i": 4,
+   "start": 18.318,
+   "end": 22.532,
+   "next": 22.872
+  },
+  {
+   "say": "इनमें से कौन सी बात, आज से अपनाएँगे? Comment में लिखिए।",
+   "cap": "Inmein se kaun si baat, aaj se apnayenge? Comment mein likhiye.",
+   "scene": "city",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "week_posters",
+    "items": [
+     "2 minute rule",
+     "Agla darwaaza",
+     "Karm, phal nahi",
+     "Sirf 800 log"
+    ],
+    "highlight": -1
+   },
+   "mood": "+6%",
+   "i": 5,
+   "start": 22.872,
+   "end": 27.07,
+   "next": 27.41
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "scene": "sunrise",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "endcard"
+   },
+   "mood": "+22%",
+   "i": 6,
+   "start": 27.41,
+   "end": 29.65,
+   "next": 30.55
+  }
+ ]
+}

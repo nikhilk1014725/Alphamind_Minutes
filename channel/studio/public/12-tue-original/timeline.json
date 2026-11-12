@@ -1,0 +1,147 @@
+{
+ "id": "12-tue-original",
+ "title": "Copy Ya Naya Idea",
+ "topic": "money",
+ "duration": 29.73,
+ "lines": [
+  {
+   "say": "आप copy करते हैं, या कुछ नया बनाते हैं?",
+   "cap": "Aap copy karte hain, ya kuch naya banate hain?",
+   "scene": "stage",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "copy_vs_new"
+   },
+   "mood": "+10%",
+   "visual": "Left desk with identical copied papers, right desk with a fresh sketch and a bulb.",
+   "i": 0,
+   "start": 0.35,
+   "end": 2.817,
+   "next": 3.357
+  },
+  {
+   "say": "वही template, वही resize। अक्सर ऐसा काम AI जल्दी सीख लेता है।",
+   "cap": "Wahi template, wahi resize. Aksar aisa kaam AI jaldi seekh leta hai.",
+   "scene": "lab",
+   "cast": [
+    "narrator",
+    "robot"
+   ],
+   "show": {
+    "kind": "template_stamp"
+   },
+   "mood": "+6%",
+   "visual": "A stamp pressing identical posters again and again while Bolt watches and learns.",
+   "i": 1,
+   "start": 3.357,
+   "end": 8.577,
+   "next": 8.797
+  },
+  {
+   "say": "अक्सर नया सोचने वाला काम AI के लिए मुश्किल रहता है।",
+   "cap": "Aksar naya sochne wala kaam AI ke liye mushkil rehta hai.",
+   "scene": "lab",
+   "cast": [
+    "narrator",
+    "robot"
+   ],
+   "show": {
+    "kind": "odd_one_out"
+   },
+   "mood": "+4%",
+   "visual": "A row of identical grey blocks with one bright odd one out; Bolt looks puzzled.",
+   "i": 2,
+   "start": 8.797,
+   "end": 12.159,
+   "next": 12.499
+  },
+  {
+   "say": "कुछ लोग मानते हैं: सिर्फ़ copy वाले काम पर ख़तरा ज़्यादा है।",
+   "cap": "Kuch log maante hain: sirf copy wale kaam par khatra zyada hai.",
+   "scene": "city",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "risk_meter"
+   },
+   "mood": "+4%",
+   "visual": "A meter with a red Sirf copy zone and a green Apna idea zone, needle leaning red.",
+   "i": 3,
+   "start": 12.499,
+   "end": 16.175,
+   "next": 16.515
+  },
+  {
+   "say": "पहले खुद सोचिए, फिर AI से पूछिए।",
+   "cap": "Pehle khud sochiye, phir AI se poochiye.",
+   "scene": "lab",
+   "cast": [
+    "narrator",
+    "robot"
+   ],
+   "show": {
+    "kind": "think_then_ask"
+   },
+   "mood": "+4%",
+   "visual": "A person with a bulb thinks first, then an arrow to Bolt who helps.",
+   "i": 4,
+   "start": 16.515,
+   "end": 18.941,
+   "next": 19.281
+  },
+  {
+   "say": "अपनी पसंद, अपना नज़रिया: यही आपकी पहचान है।",
+   "cap": "Apni pasand, apna nazariya: yehi aapki pehchaan hai.",
+   "scene": "room",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "own_fingerprint"
+   },
+   "mood": "+4%",
+   "visual": "A fingerprint made of arcs drawn in, stamp Ye mera hai.",
+   "i": 5,
+   "start": 19.281,
+   "end": 22.532,
+   "next": 22.872
+  },
+  {
+   "say": "Tip: template लीजिए, पर एक बदलाव अपना ज़रूर डालिए।",
+   "cap": "Tip: template lijiye, par ek badlaav apna zaroor daaliye.",
+   "scene": "workshop",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "template_twist"
+   },
+   "mood": "+6%",
+   "visual": "A grid of grey tiles with one tile changed by hand in orange.",
+   "i": 6,
+   "start": 22.872,
+   "end": 26.25,
+   "next": 26.59
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "scene": "sunrise",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "endcard"
+   },
+   "mood": "+22%",
+   "visual": "End card.",
+   "i": 7,
+   "start": 26.59,
+   "end": 28.83,
+   "next": 29.73
+  }
+ ]
+}

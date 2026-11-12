@@ -1,0 +1,110 @@
+{
+ "id": "36-chhath-kharna",
+ "video": "/Users/nikhilkumar/Projects/AplhaMinds/channel/out/week08/36 - Kharna 14 Nov kheer ke teen kadam v3.mp4",
+ "audited_at": "2026-11-10 10:42:19",
+ "render_mtime": 1794287481.231411,
+ "facts": {
+  "duration": 30.74,
+  "lufs": -16.8,
+  "true_peak": -4.3,
+  "closing_chars_per_s": 13.29,
+  "median_chars_per_s": 13.73,
+  "features": {
+   "frame0": true
+  },
+  "frame0_fill": 0.612,
+  "line0_fill": 0.619,
+  "pop_scan": {
+   "events": 11,
+   "unexplained": 4,
+   "last_frame_jump": false
+  }
+ },
+ "sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/36-chhath-kharna/sheet.jpg",
+ "beats_sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/36-chhath-kharna/beats.jpg",
+ "nudges": 1,
+ "frame_review": "done",
+ "verdict": "PASS",
+ "issues": [
+  {
+   "severity": "warn",
+   "check": "delivery",
+   "fix": "copy",
+   "time": null,
+   "line": null,
+   "message": "Not in /Users/nikhilkumar/Movies/AlphaMind - Shorts/ready or /uploaded. Rule 5: every finished video goes to ready/, and moves to uploaded/ once it is on YouTube and Instagram."
+  },
+  {
+   "severity": "warn",
+   "check": "frame0",
+   "fix": "voice",
+   "time": 0.0,
+   "line": 0,
+   "message": "features.frame0 is on but line 0 starts at 0.35s (lead-in 0.35s). First caption and voice should start by 0.3 s."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 16.1,
+   "line": null,
+   "message": "Unexplained sudden change at 16.10-16.10s (change 2.7, 5.1x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 36-chhath-kharna`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 18.233333,
+   "line": null,
+   "message": "Unexplained sudden change at 18.23-18.23s (change 2.8, 34.8x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 36-chhath-kharna`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 19.3,
+   "line": null,
+   "message": "Unexplained sudden change at 19.30-19.30s (change 3.0, 147.7x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 36-chhath-kharna`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 25.966667,
+   "line": null,
+   "message": "Unexplained sudden change at 25.97-26.13s (change 12.4, 53.5x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 36-chhath-kharna`."
+  },
+  {
+   "severity": "warn",
+   "check": "fact",
+   "fix": "script",
+   "time": null,
+   "line": 6,
+   "message": "Dates come from calendar sites, not an official calendar; Manyavar says Kharna is 15 Nov. Flagged, not blocking."
+  },
+  {
+   "severity": "warn",
+   "check": "visual",
+   "fix": "scene",
+   "time": 9.3,
+   "line": 2,
+   "message": "Crossed-out salt ('Bina namak') is flatter than spoken 'amooman'. Flagged."
+  },
+  {
+   "severity": "warn",
+   "check": "endcard",
+   "fix": "scene",
+   "time": 30.0,
+   "line": 7,
+   "message": "Subscribe chip and caption bar cover the day tiles; stray 'Din 2' text peeks under the caption bar. Warning only."
+  },
+  {
+   "severity": "warn",
+   "check": "thumbnail",
+   "fix": "thumbnail",
+   "time": null,
+   "line": null,
+   "message": "Thumbnails paused: not judged."
+  }
+ ]
+}

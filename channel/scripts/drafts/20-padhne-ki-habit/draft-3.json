@@ -1,0 +1,64 @@
+{
+ "id": "20-padhne-ki-habit",
+ "draft": 3,
+ "angle": "myth versus truth",
+ "hook_type": "claim",
+ "hook_alt": [
+  "Padhne ki habit kitaab dikhne se shuru hoti hai.",
+  "Ek chhota badlav, aur kitaab khud khulne lagegi."
+ ],
+ "title": "Pasand Ki Kitaab Hi Padhiye",
+ "topic": "self-growth",
+ "idea": "Idea: pick a book you like, not one you think you should read; our own opinion.",
+ "facts": "no numbers; worded as opinion (bank R2, research-2026-10-31 row 2)",
+ "lines": [
+  {
+   "say": "हर अच्छी किताब आपके लिए अच्छी नहीं होती।",
+   "cap": "Har achhi kitaab aapke liye achhi nahi hoti.",
+   "visual": "A tall bestseller shelf, one person looking unsure at a thick book.",
+   "beat_word": "achhi"
+  },
+  {
+   "say": "Myth: बड़े लोग जो पढ़ते हैं, वही पढ़ना चाहिए।",
+   "cap": "Myth: bade log jo padhte hain, wahi padhna chahiye.",
+   "visual": "A Myth stamp on a list of heavy serious titles.",
+   "beat_word": "Myth"
+  },
+  {
+   "say": "मेरी राय: जो किताब आपको खींचे, वही आप खत्म करते हैं।",
+   "cap": "Meri raay: jo kitaab aapko kheenche, wahi aap khatam karte hain.",
+   "visual": "A book with a magnet pulling a reader closer to it.",
+   "beat_word": "kheenche"
+  },
+  {
+   "say": "बोरिंग किताब छोड़ने में कोई शर्म नहीं।",
+   "cap": "Boring kitaab chhodne mein koi sharm nahi.",
+   "visual": "A hand setting a dull grey book down and smiling.",
+   "beat_word": "sharm"
+  },
+  {
+   "say": "कहानी, कॉमिक या कुछ भी, पढ़ना तो पढ़ना है।",
+   "cap": "Kahani, comic ya kuch bhi, padhna toh padhna hai.",
+   "visual": "A story book, a comic and a magazine stacked together, all with ticks.",
+   "beat_word": "padhna"
+  },
+  {
+   "say": "पसंद की किताब में पन्ने अपने आप पलटते हैं।",
+   "cap": "Pasand ki kitaab mein panne apne aap palatte hain.",
+   "visual": "Pages flipping on their own in a lit-up open book.",
+   "beat_word": "palatte"
+  },
+  {
+   "say": "Tip: आज दुकान या लाइब्रेरी में जो किताब पसंद आए, उठा लीजिए।",
+   "cap": "Tip: aaj dukaan ya library mein jo kitaab pasand aaye, utha lijiye.",
+   "visual": "A hand picking one colourful book from a library shelf.",
+   "beat_word": "pasand"
+  },
+  {
+   "say": "रोज़ 1 मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "End card.",
+   "beat_word": "behtar"
+  }
+ ]
+}

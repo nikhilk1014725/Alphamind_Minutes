@@ -1,0 +1,240 @@
+{
+ "id": "03-wed-indian-hero",
+ "title": "Kalam: Seat Nahi Mili, Phir Bhi",
+ "topic": "heroes",
+ "duration": 51.019,
+ "lines": [
+  {
+   "say": "रामेश्वरम का एक लड़का, जो सुबह-सुबह अख़बार बाँटता था।",
+   "cap": "Rameswaram ka ek ladka, jo subah-subah akhbaar baantta tha.",
+   "scene": "coast",
+   "cast": [
+    "kalam_young"
+   ],
+   "show": {
+    "kind": "newspaper"
+   },
+   "mood": "+4%",
+   "i": 0,
+   "start": 0.35,
+   "end": 4.085,
+   "next": 4.305
+  },
+  {
+   "say": "क्योंकि घर में पैसों की तंगी थी।",
+   "cap": "Kyunki ghar mein paison ki tangi thi.",
+   "scene": "coast",
+   "cast": [
+    "kalam_young"
+   ],
+   "show": {
+    "kind": "kalam_purse"
+   },
+   "mood": "-2%",
+   "i": 1,
+   "start": 4.305,
+   "end": 6.31,
+   "next": 6.65
+  },
+  {
+   "say": "School में marks average थे, पर maths के लिए घंटों मेहनत करता था।",
+   "cap": "School mein marks average the, par maths ke liye ghanton mehnat karta tha.",
+   "scene": "room",
+   "cast": [
+    "kalam_young"
+   ],
+   "show": {
+    "kind": "report"
+   },
+   "mood": "+6%",
+   "i": 2,
+   "start": 6.65,
+   "end": 10.765,
+   "next": 11.105
+  },
+  {
+   "say": "बड़े होकर सपना था, fighter pilot बनना।",
+   "cap": "Bade hokar sapna tha, fighter pilot banna.",
+   "scene": "sky",
+   "cast": [
+    "kalam"
+   ],
+   "show": {
+    "kind": "pilot_dream"
+   },
+   "mood": "+4%",
+   "i": 3,
+   "start": 11.105,
+   "end": 13.774,
+   "next": 13.994
+  },
+  {
+   "say": "Selection में वो नौवें नंबर पर आए, और seats सिर्फ़ आठ थीं।",
+   "cap": "Selection mein woh nauve number par aaye, aur seats sirf 8 thi.",
+   "scene": "sky",
+   "cast": [
+    "kalam"
+   ],
+   "show": {
+    "kind": "rank",
+    "count": 9,
+    "highlight": 9
+   },
+   "mood": "+0%",
+   "i": 4,
+   "start": 13.994,
+   "end": 17.889,
+   "next": 18.229
+  },
+  {
+   "say": "सपना टूट गया। पर उन्होंने रुकना नहीं चुना।",
+   "cap": "Sapna toot gaya. Par unhone rukna nahi chuna.",
+   "scene": "sunrise",
+   "cast": [
+    "kalam"
+   ],
+   "show": {
+    "kind": "dream_shatter"
+   },
+   "mood": "-4%",
+   "i": 5,
+   "start": 18.229,
+   "end": 21.929,
+   "next": 22.269
+  },
+  {
+   "say": "उन्होंने rockets पर काम शुरू किया।",
+   "cap": "Unhone rockets par kaam shuru kiya.",
+   "scene": "launchpad",
+   "cast": [
+    "kalam"
+   ],
+   "show": {
+    "kind": "rocket"
+   },
+   "mood": "+6%",
+   "i": 6,
+   "start": 22.269,
+   "end": 24.116,
+   "next": 24.336
+  },
+  {
+   "say": "और भारत के पहले satellite launch vehicle के project director बने।",
+   "cap": "Aur Bharat ke pehle satellite launch vehicle ke project director bane.",
+   "scene": "launchpad",
+   "cast": [
+    "kalam"
+   ],
+   "show": {
+    "kind": "rocket",
+    "launch": true,
+    "label": "SLV-3"
+   },
+   "mood": "+6%",
+   "i": 7,
+   "start": 24.336,
+   "end": 28.089,
+   "next": 28.309
+  },
+  {
+   "say": "July उन्नीस सौ अस्सी में, उस rocket ने Rohini satellite को अंतरिक्ष में पहुँचाया।",
+   "cap": "July 1980 mein, us rocket ne Rohini satellite ko antariksh mein pahunchaya.",
+   "scene": "launchpad",
+   "cast": [
+    "kalam"
+   ],
+   "show": {
+    "kind": "orbit",
+    "label": "Rohini, 1980"
+   },
+   "mood": "+6%",
+   "i": 8,
+   "start": 28.309,
+   "end": 33.14,
+   "next": 33.48
+  },
+  {
+   "say": "लोगों ने उन्हें नाम दिया, Missile Man of India.",
+   "cap": "Logon ne unhe naam diya, Missile Man of India.",
+   "scene": "city",
+   "cast": [
+    "kalam"
+   ],
+   "show": {
+    "kind": "india_missile",
+    "label": "Missile Man of India"
+   },
+   "mood": "+4%",
+   "i": 9,
+   "start": 33.48,
+   "end": 36.474,
+   "next": 36.694
+  },
+  {
+   "say": "और दो हज़ार दो में, वो भारत के राष्ट्रपति बने।",
+   "cap": "Aur 2002 mein, woh Bharat ke Rashtrapati bane.",
+   "scene": "city",
+   "cast": [
+    "kalam"
+   ],
+   "show": {
+    "kind": "president_chair",
+    "label": "Rashtrapati",
+    "sub": "2002 - 2007"
+   },
+   "mood": "+4%",
+   "i": 10,
+   "start": 36.694,
+   "end": 39.522,
+   "next": 39.862
+  },
+  {
+   "say": "डॉक्टर ए पी जे अब्दुल कलाम।",
+   "cap": "Dr. A. P. J. Abdul Kalam.",
+   "scene": "sunrise",
+   "cast": [
+    "kalam"
+   ],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "-6%",
+   "i": 11,
+   "start": 39.862,
+   "end": 41.796,
+   "next": 42.136
+  },
+  {
+   "say": "सबक? एक दरवाज़ा बंद हो, तो रुकिए मत। अगला दरवाज़ा ढूँढिए।",
+   "cap": "Sabak? Ek darwaaza band ho, to rukiye mat. Agla darwaaza dhoondhiye.",
+   "scene": "city",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "doors"
+   },
+   "mood": "+4%",
+   "i": 12,
+   "start": 42.136,
+   "end": 47.539,
+   "next": 47.879
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "scene": "sunrise",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "endcard"
+   },
+   "mood": "+22%",
+   "i": 13,
+   "start": 47.879,
+   "end": 50.119,
+   "next": 51.019
+  }
+ ]
+}

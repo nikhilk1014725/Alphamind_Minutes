@@ -1,0 +1,69 @@
+{
+ "id": "25-gita-6-5-khud-ko-uthao",
+ "draft": 2,
+ "angle": "myth versus what is true",
+ "hook_type": "question",
+ "hook_alt": [
+  "Gita ki ek line aapki subah badal sakti hai.",
+  "Gita 6.5 se khud ko uthana ek line mein seekhiye."
+ ],
+ "title": "Gita 6.5: Akele Sehna Hai, Ya Mann Se Shuru?",
+ "topic": "wisdom",
+ "goal": "none",
+ "cta": "",
+ "idea": "Idea R10 (ideas/bank.md): Gita 6.5, khud ko khud hi uthana hai, one clear meaning. Our own words.",
+ "facts": "Verse BG 6.5 checked in one edition: Swami Mukundananda, 'Bhagavad Gita: The Song of God' (JKYog), holy-bhagavad-gita.org/chapter/6/verse/5/en, read 2026-11-02. Sanskrit (Roman): uddhared atmanatmanam natmanam avasadayet / atmaiva hy atmano bandhur atmaiva ripur atmanah. Meaning in that edition: one should lift oneself up by one's own mind and not degrade oneself; the mind alone is a person's friend and also their enemy. No numbers. Daily-life scenes are made-up everyday examples, not real cases. Applications are worded as our reading, not as a claim of the verse. Speaker (Shri Krishna to Arjun) not re-verified on the page; script does not name the speaker.",
+ "features": {
+  "frame0": true
+ },
+ "lines": [
+  {
+   "say": "क्या गीता 6.5 का मतलब है, सब अकेले सहना है?",
+   "cap": "Kya Gita 6.5 ka matlab hai, sab akele sehna hai?",
+   "visual": "A lone figure on a mountain path with a heavy bag, a question mark above, the Gita page faint behind.",
+   "beat_word": "akele"
+  },
+  {
+   "say": "एक ग़लतफ़हमी यह हो सकती है: किसी से मदद मत लो।",
+   "cap": "Ek galatfehmi yeh ho sakti hai: kisi se madad mat lo.",
+   "visual": "A signboard reading kisi se madad mat lo, with a red cross struck through it.",
+   "beat_word": "madad"
+  },
+  {
+   "say": "श्लोक कहता है: उद्धरेदात्मनात्मानम्, खुद को खुद उठाओ।",
+   "cap": "Shlok kehta hai: uddhared aatmanaatmaanam, khud ko khud uthao.",
+   "visual": "The Sanskrit line uddhared aatmanaatmaanam written in Roman letters on a glowing scroll.",
+   "beat_word": "uthao"
+  },
+  {
+   "say": "यानी पहला धक्का आपके अपने मन से आए।",
+   "cap": "Yaani pehla dhakka aapke apne mann se aaye.",
+   "visual": "A hand lifting a small figure up a step, the hand drawn from the figure's own chest.",
+   "beat_word": "mann"
+  },
+  {
+   "say": "दूसरी बात: खुद को गिराओ मत, अवसादयेत्।",
+   "cap": "Doosri baat: khud ko girao mat, avasaadayet.",
+   "visual": "A downward arrow with a stop sign, the word avasaadayet beneath.",
+   "beat_word": "girao"
+  },
+  {
+   "say": "तीसरी बात: मन दोस्त भी बन सकता है, दुश्मन भी।",
+   "cap": "Teesri baat: mann dost bhi ban sakta hai, dushman bhi.",
+   "visual": "A single mind drawn as a lamp with a friend face on one side and an enemy face on the other.",
+   "beat_word": "dost"
+  },
+  {
+   "say": "मतलब: खुद से लड़ना नहीं, खुद के साथ चलना है।",
+   "cap": "Matlab: khud se ladna nahi, khud ke saath chalna hai.",
+   "visual": "Two figures walking side by side, both the same person, one hand on the other's shoulder.",
+   "beat_word": "saath"
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "Sunrise end card with a small diya.",
+   "beat_word": "behtar"
+  }
+ ]
+}

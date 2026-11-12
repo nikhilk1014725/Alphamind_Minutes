@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Brain body: six overlapping lobes -->
+    <path
+        android:fillColor="#FFFF9EC4"
+        android:pathData="M32,47 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0 Z
+                          M54,47 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0 Z
+                          M42,43 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0 Z
+                          M35.5,57 a10.5,10.5 0 1,0 21,0 a10.5,10.5 0 1,0 -21,0 Z
+                          M51.5,57 a10.5,10.5 0 1,0 21,0 a10.5,10.5 0 1,0 -21,0 Z
+                          M41,53 a13,13 0 1,0 26,0 a13,13 0 1,0 -26,0 Z" />
+    <!-- Fold line -->
+    <path
+        android:pathData="M54,32 Q51,38 54,43"
+        android:strokeColor="#FFE0709A"
+        android:strokeLineCap="round"
+        android:strokeWidth="1" />
+    <!-- Blush -->
+    <path
+        android:fillColor="#80FF6F9E"
+        android:pathData="M42.8,59 a2.2,1.5 0 1,0 4.4,0 a2.2,1.5 0 1,0 -4.4,0 Z
+                          M60.8,59 a2.2,1.5 0 1,0 4.4,0 a2.2,1.5 0 1,0 -4.4,0 Z" />
+    <!-- Eyes -->
+    <path
+        android:fillColor="#FF3B2A55"
+        android:pathData="M46.4,55 a2.6,2.6 0 1,0 5.2,0 a2.6,2.6 0 1,0 -5.2,0 Z
+                          M56.4,55 a2.6,2.6 0 1,0 5.2,0 a2.6,2.6 0 1,0 -5.2,0 Z" />
+    <!-- Eye shine -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M49.6,53.6 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0 Z
+                          M59.6,53.6 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0 Z" />
+    <!-- Smile -->
+    <path
+        android:pathData="M50,60 Q54,64 58,60"
+        android:strokeColor="#FF3B2A55"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.4" />
+</vector>

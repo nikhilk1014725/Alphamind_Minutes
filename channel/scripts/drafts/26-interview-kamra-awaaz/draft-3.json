@@ -1,0 +1,69 @@
+{
+ "id": "26-interview-kamra-awaaz",
+ "draft": 3,
+ "angle": "three small steps, one minute each",
+ "hook_type": "promise",
+ "hook_alt": [
+  "Interview mein aap kaise dikhte aur sunayi dete hain?",
+  "Interview mein pehle kamra aur awaaz bolte hain."
+ ],
+ "title": "Online interview: 3 minute, 3 kadam, kamra aur awaaz 🎤",
+ "topic": "career",
+ "goal": "none",
+ "cta": "",
+ "idea": "Idea R4 (ideas/bank.md, research-2026-10-31.md item C): online interview mein kamra aur awaaz, a 3 minute checklist. Search phrases 'interview tips hindi', 'online interview tips' [S] (audience-bank.md, list 3 item 10). Different angle from video 02 (AI interview rehearsal). Our own words.",
+ "facts": "No statistics. 'Teen minute' and 'teen cheezein' are the size of our own checklist, not a measured number. The tips (camera at eye level, light in front of the face, quiet room with earphones) are common video-call advice, worded as opinion ('mere hisaab se', 'shayad', 'aksar'); not verified against a named source in this run. No claim about what interviewers or companies decide. Scenes are made-up everyday examples, not real cases.",
+ "features": {
+  "frame0": true
+ },
+ "lines": [
+  {
+   "say": "ऑनलाइन इंटरव्यू का कैमरा और आवाज़: तीन मिनट, तीन कदम।",
+   "cap": "Online interview ka kamra aur awaaz: teen minute, teen kadam.",
+   "visual": "A big three-minute timer dial in the centre, three small boxes around it marked kamra, roshni and awaaz.",
+   "beat_word": "teen"
+  },
+  {
+   "say": "फ़ोन पर तीन मिनट का टाइमर लगाइए।",
+   "cap": "Phone par teen minute ka timer lagaiye.",
+   "visual": "A hand setting a phone timer to three minutes, the dial filling the screen.",
+   "beat_word": "timer"
+  },
+  {
+   "say": "हर मिनट बस एक ही चीज़ देखनी है।",
+   "cap": "Har minute bas ek hi cheez dekhni hai.",
+   "visual": "The timer dial split into three equal slices, each slice with one small icon.",
+   "beat_word": "ek"
+  },
+  {
+   "say": "पहला मिनट: लैपटॉप ऊँचा कीजिए, लेंस आँखों के बराबर।",
+   "cap": "Pehla minute: laptop ooncha kijiye, lens aankhon ke barabar.",
+   "visual": "A laptop being lifted onto books, minute one slice of the dial lit, lens level with the eyes.",
+   "beat_word": "ooncha"
+  },
+  {
+   "say": "दूसरा मिनट: लैंप या खिड़की की रोशनी चेहरे पर आने दीजिए।",
+   "cap": "Doosra minute: lamp ya khidki ki roshni chehre par aane dijiye.",
+   "visual": "A lamp turned toward the face, minute two slice lit, a warm glow on the cheeks on screen.",
+   "beat_word": "roshni"
+  },
+  {
+   "say": "तीसरा मिनट: दरवाज़ा बंद, इयरफ़ोन लगाइए, एक बार बोलकर देखिए।",
+   "cap": "Teesra minute: darwaza band, earphone lagaiye, ek baar bolkar dekhiye.",
+   "visual": "A closed room door, earphones and a person saying a test line, minute three slice lit.",
+   "beat_word": "darwaza"
+  },
+  {
+   "say": "तीन मिनट बाद आप दिखेंगे भी, और सुनाई भी देंगे।",
+   "cap": "Teen minute baad aap dikhenge bhi, aur sunayi bhi denge.",
+   "visual": "All three slices lit, the call window showing a clear face and a steady sound line.",
+   "beat_word": "sunayi"
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "Sunrise end card with a small laptop and a desk lamp, quiet and finished.",
+   "beat_word": "behtar"
+  }
+ ]
+}

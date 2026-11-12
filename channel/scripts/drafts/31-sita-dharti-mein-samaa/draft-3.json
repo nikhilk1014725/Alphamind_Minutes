@@ -1,0 +1,79 @@
+{
+  "id": "31-sita-dharti-mein-samaa",
+  "draft": 3,
+  "angle": "a circle in three steps: field, assembly, earth",
+  "hook_alt": [
+    "Jo dharti se mili, wahi dharti mein laut gayi.",
+    "Khet se sabha tak, aur sabha se dharti tak."
+  ],
+  "title": "Sita khet se dharti tak: teen padaav, ek kahani",
+  "idea": "Epic stories tracker R18: Sita's return to the earth framed as a circle, using the widely told story that Janak found her in a furrow. Differs from 30 by looking at her whole life's arc in three steps.",
+  "facts": "Source: Valmiki Ramayana, Uttara Kanda, sarga 97 'Sita Descends into the Earth' (Hari Prasad Shastri translation, wisdomlib.org, summary read by the scripter 2026-11-05; the page has no verse numbers; sarga numbering differs by edition, check the printed edition before any public post). Facts used: Valmiki and gods, rishis, nagas are present with Rama; Valmiki vouches for her purity; Rama agrees and says he sent her away out of fear of public criticism, and acknowledges Kusha and Lava as his sons; Sita in yellow robe, head bowed, palms joined, swears she never thought of anyone but Rama and asks the Earth goddess to receive her if true; a celestial throne rises on the heads of nagas; the Earth goddess takes her in her arms and seats her; flowers rain, gods praise, earth trembles. The page does not describe Rama's reaction; sarga 98 is titled Rama's anger and grief (page title only, not read in full). Traditions differ on this episode; the script says so. Sarga 97 not checked against valmikiramayan.net (page 404 on the guessed URL). No numbers used. The furrow story (Janak finds Sita while ploughing) is told as tradition: 'kaha jaata hai'; it is in the Bala Kanda but the sarga was NOT checked by the scripter. not verified: sarga for the furrow story.",
+  "lines": [
+    {
+      "say": "जो धरती से मिली, वह धरती में क्यों लौटी?",
+      "cap": "Jo dharti se mili, woh dharti mein kyun lauti?",
+      "visual": "Frame 0 cover: Sita in yellow, half-length, centre; a field furrow in warm gold at the bottom, a throne-glow at the top; plaque: Dharti se dharti tak. Card text: Teen padaav.",
+      "beat_word": "lauti"
+    },
+    {
+      "say": "पहला पड़ाव, कहा जाता है कि राजा जनक को सीता हल चलाते समय खेत की ज़मीन से मिली थीं।",
+      "cap": "Pehla padaav, kaha jaata hai ki Raja Janak ko Sita hal chalate samay khet ki zameen se mili thi.",
+      "visual": "Raja Janak with a plough in a gold field, finds a small cradle in the furrow, smiles; ox cropped. Card text: Khet ki zameen.",
+      "beat_word": "thi"
+    },
+    {
+      "say": "दूसरा पड़ाव, वाल्मीकि के अनुसार सभा, जहाँ राम ने माना कि लोगों के डर से सीता को दूर किया था।",
+      "cap": "Doosra padaav, Valmiki ke anusaar sabha, jahan Ram ne maana ki logon ke dar se Sita ko door kiya tha.",
+      "visual": "Assembly: Ram half-length at right, head bowed, honest; Valmiki at left, Sita small at the centre in yellow. Card text: Sabha.",
+      "beat_word": "tha"
+    },
+    {
+      "say": "वहाँ सीता ने हाथ जोड़कर कहा, मैंने राम के सिवा किसी को नहीं सोचा।",
+      "cap": "Wahan Sita ne haath jodkar kaha, maine Ram ke siwa kisi ko nahi socha.",
+      "visual": "Sita half-length, palms joined, chin level, steady. Card text: Ram ke siwa koi nahi.",
+      "beat_word": "socha"
+    },
+    {
+      "say": "तीसरा पड़ाव, उन्होंने कहा, अगर यह सच है तो धरती मुझे अपना ले।",
+      "cap": "Teesra padaav, unhone kaha, agar yeh sach hai toh dharti mujhe apna le.",
+      "visual": "Sita looks down, one hand on her chest, a thin gold line in the stone. Card text: Agar yeh sach hai.",
+      "beat_word": "le"
+    },
+    {
+      "say": "धरती से सिंहासन उठा, और धरती देवी ने सीता को बाँहों में लेकर बिठा लिया।",
+      "cap": "Dharti se singhasan utha, aur dharti devi ne Sita ko baahon mein lekar bitha liya.",
+      "visual": "Gold throne on naga hoods, Earth goddess seats Sita; petals fall; both furrow and throne in one gold line. Card text: Dharti ki godi.",
+      "beat_word": "liya"
+    },
+    {
+      "say": "परंपराओं में ब्योरे अलग हैं, पर वाल्मीकि यही लिखते हैं, और चक्र पूरा हुआ।",
+      "cap": "Paramparaon mein byore alag hain, par Valmiki yahi likhte hain, aur chakra poora hua.",
+      "visual": "A gold circle drawn from field to throne to field, a small lamp in the middle. Card text: Chakra poora.",
+      "beat_word": "poora"
+    },
+    {
+      "say": "रोज़ एक मिनट। कल से बेहतर।",
+      "cap": "Roz 1 minute. Kal se behtar.",
+      "visual": "No people. A small diya on a stone ledge at dawn, below the shared EndCard block (clear y 560 to 1080). No card text.",
+      "beat_word": "behtar"
+    }
+  ],
+  "hook_type": "question",
+  "topic": "ramayan",
+  "lane": "Epic stories",
+  "goal": "none",
+  "cta": "",
+  "features": {
+    "frame0": true
+  },
+  "engine": "epic-mini",
+  "voice": {
+    "engine": "gemini_or_edge",
+    "name": "auto",
+    "fallback": "hi-IN-MadhurNeural"
+  },
+  "visual_tags": [
+    "ramayan"
+  ]
+}

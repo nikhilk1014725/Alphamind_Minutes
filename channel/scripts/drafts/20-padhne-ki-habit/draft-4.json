@@ -1,0 +1,64 @@
+{
+ "id": "20-padhne-ki-habit",
+ "draft": 4,
+ "angle": "after a missed day",
+ "hook_type": "claim",
+ "hook_alt": [
+  "Padhne ki habit kitaab dikhne se shuru hoti hai.",
+  "Ek chhota badlav, aur kitaab khud khulne lagegi."
+ ],
+ "title": "Din Chhoota Toh Kya",
+ "topic": "self-growth",
+ "idea": "Idea: after a missed day just open the book where you left it; our own opinion.",
+ "facts": "no numbers; worded as opinion (bank R2, research-2026-10-31 row 2)",
+ "lines": [
+  {
+   "say": "एक दिन पढ़ना छूट गया, तो सब खत्म नहीं होता।",
+   "cap": "Ek din padhna chhoot gaya, toh sab khatam nahi hota.",
+   "visual": "A calendar with one empty day, the rest of the days still full.",
+   "beat_word": "chhoot"
+  },
+  {
+   "say": "अक्सर लोग रुक जाते हैं क्योंकि वो शुरू से गिनने लगते हैं।",
+   "cap": "Aksar log ruk jaate hain kyunki wo shuru se ginne lagte hain.",
+   "visual": "A person wiping a chalkboard tally back to zero.",
+   "beat_word": "ginne"
+  },
+  {
+   "say": "किताब वहीं खुली है जहाँ आपने छोड़ी थी।",
+   "cap": "Kitaab wahin khuli hai jahan aapne chhodi thi.",
+   "visual": "A book lying open on a desk exactly where the reader left it.",
+   "beat_word": "wahin"
+  },
+  {
+   "say": "बुकमार्क वहीं रखा है, बस किताब खोलिए।",
+   "cap": "Bookmark wahin rakha hai, bas kitaab kholiye.",
+   "visual": "A red bookmark sticking out of the middle of a book.",
+   "beat_word": "Bookmark"
+  },
+  {
+   "say": "छूटा हुआ दिन हिसाब से निकाल दीजिए।",
+   "cap": "Chhoota hua din hisaab se nikaal dijiye.",
+   "visual": "A hand rubbing out one cross from a habit grid.",
+   "beat_word": "nikaal"
+  },
+  {
+   "say": "कल का पन्ना कल का था, आज का आज का।",
+   "cap": "Kal ka panna kal ka tha, aaj ka aaj ka.",
+   "visual": "Yesterday's page turning over to reveal today's fresh page.",
+   "beat_word": "aaj"
+  },
+  {
+   "say": "Tip: बुकमार्क को किताब के ऊपर रखिए, ताकि वापसी आसान हो।",
+   "cap": "Tip: bookmark ko kitaab ke upar rakhiye, taaki wapsi aasaan ho.",
+   "visual": "A bookmark sitting on top of a closed book like a flag.",
+   "beat_word": "wapsi"
+  },
+  {
+   "say": "रोज़ 1 मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "End card.",
+   "beat_word": "behtar"
+  }
+ ]
+}

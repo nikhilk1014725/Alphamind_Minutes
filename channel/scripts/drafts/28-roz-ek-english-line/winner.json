@@ -1,0 +1,24 @@
+{
+ "id": "28-roz-ek-english-line",
+ "draft": 3,
+ "angle": "three small steps",
+ "hook_type": "promise",
+ "hook_alt": ["Roz English bolna shuru karna hai, par kahan se?", "Bada plan nahi chahiye, sirf teen chhote kadam."],
+ "title": "Teen kadam: roz ek English line, 10 second",
+ "topic": "self-growth",
+ "goal": "none",
+ "cta": "",
+ "idea": "Three small steps for one English line a day: pick a moment that already happens, make one line about it, say it out loud for 10 seconds (research 2026-11-01 row 6; our own method, not a phrase list).",
+ "facts": "No statistics. '10 second' is our own suggested length (research 2026-11-01 row 6), not a measured result. The three steps are our own list, not a study. The anchors (brush, chai) and 'I am brushing my teeth.' are everyday examples. No claim of fluency, jobs or income. 'Mere hisaab se' marks opinion.",
+ "features": {"frame0": true},
+ "lines": [
+  {"say": "तीन छोटे कदम, और रोज़ एक इंग्लिश लाइन, दस सेकंड में।", "cap": "Teen chhote kadam, aur roz ek English line, 10 second mein.", "visual": "Three tall cards in a row labelled 'Pehla', 'Dusra' and 'Teesra': a tea cup, a speech bubble with a short English line in it, and a stopwatch. All three drawn full at frame 0.", "beat_word": "kadam"},
+  {"say": "पहला कदम: एक ऐसा पल चुनिए जो रोज़ होता है।", "cap": "Pehla kadam: ek aisa pal chuniye jo roz hota hai.", "visual": "A row of small daily icons (tea cup, toothbrush, bus stop), the toothbrush ringed in green, a sun rising behind them.", "beat_word": "roz"},
+  {"say": "जैसे ब्रश करते वक़्त, या चाय बनाते वक़्त।", "cap": "Jaise brush karte waqt, ya chai banate waqt.", "visual": "The toothbrush and the tea cup lift out of the row, each with a small green tick.", "beat_word": "waqt"},
+  {"say": "दूसरा कदम: उस पल की एक लाइन बनाइए, इंग्लिश में।", "cap": "Dusra kadam: us pal ki ek line banaiye, English mein.", "visual": "Card 'Dusra' flips open to show a speech bubble with an empty line; a pencil writes a short line in it.", "beat_word": "English"},
+  {"say": "ब्रश करते वक़्त: आई एम ब्रशिंग माय टीथ।", "cap": "Brush karte waqt: I am brushing my teeth.", "visual": "Inside the bubble the line reads 'I am brushing my teeth.' in neat letters, a toothbrush beside it.", "beat_word": "teeth"},
+  {"say": "तीसरा कदम: दस सेकंड तक, ज़ोर से बोलिए। बस।", "cap": "Teesra kadam: 10 second tak, zor se boliye. Bas.", "visual": "Card 'Teesra' shows a stopwatch running from 10 to zero, sound waves from a mouth, a green tick at the end.", "beat_word": "zor"},
+  {"say": "मेरे हिसाब से, तीन कदम रोज़, यही असली शुरुआत है।", "cap": "Mere hisaab se, teen kadam roz, yahi asli shuruaat hai.", "visual": "Three cards stack into a small staircase; a person climbs the first step with the path ahead lit.", "beat_word": "shuruaat"},
+  {"say": "रोज़ एक मिनट। कल से बेहतर।", "cap": "Roz 1 minute. Kal se behtar.", "visual": "End card.", "beat_word": "behtar"}
+ ]
+}

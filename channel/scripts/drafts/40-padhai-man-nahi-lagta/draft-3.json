@@ -1,0 +1,69 @@
+{
+ "id": "40-padhai-man-nahi-lagta",
+ "draft": 3,
+ "angle": "before and after",
+ "hook_type": "question",
+ "hook_alt": [
+  "Padhne baithe, aur pehle hi phone utha liya?",
+  "Man nahi hai toh pehle paanch minute yeh karein"
+ ],
+ "title": "Padhne Baithe Aur Phone Utha Liya? Aisa Karke Dekhiye",
+ "topic": "study",
+ "goal": "none",
+ "cta": "",
+ "idea": "Research 2026-11-09 #5: what to do in the first 5 minutes when padhai mein man nahi lagta. About starting, not the daily habit of video 20.",
+ "facts": "no numbers; worded as opinion (our own steps, no study-result claims). Timer length of 5 minutes is our own suggestion, not a measured figure.",
+ "features": {
+  "frame0": true
+ },
+ "lines": [
+  {
+   "say": "पढ़ने बैठे, और पहले ही फ़ोन उठा लिया?",
+   "cap": "Padhne baithe, aur pehle hi phone utha liya?",
+   "visual": "A messy desk: scattered notes, a glowing phone in hand, the book pushed to the corner.",
+   "beat_word": "phone"
+  },
+  {
+   "say": "पहले ऐसा होता है: स्क्रॉल, स्क्रॉल, फिर थकान।",
+   "cap": "Pehle aisa hota hai: scroll, scroll, phir thakaan.",
+   "visual": "Thumb scrolling endlessly on a phone while the student's eyes droop.",
+   "beat_word": "scroll"
+  },
+  {
+   "say": "अब ये आज़माइए। पहला: मेज़ पर सिर्फ़ किताब और पेन रखिए।",
+   "cap": "Ab ye aazmaiye. Pehla: mez par sirf kitab aur pen rakhiye.",
+   "visual": "The same desk cleared: only a book and one pen remain, the rest swept aside.",
+   "beat_word": "pen"
+  },
+  {
+   "say": "दूसरा: एक छोटा टॉपिक चुनिए, पूरा सिलेबस नहीं।",
+   "cap": "Doosra: ek chhota topic chuniye, poora syllabus nahin.",
+   "visual": "A thick syllabus list with a single topic ticked in a bright box.",
+   "beat_word": "topic"
+  },
+  {
+   "say": "तीसरा: उस टॉपिक का पहला सवाल कॉपी में लिखिए।",
+   "cap": "Teesra: us topic ka pehla sawaal copy mein likhiye.",
+   "visual": "A hand copying the first question onto a clean notebook page.",
+   "beat_word": "likhiye"
+  },
+  {
+   "say": "बस, अब पाँच मिनट वही सवाल हल कीजिए।",
+   "cap": "Bas, ab paanch minute wahi sawaal hal kijiye.",
+   "visual": "The student solving the question, pencil moving, calm face.",
+   "beat_word": "sawaal"
+  },
+  {
+   "say": "मेरी राय में, लिखना शुरू करना ही शुरुआत है।",
+   "cap": "Meri raay mein, likhna shuru karna hi shuruaat hai.",
+   "visual": "The notebook with the first line written, a pencil resting on it, soft light.",
+   "beat_word": "shuruaat"
+  },
+  {
+   "say": "रोज़ 1 मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "End card.",
+   "beat_word": "behtar"
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "id": "30-sita-agni-pariksha",
+ "draft": 2,
+ "angle": "myth versus what the text says",
+ "hook_type": "question",
+ "hook_alt": [
+  "Aam kahani aur Valmiki ka paath, ek jagah alag hai.",
+  "Teen baatein jo Valmiki ke paath mein likhi hain."
+ ],
+ "title": "Agni pariksha mein asal mein kya hua tha?",
+ "topic": "ramayan",
+ "lane": "Epic stories",
+ "goal": "none",
+ "cta": "",
+ "idea": "Epic stories tracker R16: the common retelling ('Ram sent Sita into the fire') against what Valmiki's Yuddha Kanda says about who asked for the pyre. Owner approved 2026-11-03.",
+ "facts": "Source: Valmiki Ramayana, Yuddha Kanda, read by the scripter on 2026-11-05 at valmikiramayan.net (K.M.K. Murthy translation; sarga.verse as on that site; check the printed edition before any public post; some editions number or order sargas differently). Facts used: Sita herself asks Lakshman to build the pyre (6.116.17-19); Lakshman builds it, reading Ram's wish from his face (6.116.21); she walks around Ram and prays before entering (6.116.23-29); Agni brings her out unharmed and speaks for her purity (6.118.1-10); Ram says the fire was so the three worlds would be convinced (6.118.13-17). The 'common retelling' line is the scripter's own summary of how the story is often told, worded as 'aksar'; not a measured claim, not verified. Opinion lines are marked 'mere hisaab se'. Wording: told as tradition, no judgement on anyone, Sita keeps her dignity, Ram's harsh words are summarised not quoted, no body shown, flames are shown as a calm glow. No numbers used.",
+ "features": {
+  "frame0": true
+ },
+ "voice": {
+  "engine": "gemini_or_edge",
+  "name": "auto",
+  "fallback": "hi-IN-MadhurNeural"
+ },
+ "visual_tags": [
+  "ramayan"
+ ],
+ "lines": [
+  {
+   "say": "अग्नि परीक्षा में असल में क्या हुआ था?",
+   "cap": "Agni pariksha mein asal mein kya hua tha?",
+   "visual": "Frame 0 cover: split card. Left half: a pyre with a faint question mark. Right half: a palm-leaf page showing Sanskrit-style lines. Card text: Agni pariksha: asal mein kya hua?",
+   "beat_word": "asal"
+  },
+  {
+   "say": "अक्सर सुना जाता है कि राम ने सीता को आग में भेजा।",
+   "cap": "Aksar suna jaata hai ki Ram ne Sita ko aag mein bheja.",
+   "visual": "Speech bubble over a retold-story crowd: Ram pointing at a fire. Card text: Aksar suna: Ram ne bheja.",
+   "beat_word": "bheja"
+  },
+  {
+   "say": "वाल्मीकि के पाठ में, चिता सीता ने खुद लक्ष्मण से माँगी थी।",
+   "cap": "Valmiki ke paath mein, chita Sita ne khud Lakshman se maangi thi.",
+   "visual": "Palm-leaf page opens; Sita faces Lakshman, palm open. Card text: Chita Sita ne khud maangi.",
+   "beat_word": "maangi"
+  },
+  {
+   "say": "वे बोलीं कि झूठे इल्ज़ाम के बाद, अब मैं जीना नहीं चाहती।",
+   "cap": "Woh boli ki jhoothe ilzaam ke baad, ab main jeena nahi chahti.",
+   "visual": "Sita, head high, hand on her chest. Card text: Jhootha ilzaam.",
+   "beat_word": "chahti"
+  },
+  {
+   "say": "लक्ष्मण ने राम के चेहरे से उनकी इच्छा पढ़ी, और चिता तैयार की।",
+   "cap": "Lakshman ne Ram ke chehre se unki ichchha padhi, aur chita taiyar ki.",
+   "visual": "Lakshman looks at Ram's face then stacks wood. Card text: Chita taiyar.",
+   "beat_word": "taiyar"
+  },
+  {
+   "say": "सीता ने राम की परिक्रमा की, देवताओं को प्रणाम किया, और अग्नि में उतरीं।",
+   "cap": "Sita ne Ram ki parikrama ki, devtaon ko pranaam kiya, aur agni mein utri.",
+   "visual": "Sita circles Ram once, bows, steps to the glow. Card text: Parikrama, pranaam.",
+   "beat_word": "utri"
+  },
+  {
+   "say": "अग्नि उन्हें बिना जले वापस लाए, और बोले, यह निष्पाप हैं।",
+   "cap": "Agni unhe bina jale waapas laaye, aur bole, yeh nishpaap hain.",
+   "visual": "Agni carries Sita out, garland untouched. Card text: Nishpaap.",
+   "beat_word": "hain"
+  },
+  {
+   "say": "राम बोले, तीनों लोकों को विश्वास दिलाने के लिए यह ज़रूरी था।",
+   "cap": "Ram bole, teeno lokon ko vishwas dilane ke liye yeh zaroori tha.",
+   "visual": "Ram beside Sita, three small world icons glow. Card text: Teeno lok.",
+   "beat_word": "tha"
+  },
+  {
+   "say": "मेरे हिसाब से, यह कहानी सीता की शुद्धता की गवाही की है।",
+   "cap": "Mere hisaab se, yeh kahani Sita ki shuddhta ki gawahi ki hai.",
+   "visual": "Mitra opens a palm; a steady lamp glows beside Sita's name. Card text: Mere hisaab se.",
+   "beat_word": "gawahi"
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "Shared end card over a small oil lamp burning steadily on a stone ledge at dusk; Mitra waves. Shared EndCard, lamp kept clear of the block.",
+   "beat_word": "behtar"
+  }
+ ]
+}

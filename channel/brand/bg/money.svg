@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <defs><linearGradient id="g4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07170F"/><stop offset="1" stop-color="#0B1020"/></linearGradient>
+  <pattern id="g4p" width="90" height="90" patternUnits="userSpaceOnUse"><path d="M90 0 H0 V90" fill="none" stroke="#2BD97C" stroke-opacity=".07" stroke-width="2"/></pattern></defs>
+  <rect width="1080" height="1920" fill="url(#g4)"/><rect width="1080" height="1920" fill="url(#g4p)"/>
+  <polyline points="60,1700 260,1560 420,1620 600,1400 780,1460 1020,1160" fill="none" stroke="#2BD97C" stroke-opacity=".30" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="540" y="200" text-anchor="middle" font-family="Avenir Next, Helvetica Neue, Arial" font-weight="800" font-size="44" fill="#2BD97C" letter-spacing="6">MONEY &amp; CAREER</text>
+</svg>

@@ -1,0 +1,119 @@
+<title>Job Schedule Board</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: summary tiles, one 24-hour lane chart for daily jobs, then a full table. Cool slate ground, one signal colour for uploads. */
+:root{
+  --bg:#f3f5f7; --panel:#ffffff; --ink:#16212b; --mute:#5a6874; --line:#d9e0e6;
+  --upload:#d9480f; --daily:#1c6e8c; --weekly:#5b4bb7; --once:#8a949d;
+  --ok:#2b8a3e; --warn:#b7791f;
+  --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#10171d; --panel:#18222a; --ink:#e6edf2; --mute:#97a5b1; --line:#2a3742;
+  --upload:#ff8a4c; --daily:#58b4d4; --weekly:#a99cf0; --once:#7d8993;
+  --ok:#69c27b; --warn:#e0b04f; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#10171d; --panel:#18222a; --ink:#e6edf2; --mute:#97a5b1; --line:#2a3742;
+  --upload:#ff8a4c; --daily:#58b4d4; --weekly:#a99cf0; --once:#7d8993;
+  --ok:#69c27b; --warn:#e0b04f; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.5;
+  padding-block:28px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:900px;margin:0 auto;display:flex;flex-direction:column;gap:28px}
+h1{font-size:28px;line-height:1.15;margin:0;text-wrap:balance;font-weight:600}
+h2{font-size:13px;letter-spacing:.09em;text-transform:uppercase;margin:0 0 12px;color:var(--mute);font-weight:600}
+p{margin:0}
+.sub{color:var(--mute);margin-top:6px;max-width:62ch}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.tile{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:14px 16px;min-width:0}
+.tile b{display:block;font-family:var(--mono);font-size:34px;font-weight:500;line-height:1.1;font-variant-numeric:tabular-nums}
+.tile span{display:block;color:var(--mute);font-size:13px;margin-top:4px}
+.tile.hero b{color:var(--upload)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:16px}
+.axis,.lane{display:grid;grid-template-columns:130px 1fr;gap:12px;align-items:center}
+.axis{color:var(--mute);font-family:var(--mono);font-size:11px;margin-bottom:6px}
+.ticks{position:relative;height:16px}
+.ticks i{position:absolute;transform:translateX(-50%);font-style:normal}
+.ticks i:first-child{transform:none}
+.ticks i:last-child{transform:translateX(-100%)}
+.lane{padding:9px 0;border-top:1px solid var(--line)}
+.lane .nm{font-size:13px;font-weight:500;min-width:0;overflow-wrap:anywhere}
+.track{position:relative;height:24px;background:
+  repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px 12.5%);border-bottom:1px solid var(--line)}
+.dot{position:absolute;top:50%;width:14px;height:14px;border-radius:50%;transform:translate(-50%,-50%);background:var(--c)}
+.dot em{position:absolute;left:20px;top:50%;transform:translateY(-50%);font:500 12px var(--mono);font-style:normal;white-space:nowrap;color:var(--ink)}
+.dot.flip em{left:auto;right:20px}
+.note{margin-top:10px;color:var(--mute);font-size:13px}
+.tablewrap{overflow-x:auto;background:var(--panel);border:1px solid var(--line);border-radius:6px}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:14px}
+th{text-align:left;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);padding:10px 12px;border-bottom:1px solid var(--line);font-weight:600}
+td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+.tag{display:inline-block;font:500 12px var(--mono);padding:2px 8px;border-radius:3px;border:1px solid var(--c);color:var(--c);white-space:nowrap}
+.mono{font-family:var(--mono);font-size:13px;white-space:nowrap}
+.mute{color:var(--mute)}
+.ok{color:var(--ok)}.warn{color:var(--warn)}
+</style>
+
+<div class="wrap">
+<header>
+  <h1>14 jobs are scheduled for AlphaMind Minutes</h1>
+  <p class="sub">Updated Nov 1, 2026, 12:10 PM IST. 10 repeat. 4 run once. 4 of the 14 are session jobs (2 upload, 2 builder), and they stop when the Claude session closes. Your laptop is on about 10 AM to 11:30 PM.</p>
+</header>
+
+<section class="tiles" aria-label="Counts">
+  <div class="tile hero"><b>14</b><span>jobs in total</span></div>
+  <div class="tile"><b>10</b><span>of 14 repeat</span></div>
+  <div class="tile"><b>4</b><span>of 14 run once</span></div>
+  <div class="tile hero"><b>2</b><span>upload jobs, 12:30 PM and 7:00 PM</span></div>
+  <div class="tile"><b>12</b><span>posts a day: 4 videos on 3 platforms</span></div>
+</section>
+
+<section>
+  <h2>A normal day, in IST</h2>
+  <div class="panel">
+    <div class="axis"><span></span><div class="ticks">
+      <i style="left:0">12 AM</i><i style="left:25%">6 AM</i><i style="left:50%">12 PM</i><i style="left:75%">6 PM</i><i style="left:100%">12 AM</i></div></div>
+    <div class="lane"><div class="nm">Builder, morning</div><div class="track"><span class="dot" style="--c:var(--daily);left:42.97%"><em>10:07 AM, 2 videos</em></span></div></div>
+    <div class="lane"><div class="nm">Upload, noon slot</div><div class="track"><span class="dot" style="--c:var(--upload);left:52.08%"><em>12:30 PM, 2 videos</em></span></div></div>
+    <div class="lane"><div class="nm">Builder, afternoon</div><div class="track"><span class="dot" style="--c:var(--daily);left:65.76%"><em>3:37 PM, 2 videos</em></span></div></div>
+    <div class="lane"><div class="nm">Upload, evening slot</div><div class="track"><span class="dot" style="--c:var(--upload);left:79.17%"><em>7:00 PM, 2 videos</em></span></div></div>
+    <div class="lane"><div class="nm">Daily stats</div><div class="track"><span class="dot" style="--c:var(--daily);left:89.79%"><em>about 9:33 PM</em></span></div></div>
+    <div class="lane"><div class="nm">Creative ideas</div><div class="track"><span class="dot flip" style="--c:var(--daily);left:93.19%"><em>about 10:23 PM</em></span></div></div>
+    <div class="lane"><div class="nm">Old nightly builder</div><div class="track"><span class="dot flip" style="--c:var(--daily);left:97.92%"><em>about 11:30 PM, pause it</em></span></div></div>
+    <p class="note">The scheduler can start a session job up to 30 minutes late. Today the 12:30 PM upload may begin at 1:00 PM, the afternoon builder at 4:07 PM and the 7:00 PM upload at 7:30 PM.</p>
+  </div>
+</section>
+
+<section>
+  <h2>All 14 jobs</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Job</th><th>Kind</th><th>When (IST)</th><th>What it does</th><th>State</th></tr></thead>
+    <tbody>
+      <tr><td>Upload, 12:30 PM</td><td><span class="tag" style="--c:var(--upload)">repeats</span></td><td class="mono">12:30 PM daily from today</td><td>Posts the next 2 videos on YouTube, Instagram and Facebook</td><td class="warn">Session only, expires in 7 days</td></tr>
+      <tr><td>Upload, 7:00 PM</td><td><span class="tag" style="--c:var(--upload)">repeats</span></td><td class="mono">7:00 PM daily from today</td><td>Same, for the evening slot</td><td class="warn">Session only, expires in 7 days</td></tr>
+      <tr><td>Builder, 10:07 AM</td><td><span class="tag" style="--c:var(--daily)">repeats</span></td><td class="mono">10:07 AM daily from tomorrow</td><td>Picks the best topics itself and builds 2 videos up to ready/</td><td class="warn">Session only, expires in 7 days</td></tr>
+      <tr><td>Builder, 3:37 PM</td><td><span class="tag" style="--c:var(--daily)">repeats</span></td><td class="mono">3:37 PM daily from today</td><td>Same, for the afternoon run</td><td class="warn">Session only, expires in 7 days</td></tr>
+      <tr><td>growth-daily-stats</td><td><span class="tag" style="--c:var(--daily)">repeats</span></td><td class="mono">about 9:33 PM daily</td><td>Logs views for Shorts at 2 h, 48 h and 7 days</td><td class="ok">Saved</td></tr>
+      <tr><td>creative-daily-ideas</td><td><span class="tag" style="--c:var(--daily)">repeats</span></td><td class="mono">about 10:23 PM daily</td><td>Writes reach ideas from the stats</td><td class="ok">Saved</td></tr>
+      <tr><td>pipeline-builder</td><td><span class="tag" style="--c:var(--daily)">repeats</span></td><td class="mono">about 11:30 PM daily</td><td>Old nightly builder. Pause it in the Claude app, or it doubles the builds</td><td class="warn">Saved, should be paused</td></tr>
+      <tr><td>growth-monday-plan</td><td><span class="tag" style="--c:var(--weekly)">weekly</span></td><td class="mono">Mon, about 9:05 AM</td><td>Writes the week's brief and its one test</td><td class="ok">Saved</td></tr>
+      <tr><td>research-weekly-topics</td><td><span class="tag" style="--c:var(--weekly)">weekly</span></td><td class="mono">Sun, about 7:30 PM</td><td>Ranks new topics</td><td class="ok">Saved</td></tr>
+      <tr><td>growth-sunday-report</td><td><span class="tag" style="--c:var(--weekly)">weekly</span></td><td class="mono">Sunday, time not found</td><td>Weekly report to you</td><td class="ok">Saved</td></tr>
+      <tr><td>post-video-17-all-platforms</td><td><span class="tag" style="--c:var(--once)">once</span></td><td class="mono">Nov 1, 8:30 PM</td><td>Posts video 17 on YouTube, retries Facebook for video 12</td><td class="ok">Waiting</td></tr>
+      <tr><td>facebook-reels-upload-1240</td><td><span class="tag" style="--c:var(--once)">once</span></td><td class="mono">Oct 31, 12:40 PM</td><td>Posted videos 05, 13 and 14 on Facebook</td><td class="mute">Ran Oct 31</td></tr>
+      <tr><td>manager-stats-snapshot-all</td><td><span class="tag" style="--c:var(--once)">once</span></td><td class="mono">Oct 31, evening</td><td>Read-only numbers snapshot for every public video</td><td class="mute">Ran Oct 31</td></tr>
+      <tr><td>gemini-voice-first-real-test</td><td><span class="tag" style="--c:var(--once)">once</span></td><td class="mono">Oct 31</td><td>One Gemini voice test on video 14's script</td><td class="mute">Not checked</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">The 10 saved jobs (the 4 session jobs are not saved) are the folders in <span class="mono">~/.claude/scheduled-tasks</span>. Times come from the job files and agent notes. The Claude app's own schedule list was not read, so a saved job can be paused there without showing here.</p>
+</section>
+
+<section>
+  <h2>Upload stock check</h2>
+  <div class="panel">
+    <p><strong>4 videos a day empties the queue in about 2 days.</strong> The queue is #09, #10, #15, then #16, which has no metadata. The line stops there until its metadata exists.</p>
+  </div>
+</section>
+</div>

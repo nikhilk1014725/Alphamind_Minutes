@@ -1,0 +1,64 @@
+{
+ "id": "21-student-ka-pehla-ai-kaam",
+ "draft": 4,
+ "angle": "before and after",
+ "hook_type": "claim",
+ "hook_alt": [
+  "Pehle kaam ke liye bada course zaroori nahi.",
+  "Teen kadam mein apna pehla chhota AI kaam shuru kijiye."
+ ],
+ "title": "Kuch Bhi Kar Leta Hoon Se Aage",
+ "topic": "ai",
+ "idea": "Student ka pehla AI wala chhota kaam: ek chhoti skill, ek namuna, ek insaan. Steps, not money (research-2026-10-31 3B, our words).",
+ "facts": "No numbers, no income or earning claim. Idea from research-2026-10-31 section 3B; steps are our own opinion, worded as opinion ('aksar', 'meri raay'). Examples (notes to slides, poster text) are made-up everyday examples, not real cases. Not verified against any outside source.",
+ "lines": [
+  {
+   "say": "मैं कुछ भी कर लेता हूँ, यह लाइन काम नहीं दिलाती।",
+   "cap": "Main kuch bhi kar leta hoon, ye line kaam nahi dilati.",
+   "visual": "A student at a laptop with a phone showing a vague message and no reply.",
+   "beat_word": "line"
+  },
+  {
+   "say": "पहले: साफ़ नहीं बताया कि आप क्या करते हैं।",
+   "cap": "Pehle: saaf nahi bataya ki aap kya karte hain.",
+   "visual": "Left half of the screen: a foggy cloud over the student's face, a question mark.",
+   "beat_word": "Pehle"
+  },
+  {
+   "say": "बाद में: मैं नोट्स को साफ़ स्लाइड बनाता हूँ।",
+   "cap": "Baad mein: main notes ko saaf slides banata hoon.",
+   "visual": "Right half: the student holding a neat slide, a clear sentence under it.",
+   "beat_word": "slides"
+  },
+  {
+   "say": "वही इंसान है, बस काम एक वाक्य में बँध गया।",
+   "cap": "Wahi insaan hai, bas kaam ek vaakya mein bandh gaya.",
+   "visual": "The two halves meet with the same student, one line of text between them.",
+   "beat_word": "vaakya"
+  },
+  {
+   "say": "साथ में एक नमूना लगाइए, जो AI की मदद से बना हो।",
+   "cap": "Saath mein ek namuna lagaiye, jo AI ki madad se bana ho.",
+   "visual": "Bolt attaches a sample slide to the phone message.",
+   "beat_word": "namuna"
+  },
+  {
+   "say": "अब सामने वाले को समझने में समय नहीं लगता।",
+   "cap": "Ab saamne wale ko samajhne mein samay nahi lagta.",
+   "visual": "A small chat on the phone: the other person replies with a thumbs up.",
+   "beat_word": "samajhne"
+  },
+  {
+   "say": "Tip: आज अपना काम एक वाक्य में लिखिए।",
+   "cap": "Tip: aaj apna kaam ek vaakya mein likhiye.",
+   "visual": "A hand writing one sentence on a card at sunrise.",
+   "beat_word": "vaakya"
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "End card.",
+   "beat_word": "behtar"
+  }
+ ]
+}

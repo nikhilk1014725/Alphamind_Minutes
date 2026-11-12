@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//AlphaMind Minutes//Scheduled jobs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AlphaMind Minutes jobs
+X-WR-TIMEZONE:Asia/Kolkata
+BEGIN:VTIMEZONE
+TZID:Asia/Kolkata
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0530
+TZOFFSETTO:+0530
+TZNAME:IST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:upload-1230@alphaminds
+DTSTAMP:20261102T040000Z
+DTSTART;TZID=Asia/Kolkata:20261102T123000
+DURATION:PT60M
+RRULE:FREQ=DAILY
+SUMMARY:AlphaMind: upload videos (12:30 PM slot)
+DESCRIPTION:Daily upload job (runbook channel/agents/daily-upload-job.md). Posts the next videos in queue order on YouTube\, Instagram and Facebook. Owner rate change 2026-11-02: drop to 2 a day. Needs the Claude app open and Edge signed in.
+END:VEVENT
+BEGIN:VEVENT
+UID:upload-1900@alphaminds
+DTSTAMP:20261102T040000Z
+DTSTART;TZID=Asia/Kolkata:20261102T190000
+DURATION:PT60M
+RRULE:FREQ=DAILY
+SUMMARY:AlphaMind: upload videos (7:00 PM slot)
+DESCRIPTION:Daily upload job (runbook channel/agents/daily-upload-job.md). Posts the next videos in queue order on YouTube\, Instagram and Facebook. Owner rate change 2026-11-02: drop to 2 a day. Needs the Claude app open and Edge signed in.
+END:VEVENT
+BEGIN:VEVENT
+UID:growth-daily-stats@alphaminds
+DTSTAMP:20261102T040000Z
+DTSTART;TZID=Asia/Kolkata:20261102T213000
+DURATION:PT30M
+RRULE:FREQ=DAILY
+SUMMARY:AlphaMind: daily stats (YouTube + Instagram)
+DESCRIPTION:Job growth-daily-stats. Logs YouTube and Instagram numbers for each posted Short that is 2 h\, 48 h or 7 days old. Runs a few minutes after the start time.
+END:VEVENT
+BEGIN:VEVENT
+UID:creative-daily-ideas@alphaminds
+DTSTAMP:20261102T040000Z
+DTSTART;TZID=Asia/Kolkata:20261102T222000
+DURATION:PT30M
+RRULE:FREQ=DAILY
+SUMMARY:AlphaMind: creative manager daily ideas
+DESCRIPTION:Job creative-daily-ideas. Reads the daily numbers and writes reach ideas per platform. Output: channel/creative/ideas-DATE.md. Review it in the next chat.
+END:VEVENT
+BEGIN:VEVENT
+UID:pipeline-builder@alphaminds
+DTSTART;TZID=Asia/Kolkata:20261102T233000
+DTSTAMP:20261102T040000Z
+DURATION:PT60M
+RRULE:FREQ=DAILY
+SUMMARY:AlphaMind: pipeline builder (scripts, build, audit)
+DESCRIPTION:Job pipeline-builder. Moves approved videos through scripter\, script auditor\, editor build and video audit. One heavy step per run. Keep the laptop awake and on.
+END:VEVENT
+BEGIN:VEVENT
+UID:growth-monday-plan@alphaminds
+DTSTAMP:20261102T040000Z
+DTSTART;TZID=Asia/Kolkata:20261109T090000
+DURATION:PT30M
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:AlphaMind: Monday plan
+DESCRIPTION:Job growth-monday-plan. Reads last week's numbers\, picks the one change\, writes the week brief (channel/metadata/weekNN-brief.md). Owner decisions needed.
+END:VEVENT
+BEGIN:VEVENT
+UID:growth-sunday-report@alphaminds
+DTSTAMP:20261102T040000Z
+DTSTART;TZID=Asia/Kolkata:20261108T180000
+DURATION:PT30M
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:AlphaMind: Sunday growth report
+DESCRIPTION:Job growth-sunday-report. Weekly report to the owner: what moved on YouTube and Instagram\, what did not\, next week's one change.
+END:VEVENT
+BEGIN:VEVENT
+UID:research-weekly-topics@alphaminds
+DTSTAMP:20261102T040000Z
+DTSTART;TZID=Asia/Kolkata:20261108T193000
+DURATION:PT30M
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:AlphaMind: research weekly topics
+DESCRIPTION:Job research-weekly-topics. Finds topics with proof of demand\, ranks them\, adds the top 5 to the idea bank.
+END:VEVENT
+END:VCALENDAR

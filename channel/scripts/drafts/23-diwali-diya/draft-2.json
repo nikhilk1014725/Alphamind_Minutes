@@ -1,0 +1,66 @@
+{
+ "id": "23-diwali-diya",
+ "draft": 2,
+ "angle": "myth versus what the tradition says: decoration or welcome",
+ "hook_type": "claim",
+ "hook_alt": [
+  "Kya Diwali ke diye sirf ghar sajane ke liye hain?",
+  "Is Diwali pehle diye ke saath ek chhota sankalp jodiye."
+ ],
+ "title": "Diwali Diya Sirf Sajawat Nahi",
+ "topic": "wisdom",
+ "goal": "none",
+ "cta": "",
+ "idea": "Common view (diyas are decoration) set against what the tradition says (a welcome, light over darkness), plus one small action (research-2026-11-01 row 4, our words).",
+ "facts": "No numbers, no date on screen (Diwali 2026 is 8 Nov per most panchang sources; no government list found, so lines say 'is Diwali'). Belief 1, worded 'maana jaata hai': diyas are lit on the new-moon (amavasya) night of Diwali to invite / welcome Lakshmi and help her find the way into homes (Britannica 'Diwali' print article https://www.britannica.com/print/article/166786; Al Jazeera 2023-11-11 rituals explainer). Belief 2, worded 'kaha jaata hai': the lamp stands for light winning over darkness (Royal Ontario Museum blog 'Good Over Evil: Diwali, Festival of Lights'; Wikipedia 'Diya (lamp)'). Read from web search snippets 2026-11-01, full pages not opened (Britannica returned 403). Practice varies by region and community. No history or science claim, no Ramayana story, no religion comparison, no firecracker or pollution claim, no quote or scripture. The small action at the end is our own suggestion (opinion), not part of the tradition. Family scenes are made-up everyday examples, not real people.",
+ "lines": [
+  {
+   "say": "दिया सिर्फ़ सजावट के लिए नहीं जलता, परंपरा कुछ और कहती है।",
+   "cap": "Diya sirf sajawat ke liye nahi jalta, parampara kuch aur kehti hai.",
+   "visual": "A row of diyas on a balcony; a 'sajawat' label above them gets crossed out softly.",
+   "beat_word": "parampara"
+  },
+  {
+   "say": "अक्सर लगता है, दिये बस घर सजाने के लिए हैं।",
+   "cap": "Aksar lagta hai, diye bas ghar sajane ke liye hain.",
+   "visual": "A home at night dressed with lights and rangoli, looking pretty from outside.",
+   "beat_word": "sajane"
+  },
+  {
+   "say": "परंपरा में दिया एक स्वागत है।",
+   "cap": "Parampara mein diya ek swagat hai.",
+   "visual": "A single diya on the doorstep, the door opening inward.",
+   "beat_word": "swagat"
+  },
+  {
+   "say": "माना जाता है, अमावस्या की रात दिया लक्ष्मी जी को रास्ता दिखाता है।",
+   "cap": "Maana jaata hai, amavasya ki raat diya Lakshmi ji ko raasta dikhata hai.",
+   "visual": "A moonless night sky over a lane; small diyas marking a glowing path up to one door.",
+   "beat_word": "raasta"
+  },
+  {
+   "say": "और कहा जाता है, ये अंधेरे पर रोशनी की जीत है।",
+   "cap": "Aur kaha jaata hai, yeh andhere par roshni ki jeet hai.",
+   "visual": "Darkness shrinking back from one flame until the whole frame is warm.",
+   "beat_word": "jeet"
+  },
+  {
+   "say": "तो सजावट बाद में, पहले इरादा।",
+   "cap": "Toh sajawat baad mein, pehle iraada.",
+   "visual": "The decorations fade back; the one diya at the door stays bright.",
+   "beat_word": "iraada"
+  },
+  {
+   "say": "इस दिवाली पहला दिया जलाते वक़्त, एक अच्छी आदत का संकल्प।",
+   "cap": "Is Diwali pehla diya jalate waqt, ek achhi aadat ka sankalp.",
+   "visual": "A young person lighting the first diya, eyes closed for a second, a small note 'ek achhi aadat' beside it.",
+   "beat_word": "sankalp"
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "End card.",
+   "beat_word": "behtar"
+  }
+ ]
+}

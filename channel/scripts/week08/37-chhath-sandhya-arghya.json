@@ -1,0 +1,127 @@
+{
+  "id": "37-chhath-sandhya-arghya",
+  "draft": 2,
+  "angle": "myth versus what is true",
+  "hook_type": "question",
+  "hook_alt": [
+    "Chhath ka teesra din subah nahi, shaam ka hai.",
+    "Ek minute mein Chhath ke teesre din ka sach aur myth."
+  ],
+  "title": "15 Nov: Chhath mein arghya sirf subah ka? Teesra din alag",
+  "topic": "wisdom",
+  "goal": "none",
+  "cta": "",
+  "idea": "Owner topic 2026-11-03 (Chhath Day 3, Sandhya Arghya), research 2026-11-03 row 1. Angle: a common belief first (opinion wording), then what day 3 is.",
+  "facts": "Owner-supplied list (source not named; not verified from an official page): Day 3 Sandhya Arghya, Sunday 15 November 2026: the main festival day; offerings are made to the setting sun at river ghats. Sahapedia (https://www.sahapedia.org/chhath-puja, read 2026-11-03) does NOT describe day 3 and does not name Sandhya Arghya, so it is not a source for any line. Numbers used: 3 (day 3), 15 and 2026 (date from the owner list). The myth line ('sirf subah', 'aksar log yahi sochte hain') is opinion wording, not sourced: it says what people often think. 'Shaam' (evening) is our word for the setting-sun time. No origin story, no health claim about the fast, no quote, no verse, no other number. Pictures are visual only.",
+  "features": {
+    "frame0": true
+  },
+  "lines": [
+    {
+      "say": "क्या छठ में अर्घ्य सिर्फ़ सुबह का होता है?",
+      "cap": "Kya Chhath mein arghya sirf subah ka hota hai?",
+      "visual": "Frame 0 premise: ghat stairs fill the stage; pale sunrise with ink X at the top (left); dusk sun half under the water line at the foot (right). Text band: Sirf subah? Narrator bottom-left, hand raised as a question.",
+      "beat_word": "subah",
+      "scene": "coast",
+      "cast": [],
+      "show": {
+        "kind": "cs_premise_stairs"
+      },
+      "mood": "+4%"
+    },
+    {
+      "say": "अक्सर लोग यही सोचते हैं, पर तीसरा दिन अलग है।",
+      "cap": "Aksar log yahi sochte hain, par teesra din alag hai.",
+      "visual": "Pale sunrise at the top of the stairs shrinks into a thought bubble over the narrator's head; on 'alag' the bubble pops and the dusk sun at the water line brightens. Text: Teesra din alag.",
+      "beat_word": "alag",
+      "scene": "coast",
+      "cast": [],
+      "show": {
+        "kind": "cs_thought_slide"
+      },
+      "mood": "+4%"
+    },
+    {
+      "say": "मिथक: सिर्फ़ सुबह। सच: तीसरा दिन, संध्या अर्घ्य, शाम का।",
+      "cap": "Myth: sirf subah. Sach: Din 3, Sandhya Arghya, shaam ka.",
+      "visual": "Split: MYTH tile (pale sunrise with ink X) and SACH tile (dusk sun at the stairs foot). Tiles slide in; SACH lights, MYTH dims. Text: Myth, Sach, Din 3: Sandhya Arghya.",
+      "beat_word": "sach",
+      "scene": "coast",
+      "cast": [],
+      "show": {
+        "kind": "cs_myth_sach"
+      },
+      "mood": "+4%"
+    },
+    {
+      "say": "यह अर्घ्य डूबते सूरज को दिया जाता है।",
+      "cap": "Yeh arghya doobte suraj ko diya jaata hai.",
+      "visual": "Macro of the water edge: dusk sun half-sunk on the water line; bamboo soop tilts toward the sun on 'doobte'; ripple ring. Text: Doobta suraj.",
+      "beat_word": "doobte",
+      "scene": "coast",
+      "cast": [],
+      "show": {
+        "kind": "cs_soop_dusk"
+      },
+      "mood": "+4%"
+    },
+    {
+      "say": "तारीख़ पंद्रह नवंबर, दो हज़ार छब्बीस, रविवार: छठ का मुख्य दिन।",
+      "cap": "Tareekh 15 November 2026, Sunday: Chhath ka main din.",
+      "visual": "'Main din' in big text over the dimmed ghat stairs; date pill 15 Nov slides in on 'main'. Narrator points up.",
+      "beat_word": "main",
+      "scene": "coast",
+      "cast": [],
+      "show": {
+        "kind": "cs_date_main"
+      },
+      "mood": "+4%"
+    },
+    {
+      "say": "जगह: नदी का घाट, जहाँ सीढ़ियाँ पानी तक जाती हैं।",
+      "cap": "Jagah: nadi ka ghat, seedhiyan paani tak.",
+      "visual": "Macro of the bottom ghat steps (about 1.6x); narrator steps down one step on 'ghat'; two ripple rings at the water line. Text: Ghat.",
+      "beat_word": "ghat",
+      "scene": "coast",
+      "cast": [],
+      "show": {
+        "kind": "cs_ghat_steps"
+      },
+      "mood": "+4%"
+    },
+    {
+      "say": "इसलिए तीसरा दिन शाम का है: डूबता सूरज, घाट, पानी।",
+      "cap": "Isliye teesra din shaam ka hai: doobta suraj, ghat, paani.",
+      "visual": "Stairs with the dusk sun near the water line; three labels (Doobta suraj, Ghat, Paani) light in turn with pointers; the sun sinks to the water on 'shaam'.",
+      "beat_word": "shaam",
+      "scene": "coast",
+      "cast": [],
+      "show": {
+        "kind": "cs_three_labels"
+      },
+      "mood": "+4%"
+    },
+    {
+      "say": "रोज़ एक मिनट। कल से बेहतर।",
+      "cap": "Roz 1 minute. Kal se behtar.",
+      "visual": "Dusk sun sinks under the water line; stairs dim to 40%; shared end card on top, unchanged.",
+      "beat_word": "behtar",
+      "scene": "coast",
+      "cast": [],
+      "show": {
+        "kind": "cs_sun_under_end"
+      },
+      "mood": "+22%"
+    }
+  ],
+  "music": "brand/music/calm.wav",
+  "voice": {
+    "engine": "gemini_or_edge",
+    "name": "en-us-knox",
+    "style": "Warm and neutral delivery with micro-pauses",
+    "fallback": "hi-IN-MadhurNeural"
+  },
+  "visual_tags": [
+    "sandhya"
+  ]
+}

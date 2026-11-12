@@ -1,0 +1,66 @@
+{
+ "id": "23-diwali-diya",
+ "draft": 5,
+ "angle": "one question answered step by step: two reasons from tradition, a third you add",
+ "hook_type": "claim",
+ "hook_alt": [
+  "Diwali par diya kyun jalate hain, socha hai kabhi?",
+  "Is Diwali diye ki teesri vajah aap khud jodiye."
+ ],
+ "title": "Diwali Par Diya Kyun: 2 Vajah Aur 1 Chhota Kaam",
+ "topic": "wisdom",
+ "goal": "none",
+ "cta": "",
+ "idea": "The question 'diya kyun' answered in steps: two reasons the tradition gives, then a third the viewer adds (research-2026-11-01 row 4, our words).",
+ "facts": "No numbers, no date on screen (Diwali 2026 is 8 Nov per most panchang sources; no government list found, so lines say 'is Diwali'). Belief 1, worded 'maana jaata hai': diyas are lit on the new-moon (amavasya) night of Diwali to invite / welcome Lakshmi and help her find the way into homes (Britannica 'Diwali' print article https://www.britannica.com/print/article/166786; Al Jazeera 2023-11-11 rituals explainer). Belief 2, worded 'kaha jaata hai': the lamp stands for light winning over darkness (Royal Ontario Museum blog 'Good Over Evil: Diwali, Festival of Lights'; Wikipedia 'Diya (lamp)'). Read from web search snippets 2026-11-01, full pages not opened (Britannica returned 403). Practice varies by region and community. No history or science claim, no Ramayana story, no religion comparison, no firecracker or pollution claim, no quote or scripture. The small action at the end is our own suggestion (opinion), not part of the tradition. Family scenes are made-up everyday examples, not real people.",
+ "lines": [
+  {
+   "say": "दिवाली पर दिया क्यों, इसका जवाब एक नहीं, दो हैं।",
+   "cap": "Diwali par diya kyun, iska jawaab ek nahi, do hain.",
+   "visual": "A single diya with two soft rays of light coming off it, labelled 1 and 2.",
+   "beat_word": "do"
+  },
+  {
+   "say": "पहला जवाब परंपरा से: दिया एक स्वागत है।",
+   "cap": "Pehla jawaab parampara se: diya ek swagat hai.",
+   "visual": "A lit diya on a doorstep, the door half open.",
+   "beat_word": "swagat"
+  },
+  {
+   "say": "माना जाता है, रोशन घर में लक्ष्मी जी आती हैं।",
+   "cap": "Maana jaata hai, roshan ghar mein Lakshmi ji aati hain.",
+   "visual": "The dark doorway turning warm; a gentle glow drifting inside.",
+   "beat_word": "aati"
+  },
+  {
+   "say": "दूसरा, कहा जाता है: दिया अंधेरे पर रोशनी की जीत है।",
+   "cap": "Doosra, kaha jaata hai: diya andhere par roshni ki jeet hai.",
+   "visual": "Darkness pulling back from a row of diyas along a wall.",
+   "beat_word": "jeet"
+  },
+  {
+   "say": "तो दिया सिर्फ़ तेल और बाती नहीं, एक वजह है।",
+   "cap": "Toh diya sirf tel aur baati nahi, ek vajah hai.",
+   "visual": "Close-up of a clay diya: oil, cotton wick, and a small glowing heart in the flame.",
+   "beat_word": "vajah"
+  },
+  {
+   "say": "और तीसरी वजह आप ख़ुद जोड़ सकते हैं।",
+   "cap": "Aur teesri vajah aap khud jod sakte hain.",
+   "visual": "A third, empty ray of light waiting next to rays 1 and 2.",
+   "beat_word": "khud"
+  },
+  {
+   "say": "इस दिवाली, एक दिया उस इंसान के नाम, जिसने आपकी मदद की।",
+   "cap": "Is Diwali, ek diya us insaan ke naam, jisne aapki madad ki.",
+   "visual": "Someone lighting one diya beside a small photo-frame shape of a friend; ray 3 lights up.",
+   "beat_word": "madad"
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "End card.",
+   "beat_word": "behtar"
+  }
+ ]
+}

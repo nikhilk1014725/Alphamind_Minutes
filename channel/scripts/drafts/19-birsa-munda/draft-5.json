@@ -1,0 +1,64 @@
+{
+ "id": "19-birsa-munda",
+ "draft": 5,
+ "angle": "one question, answered step by step",
+ "hook_type": "claim",
+ "hook_alt": [
+  "15 November ko desh kya yaad karta hai?",
+  "Ek minute mein jaaniye, 15 November ka jawab."
+ ],
+ "title": "15 November Ko Desh Kya Yaad Karta Hai?",
+ "topic": "heroes",
+ "idea": "Research row 1; one question answered (hook-bank #25 shape: looks like a date, is a day of honour)",
+ "facts": "Cabinet declared 15 Nov as Janjatiya Gaurav Divas on 10 Nov 2021, Birsa Munda's birth anniversary (PM India Cabinet page; the page returned 403 to my fetch, so the content was read through search results and the 10 Nov 2021 date through a Tribune report). Purpose: remember tribal freedom fighters, part of 75 years of Independence (Drishti IAS, 11 Nov 2021). Birth 15 Nov 1875 (Drishti IAS; Jharkhand Tourism gives Ulihatu; Wikipedia notes some sources say 1872 and another village, so the script says 'maana jaata hai', not as certain). His movement against British rule: Drishti IAS calls it a tribal movement during British rule. No other life details, no quotes, no numbers beyond these.",
+ "lines": [
+  {
+   "say": "एक तारीख़ को पूरा देश जनजातीय गौरव दिवस मनाता है।",
+   "cap": "Ek tareekh ko poora desh Janjatiya Gaurav Divas manata hai.",
+   "visual": "Wall calendar with the page 15 November circled in red.",
+   "beat_word": "tareekh"
+  },
+  {
+   "say": "सवाल: यह दिन किसके लिए है?",
+   "cap": "Sawaal: yeh din kiske liye hai?",
+   "visual": "A calendar with a big question mark over 15 November.",
+   "beat_word": "kiske"
+  },
+  {
+   "say": "जवाब: जनजातीय स्वतंत्रता सेनानियों के लिए।",
+   "cap": "Jawab: janjatiya swatantrata senaniyon ke liye.",
+   "visual": "The question mark turns into a row of tribal fighter silhouettes.",
+   "beat_word": "senaniyon"
+  },
+  {
+   "say": "इनमें बिरसा मुंडा का नाम सबसे पहले आता है।",
+   "cap": "Isme Birsa Munda ka naam sabse pehle aata hai.",
+   "visual": "Birsa Munda portrait stepping forward from the row.",
+   "beat_word": "pehle"
+  },
+  {
+   "say": "दिन उनके जन्मदिन पर रखा गया, 1875 वाले।",
+   "cap": "Din unke janmdin par rakha gaya, 1875 wale.",
+   "visual": "Calendar page with 15 Nov and 1875 beside the portrait.",
+   "beat_word": "1875"
+  },
+  {
+   "say": "कैबिनेट ने 10 नवंबर 2021 को इसे मंज़ूरी दी।",
+   "cap": "Cabinet ne 10 November 2021 ko ise manzoori di.",
+   "visual": "Official stamp on a file dated 10 Nov 2021.",
+   "beat_word": "manzoori"
+  },
+  {
+   "say": "यानी यह देश की तरफ़ से एक सम्मान है।",
+   "cap": "Yani yeh desh ki taraf se ek samman hai.",
+   "visual": "The tricolour raised over the calendar page.",
+   "beat_word": "samman"
+  },
+  {
+   "say": "रोज़ 1 मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "End card.",
+   "beat_word": "behtar"
+  }
+ ]
+}

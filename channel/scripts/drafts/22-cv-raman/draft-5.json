@@ -1,0 +1,17 @@
+{"id":"22-cv-raman","draft":5,"angle":"one question (where does the blue come from), answered step by step","hook_type":"claim",
+ "hook_alt":["Samundar ka neela rang aakhir aata kahan se hai?","Ek minute mein samundar ke neele rang ka jawab, Raman ke saath."],
+ "title":"Samundar Neela Kyun Hai? C. V. Raman Ka 1921 Jawab","topic":"heroes",
+ "goal":"none","cta":"",
+ "idea":"One question, where the sea's blue comes from, answered through Raman's 1921 voyage (research-2026-11-01 row 2, week06 slot 22); our own words.",
+ "facts":"Born 7 Nov 1888, Tiruchirappalli (nobelprize.org biography https://www.nobelprize.org/prizes/physics/1930/raman/biographical/). 1921: return voyage London to Bombay on SS Narkunda, about 15 days, through the Mediterranean; he did not accept that the sea's blue is only the sky's reflection; sent a note to Nature when the ship reached Bombay; later showed the colour comes from sunlight scattered by water molecules (ACS landmark https://www.acs.org/education/whatischemistry/landmarks/ramaneffect.html ; ISTI gov portal https://indiascienceandtechnology.gov.in/listingpage/remembering-asias-1st-nobel-laureate-who-explained-why-sea-looks-blue). Raman Effect 1928; Nobel Prize in Physics 1930 (nobelprize.org; ISTI portal). Facts as read by the manager in the brief; the scripter did not re-open the pages. 'anu' = molecules. No face of Raman is drawn.",
+ "lines":[
+  {"say":"समुंदर के नीले रंग का जवाब पानी के अंदर है।","cap":"Samundar ke neele rang ka jawab paani ke andar hai.","visual":"A cut-away of the sea: the surface on top, and inside the water a small glowing blue spot.","beat_word":"andar"},
+  {"say":"तो रंग आता कहाँ से है?","cap":"Toh rang aata kahan se hai?","visual":"A big question mark hanging over the blue waves.","beat_word":"kahan"},
+  {"say":"1921, बॉम्बे आते जहाज़ पर थे सी. वी. रमन।","cap":"1921, Bombay aate jahaz par the C. V. Raman.","visual":"A steamship heading to Bombay; a figure from behind at the deck rail, no face. Tag '1921'.","beat_word":"jahaz"},
+  {"say":"उन्होंने सिर्फ़ आसमान की परछाईं वाला जवाब नहीं माना।","cap":"Unhone sirf aasman ki parchhai wala jawab nahi maana.","visual":"The sky mirrored on the sea, with the tag 'sirf parchhai?' crossed out.","beat_word":"maana"},
+  {"say":"बॉम्बे पहुँचते ही नेचर जर्नल को नोट भेजा।","cap":"Bombay pahunchte hi Nature journal ko note bheja.","visual":"Bombay harbour; an envelope marked 'Nature' leaves the docked ship.","beat_word":"bheja"},
+  {"say":"फिर उन्होंने दिखाया: पानी के अणु धूप बिखेरते हैं।","cap":"Phir unhone dikhaya: paani ke anu dhoop bikherte hain.","visual":"A sunbeam enters the water; tiny dots labelled 'anu' send the light out in many directions.","beat_word":"anu"},
+  {"say":"यही बिखरी धूप समुंदर को नीला दिखाती है।","cap":"Yahi bikhri dhoop samundar ko neela dikhati hai.","visual":"The glowing spot from the first card spreads and the whole sea turns blue from inside; the question mark fades.","beat_word":"neela"},
+  {"say":"1888 में जन्मे रमन को 1930 में नोबेल मिला।","cap":"1888 mein janme Raman ko 1930 mein Nobel mila.","visual":"A date tag '1888' beside a plain gold medal card reading 'Nobel, Physics, 1930'.","beat_word":"Nobel"},
+  {"say":"रोज़ एक मिनट। कल से बेहतर।","cap":"Roz 1 minute. Kal se behtar.","visual":"End card.","beat_word":"behtar"}
+ ]}

@@ -1,0 +1,86 @@
+{
+ "id": "19-birsa-munda",
+ "video": "/Users/nikhilkumar/Projects/AplhaMinds/channel/out/week05/19 - 15 November Pehle Aur Ab v4.mp4",
+ "audited_at": "2026-11-02 13:57:29",
+ "render_mtime": 1793608041.286783,
+ "facts": {
+  "duration": 22.68,
+  "lufs": -16.5,
+  "true_peak": -4.3,
+  "closing_chars_per_s": 15.87,
+  "median_chars_per_s": 12.3,
+  "features": {
+   "frame0": true
+  },
+  "frame0_fill": 0.737,
+  "line0_fill": 0.738,
+  "pop_scan": {
+   "events": 7,
+   "unexplained": 1,
+   "last_frame_jump": false
+  }
+ },
+ "sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/19-birsa-munda/sheet.jpg",
+ "beats_sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/19-birsa-munda/beats.jpg",
+ "nudges": 2,
+ "frame_review": "done",
+ "verdict": "PASS",
+ "issues": [
+  {
+   "severity": "warn",
+   "check": "delivery",
+   "fix": "copy",
+   "time": null,
+   "line": null,
+   "message": "Not in /Users/nikhilkumar/Movies/AlphaMind - Shorts/ready or /uploaded. Rule 5: every finished video goes to ready/, and moves to uploaded/ once it is on YouTube and Instagram."
+  },
+  {
+   "severity": "warn",
+   "check": "thumbnail",
+   "fix": "thumbnail",
+   "time": null,
+   "line": null,
+   "message": "Script changed after the thumbnail was made. Check the headline still fits the video, then re-run make_thumbs.py. FRAME REVIEW: thumbnail read; headline '15 NOV GAURAV DIVAS' fits the video, readable, not touching the card, nothing cut. Re-running make_thumbs.py is optional."
+  },
+  {
+   "severity": "warn",
+   "check": "frame0",
+   "fix": "voice",
+   "time": 0.0,
+   "line": 0,
+   "message": "features.frame0 is on but line 0 starts at 0.35s (lead-in 0.35s). First caption and voice should start by 0.3 s."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 16.066667,
+   "line": null,
+   "message": "Unexplained sudden change at 16.07-16.07s (change 2.5, 34.5x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 19-birsa-munda`. FRAME REVIEW: judged FALSE flag. At 16.07s only the caption box changes ('Janjatiya' to 'hai.'); card, cast and scene are unchanged. Matches the script's own pops note."
+  },
+  {
+   "severity": "warn",
+   "check": "cover-test",
+   "fix": "card",
+   "time": 0.0,
+   "line": 0,
+   "message": "Cover test PASS: frame 0 has a real calendar (15 November circled) and a caption on a sky/city scene, clearly different from 18 (dark AI room) and 22 (beach). But the card says only 'Ek tareekh, poora desh': neither 'Birsa Munda' nor 'Gaurav Divas' is on frame 0, so a stranger sees a date, not the premise. Optional: put 'Janjatiya Gaurav Divas' on the first card. Also shares the INDIAN HEROES chip and bright-sky look with 22 in a grid."
+  },
+  {
+   "severity": "warn",
+   "check": "card-layout",
+   "fix": "card",
+   "time": 4.5,
+   "line": 1,
+   "message": "Line 1 card ('2021 se pehle'): the small texts 'Birsa Munda ka janmdin' and 'sirf ek jayanti' are tiny and the label sits right against the calendar/cake edge, with a darker panel peeking out behind the card on the right. Readable but cramped; larger text and no overlap would be better."
+  },
+  {
+   "severity": "warn",
+   "check": "end-card",
+   "fix": "card",
+   "time": null,
+   "line": 6,
+   "message": "End card says 'Subscribe' only (proposed rule R-F). Same on other videos; informational."
+  }
+ ]
+}

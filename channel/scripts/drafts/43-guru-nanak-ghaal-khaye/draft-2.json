@@ -1,0 +1,75 @@
+{
+ "id": "43-guru-nanak-ghaal-khaye",
+ "draft": 2,
+ "angle": "myth versus what is true",
+ "hook_type": "question",
+ "hook_alt": [
+  "Baantne ke liye ameer hona zaroori nahi hai, Ang 1245 yahi kehta hai.",
+  "Ek line batati hai ki baantne ki shart kya hai."
+ ],
+ "title": "Kya baantne ke liye ameer hona padta hai? Ang 1245 ki line",
+ "topic": "wisdom",
+ "goal": "none",
+ "cta": "",
+ "idea": "Dated Wisdom video, bank R14: myth 'sharing needs wealth' against the plain words of the line.",
+ "facts": "Line 'Ghaal khaye kichh hathhu dey' is on Guru Granth Sahib Ang 1245, writer Guru Nanak Dev Ji, Raag Saarang (BaniDB api.banidb.com/v2/angs/1245/G, translation: 'One who works for what he eats, and gives some of what he has'; 'ghaal' = mehnat per Prof Sahib Singh word meaning). Jayanti date Tue 24 Nov 2026 (Drik Panchang; one site says 25 Nov, recheck before posting), not said in the script. No numbers besides Ang 1245. Meaning lines worded as plain reading of the line.",
+ "features": {
+  "frame0": true
+ },
+ "lines": [
+  {
+   "say": "क्या बाँटने के लिए पहले अमीर होना ज़रूरी है?",
+   "cap": "Kya baantne ke liye pehle ameer hona zaroori hai?",
+   "visual": "A person with a small steel tiffin looking at a big locked treasure chest, a question mark glowing above.",
+   "beat_word": "ameer"
+  },
+  {
+   "say": "शायद आप भी यही सोचते हों। अंग 1245 की एक पंक्ति सुनिए।",
+   "cap": "Shayad aap bhi yahi sochte hon. Ang 1245 ki ek line suniye.",
+   "visual": "The same person opens a Guru Granth Sahib page, the chest fades.",
+   "beat_word": "suniye"
+  },
+  {
+   "say": "घालि खाइ किछु हथहु देइ।",
+   "cap": "Ghaal khaye kichh hathhu dey.",
+   "visual": "The line in large calm letters over a warm page, Guru Nanak Dev Ji named below.",
+   "beat_word": "dey"
+  },
+  {
+   "say": "घालि मतलब मेहनत। खाइ मतलब अपनी कमाई की रोटी।",
+   "cap": "Ghaal matlab mehnat. Khaye matlab apni kamai ki roti.",
+   "visual": "Two word cards, mehnat with working hands, roti with a plain meal.",
+   "beat_word": "mehnat"
+  },
+  {
+   "say": "किछु मतलब थोड़ा, सब कुछ नहीं।",
+   "cap": "Kichh matlab thoda, sab kuch nahi.",
+   "visual": "A small portion lifted from a full plate, the rest stays.",
+   "beat_word": "thoda"
+  },
+  {
+   "say": "मेरी समझ से शर्त अमीरी नहीं, मेहनत की कमाई है।",
+   "cap": "Meri samajh se shart ameeri nahi, mehnat ki kamai hai.",
+   "visual": "The locked chest turns into a simple workman's wage in his palm.",
+   "beat_word": "mehnat"
+  },
+  {
+   "say": "ऐसा करने वाला, नानक के शब्दों में, सही राह पहचानता है।",
+   "cap": "Aisa karne wala, Nanak ke shabdon mein, sahi raah pehchanta hai.",
+   "visual": "A path lighting up step by step under the person's feet.",
+   "beat_word": "raah"
+  },
+  {
+   "say": "आज जितना हो सके, उतना बाँट दीजिए।",
+   "cap": "Aaj jitna ho sake, utna baant dijiye.",
+   "visual": "The person passes the tiffin to a neighbour at sunrise.",
+   "beat_word": "baant"
+  },
+  {
+   "say": "रोज़ 1 मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "End card.",
+   "beat_word": "behtar"
+  }
+ ]
+}

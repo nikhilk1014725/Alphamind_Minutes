@@ -1,0 +1,154 @@
+{
+  "id": "09-tue-shop-whatsapp",
+  "title": "Dukaan Ka WhatsApp Channel",
+  "topic": "money",
+  "idea": "Shop owners: start a WhatsApp announcement channel (FO376, about 59-60 min) - written fresh in our words",
+  "facts": "Idea from FO376: a small business owner should start a WhatsApp announcement channel/group, add customers who buy, and post every new product or discount so the shop stays top of mind; the guest calls it the bare minimum. He also suggests using ChatGPT (even by voice) to write the message and make the pamphlet or menu image. No numbers used.",
+  "music": "brand/music/upbeat.wav",
+  "voice": {
+    "engine": "edge",
+    "name": "hi-IN-MadhurNeural"
+  },
+  "lines": [
+    {
+      "say": "दुकान है? तो आज ही ये एक काम कीजिए।",
+      "cap": "Dukaan hai? To aaj hi ye ek kaam kijiye.",
+      "scene": "market",
+      "cast": [
+        "narrator",
+        "shopkeeper"
+      ],
+      "show": {
+        "kind": "shop_sign"
+      },
+      "mood": "+10%",
+      "visual": "A shop front with a green chat-bubble sign."
+    },
+    {
+      "say": "WhatsApp पर एक announcement group या channel बनाइए।",
+      "cap": "WhatsApp par ek announcement group ya channel banaiye.",
+      "scene": "market",
+      "cast": [
+        "narrator",
+        "shopkeeper"
+      ],
+      "show": {
+        "kind": "wa_channel",
+        "text": "Dukaan ke naye offers"
+      },
+      "mood": "+6%",
+      "visual": "A phone showing a green announcement channel with the first message typing."
+    },
+    {
+      "say": "जो भी customer आए, उसका number उस group में जुड़ता जाए।",
+      "cap": "Jo bhi customer aaye, uska number us group mein judta jaye.",
+      "scene": "market",
+      "cast": [
+        "narrator",
+        "shopkeeper"
+      ],
+      "show": {
+        "kind": "wa_join"
+      },
+      "mood": "+4%",
+      "visual": "Customers flying into a big chat-bubble group."
+    },
+    {
+      "say": "नया माल आया? Discount लगा? Group में भेज दीजिए।",
+      "cap": "Naya maal aaya? Discount laga? Group mein bhej dijiye.",
+      "scene": "market",
+      "cast": [
+        "narrator",
+        "shopkeeper"
+      ],
+      "show": {
+        "kind": "wa_broadcast",
+        "items": [
+          "Naya maal aaya!",
+          "Aaj special discount"
+        ]
+      },
+      "mood": "+4%",
+      "visual": "Phone with two shop messages popping in."
+    },
+    {
+      "say": "आप अक्सर लोगों के दिमाग़ में रहेंगे।",
+      "cap": "Aap aksar logon ke dimaag mein rahenge.",
+      "scene": "market",
+      "cast": [
+        "narrator",
+        "shopkeeper"
+      ],
+      "show": {
+        "kind": "mind_bubble"
+      },
+      "mood": "+6%",
+      "visual": "A customer thinking of the shop in a thought bubble."
+    },
+    {
+      "say": "Pamphlet और menu के लिए, ChatGPT से message लिखवाइए।",
+      "cap": "Pamphlet aur menu ke liye, ChatGPT se message likhwaiye.",
+      "scene": "market",
+      "cast": [
+        "narrator",
+        "robot"
+      ],
+      "show": {
+        "kind": "bot_writes_menu",
+        "items": [
+          "Menu",
+          "Naya maal",
+          "Offer"
+        ]
+      },
+      "mood": "+4%",
+      "visual": "Bolt writing a menu card and offer lines."
+    },
+    {
+      "say": "बोलकर बताइए, वो आपके लिए message बना देगा।",
+      "cap": "Bolkar bataiye, wo aapke liye message bana dega.",
+      "scene": "market",
+      "cast": [
+        "narrator",
+        "robot"
+      ],
+      "show": {
+        "kind": "voice_to_text"
+      },
+      "mood": "+4%",
+      "visual": "Speaking into a mic, waveform turning into text lines."
+    },
+    {
+      "say": "पहले बस एक group बनाइए। बाकी बाद में।",
+      "cap": "Pehle bas ek group banaiye. Baaki baad mein.",
+      "scene": "market",
+      "cast": [
+        "narrator",
+        "shopkeeper"
+      ],
+      "show": {
+        "kind": "seed_to_group"
+      },
+      "mood": "+6%",
+      "visual": "A seed growing into a chat group bubble."
+    },
+    {
+      "say": "रोज़ एक मिनट। कल से बेहतर।",
+      "cap": "Roz 1 minute. Kal se behtar.",
+      "scene": "sunrise",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "endcard"
+      },
+      "mood": "+30%",
+      "visual": "End card."
+    }
+  ],
+  "visual_tags": [
+    "shop",
+    "phone",
+    "ai"
+  ]
+}

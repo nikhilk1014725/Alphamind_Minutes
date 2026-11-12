@@ -1,0 +1,89 @@
+{
+  "_draft": "DRAFT. Not in a week folder, so audit.py --all ignores it. New show kinds and visual_tags are not yet in studio/src/visual_registry.json; the editor builds studio/src/visuals_brief.tsx and registers them before this can render.",
+  "id": "18-clear-brief",
+  "title": "AI Ko Kaam Samjhana Seekhiye",
+  "topic": "ai",
+  "hook_type": "question",
+  "idea": "AI needs a clear brief: what you want, who it is for, how it should look (FO376 wide-pass #5, our own words; the product-manager angle is dropped)",
+  "facts": "Idea from FO376: someone has to explain the job clearly to AI. Worded as 'aksar' (often). No numbers beyond the three parts shown, no tool names, no claims about jobs. The prompt examples on cards are made-up everyday examples.",
+  "music": "brand/music/calm.wav",
+  "voice": {
+    "engine": "edge",
+    "name": "hi-IN-MadhurNeural"
+  },
+  "lines": [
+    {
+      "say": "AI का जवाब बेकार क्यों आता है?",
+      "cap": "AI ka jawab bekaar kyun aata hai?",
+      "scene": "lab",
+      "cast": ["narrator"],
+      "show": {"kind": "bolt_shrugs_blur"},
+      "mood": "+10%",
+      "visual": "Bolt the robot shrugging next to a blurry answer card."
+    },
+    {
+      "say": "अक्सर वजह होती है, अधूरा सवाल।",
+      "cap": "Aksar wajah hoti hai, adhoora sawaal.",
+      "scene": "room",
+      "cast": ["narrator"],
+      "show": {"kind": "sentence_cut_midway"},
+      "mood": "+4%",
+      "visual": "A text box with the words Ek post likho and a cursor blinking where the sentence stops."
+    },
+    {
+      "say": "पहला: साफ़ बताइए, आपको क्या चाहिए।",
+      "cap": "Pehla: saaf bataiye, aapko kya chahiye.",
+      "scene": "lab",
+      "cast": ["narrator"],
+      "show": {"kind": "brief_what_line"},
+      "mood": "+4%",
+      "visual": "The text box now reads Chaay ki dukaan ke liye chhoti post; the answer card behind it gets a little sharper."
+    },
+    {
+      "say": "दूसरा: बताइए, यह किसके लिए है।",
+      "cap": "Doosra: bataiye, yeh kiske liye hai.",
+      "scene": "room",
+      "cast": ["narrator"],
+      "show": {"kind": "brief_who_avatar"},
+      "mood": "+4%",
+      "visual": "A small customer avatar appears beside the text box with the tag Aas-paas ke log; the answer card sharpens more."
+    },
+    {
+      "say": "तीसरा: बताइए, जवाब कैसा दिखे।",
+      "cap": "Teesra: bataiye, jawab kaisa dikhe.",
+      "scene": "lab",
+      "cast": ["narrator"],
+      "show": {"kind": "brief_shape_snap"},
+      "mood": "+4%",
+      "visual": "The answer card snaps into a neat short list with a tick, fully sharp."
+    },
+    {
+      "say": "सोचिए, AI एक नया साथी है, उसे साफ़ काम बताइए।",
+      "cap": "Sochiye, AI ek naya saathi hai, use saaf kaam bataiye.",
+      "scene": "studio",
+      "cast": ["narrator"],
+      "show": {"kind": "new_colleague_desk"},
+      "mood": "+4%",
+      "visual": "Bolt sitting at a fresh desk on day one, a person handing over a neat one-page note."
+    },
+    {
+      "say": "Tip: अगली बार तीनों बातें एक साथ लिखिए।",
+      "cap": "Tip: agli baar teenon baatein ek saath likhiye.",
+      "scene": "sunrise",
+      "cast": ["narrator"],
+      "show": {"kind": "three_lines_typed"},
+      "mood": "+6%",
+      "visual": "Three short lines typed one under the other in a prompt box, then a send arrow."
+    },
+    {
+      "say": "रोज़ एक मिनट। कल से बेहतर।",
+      "cap": "Roz 1 minute. Kal se behtar.",
+      "scene": "sunrise",
+      "cast": ["narrator"],
+      "show": {"kind": "endcard"},
+      "mood": "+22%",
+      "visual": "End card."
+    }
+  ],
+  "visual_tags": ["clear-brief"]
+}

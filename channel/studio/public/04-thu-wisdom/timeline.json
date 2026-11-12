@@ -1,0 +1,210 @@
+{
+ "id": "04-thu-wisdom",
+ "title": "Gita 2.47: Result Ki Tension Chhodo",
+ "topic": "wisdom",
+ "duration": 39.927,
+ "lines": [
+  {
+   "say": "Result की tension में, काम ही नहीं हो पाता?",
+   "cap": "Result ki tension mein, kaam hi nahi ho paata?",
+   "scene": "room",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "worry_mind"
+   },
+   "mood": "+8%",
+   "i": 0,
+   "start": 0.35,
+   "end": 2.622,
+   "next": 3.162
+  },
+  {
+   "say": "भगवद् गीता में, श्रीकृष्ण अर्जुन से कहते हैं।",
+   "cap": "Bhagavad Gita mein, Shri Krishna Arjun se kehte hain.",
+   "scene": "kurukshetra",
+   "cast": [
+    "krishna",
+    "arjuna"
+   ],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "-2%",
+   "i": 1,
+   "start": 3.162,
+   "end": 6.16,
+   "next": 6.38
+  },
+  {
+   "say": "कर्मण्येवाधिकारस्ते, मा फलेषु कदाचन।",
+   "cap": "Karmanye vadhikaraste, ma phaleshu kadachana.",
+   "scene": "kurukshetra",
+   "cast": [
+    "krishna",
+    "arjuna"
+   ],
+   "show": {
+    "kind": "verse",
+    "items": [
+     "Karmanye vadhikaraste ma phaleshu kadachana.",
+     "Ma karma-phala-hetur bhur ma te sango 'stv akarmani."
+    ],
+    "highlight": 0
+   },
+   "mood": "-10%",
+   "i": 2,
+   "start": 6.38,
+   "end": 9.24,
+   "next": 9.46
+  },
+  {
+   "say": "मतलब, आपका हक़ सिर्फ़ अपने कर्म पर है, उसके फल पर नहीं।",
+   "cap": "Matlab, aapka haq sirf apne karm par hai, uske phal par nahi.",
+   "scene": "kurukshetra",
+   "cast": [
+    "krishna",
+    "arjuna"
+   ],
+   "show": {
+    "kind": "karm_phal",
+    "items": [
+     "Phal",
+     "Karm"
+    ]
+   },
+   "mood": "+0%",
+   "i": 3,
+   "start": 9.46,
+   "end": 13.343,
+   "next": 13.683
+  },
+  {
+   "say": "Exam का result, आपके हाथ में नहीं।",
+   "cap": "Exam ka result, aapke haath mein nahi.",
+   "scene": "room",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "result_sheet",
+    "items": [
+     "Exam result"
+    ]
+   },
+   "mood": "+4%",
+   "i": 4,
+   "start": 13.683,
+   "end": 16.019,
+   "next": 16.239
+  },
+  {
+   "say": "पर आज की दो घंटे की पढ़ाई, पूरी तरह आपके हाथ में है।",
+   "cap": "Par aaj ki 2 ghante ki padhai, poori tarah aapke haath mein hai.",
+   "scene": "room",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "study_desk",
+    "items": [
+     "Exam result",
+     "Aaj ki padhai"
+    ]
+   },
+   "mood": "+4%",
+   "i": 5,
+   "start": 16.239,
+   "end": 19.921,
+   "next": 20.261
+  },
+  {
+   "say": "और इसी श्लोक की अगली line कहती है, काम छोड़ देना भी रास्ता नहीं।",
+   "cap": "Aur isi shlok ki agli line kehti hai, kaam chhod dena bhi raasta nahi.",
+   "scene": "kurukshetra",
+   "cast": [
+    "krishna",
+    "arjuna"
+   ],
+   "show": {
+    "kind": "verse",
+    "items": [
+     "Karmanye vadhikaraste ma phaleshu kadachana.",
+     "Ma karma-phala-hetur bhur ma te sango 'stv akarmani."
+    ],
+    "highlight": 1
+   },
+   "mood": "+2%",
+   "i": 6,
+   "start": 20.261,
+   "end": 24.593,
+   "next": 24.933
+  },
+  {
+   "say": "तो डर को side में रखिए, और पूरा ध्यान काम पर लगाइए।",
+   "cap": "To darr ko side mein rakhiye, aur poora dhyaan kaam par lagaiye.",
+   "scene": "city",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "arrow_target"
+   },
+   "mood": "+6%",
+   "i": 7,
+   "start": 24.933,
+   "end": 28.316,
+   "next": 28.536
+  },
+  {
+   "say": "फल की चिंता कम होगी, तो काम अपने आप बेहतर होगा।",
+   "cap": "Phal ki chinta kam hogi, to kaam apne aap behtar hoga.",
+   "scene": "city",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "weight_off"
+   },
+   "mood": "+4%",
+   "i": 8,
+   "start": 28.536,
+   "end": 31.91,
+   "next": 32.25
+  },
+  {
+   "say": "आज बस इतना सोचिए। मेरे हाथ में अभी क्या है?",
+   "cap": "Aaj bas itna sochiye. Mere haath mein abhi kya hai?",
+   "scene": "room",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "open_hands",
+    "text": "Mere haath mein abhi kya hai?"
+   },
+   "mood": "+0%",
+   "i": 9,
+   "start": 32.25,
+   "end": 36.247,
+   "next": 36.787
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "scene": "sunrise",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "endcard"
+   },
+   "mood": "+22%",
+   "i": 10,
+   "start": 36.787,
+   "end": 39.027,
+   "next": 39.927
+  }
+ ]
+}

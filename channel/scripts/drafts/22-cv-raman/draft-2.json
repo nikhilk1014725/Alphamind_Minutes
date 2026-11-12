@@ -1,0 +1,16 @@
+{"id":"22-cv-raman","draft":2,"angle":"myth versus what is true","hook_type":"claim",
+ "hook_alt":["Kya samundar sach mein sirf aasman ki parchhai hai?","Ek minute mein samundar ke neele rang ka asli kaaran jaaniye."],
+ "title":"Samundar Aasman Ki Parchhai Nahi: C. V. Raman, 1921","topic":"heroes",
+ "goal":"none","cta":"",
+ "idea":"The common sky-reflection idea set against what Raman showed (research-2026-11-01 row 2, week06 slot 22); our own words.",
+ "facts":"Born 7 Nov 1888, Tiruchirappalli (nobelprize.org biography https://www.nobelprize.org/prizes/physics/1930/raman/biographical/). 1921: return voyage London to Bombay on SS Narkunda, about 15 days, through the Mediterranean; he did not accept that the sea's blue is only the sky's reflection; sent a note to Nature when the ship reached Bombay; later showed the colour comes from sunlight scattered by water molecules (ACS landmark https://www.acs.org/education/whatischemistry/landmarks/ramaneffect.html ; ISTI gov portal https://indiascienceandtechnology.gov.in/listingpage/remembering-asias-1st-nobel-laureate-who-explained-why-sea-looks-blue). Raman Effect 1928; Nobel Prize in Physics 1930 (nobelprize.org; ISTI portal). Facts as read by the manager in the brief; the scripter did not re-open the pages. The 'myth' line describes the idea Raman did not accept; how widely it was held is not claimed. 'anu' = molecules. No face of Raman is drawn.",
+ "lines":[
+  {"say":"समुंदर का नीला रंग सिर्फ़ आसमान की परछाईं नहीं है।","cap":"Samundar ka neela rang sirf aasman ki parchhai nahi hai.","visual":"Split card: left, a sea drawn as a mirror of the sky, tag 'Myth'; right, a sea glowing blue from inside, tag 'Sach'.","beat_word":"parchhai"},
+  {"say":"मिथ: पानी शीशा है, ऊपर का नीला नीचे दिखता है।","cap":"Myth: paani sheesha hai, upar ka neela neeche dikhta hai.","visual":"The sea as a flat mirror; the blue sky copies onto it, arrows pointing down.","beat_word":"sheesha"},
+  {"say":"1921 में जहाज़ पर सी. वी. रमन ने यह नहीं माना।","cap":"1921 mein jahaz par C. V. Raman ne yeh nahi maana.","visual":"A steamship on the Mediterranean; a small figure from behind at the rail; the mirror tag gets a question mark.","beat_word":"maana"},
+  {"say":"बॉम्बे पहुँचते ही उन्होंने नेचर को नोट भेजा।","cap":"Bombay pahunchte hi unhone Nature ko note bheja.","visual":"Bombay harbour; an envelope marked 'Nature' leaves the docked ship.","beat_word":"bheja"},
+  {"say":"सच: बाद में दिखाया, पानी के अणु धूप बिखेरते हैं।","cap":"Sach: baad mein dikhaya, paani ke anu dhoop bikherte hain.","visual":"Tag 'Sach'; a sunbeam goes into the water and tiny 'anu' dots throw the light out in many directions.","beat_word":"anu"},
+  {"say":"वही बिखरी रोशनी पानी को अपना नीला रंग देती है।","cap":"Wahi bikhri roshni paani ko apna neela rang deti hai.","visual":"The scattered light fills the water and the sea turns blue from inside; the 'Myth' mirror card fades away.","beat_word":"neela"},
+  {"say":"आगे चलकर रमन को 1930 का फ़िज़िक्स नोबेल मिला।","cap":"Aage chalkar Raman ko 1930 ka Physics Nobel mila.","visual":"A plain gold medal card reading 'Nobel, Physics, 1930'.","beat_word":"Nobel"},
+  {"say":"रोज़ एक मिनट। कल से बेहतर।","cap":"Roz 1 minute. Kal se behtar.","visual":"End card.","beat_word":"behtar"}
+ ]}

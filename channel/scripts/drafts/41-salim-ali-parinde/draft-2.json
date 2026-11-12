@@ -1,0 +1,69 @@
+{
+ "id": "41-salim-ali-parinde",
+ "draft": 2,
+ "angle": "myth versus what is true",
+ "hook_type": "claim",
+ "hook_alt": [
+  "Kya ek aadmi poore Hindustan ke parinde jaan sakta hai?",
+  "Salim Ali ki kahani teen kadam mein yaad ho jaati hai."
+ ],
+ "title": "Salim Ali: Sirf Shauk Nahi, 12 November",
+ "topic": "heroes",
+ "goal": "none",
+ "cta": "",
+ "idea": "Myth versus truth: 'parinde dekhna bas time pass' versus years of surveys and a book. Dated video for 12 Nov (his birthday).",
+ "facts": "Born 12 Nov 1896 (SACON profile sacon.in/salim-ali-profile; Wikipedia Salim Ali, read 2026-11-10). Nickname 'Birdman of India' (SACON). Proposed regional bird surveys of little-studied areas, mainly princely states, for BNHS, and travelled the subcontinent about two decades (SACON). The Book of Indian Birds first published 1941 and still a key reference for learners (Wikipedia, SACON). No bird counts, no quotes, no awards used (SACON says Padma Shri, Wikipedia says Padma Bhushan 1958: sources differ, not used).",
+ "features": {
+  "frame0": true
+ },
+ "lines": [
+  {
+   "say": "सलीम अली के लिए parinde dekhna bas timepass nahi tha.",
+   "cap": "Salim Ali ke liye parinde dekhna bas timepass nahi tha.",
+   "visual": "Frame 0: drawn Salim Ali with binoculars on a field, a big 'Timepass?' bubble crossed out over his head, a sparrow and a kingfisher near him.",
+   "beat_word": "timepass"
+  },
+  {
+   "say": "लोग शायद इसे शौक़ समझते, पर उन्होंने इसे काम बनाया।",
+   "cap": "Log ise shauk samajhte, unhone ise kaam banaya.",
+   "visual": "The same man sits with a notebook open on his knee, the word 'Shauk' on the left, 'Kaam' on the right.",
+   "beat_word": "kaam"
+  },
+  {
+   "say": "बारह नवंबर अठारह सौ छियानवे को उनका जन्म हुआ।",
+   "cap": "12 November 1896 ko unka janm hua.",
+   "visual": "Calendar card '12 November 1896' with a small bird perched on it.",
+   "beat_word": "1896"
+  },
+  {
+   "say": "मिथक: परिंदे बस पास के बाग़ में मिलते हैं। सच: वो कम जाने इलाक़ों तक गए।",
+   "cap": "Myth: parinde bas paas ke baagh mein. Sach: woh kam jaane ilaakon tak gaye.",
+   "visual": "Split card: left a small garden with a crossed-out mark, right a map of India with dots in far regions.",
+   "beat_word": "Sach"
+  },
+  {
+   "say": "उन्होंने रियासतों में पक्षी सर्वे का प्रस्ताव रखा।",
+   "cap": "Unhone riyasaton mein pakshi survey ka prastaav rakha.",
+   "visual": "Map of India, dots open one after another across the princely regions, a tent drawn beside the map.",
+   "beat_word": "survey"
+  },
+  {
+   "say": "नतीजा एक किताब, Book of Indian Birds, जो आज भी हवाला मानी जाती है।",
+   "cap": "Nateeja: ek kitaab, Book of Indian Birds, jo aaj bhi hawala maani jaati hai.",
+   "visual": "Drawn book with a bird on its cover rising from the notebook onto a desk.",
+   "beat_word": "kitaab"
+  },
+  {
+   "say": "इसीलिए उन्हें बर्डमैन ऑफ़ इंडिया कहते हैं।",
+   "cap": "Isiliye unhein Birdman of India kehte hain.",
+   "visual": "Man lowers binoculars, calm smile; band 'Birdman of India'.",
+   "beat_word": "Birdman"
+  },
+  {
+   "say": "रोज़ 1 मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "Shared end card over the field at sunrise; text 'Roz 1 minute'.",
+   "beat_word": "behtar"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "36-chhath-kharna",
+  "draft": 2,
+  "angle": "one question answered step by step (the day's timeline)",
+  "hook_type": "question",
+  "hook_alt": [
+    "Kharna ki kheer subah nahi, shaam ko milti hai: poora din vrat rehta hai.",
+    "Ek minute mein Kharna ka poora din, subah se raat tak."
+  ],
+  "title": "Kharna 14 Nov: kheer kab milti hai?",
+  "topic": "wisdom",
+  "goal": "none",
+  "cta": "",
+  "idea": "One question answered along the clock: when does the day-2 fast open (Sahapedia day 2).",
+  "facts": "Date: Kharna Saturday 14 Nov 2026 per hindutone.com/festivals/chhath-puja-2026 (read 2026-11-06), smartpuja.com, hindu-blog.com, navbharatlive.com; Manyavar blog says 15 Nov (outlier, off by one vs its own list; no official calendar checked). Sahapedia (https://www.sahapedia.org/chhath-puja, read 2026-11-03): day 2 women fast all day and break it after sunset. Hindutone: Kharna prasad is rasiao kheer (rice, milk, jaggery) and roti, often on a new clay stove with mango wood, usually without salt; offered to the Sun, eaten first by the vratin in quiet, then shared with family and neighbours; 36-hour waterless fast begins after Kharna and runs to Usha Arghya on 16 Nov. All worded as parampara, 'maana jaata hai', 'aksar'. Numbers: 14 Nov 2026, 36 ghante. No health claim, no verse, no quote. Family and kitchen scenes are made-up everyday pictures.",
+  "features": {
+    "frame0": true
+  },
+  "lines": [
+    {
+      "say": "खरना की खीर सुबह खाते हैं या शाम को?",
+      "cap": "Kharna ki kheer subah khaate hain ya shaam ko?",
+      "visual": "Finished picture: a round clock-face sun over a kitchen, left side bright morning, right side orange dusk with a pot of kheer. Text: Subah ya shaam?",
+      "beat_word": "shaam"
+    },
+    {
+      "say": "सुबह: माना जाता है, व्रत उसी वक़्त से चलता है।",
+      "cap": "Subah: maana jaata hai, vrat usi waqt se chalta hai.",
+      "visual": "Morning tile: pale sun, a woman lighting a small lamp at a home shrine.",
+      "beat_word": "subah"
+    },
+    {
+      "say": "दिन भर: अन्न पानी का इंतज़ार, सूरज डूबने तक।",
+      "cap": "Din bhar: intezaar, suraj doobne tak.",
+      "visual": "Midday tile: high sun, a quiet kitchen, an empty steel plate on the shelf.",
+      "beat_word": "doobne"
+    },
+    {
+      "say": "शाम: सूरज डूबने के बाद खीर और रोटी बनती है।",
+      "cap": "Shaam: suraj doobne ke baad kheer aur roti banti hai.",
+      "visual": "Dusk tile: clay stove glowing, kheer pot and rotis.",
+      "beat_word": "roti"
+    },
+    {
+      "say": "पहले सूरज को चढ़ाते हैं, फिर व्रती प्रसाद लेती हैं।",
+      "cap": "Pehle suraj ko chadhate hain, phir vrati prasad leti hain.",
+      "visual": "Plate lifted toward the last light, then the woman takes the first bite in silence.",
+      "beat_word": "prasad"
+    },
+    {
+      "say": "रात: इसके बाद छत्तीस घंटे का निर्जला व्रत शुरू होता है।",
+      "cap": "Raat: iske baad chhattis ghante ka nirjala vrat shuru hota hai.",
+      "visual": "Night tile: moon over the courtyard, a thread of lit tiles stretching toward the next dawn. Text: 36 ghante.",
+      "beat_word": "ghante"
+    },
+    {
+      "say": "यह परंपरा है, चौदह नवंबर, शनिवार, खरना।",
+      "cap": "Yeh parampara hai: 14 November, Saturday, Kharna.",
+      "visual": "Calendar tile Din 2 with 14 Nov, Saturday, beside the clock-face sun.",
+      "beat_word": "Kharna"
+    },
+    {
+      "say": "रोज़ एक मिनट। कल से बेहतर।",
+      "cap": "Roz 1 minute. Kal se behtar.",
+      "visual": "Four small tiles lit in a row, Din 2 glowing, clay stove glow behind; shared end card on top, unchanged.",
+      "beat_word": "behtar"
+    }
+  ],
+  "music": "brand/music/calm.wav",
+  "voice": {
+    "engine": "gemini_or_edge",
+    "name": "auto",
+    "fallback": "hi-IN-MadhurNeural"
+  },
+  "visual_tags": [
+    "chhath"
+  ]
+}

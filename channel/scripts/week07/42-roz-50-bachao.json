@@ -1,0 +1,129 @@
+{
+ "id": "42-roz-50-bachao",
+ "draft": 1,
+ "angle": "everyday scene",
+ "hook_type": "promise",
+ "hook_alt": [
+  "Roz Rs 50 bachane se saal mein Rs 18,250 ban sakte hain.",
+  "Kya sirf Rs 50 roz bachane se saal bhar mein kuch banta hai?"
+ ],
+ "title": "Roz Rs 50 bachaiye: saal bhar mein Rs 18,250",
+ "topic": "money",
+ "goal": "none",
+ "cta": "",
+ "idea": "Research 2026-11-09 #6: plain saving arithmetic, Rs 50 a day over a year. Audience bank item 9 'paise kaise bachaye'.",
+ "facts": "50 x 365 = 18,250 (our own arithmetic, 365 days, assumes the same Rs 50 saved every day). No returns, no interest, no investing claim; plain saving only. Also 50 x 7 = 350 (one week) and 50 x 30 = 1,500 (thirty days).",
+ "features": {
+  "frame0": true
+ },
+ "lines": [
+  {
+   "say": "रोज़ सिर्फ़ पचास रुपये बचाइए। साल भर में कितना होगा?",
+   "cap": "Roz sirf Rs 50 bachaiye. Saal bhar mein kitna hoga?",
+   "visual": "Frame 0 (cover): shelf in evening light, glass jar with a few coins centre (about 60% of card height), big hand above it holding a Rs 50 note, wall calendar behind; gold text 'Roz Rs 50' on top, small 'Saal bhar mein?' at bottom. Question mark pops on 'hoga'.",
+   "beat_word": "hoga",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "bj_shelf_hand"
+   },
+   "mood": "+4%"
+  },
+  {
+   "say": "रोज़ शाम को एक पचास का नोट डिब्बे में डालिए।",
+   "cap": "Roz shaam ko ek Rs 50 ka note dabbe mein daaliye.",
+   "visual": "Macro: evening window light; the hand lets go of the Rs 50 note, it flutters down into the jar mouth; jar a little fuller after. Card text 'Roz shaam'. Beat on 'note'.",
+   "beat_word": "note",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "bj_drop"
+   },
+   "mood": "+4%"
+  },
+  {
+   "say": "एक हफ़्ते में तीन सौ पचास रुपये जमा होते हैं।",
+   "cap": "Ek hafte mein Rs 350 jama hote hain.",
+   "visual": "Week strip: 7 boxes tick one after another, each tick drops a note into the jar, the jar rises to a low line. Tags '7 din' and 'Rs 350'. Beat on '350'.",
+   "beat_word": "350",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "bj_week"
+   },
+   "mood": "+4%"
+  },
+  {
+   "say": "तीस दिन में पंद्रह सौ रुपये हो जाते हैं।",
+   "cap": "Tees din mein Rs 1,500 ho jaate hain.",
+   "visual": "Split: 30 boxes crossed off fast on the left, jar one third full on the right; tags '30 din' and 'Rs 1,500'. Slow push. Never 'mahina', never x12.",
+   "beat_word": "1,500",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "bj_month"
+   },
+   "mood": "+4%"
+  },
+  {
+   "say": "अब पूरा साल देखिए: पचास गुणा तीन सौ पैंसठ।",
+   "cap": "Ab poora saal dekhiye: 50 x 365.",
+   "visual": "Big '50 x 365' over a 365-box year grid; one sweep turns the boxes teal, all 365 ticked before the line ends. Tag '365 din'. Beat on '365'.",
+   "beat_word": "365",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "bj_year"
+   },
+   "mood": "+4%"
+  },
+  {
+   "say": "अगर रोज़ एक जैसा बचा पाएँ, तो अठारह हज़ार दो सौ पचास।",
+   "cap": "Agar roz ek jaisa bacha paayein, toh Rs 18,250.",
+   "visual": "Jar fills to the brim; 'Rs 18,250' pops in on the number (no count-up digits); equation chip '50 x 365 = 18,250'. Beat on '18,250'.",
+   "beat_word": "18,250",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "bj_full"
+   },
+   "mood": "+4%"
+  },
+  {
+   "say": "छोटी रकम है, पर रोज़ की आदत बड़ी बन जाती है।",
+   "cap": "Chhoti rakam hai, par roz ki aadat badi ban jaati hai.",
+   "visual": "Shelf end: full jar in warm lamp glow, calendar fully ticked behind; the hand drops one last coin into the jar; text 'Roz ki aadat'. Beat on 'aadat'.",
+   "beat_word": "aadat",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "bj_shelf_end"
+   },
+   "mood": "+4%"
+  },
+  {
+   "say": "रोज़ 1 मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "Shared EndCard over the lamp-lit jar on the shelf; card text 'Roz 1 minute'; narrator on the shared EndCard default.",
+   "beat_word": "behtar",
+   "scene": "room",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "endcard"
+   },
+   "mood": "+22%"
+  }
+ ],
+ "music": "brand/music/calm.wav",
+ "voice": {
+  "engine": "gemini_or_edge",
+  "name": "en-us-knox",
+  "style": "Warm and neutral delivery with micro-pauses",
+  "fallback": "hi-IN-MadhurNeural"
+ },
+ "visual_tags": [
+  "bachat-jar"
+ ]
+}

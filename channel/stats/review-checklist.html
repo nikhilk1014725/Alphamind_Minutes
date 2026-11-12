@@ -1,0 +1,232 @@
+<title>Manager Review Checklist</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: single column worksheet. One card per inbox file, pick-one chips per decision, a notes box, one copy button at the end. */
+:root{
+  --bg:#f6f7f5; --panel:#ffffff; --fg:#1d2420; --muted:#5d6a63; --line:#d9dfdb;
+  --accent:#1f6f5c; --accent-fg:#ffffff; --pick:#e3f1ec; --warn:#a85a00;
+  --font:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121715; --panel:#1b221f; --fg:#e8eeea; --muted:#9aa8a0; --line:#2e3833;
+  --accent:#5cc3a6; --accent-fg:#0d1512; --pick:#21332d; --warn:#e0a050; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#121715; --panel:#1b221f; --fg:#e8eeea; --muted:#9aa8a0; --line:#2e3833;
+  --accent:#5cc3a6; --accent-fg:#0d1512; --pick:#21332d; --warn:#e0a050; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--font);font-size:15px;line-height:1.5;
+  padding-block:24px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+main{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+h1{font-size:24px;margin:0;text-wrap:balance}
+h2{font-size:16px;margin:0;word-break:break-word}
+p{margin:0}
+.sub{color:var(--muted)}
+.progress{font-family:var(--mono);font-size:13px;color:var(--muted)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:16px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.file{font-family:var(--mono);font-size:12px;color:var(--muted);word-break:break-all}
+.verdict{font-weight:600}
+.q{display:flex;flex-direction:column;gap:8px;padding-top:12px;border-top:1px solid var(--line)}
+.q:first-of-type{border-top:0;padding-top:0}
+.qt{font-weight:600}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts label{position:relative}
+.opts input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.opts span{display:inline-block;border:1px solid var(--line);border-radius:4px;padding:6px 12px;cursor:pointer}
+.opts input:checked + span{background:var(--accent);color:var(--accent-fg);border-color:var(--accent)}
+.opts input:focus-visible + span{outline:2px solid var(--accent);outline-offset:2px}
+textarea,select{width:100%;font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:8px}
+textarea{min-height:56px;resize:vertical}
+button{font:inherit;font-weight:600;background:var(--accent);color:var(--accent-fg);border:0;border-radius:4px;padding:10px 18px;cursor:pointer}
+button:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
+pre{margin:0;white-space:pre-wrap;word-break:break-word;font-family:var(--mono);font-size:12.5px;background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:12px;max-height:320px;overflow:auto}
+.note{color:var(--warn);font-size:13px}
+</style>
+
+<main>
+  <header>
+    <h1>Manager review, 1 Nov 2026</h1>
+    <p class="sub">5 files waiting. Pick one chip per question. Add a suggestion if you want. Press Copy at the bottom and paste the result into chat. Nothing is marked reviewed until you paste.</p>
+    <p class="progress" id="prog">0 of 0 answered</p>
+  </header>
+
+  <section class="card" data-file="creative/ideas-2026-10-31.md">
+    <h2>Morning ideas</h2>
+    <p class="file">creative/ideas-2026-10-31.md</p>
+    <p class="verdict">Old. Its main hint was withdrawn by the evening file.</p>
+    <div class="q" data-id="morning">
+      <p class="qt">What do you want to do with it?</p>
+      <div class="opts">
+        <label><input type="radio" name="morning" value="MARK REVIEWED"><span>Mark reviewed</span></label>
+        <label><input type="radio" name="morning" value="KEEP OPEN"><span>Keep open</span></label>
+      </div>
+    </div>
+    <textarea id="n-morning" placeholder="Suggestion (optional)"></textarea>
+  </section>
+
+  <section class="card" data-file="creative/ideas-2026-10-31-evening.md">
+    <h2>Evening ideas</h2>
+    <p class="file">creative/ideas-2026-10-31-evening.md</p>
+    <p class="verdict">Instagram reach is lumpy: 2 of 8 Reels hold about 71% of 4,144 plays. YouTube is near zero (0 to 3 views on 9 Shorts, 0 subscribers).</p>
+    <div class="q" data-id="y6">
+      <p class="qt">Test Y6: re-run the YouTube "Made for Kids = No" test on a new Short.</p>
+      <div class="opts">
+        <label><input type="radio" name="y6" value="APPROVE"><span>Approve</span></label>
+        <label><input type="radio" name="y6" value="REJECT"><span>Reject</span></label>
+        <label><input type="radio" name="y6" value="LATER"><span>Later</span></label>
+      </div>
+    </div>
+    <div class="q" data-id="i6">
+      <p class="qt">Test I6: Instagram cover, blank frame 0 versus portrait thumbnail.</p>
+      <div class="opts">
+        <label><input type="radio" name="i6" value="APPROVE"><span>Approve</span></label>
+        <label><input type="radio" name="i6" value="REJECT"><span>Reject</span></label>
+        <label><input type="radio" name="i6" value="LATER"><span>Later</span></label>
+      </div>
+    </div>
+    <div class="q" data-id="evening">
+      <p class="qt">The file itself:</p>
+      <div class="opts">
+        <label><input type="radio" name="evening" value="MARK REVIEWED"><span>Mark reviewed</span></label>
+        <label><input type="radio" name="evening" value="KEEP OPEN"><span>Keep open</span></label>
+      </div>
+    </div>
+    <textarea id="n-evening" placeholder="Suggestion (optional)"></textarea>
+  </section>
+
+  <section class="card" data-file="creative/upgrades-2026-10-31.md">
+    <h2>Visual and viral upgrades</h2>
+    <p class="file">creative/upgrades-2026-10-31.md</p>
+    <p class="verdict">Needs a decision. About 50 upgrades listed, the 14-day plan ships 14, one per day.</p>
+    <p class="note">Clash: the plan re-renders videos already in ready/, one a day. The builder now makes 4 new videos a day. Approving as written means both run.</p>
+    <div class="q" data-id="plan14">
+      <p class="qt">The 14-day upgrade order (section 5).</p>
+      <div class="opts">
+        <label><input type="radio" name="plan14" value="APPROVE AS WRITTEN"><span>Approve as written</span></label>
+        <label><input type="radio" name="plan14" value="CHEAP ONES ONLY, ON NEW VIDEOS"><span>Cheap ones only, on new videos</span></label>
+        <label><input type="radio" name="plan14" value="REJECT"><span>Reject</span></label>
+        <label><input type="radio" name="plan14" value="LATER"><span>Later</span></label>
+      </div>
+    </div>
+    <div class="q" data-id="outlines">
+      <p class="qt">Add outlines to shapes. This changes the "flat, no outlines" style rule.</p>
+      <div class="opts">
+        <label><input type="radio" name="outlines" value="YES"><span>Yes</span></label>
+        <label><input type="radio" name="outlines" value="NO"><span>No</span></label>
+        <label><input type="radio" name="outlines" value="TEST ON ONE VIDEO FIRST"><span>Test on one video first</span></label>
+      </div>
+    </div>
+    <div class="q" data-id="endcard">
+      <p class="qt">End card per platform: drop "Subscribe" on Instagram and Facebook.</p>
+      <div class="opts">
+        <label><input type="radio" name="endcard" value="YES"><span>Yes</span></label>
+        <label><input type="radio" name="endcard" value="NO"><span>No</span></label>
+      </div>
+    </div>
+    <div class="q" data-id="res">
+      <p class="qt">60 fps and 4K output.</p>
+      <div class="opts">
+        <label><input type="radio" name="res" value="YES BOTH"><span>Yes, both</span></label>
+        <label><input type="radio" name="res" value="60 FPS ONLY"><span>60 fps only</span></label>
+        <label><input type="radio" name="res" value="NO"><span>No</span></label>
+        <label><input type="radio" name="res" value="LATER"><span>Later</span></label>
+      </div>
+    </div>
+    <div class="q" data-id="upgrades">
+      <p class="qt">The file itself:</p>
+      <div class="opts">
+        <label><input type="radio" name="upgrades" value="MARK REVIEWED"><span>Mark reviewed</span></label>
+        <label><input type="radio" name="upgrades" value="KEEP OPEN"><span>Keep open</span></label>
+      </div>
+    </div>
+    <textarea id="n-upgrades" placeholder="Suggestion (optional)"></textarea>
+  </section>
+
+  <section class="card" data-file="ideas/research-2026-10-31.md">
+    <h2>Research topics</h2>
+    <p class="file">ideas/research-2026-10-31.md</p>
+    <p class="verdict">9 topics. Top pick Birsa Munda for 15 Nov is already approved as video 19. Demand proof is weak.</p>
+    <div class="q" data-id="research">
+      <p class="qt">What do you want to do with it?</p>
+      <div class="opts">
+        <label><input type="radio" name="research" value="MARK REVIEWED"><span>Mark reviewed</span></label>
+        <label><input type="radio" name="research" value="KEEP OPEN"><span>Keep open</span></label>
+      </div>
+    </div>
+    <textarea id="n-research" placeholder="Topics to skip or push up (optional)"></textarea>
+  </section>
+
+  <section class="card" data-file="metadata/week01-brief.md">
+    <h2>Week 1 brief</h2>
+    <p class="file">metadata/week01-brief.md</p>
+    <p class="verdict">Stale. It assumes one video a day at 7 PM from Nov 2. The 4-a-day schedule replaces it.</p>
+    <div class="q" data-id="brief">
+      <p class="qt">What do you want to do with it?</p>
+      <div class="opts">
+        <label><input type="radio" name="brief" value="MARK REVIEWED"><span>Mark reviewed</span></label>
+        <label><input type="radio" name="brief" value="KEEP OPEN"><span>Keep open</span></label>
+      </div>
+    </div>
+    <textarea id="n-brief" placeholder="Suggestion (optional)"></textarea>
+  </section>
+
+  <section class="card">
+    <h2>Builder schedule</h2>
+    <div class="q" data-id="hours">
+      <p class="qt">When is your laptop on?</p>
+      <select id="hours">
+        <option value="">Choose</option>
+        <option>On all day and night</option>
+        <option>Off at night only (tell me the hours below)</option>
+        <option>On roughly 9 AM to 11 PM</option>
+        <option>Other (tell me below)</option>
+      </select>
+    </div>
+    <textarea id="n-hours" placeholder="Exact on and off hours (optional)"></textarea>
+  </section>
+
+  <section class="card">
+    <h2>Anything else</h2>
+    <textarea id="n-extra" placeholder="Any other suggestion for the manager"></textarea>
+    <div><button id="copy" type="button">Copy my answers</button></div>
+    <pre id="out" aria-live="polite">Your answers appear here.</pre>
+  </section>
+</main>
+
+<script>
+(function(){
+  var qs=[].slice.call(document.querySelectorAll('.q[data-id]'));
+  var radios=qs.filter(function(q){return q.querySelector('input[type=radio]')});
+  function val(q){var c=q.querySelector('input:checked');return c?c.value:null}
+  function build(){
+    var out=['REVIEW ANSWERS 2026-11-01'];
+    [].slice.call(document.querySelectorAll('section.card[data-file]')).forEach(function(sec){
+      out.push('', sec.getAttribute('data-file'));
+      [].slice.call(sec.querySelectorAll('.q')).forEach(function(q){
+        var t=q.querySelector('.qt').textContent.replace(/\s+/g,' ').trim();
+        out.push('- '+t+' -> '+(val(q)||'NO ANSWER'));
+      });
+      var n=sec.querySelector('textarea');
+      if(n&&n.value.trim())out.push('- Suggestion: '+n.value.trim());
+    });
+    var h=document.getElementById('hours').value, hn=document.getElementById('n-hours').value.trim();
+    out.push('', 'Laptop hours: '+(h||'NO ANSWER')+(hn?' | '+hn:''));
+    var x=document.getElementById('n-extra').value.trim();
+    if(x)out.push('Extra: '+x);
+    return out.join('\n');
+  }
+  function refresh(){
+    var done=radios.filter(function(q){return val(q)}).length;
+    document.getElementById('prog').textContent=done+' of '+radios.length+' answered';
+    document.getElementById('out').textContent=build();
+  }
+  document.addEventListener('input',refresh);
+  document.addEventListener('change',refresh);
+  document.getElementById('copy').addEventListener('click',function(){
+    var b=this, txt=build();
+    function fallback(){var r=document.createRange();r.selectNodeContents(document.getElementById('out'));var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected. Press copy.'}
+    try{navigator.clipboard.writeText(txt).then(function(){b.textContent='Copied. Paste in chat.'},fallback)}catch(e){fallback()}
+  });
+  refresh();
+})();
+</script>

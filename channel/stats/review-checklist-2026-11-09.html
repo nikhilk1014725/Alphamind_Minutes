@@ -1,0 +1,162 @@
+<title>Manager Review Checklist</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: single column worksheet. One card per inbox topic, pick-one chips per decision, a notes box per card, one copy button at the end. */
+:root{
+  --bg:#f6f7f5; --panel:#ffffff; --fg:#1d2420; --muted:#5d6a63; --line:#d9dfdb;
+  --accent:#1f6f5c; --accent-fg:#ffffff; --pick:#e3f1ec; --warn:#a85a00;
+  --font:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121715; --panel:#1b221f; --fg:#e8eeea; --muted:#9aa8a0; --line:#2e3833;
+  --accent:#5cc3a6; --accent-fg:#0d1512; --pick:#21332d; --warn:#e0a050; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#121715; --panel:#1b221f; --fg:#e8eeea; --muted:#9aa8a0; --line:#2e3833;
+  --accent:#5cc3a6; --accent-fg:#0d1512; --pick:#21332d; --warn:#e0a050; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--font);font-size:15px;line-height:1.5;
+  padding-block:24px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+main{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+h1{font-size:24px;margin:0;text-wrap:balance}
+h2{font-size:16px;margin:0;word-break:break-word}
+p{margin:0}
+.sub{color:var(--muted)}
+.progress{font-family:var(--mono);font-size:13px;color:var(--muted)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:16px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.file{font-family:var(--mono);font-size:12px;color:var(--muted);word-break:break-all}
+.verdict{font-weight:600}
+.q{display:flex;flex-direction:column;gap:8px;padding-top:12px;border-top:1px solid var(--line)}
+.q:first-of-type{border-top:0;padding-top:0}
+.qt{font-weight:600}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts label{position:relative}
+.opts input{position:absolute;opacity:0;inset:0;cursor:pointer;width:100%;height:100%;margin:0}
+.opts span{display:inline-block;border:1px solid var(--line);border-radius:4px;padding:6px 12px;cursor:pointer}
+.opts input:checked + span{background:var(--accent);color:var(--accent-fg);border-color:var(--accent)}
+.opts input:focus-visible + span{outline:2px solid var(--accent);outline-offset:2px}
+textarea{width:100%;font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:8px;min-height:56px;resize:vertical}
+button{font:inherit;font-weight:600;background:var(--accent);color:var(--accent-fg);border:0;border-radius:4px;padding:10px 18px;cursor:pointer}
+button:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
+pre{margin:0;white-space:pre-wrap;word-break:break-word;font-family:var(--mono);font-size:12.5px;background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:12px;max-height:320px;overflow:auto}
+.note{color:var(--warn);font-size:13px}
+</style>
+
+<main>
+  <header>
+    <h1>Manager review, 9 Nov 2026</h1>
+    <p class="sub">10 files waiting. Har sawal par ek chip chuno. Chaho to suggestion likho. Neeche Copy dabao aur chat mein paste karo. Paste karne se pehle koi file reviewed mark nahi hoti.</p>
+    <p class="progress" id="prog">0 of 0 answered</p>
+  </header>
+  <div id="cards" style="display:contents"></div>
+  <section class="card">
+    <h2>Aur kuch</h2>
+    <textarea id="n-extra" placeholder="Manager ke liye koi aur suggestion"></textarea>
+    <div><button id="copy" type="button">Copy my answers</button></div>
+    <pre id="out" aria-live="polite">Your answers appear here.</pre>
+  </section>
+</main>
+
+<script>
+(function(){
+  var RM=["MARK REVIEWED","KEEP OPEN"];
+  var CARDS=[
+   {id:"pub",title:"Posting band hai (publish reviews)",
+    files:["publish-review/2026-11-06-1335.md","publish-review/2026-11-07-1230.md","publish-review/2026-11-08-0312.md","publish-review/2026-11-08-1230.md","publish-review/2026-11-09-1230.md","publish-review/2026-11-09-1900.md"],
+    verdict:"Needs a decision. 7 Nov se 0 post: lagatar 6 slot ruke. Upload tool 10 MB se badi file nahi bhejta, epic videos 25 se 30 MB ki hain (#29 = 27.3 MB). 50 MB wala try fail hua.",
+    note:"Job time bhi galat hai: '7 PM' job 13:48 par chala, ek 03:12 par. #27 (5.4 MB) 13 Nov tak hold.",
+    qs:[
+     {id:"route",t:"Badi file ka rasta (7 Nov se open).",o:["Local server se file page ko do, pehle ek test video par (Recommended)","Main haath se upload karunga","Editor file 10 MB se chhoti banaye, ek-ek karke","Later"]},
+     {id:"slots",t:"Jab tak rasta na bane, slots kya karein?",o:["Har slot sirf review file likhe (Recommended)","Slots band kar do","Aur kuch (neeche likho)"]},
+     {id:"sched",t:"Job ka time galat hai (13:48 par chala).",o:["Schedule 19:00 IST par theek karo (Recommended)","Aise hi theek hai"]},
+     {id:"pubfiles",t:"Yeh 6 publish-review files (sab ek hi blocker):",o:RM}],
+    ph:"Suggestion (optional)"},
+   {id:"report",title:"Weekly report",files:["stats/report-2026-11-09.md"],
+    verdict:"Needs a decision. YouTube par 10 Shorts ke 13 views (baseline nahi). Instagram ka loose median ~135 plays, video 25 (Gita) 1,383 par gaya. Followers 8. Monetisation: 29 views vs 10,000,000, eligible nahi.",
+    note:"Check nahi hua: YouTube subscribers, retention, Facebook.",
+    qs:[
+     {id:"r1",t:"Badi file ka fix (posting 7 Nov se band).",o:["Editor epic videos 10 MB se chhoti kare, ek-ek karke (Recommended)","Local server se upload","Owner haath se upload","Later"]},
+     {id:"r2",t:"Posting volume jab reach zero ke paas hai.",o:["2 post roz, mixed lane aur hook (Recommended)","Abhi ka rate rakho","Later"]},
+     {id:"r3",t:"Agle hafte ka test (feature flags record nahi, to hook type).",o:["Sirf hook type: 2 question, 2 claim, 2 promise","Lane badlo (epic vs short)","Later"]},
+     {id:"rfile",t:"Yeh report:",o:RM}],
+    ph:"Suggestion (optional)"},
+   {id:"cre",title:"Creative ideas (raat ka update)",files:["creative/ideas-2026-11-09.md"],
+    verdict:"Y22 recommended: epic title mein series number + character, jaise 'Sita Agni Pariksha | Ramayan #30'. Cost 0, ek variable, sirf video 31 aur 32 par. YouTube par hook type lever nahi dikhta (13 views).",
+    qs:[
+     {id:"y22",t:"Y22: epic title mein series number + character (agla test).",o:["APPROVE","REJECT","CHANGE","LATER"]},
+     {id:"y23",t:"Y23: 29 aur 30 ka 48 h Studio read (sirf padhna).",o:["APPROVE","REJECT","LATER"]},
+     {id:"i23",t:"I23: Gita 'Part 2' Reel (25 ke baad, 1,383 plays).",o:["APPROVE","REJECT","CHANGE TOPIC","LATER"]},
+     {id:"i25",t:"I25: epic Reel ke cover par series label.",o:["APPROVE","REJECT","LATER"]},
+     {id:"h35",t:"Video 35 (Nahay Khay, 13 Nov) ka hook. Manager: claim.",o:["QUESTION","CLAIM","PROMISE"]},
+     {id:"h36",t:"Video 36 (Kharna, 14 Nov) ka hook. Manager: promise.",o:["QUESTION","CLAIM","PROMISE"]},
+     {id:"cfile",t:"Yeh file:",o:RM}],
+    ph:"Suggestion (optional)"},
+   {id:"res",title:"Research topics (weekly)",files:["ideas/research-2026-11-09.md"],
+    verdict:"10 topics bache. Top pick Dr Rajendra Prasad, 3 Dec (score 11 of 12, official source). Phir Sita swayamvar (9, 16 outliers) aur Khudiram Bose (9, violence ka dhyaan). Prasad aur Khudiram dono 3 Dec ke hain: ek hi 3 Dec ko jaye.",
+    note:"Check nahi hua: Google Trends. Kuch dates sirf calendar sites se.",
+    qs:[
+     {id:"p1",t:"Rajendra Prasad (post 2 se 3 Dec).",o:["APPROVE","REJECT","CHANGE ANGLE","LATER"]},
+     {id:"p2",t:"Sita swayamvar + Shiv dhanush.",o:["APPROVE NOW","APPROVE FOR VIVAH PANCHAMI (14 DEC)","REJECT","LATER"]},
+     {id:"p3",t:"Khudiram Bose (sirf facts).",o:["APPROVE","SWAP FOR J C BOSE","REJECT","LATER"]},
+     {id:"p4",t:"J C Bose (30 Nov).",o:["APPROVE","REJECT","CHANGE","LATER"]},
+     {id:"p5",t:"'Padhai mein man nahi lagta'.",o:["APPROVE","REJECT","CHANGE","LATER"]},
+     {id:"p6",t:"24 Nov: Dev Diwali (fact source chahiye) ya Guru Nanak.",o:["GURU NANAK","DEV DIWALI","BOTH","NEITHER"]},
+     {id:"p7",t:"Rs 50 roz bachat Short.",o:["APPROVE","REJECT","LATER"]},
+     {id:"p8",t:"Purane wait mein: Salim Ali 12 Nov, Rani Lakshmibai 19 Nov.",o:["BUILD BOTH","BUILD ONE","SKIP THIS YEAR"]},
+     {id:"rsfile",t:"Yeh file:",o:RM}],
+    ph:"Topics skip ya upar (optional)"},
+   {id:"old",title:"Purani ideas file (6 Nov)",files:["creative/ideas-2026-11-06.md"],
+    verdict:"Purani. 9 Nov ki file ne iska kaam le liya. Sirf Chhath hooks (34, 37, 38) yahan the; Chhath 13 se 16 Nov hai.",
+    qs:[{id:"ofile",t:"Yeh file:",o:RM}],ph:"Suggestion (optional)"}
+  ];
+  function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;")}
+  function lab(o){var m=/^(.*?)( \(Recommended\))?$/.exec(o);return m[1]}
+  var h="";
+  CARDS.forEach(function(c){
+    h+='<section class="card" data-file="'+esc(c.files.join(" + "))+'" data-id="'+c.id+'"><h2>'+esc(c.title)+'</h2>';
+    c.files.forEach(function(f){h+='<p class="file">'+esc(f)+'</p>'});
+    h+='<p class="verdict">'+esc(c.verdict)+'</p>';
+    if(c.note)h+='<p class="note">'+esc(c.note)+'</p>';
+    c.qs.forEach(function(q){
+      h+='<div class="q" data-id="'+q.id+'"><p class="qt">'+esc(q.t)+'</p><div class="opts">';
+      q.o.forEach(function(o){
+        var txt=/^[A-Z0-9 ()\/\-]+$/.test(o)?o.charAt(0)+o.slice(1).toLowerCase():o;
+        h+='<label><input type="radio" name="'+q.id+'" value="'+esc(o)+'"><span>'+esc(txt)+'</span></label>';
+      });
+      h+='</div></div>';
+    });
+    h+='<textarea id="n-'+c.id+'" placeholder="'+esc(c.ph)+'"></textarea></section>';
+  });
+  document.getElementById("cards").innerHTML=h;
+  var qs=[].slice.call(document.querySelectorAll(".q[data-id]"));
+  function val(q){var c=q.querySelector("input:checked");return c?c.value:null}
+  function build(){
+    var out=["REVIEW ANSWERS 2026-11-09"];
+    [].slice.call(document.querySelectorAll("section.card[data-file]")).forEach(function(sec){
+      out.push("",sec.getAttribute("data-file"));
+      [].slice.call(sec.querySelectorAll(".q")).forEach(function(q){
+        var t=q.querySelector(".qt").textContent.replace(/\s+/g," ").trim();
+        out.push("- "+t+" -> "+(val(q)||"NO ANSWER"));
+      });
+      var n=sec.querySelector("textarea");
+      if(n&&n.value.trim())out.push("- Suggestion: "+n.value.trim());
+    });
+    var x=document.getElementById("n-extra").value.trim();
+    if(x)out.push("","Extra: "+x);
+    return out.join("\n");
+  }
+  function refresh(){
+    var done=qs.filter(function(q){return val(q)}).length;
+    document.getElementById("prog").textContent=done+" of "+qs.length+" answered";
+    document.getElementById("out").textContent=build();
+  }
+  document.addEventListener("input",refresh);
+  document.addEventListener("change",refresh);
+  document.getElementById("copy").addEventListener("click",function(){
+    var b=this,txt=build();
+    function fb(){var r=document.createRange();r.selectNodeContents(document.getElementById("out"));var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent="Selected. Press copy."}
+    try{navigator.clipboard.writeText(txt).then(function(){b.textContent="Copied. Paste in chat."},fb)}catch(e){fb()}
+  });
+  refresh();
+})();
+</script>

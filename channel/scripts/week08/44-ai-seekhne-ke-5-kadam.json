@@ -1,0 +1,124 @@
+{
+ "id": "44-ai-seekhne-ke-5-kadam",
+ "draft": 3,
+ "angle": "what to skip",
+ "hook_type": "question",
+ "hook_alt": [
+  "AI seekhne mein teen cheezein abhi chhod dena theek hai.",
+  "Sab kuch seekhne ki zaroorat nahi, bas ek tool chuniye."
+ ],
+ "title": "AI seekhna hai? Ye 3 cheezein abhi chhod dijiye",
+ "topic": "ai",
+ "goal": "none",
+ "cta": "",
+ "idea": "AI seekhne waale ke liye 'kya chhod dein' ki list, meri raay mein (bank #4 topic, new content, our own words)",
+ "facts": "3 = 'teen' on the card (our own list of three, opinion); no tool names, no income promise; worded as 'meri raay mein'. Nothing to verify.",
+ "features": {
+  "frame0": true
+ },
+ "music": "brand/music/calm.wav",
+ "voice": {
+  "engine": "gemini",
+  "name": "en-us-knox",
+  "style": "Warm and neutral delivery with micro-pauses"
+ },
+ "visual_tags": ["ai", "ai_skip"],
+ "lines": [
+  {
+   "say": "AI सीखने में क्या छोड़ देना ठीक है?",
+   "cap": "AI seekhne mein kya chhod dena theek hai?",
+   "visual": "Frame 0 premise: one fat school rucksack on a desk at dusk, stuffed and bulging, a news corner, a thick book, a scoreboard slab and a phone sticking out of the top; text 'Kya chhodein?'. Everything drawn at frame 0, nothing scales in.",
+   "beat_word": "chhod",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "skip_rucksack_premise"
+   },
+   "mood": "+4%"
+  },
+  {
+   "say": "मेरी राय में, तीन चीज़ें अभी छोड़ दो।",
+   "cap": "Meri raay mein, teen cheezein abhi chhod do.",
+   "visual": "Overhead view of the open bag; three items lift out one by one onto the desk, a red cross lands on each; big '3' and text 'Abhi chhod do'.",
+   "beat_word": "teen",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "skip_three_out"
+   },
+   "mood": "+4%"
+  },
+  {
+   "say": "पहली: हर नए टूल की ख़बर।",
+   "cap": "Pehli: har naye tool ki khabar.",
+   "visual": "Phone fills the frame; blank news bubbles come in, a thumb swipes each one into a bin. Text 'Naye tool ki khabar'.",
+   "beat_word": "khabar",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "skip_news_swipe"
+   },
+   "mood": "+4%"
+  },
+  {
+   "say": "दूसरी: कोडिंग और मैथ्स, पहले ही दिन से।",
+   "cap": "Doosri: coding aur maths, pehle hi din se.",
+   "visual": "Calendar page with a red top bar; a thick book slides into the bag's front pocket and the zip closes. Text 'Pehle din nahi', 'Coding, maths'.",
+   "beat_word": "din",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "skip_din_pocket"
+   },
+   "mood": "+4%"
+  },
+  {
+   "say": "तीसरी: टूल्स की तुलना, कौन सबसे अच्छा।",
+   "cap": "Teesri: tools ki tulna, kaun sabse acha.",
+   "visual": "Two blank rounded tiles on a see-saw (no logos); a big red '?' lands on it, then the tiles swap ends. Text 'Kaun sabse acha?'.",
+   "beat_word": "acha",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "skip_seesaw_question"
+   },
+   "mood": "+4%"
+  },
+  {
+   "say": "एक टूल चुनिए और उसे रोज़ थोड़ा चलाइए।",
+   "cap": "Ek tool chuniye aur use roz thoda chalaiye.",
+   "visual": "The bag is empty; one glowing tile rises out and sits big in the middle with one soft pulse. Text 'Ek tool'.",
+   "beat_word": "chalaiye",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "skip_one_tile"
+   },
+   "mood": "+4%"
+  },
+  {
+   "say": "बाकी सब बाद में भी सीखा जा सकता है।",
+   "cap": "Baaki sab baad mein bhi seekha ja sakta hai.",
+   "visual": "Closed wooden door with a 'Baad mein' plaque and a warm light line under it; three items wait neatly on a shelf. Text 'Baaki sab baad mein'.",
+   "beat_word": "baad",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "skip_baad_door"
+   },
+   "mood": "+4%"
+  },
+  {
+   "say": "रोज़ 1 मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "Lamp-lit desk at night with the one light bag, a tidy notebook and a small lamp; then the shared EndCard.",
+   "beat_word": "behtar",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "skip_lamp_end"
+   },
+   "mood": "+22%"
+  }
+ ]
+}

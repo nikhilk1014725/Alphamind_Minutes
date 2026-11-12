@@ -1,0 +1,143 @@
+{
+ "id": "28-roz-ek-english-line",
+ "title": "Roz Ek English Line",
+ "topic": "self-growth",
+ "features": {
+  "frame0": true
+ },
+ "voice_engine": "gemini",
+ "pops": [],
+ "duration": 29.952,
+ "lines": [
+  {
+   "say": "तीन छोटे कदम, और रोज़ एक इंग्लिश लाइन, दस सेकंड में।",
+   "cap": "Teen chhote kadam, aur roz ek English line, 10 second mein.",
+   "visual": "Frame 0 cover: the line card tilted, green band with ENGLISH chip, tabs Pehla (cup), Dusra (pencil), Teesra (stopwatch) drawn full; cup, toothbrush and stopwatch in the card body; Mitra bottom-left. Card text: Roz ek English line.",
+   "beat_word": "kadam",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "en_premise_card"
+   },
+   "mood": "+4%",
+   "i": 0,
+   "start": 0.35,
+   "end": 4.318,
+   "next": 4.658
+  },
+  {
+   "say": "पहला कदम: एक ऐसा पल चुनिए जो रोज़ होता है।",
+   "cap": "Pehla kadam: ek aisa pal chuniye jo roz hota hai.",
+   "visual": "Day ring with four daily moments (cup, toothbrush, bus stop, phone); a green loop draws one lap on roz and the toothbrush gets a green ring. Small line card tile bottom right. Chip: Roz wala pal.",
+   "beat_word": "roz",
+   "scene": "sunrise",
+   "cast": [],
+   "show": {
+    "kind": "en_day_ring"
+   },
+   "mood": "+4%",
+   "i": 1,
+   "start": 4.658,
+   "end": 8.169,
+   "next": 8.509
+  },
+  {
+   "say": "जैसे ब्रश करते वक़्त, या चाय बनाते वक़्त।",
+   "cap": "Jaise brush karte waqt, ya chai banate waqt.",
+   "visual": "Small day ring top right; toothbrush and cup lift out on arcs and land in two slots on the line card, each with a tick. Chips: Brush karte waqt, Chai banate waqt.",
+   "beat_word": "waqt",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "en_two_moments"
+   },
+   "mood": "+4%",
+   "i": 2,
+   "start": 8.509,
+   "end": 11.736,
+   "next": 11.956
+  },
+  {
+   "say": "दूसरा कदम: उस पल की एक लाइन बनाइए, इंग्लिश में।",
+   "cap": "Dusra kadam: us pal ki ek line banaiye, English mein.",
+   "visual": "Pencil draws one wavy line across the card (no letters); ENGLISH chip stamps onto the band on English. Text: English mein ek line.",
+   "beat_word": "English",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "en_pencil_line"
+   },
+   "mood": "+4%",
+   "i": 3,
+   "start": 11.956,
+   "end": 15.789,
+   "next": 16.009
+  },
+  {
+   "say": "ब्रश करते वक़्त: आई एम ब्रशिंग माय टीथ।",
+   "cap": "Brush karte waqt: I am brushing my teeth.",
+   "visual": "Five English words, one per row, with a highlight bar moving down; a toothbrush slides down the left edge; teeth gets a green tick. Chip: Brush karte waqt.",
+   "beat_word": "teeth",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "en_word_slide"
+   },
+   "mood": "+4%",
+   "i": 4,
+   "start": 16.009,
+   "end": 18.554,
+   "next": 18.774
+  },
+  {
+   "say": "तीसरा कदम: दस सेकंड तक, ज़ोर से बोलिए। बस।",
+   "cap": "Teesra kadam: 10 second tak, zor se boliye. Bas.",
+   "visual": "Mitra big in the middle, mouth open on zor, three sound rings from the mouth; timer ring on a small card tile drains and ends with a tick. Text: 10 second tak. Chip: Bas, zor se boliye.",
+   "beat_word": "zor",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "en_say_out"
+   },
+   "mood": "+4%",
+   "i": 5,
+   "start": 18.774,
+   "end": 22.643,
+   "next": 22.983
+  },
+  {
+   "say": "मेरे हिसाब से, तीन कदम रोज़, यही असली शुरुआत है।",
+   "cap": "Mere hisaab se, teen kadam roz, yahi asli shuruaat hai.",
+   "visual": "Three line cards form a staircase; cup, pencil and stopwatch each swap into its card on a hard cut; Mitra hops up three steps and stands on the top card, which turns green on shuruaat. Text: Roz ke teen kadam; Asli shuruaat.",
+   "beat_word": "shuruaat",
+   "scene": "sunrise",
+   "cast": [],
+   "show": {
+    "kind": "en_stair_cards"
+   },
+   "mood": "+4%",
+   "i": 6,
+   "start": 22.983,
+   "end": 26.552,
+   "next": 26.892
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "Shared end card on the room scene; Mitra waves.",
+   "beat_word": "behtar",
+   "scene": "room",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "endcard"
+   },
+   "mood": "+32%",
+   "i": 7,
+   "start": 26.892,
+   "end": 29.052,
+   "next": 29.952
+  }
+ ]
+}

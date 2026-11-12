@@ -1,0 +1,66 @@
+{
+ "id": "23-diwali-diya",
+ "draft": 3,
+ "angle": "three small steps: where to place three diyas this Diwali",
+ "hook_type": "claim",
+ "hook_alt": [
+  "Diwali ka sabse chhota hissa, diya, kya kehta hai?",
+  "Is Diwali teen diye, teen jagah: ghar bhi roshan, mann bhi."
+ ],
+ "title": "Diwali Ke 3 Diye: Kahan Rakhein Aur Kyun",
+ "topic": "wisdom",
+ "goal": "none",
+ "cta": "",
+ "idea": "Why the diya, as tradition, turned into three small places to put a lamp this Diwali (research-2026-11-01 row 4, our words). The three steps are our suggestion, not scripture.",
+ "facts": "No numbers, no date on screen (Diwali 2026 is 8 Nov per most panchang sources; no government list found, so lines say 'is Diwali'). Belief 1, worded 'maana jaata hai': diyas are lit on the new-moon (amavasya) night of Diwali to invite / welcome Lakshmi and help her find the way into homes (Britannica 'Diwali' print article https://www.britannica.com/print/article/166786; Al Jazeera 2023-11-11 rituals explainer). Belief 2, worded 'kaha jaata hai': the lamp stands for light winning over darkness (Royal Ontario Museum blog 'Good Over Evil: Diwali, Festival of Lights'; Wikipedia 'Diya (lamp)'). Read from web search snippets 2026-11-01, full pages not opened (Britannica returned 403). Practice varies by region and community. No history or science claim, no Ramayana story, no religion comparison, no firecracker or pollution claim, no quote or scripture. The small action at the end is our own suggestion (opinion), not part of the tradition. Family scenes are made-up everyday examples, not real people.",
+ "lines": [
+  {
+   "say": "दिवाली का सबसे छोटा हिस्सा, दिया, सबसे बड़ी बात कहता है।",
+   "cap": "Diwali ka sabse chhota hissa, diya, sabse badi baat kehta hai.",
+   "visual": "One tiny diya in the middle of a big dark frame, its glow larger than itself.",
+   "beat_word": "baat"
+  },
+  {
+   "say": "परंपरा है, दिवाली की रात घर में दिये जलाना।",
+   "cap": "Parampara hai, Diwali ki raat ghar mein diye jalana.",
+   "visual": "A home at night, windows lighting up one by one with diyas.",
+   "beat_word": "diye"
+  },
+  {
+   "say": "माना जाता है, इससे लक्ष्मी जी का स्वागत होता है।",
+   "cap": "Maana jaata hai, isse Lakshmi ji ka swagat hota hai.",
+   "visual": "A doorway with rangoli and a lit diya, the door open in welcome.",
+   "beat_word": "swagat"
+  },
+  {
+   "say": "पहला: एक दिया दरवाज़े पर, स्वागत के लिए।",
+   "cap": "Pehla: ek diya darwaaze par, swagat ke liye.",
+   "visual": "Diya number 1 placed on the doorstep; the dark doorway turns warm.",
+   "beat_word": "darwaaze"
+  },
+  {
+   "say": "दूसरा: एक दिया उस कोने में, जहाँ अंधेरा रहता है।",
+   "cap": "Doosra: ek diya us kone mein, jahan andhera rehta hai.",
+   "visual": "Diya number 2 lighting a dusty forgotten corner under the stairs.",
+   "beat_word": "andhera"
+  },
+  {
+   "say": "तीसरा: एक दिया किसी और के घर, जहाँ रोशनी कम है।",
+   "cap": "Teesra: ek diya kisi aur ke ghar, jahan roshni kam hai.",
+   "visual": "Diya number 3 carried to a neighbour's dim window, which turns gold.",
+   "beat_word": "roshni"
+  },
+  {
+   "say": "कहा जाता है, दिया अंधेरे पर रोशनी की जीत है।",
+   "cap": "Kaha jaata hai, diya andhere par roshni ki jeet hai.",
+   "visual": "The three diyas joined by a soft line of light across the lane.",
+   "beat_word": "jeet"
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "End card.",
+   "beat_word": "behtar"
+  }
+ ]
+}

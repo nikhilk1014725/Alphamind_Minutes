@@ -1,0 +1,90 @@
+{
+ "id": "30-sita-agni-pariksha",
+ "draft": 3,
+ "angle": "three small steps: three witnesses",
+ "hook_type": "question",
+ "hook_alt": [
+  "Sita ke liye teen gawah bole, ek ke baad ek.",
+  "Teen gawah, ek hi baat."
+ ],
+ "title": "Agni pariksha mein Sita ke teen gawah kaun the?",
+ "topic": "ramayan",
+ "lane": "Epic stories",
+ "goal": "none",
+ "cta": "",
+ "idea": "Epic stories tracker R16: the fire test told as three witnesses to Sita's purity, in order (Sita's own call, Agni, Ram). Owner approved 2026-11-03.",
+ "facts": "Source: Valmiki Ramayana, Yuddha Kanda, read by the scripter on 2026-11-05 at valmikiramayan.net (K.M.K. Murthy translation; sarga.verse as on that site; check the printed edition before any public post; some editions number or order sargas differently). Facts used: Sita calls on the fire-god, sun, wind, moon and others to witness that her heart never left Ram (6.116.25-28); she enters the fire without hesitation (6.116.29); Agni rises with her in his arms and says there is no sin in her, she was never unfaithful in word, mind or glance (6.118.1-6); Ram says Ravan could not violate her, as the sea cannot cross its shore, and that she is as inseparable from him as sunlight from the sun (6.118.15-20). Only numbers used: 3 (three witnesses is the scripter's frame; the text also speaks of the 'three worlds', 6.118.17). Wording: told as tradition, no judgement on anyone, Sita keeps her dignity, Ram's harsh words are summarised not quoted, no body shown, flames are shown as a calm glow. No numbers used.",
+ "features": {
+  "frame0": true
+ },
+ "voice": {
+  "engine": "gemini_or_edge",
+  "name": "auto",
+  "fallback": "hi-IN-MadhurNeural"
+ },
+ "visual_tags": [
+  "ramayan"
+ ],
+ "lines": [
+  {
+   "say": "अग्नि परीक्षा में सीता के तीन गवाह कौन थे?",
+   "cap": "Agni pariksha mein Sita ke teen gawah kaun the?",
+   "visual": "Frame 0 cover: three gold lamps in a row over a pyre glow, labelled 1, 2, 3, Sita's silhouette at left. Card text: Teen gawah. Kaun?",
+   "beat_word": "gawah"
+  },
+  {
+   "say": "लंका में सीता पर शक की बात उठी, तो उन्होंने चिता माँगी।",
+   "cap": "Lanka mein Sita par shak ki baat uthi, toh unhone chita maangi.",
+   "visual": "Lanka courtyard, Sita calm before the pyre. Card text: Lanka: chita.",
+   "beat_word": "maangi"
+  },
+  {
+   "say": "पहली गवाह खुद सीता थीं। उन्होंने कहा, मेरा मन कभी राम से दूर नहीं गया।",
+   "cap": "Pehli gawah khud Sita thi. Unhone kaha, mera mann kabhi Ram se door nahi gaya.",
+   "visual": "First lamp lights; Sita's palm on her chest. Card text: 1. Sita khud.",
+   "beat_word": "gaya"
+  },
+  {
+   "say": "उन्होंने अग्नि, सूर्य, वायु और चंद्रमा को पुकारा, और बिना रुके आग में उतरीं।",
+   "cap": "Unhone Agni, Surya, Vayu aur Chandrama ko pukara, aur bina ruke aag mein utri.",
+   "visual": "Four small icons above Sita (flame, sun, wind, moon); she steps into the glow, no body shown. Card text: Bina ruke.",
+   "beat_word": "utri"
+  },
+  {
+   "say": "दूसरे गवाह अग्नि देव थे। वे सीता को बाँहों में लेकर बाहर आए।",
+   "cap": "Doosre gawah Agni dev the. Woh Sita ko baahon mein lekar bahar aaye.",
+   "visual": "Second lamp lights; Agni rises with Sita, garland untouched. Card text: 2. Agni dev.",
+   "beat_word": "aaye"
+  },
+  {
+   "say": "अग्नि बोले, इन्होंने कभी धोखा नहीं दिया, न शब्द से, न मन से, न नज़र से।",
+   "cap": "Agni bole, inhone kabhi dhokha nahi diya, na shabd se, na mann se, na nazar se.",
+   "visual": "Agni's palm toward Ram; three tiny icons: mouth, heart, eye. Card text: Shabd, mann, nazar.",
+   "beat_word": "nazar"
+  },
+  {
+   "say": "तीसरे गवाह राम थे। उन्होंने कहा, रावण इन्हें छू नहीं सकता था, जैसे समुद्र किनारा नहीं लाँघता।",
+   "cap": "Teesre gawah Ram the. Unhone kaha, Ravan inhe chhoo nahi sakta tha, jaise samudra kinara nahi laangta.",
+   "visual": "Third lamp lights; Ram faces the sea shore line. Card text: 3. Ram khud.",
+   "beat_word": "laangta"
+  },
+  {
+   "say": "राम ने कहा, सीता मुझसे अलग नहीं, जैसे सूरज से उसकी रोशनी।",
+   "cap": "Ram ne kaha, Sita mujhse alag nahi, jaise sooraj se uski roshni.",
+   "visual": "Sun with its light rays; Sita and Ram stand together in them. Card text: Sooraj aur roshni.",
+   "beat_word": "roshni"
+  },
+  {
+   "say": "मेरे हिसाब से, तीनों गवाह एक ही बात कहते हैं।",
+   "cap": "Mere hisaab se, teeno gawah ek hi baat kehte hain.",
+   "visual": "Three lamps glow together over Sita and Ram. Mitra opens a palm. Card text: Mere hisaab se: ek hi baat.",
+   "beat_word": "baat"
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "Shared end card over a small oil lamp burning steadily on a stone ledge at dusk; Mitra waves. Shared EndCard, lamp kept clear of the block.",
+   "beat_word": "behtar"
+  }
+ ]
+}

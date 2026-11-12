@@ -1,0 +1,69 @@
+{
+  "id": "37-chhath-sandhya-arghya",
+  "draft": 3,
+  "angle": "three small steps",
+  "hook_type": "question",
+  "hook_alt": [
+    "Chhath ka teesra din teen chhote kadam mein samjhiye.",
+    "Teesre din ka arghya: tareekh, ghat aur doobta suraj."
+  ],
+  "title": "15 November: Chhath ka teesra din, teen chhote kadam",
+  "topic": "wisdom",
+  "goal": "none",
+  "cta": "",
+  "idea": "Owner topic 2026-11-03 (Chhath Day 3, Sandhya Arghya), research 2026-11-03 row 1. Angle: three small steps the viewer can remember (when, where, what).",
+  "facts": "Owner-supplied list (source not named; not verified from an official page): Day 3 Sandhya Arghya, Sunday 15 November 2026: the main festival day; offerings are made to the setting sun at river ghats. Sahapedia (https://www.sahapedia.org/chhath-puja, read 2026-11-03) does NOT describe day 3 and does not name Sandhya Arghya, so it is not a source for any line. Numbers used: 3 (day 3), 15 and 2026 (date from the owner list). 'Shaam' (evening) is our word for the setting-sun time. Opinion wording only. No origin story, no health claim about the fast, no quote, no verse, no other number. The family in the picture is a made-up everyday example, not a real person.",
+  "features": {
+    "frame0": true
+  },
+  "lines": [
+    {
+      "say": "छठ का तीसरा दिन कब और कहाँ होता है?",
+      "cap": "Chhath ka teesra din kab aur kahan hota hai?",
+      "visual": "Frame 0 premise: three step cards stacked over a dusk river (1 Kab, 2 Kahan, 3 Kya); the top card is lit. Text: Teen chhote kadam.",
+      "beat_word": "kab"
+    },
+    {
+      "say": "पहला: पंद्रह नवंबर, दो हज़ार छब्बीस, रविवार, याद रखिए।",
+      "cap": "Pehla: 15 November 2026, Sunday, yaad rakhiye.",
+      "visual": "Calendar page; 15 gets a tick; Sunday tag beside it. Text: Pehla: kab.",
+      "beat_word": "Sunday"
+    },
+    {
+      "say": "दूसरा: अर्घ्य नदी के घाट पर दिया जाता है।",
+      "cap": "Doosra: arghya nadi ke ghat par diya jaata hai.",
+      "visual": "Overhead ghat: stone steps down to the river; a small brass pot placed at the water's edge. Text: Doosra: kahan.",
+      "beat_word": "ghat"
+    },
+    {
+      "say": "तीसरा: अर्घ्य डूबते सूरज को, शाम के समय।",
+      "cap": "Teesra: arghya doobte suraj ko, shaam ke samay.",
+      "visual": "The setting sun sits on the water line; the brass pot tilts toward it; orange haze. Text: Teesra: kya.",
+      "beat_word": "doobte"
+    },
+    {
+      "say": "नाम है संध्या अर्घ्य, छठ का मुख्य दिन।",
+      "cap": "Naam hai Sandhya Arghya, Chhath ka main din.",
+      "visual": "Name card on a stone step over the water: Sandhya Arghya; a gold chip reads Main din.",
+      "beat_word": "main"
+    },
+    {
+      "say": "एक परिवार सीढ़ियों से उतरता है, पानी की ओर।",
+      "cap": "Ek parivaar seedhiyon se utarta hai, paani ki taraf.",
+      "visual": "A family in plain clothes walks down the ghat steps, soop carried; quiet tone; no text.",
+      "beat_word": "paani"
+    },
+    {
+      "say": "तीन छोटे कदम: तारीख़, घाट, डूबता सूरज।",
+      "cap": "Teen chhote kadam: tareekh, ghat, doobta suraj.",
+      "visual": "Three step cards in a row: calendar, ghat steps, setting sun; the sun sits on the last card.",
+      "beat_word": "doobta"
+    },
+    {
+      "say": "रोज़ एक मिनट। कल से बेहतर।",
+      "cap": "Roz 1 minute. Kal se behtar.",
+      "visual": "The three step cards fold away; shared end card on top, unchanged.",
+      "beat_word": "behtar"
+    }
+  ]
+}

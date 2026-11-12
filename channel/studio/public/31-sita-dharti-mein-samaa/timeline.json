@@ -1,0 +1,269 @@
+{
+ "id": "31-sita-dharti-mein-samaa",
+ "title": "Sita ne dharti maa se kya maanga? Valmiki ka bayaan",
+ "topic": "ramayan",
+ "features": {
+  "frame0": true
+ },
+ "voice_engine": "gemini",
+ "pops": [],
+ "duration": 64.634,
+ "lines": [
+  {
+   "say": "सीता ने सभा में धरती माँ से क्या माँगा?",
+   "cap": "Sita ne sabha mein dharti maa se kya maanga?",
+   "visual": "Frame 0 cover (plan, Haze Gold morning): Sita in turmeric-yellow, head bowed, palms joined, centre of the Sabha; a thin gold seam in the floor under her feet; faceless sages on the far lanes. Plaque: Dharti maa. Card text: Dharti maa.",
+   "beat_word": "maanga",
+   "scene": "sabha",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 0,
+   "start": 0.35,
+   "end": 3.282,
+   "next": 3.702
+  },
+  {
+   "say": "कहा जाता है, राम के अश्वमेध यज्ञ में वाल्मीकि अपने शिष्यों के साथ आए।",
+   "cap": "Kaha jaata hai, Ram ke ashvamedh yagya mein Valmiki apne shishyon ke saath aaye.",
+   "visual": "Sabha with a sacred fire; Ram seated right under the canopy; Valmiki walks in from the left and two small diyas (his two pupils) light beside him. Plaque: Ashvamedh yagya. Card text: Ashvamedh yagya.",
+   "beat_word": "aaye",
+   "scene": "sabha",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 1,
+   "start": 3.702,
+   "end": 8.297,
+   "next": 8.517
+  },
+  {
+   "say": "वे शिष्य थे कुश और लव, जिन्होंने राम के सामने रामायण गाई।",
+   "cap": "Ve shishya the Kusha aur Lava, jinhone Ram ke saamne Ramayan gaayi.",
+   "visual": "No children drawn: an open book turns, two diyas light in turn, petals drift like notes; Ram seated at right listens with a soft smile. Card text: Ramayan ka gaan.",
+   "beat_word": "gaayi",
+   "scene": "sabha",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 2,
+   "start": 8.517,
+   "end": 12.508,
+   "next": 12.729
+  },
+  {
+   "say": "गाते-गाते राम ने जाना, ये दोनों बालक सीता के पुत्र हैं।",
+   "cap": "Gaate-gaate Ram ne jaana, ye dono baalak Sita ke putra hain.",
+   "visual": "Ram in the arch, quiet, head turns toward two diyas that light together beside him. Card text: Sita ke putra.",
+   "beat_word": "putra",
+   "scene": "sabha",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 3,
+   "start": 12.729,
+   "end": 16.006,
+   "next": 16.226
+  },
+  {
+   "say": "तब राम ने वाल्मीकि को संदेश भिजवाया, सीता सभा में अपनी पवित्रता का प्रमाण दें।",
+   "cap": "Tab Ram ne Valmiki ko sandesh bhijwaya, Sita sabha mein apni pavitrata ka pramaan dein.",
+   "visual": "Ram seated right, Valmiki standing left with a calm palm; a line of gold dots arcs from Ram to Valmiki. Card text: Valmiki ko sandesh.",
+   "beat_word": "dein",
+   "scene": "sabha",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 4,
+   "start": 16.226,
+   "end": 20.969,
+   "next": 21.189
+  },
+  {
+   "say": "वाल्मीकि सीता को राम की सभा में लाए, और उनकी पवित्रता की गवाही दी।",
+   "cap": "Valmiki Sita ko Ram ki sabha mein laaye, aur unki pavitrata ki gawahi di.",
+   "visual": "Valmiki walks Sita to the centre by one respectful step; he raises his palm on 'gawahi'; Ram seated at the right edge under a canopy. Plaque: Ram ki sabha. Card text: Valmiki ki gawahi.",
+   "beat_word": "gawahi",
+   "scene": "sabha",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 5,
+   "start": 21.189,
+   "end": 29.712,
+   "next": 29.932
+  },
+  {
+   "say": "राम ने माना, लोगों की बातों के डर से उन्होंने सीता को दूर किया था।",
+   "cap": "Ram ne maana, logon ki baaton ke dar se unhone Sita ko door kiya tha.",
+   "visual": "Ram in an arch, close, quiet, one open palm; blank speech bubbles (no words) ring him and shrink away on 'dar'. Card text: Logon ka dar.",
+   "beat_word": "dar",
+   "scene": "sabha",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 6,
+   "start": 29.932,
+   "end": 32.524,
+   "next": 32.744
+  },
+  {
+   "say": "राम ने कहा, कुश और लव उनके अपने बेटे हैं।",
+   "cap": "Ram ne kaha, Kusha aur Lava unke apne bete hain.",
+   "visual": "Ram in the arch, calm, a soft smile; he looks down at his open palm, and two diyas light above it on the word Lava. Card text: Kusha aur Lava.",
+   "beat_word": "Lava",
+   "scene": "sabha",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 7,
+   "start": 32.744,
+   "end": 35.781,
+   "next": 36.001
+  },
+  {
+   "say": "पीले वस्त्र में, सिर झुकाए, सीता ने हाथ जोड़ लिए।",
+   "cap": "Peele vastra mein, sir jhukaye, Sita ne haath jod liye.",
+   "visual": "Sita full height in turmeric-yellow, head bowed, hands rise from her sides to namaste on 'jod liye'. Card text: Peele vastra mein.",
+   "beat_word": "liye",
+   "scene": "sabha",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 8,
+   "start": 36.001,
+   "end": 38.493,
+   "next": 38.713
+  },
+  {
+   "say": "फिर कहा, मैंने राम के सिवा किसी को नहीं सोचा।",
+   "cap": "Phir kaha, maine Ram ke siwa kisi ko nahi socha.",
+   "visual": "Sita in an arch, head lifts to level, palms joined, eyes forward, lips move with the voice, no tears. Card text: Sirf Ram.",
+   "beat_word": "socha",
+   "scene": "sabha",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 9,
+   "start": 38.713,
+   "end": 44.867,
+   "next": 45.087
+  },
+  {
+   "say": "अगर यह सच है, तो धरती माँ मुझे अपना लें।",
+   "cap": "Agar yeh sach hai, toh dharti maa mujhe apna lein.",
+   "visual": "Sita looks down, one hand on her chest; the gold seam in the floor brightens from its centre on 'lein'. Card text: Agar yeh sach hai.",
+   "beat_word": "lein",
+   "scene": "sabha",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 10,
+   "start": 45.087,
+   "end": 46.79,
+   "next": 47.01
+  },
+  {
+   "say": "तभी ज़मीन से एक दिव्य सिंहासन उठा, नागों के सिर पर टिका हुआ।",
+   "cap": "Tabhi zameen se ek divya singhasan utha, Nagon ke sir par tika hua.",
+   "visual": "The floor opens along the seam; a gold lotus-back throne rises, held up by three hooded nagas; Sita to its left, steps back half a step. Plaque: Divya singhasan. Card text: Divya singhasan.",
+   "beat_word": "utha",
+   "scene": "sabha",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 11,
+   "start": 47.01,
+   "end": 50.235,
+   "next": 50.455
+  },
+  {
+   "say": "धरती देवी ने सीता को बाँहों में लेकर वहाँ बिठाया, और आकाश से फूल बरसे।",
+   "cap": "Dharti devi ne Sita ko baahon mein lekar wahan bithaya, aur aakash se phool barse.",
+   "visual": "Earth goddess in moss-green and earth-brown, arms open, then closing round Sita, who sits on the throne; petals fall; no halo on anyone. Card text: Dharti ki godi.",
+   "beat_word": "barse",
+   "scene": "sabha",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 12,
+   "start": 50.455,
+   "end": 55.502,
+   "next": 55.722
+  },
+  {
+   "say": "कुछ परंपराओं में बारीकियाँ अलग हैं।",
+   "cap": "Kuch paramparaon mein baariki alag hai.",
+   "visual": "No people. Two panels side by side: an open book (left) and a calm lamp (right), a line of petals between. Card text: Parampara alag.",
+   "beat_word": "alag",
+   "scene": "sabha",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 13,
+   "start": 55.722,
+   "end": 58.281,
+   "next": 58.501
+  },
+  {
+   "say": "पर वाल्मीकि के एक बयान के अनुसार, सीता ने सच के सहारे विदा ली।",
+   "cap": "Par Valmiki ke ek bayaan ke anusaar, Sita ne sach ke sahare vidaai li.",
+   "visual": "No people. The stone floor from above: the seam closes, petals settle along it, the soft light fades, the jasmine flower stays bright. Card text: Sach ke sahare.",
+   "beat_word": "vidaai",
+   "scene": "sabha",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 14,
+   "start": 58.501,
+   "end": 60.41,
+   "next": 60.75
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "No people. A small diya on a stone ledge at dawn, below the shared EndCard block (clear y 560 to 1080). No card text.",
+   "beat_word": "behtar",
+   "scene": "sunrise",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+32%",
+   "i": 15,
+   "start": 60.75,
+   "end": 63.734,
+   "next": 64.634
+  }
+ ]
+}

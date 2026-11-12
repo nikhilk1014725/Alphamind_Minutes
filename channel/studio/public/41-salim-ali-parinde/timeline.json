@@ -1,0 +1,127 @@
+{
+ "id": "41-salim-ali-parinde",
+ "title": "Salim Ali: Dekho, Likho, Batao, 12 November",
+ "topic": "heroes",
+ "features": {
+  "frame0": true
+ },
+ "voice_engine": "gemini",
+ "pops": [],
+ "duration": 34.504,
+ "lines": [
+  {
+   "say": "सलीम अली का काम तीन छोटे क़दमों में समझ आता है।",
+   "cap": "Salim Ali ka kaam teen chhote kadam mein samajh aata hai.",
+   "visual": "Frame 0: calendar card '12 November 1896' with 'Salim Ali' nameplate over three flat stones on a field path (Dekho, Likho, Batao), sparrow on stone 1, drawn man with binoculars; 'Teen kadam' chip. Calendar slides off after about 1.5 s. Beat on 'kadam': man hops onto stone 1.",
+   "beat_word": "kadam",
+   "scene": "sky",
+   "cast": [],
+   "show": {
+    "kind": "sa_stones_intro"
+   },
+   "mood": "+4%",
+   "i": 0,
+   "start": 0.35,
+   "end": 3.705,
+   "next": 3.925
+  },
+  {
+   "say": "पहला क़दम: बारह नवंबर अठारह सौ छियानवे को जन्म हुआ। उनका काम परिंदे देखने से शुरू हुआ।",
+   "cap": "Pehla kadam: 12 November 1896 ko janm hua, unka kaam parinde dekhne se shuru hua.",
+   "visual": "Macro: calendar sheet '12 November 1896' fills the frame, flips up; binoculars rise into view; kingfisher perches on a branch at right. Beat on 'dekhne'.",
+   "beat_word": "dekhne",
+   "scene": "sky",
+   "cast": [],
+   "show": {
+    "kind": "sa_calendar_bino"
+   },
+   "mood": "+4%",
+   "i": 1,
+   "start": 3.925,
+   "end": 11.51,
+   "next": 11.73
+  },
+  {
+   "say": "दूसरा क़दम: दो दशक के क़रीब उपमहाद्वीप घूमकर इलाक़े खंगाले।",
+   "cap": "Doosra kadam: lagbhag do dashak upmahadweep ghoom kar ilaake khangaale.",
+   "visual": "Wide: 3-layer landscape scroll (hills, river and dunes, near ground with tent); sun-moon swing across the sky; man walks right; small stone 'Doosra' at the start. Beat on 'ghoom'.",
+   "beat_word": "ghoom",
+   "scene": "sky",
+   "cast": [],
+   "show": {
+    "kind": "sa_landscape_walk"
+   },
+   "mood": "+4%",
+   "i": 2,
+   "start": 11.73,
+   "end": 16.742,
+   "next": 16.962
+  },
+  {
+   "say": "उन्होंने ऐसे इलाक़ों के सर्वे का प्रस्ताव रखा जिन पर कम काम हुआ था।",
+   "cap": "Unhone aise ilaakon ke survey ka prastaav rakha jin par kam kaam hua tha.",
+   "visual": "Plan: generic India outline (no borders, no state names, no numbers); dots light up one by one in a few plain regions; pencil tick at top right. Beat on 'kam'.",
+   "beat_word": "kam",
+   "scene": "sky",
+   "cast": [],
+   "show": {
+    "kind": "sa_india_dots"
+   },
+   "mood": "+4%",
+   "i": 3,
+   "start": 16.962,
+   "end": 21.118,
+   "next": 21.338
+  },
+  {
+   "say": "तीसरा क़दम: लिखकर बताया। Book of Indian Birds आज भी हवाला है।",
+   "cap": "Teesra kadam: likh kar bataya. Book of Indian Birds aaj bhi hawala hai.",
+   "visual": "Macro: drawn book with a bird on the green cover; cover flips open; sparrow hops onto the page. Beat on 'hawala'.",
+   "beat_word": "hawala",
+   "scene": "sky",
+   "cast": [],
+   "show": {
+    "kind": "sa_book_sparrow"
+   },
+   "mood": "+4%",
+   "i": 4,
+   "start": 21.338,
+   "end": 26.809,
+   "next": 27.029
+  },
+  {
+   "say": "देखो, लिखो, बताओ। उन्हें बर्डमैन ऑफ़ इंडिया कहा जाता है।",
+   "cap": "Dekho, likho, batao. Unhein Birdman of India kaha jaata hai.",
+   "visual": "Back to the field: the three stones glow gold in order on dekho, likho, batao; man hops stone to stone and stands on the last one with hands on hips; band 'Birdman of India' slides in. No arrow from steps to name (nickname is said, not explained).",
+   "beat_word": "batao",
+   "scene": "sky",
+   "cast": [],
+   "show": {
+    "kind": "sa_stones_glow"
+   },
+   "mood": "+4%",
+   "i": 5,
+   "start": 27.029,
+   "end": 31.08,
+   "next": 31.42
+  },
+  {
+   "say": "रोज़ 1 मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "Shared end card over the field at sunrise; card text 'Roz 1 minute'; narrator on the shared EndCard default.",
+   "beat_word": "behtar",
+   "scene": "sunrise",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "endcard"
+   },
+   "mood": "+22%",
+   "i": 6,
+   "start": 31.42,
+   "end": 33.604,
+   "next": 34.504
+  }
+ ]
+}

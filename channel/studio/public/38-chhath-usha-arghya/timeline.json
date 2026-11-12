@@ -1,0 +1,141 @@
+{
+ "id": "38-chhath-usha-arghya",
+ "title": "Chhath din 4: arghya se pehle aur baad",
+ "topic": "wisdom",
+ "features": {
+  "frame0": true
+ },
+ "voice_engine": "gemini",
+ "pops": [],
+ "duration": 27.58,
+ "lines": [
+  {
+   "say": "अर्घ्य से पहले और बाद में, व्रत में क्या बदलता है?",
+   "cap": "Arghya se pehle aur baad mein, vrat mein kya badalta hai?",
+   "visual": "Frame 0 premise: split panel with the seam between; left 'Pehle' half is dim grey-blue dawn with the woman holding the soop on the steps; right 'Baad' half is full light, sun over the river, soop set down on the steps. Text band: Pehle | Baad.",
+   "beat_word": "badalta",
+   "scene": "sunrise",
+   "cast": [],
+   "show": {
+    "kind": "cu_premise_split"
+   },
+   "mood": "+4%",
+   "i": 0,
+   "start": 0.35,
+   "end": 4.199,
+   "next": 4.619
+  },
+  {
+   "say": "पहले: सूरज अभी नहीं निकला, और व्रत चल रहा है।",
+   "cap": "Pehle: suraj abhi nahin nikla, vrat chal raha hai.",
+   "visual": "Before panel close-up: woman and soop fill the stage on the dim grey-blue sky, a faint sun ring sits under the water line; tile 'Vrat chal raha' on top; narrator small on the left with hands together.",
+   "beat_word": "chal",
+   "scene": "sunrise",
+   "cast": [],
+   "show": {
+    "kind": "cu_macro_chal"
+   },
+   "mood": "+4%",
+   "i": 1,
+   "start": 4.619,
+   "end": 7.886,
+   "next": 8.106
+  },
+  {
+   "say": "बीच में: उगते सूरज को उषा अर्घ्य, जल की भेंट।",
+   "cap": "Beech mein: ugte suraj ko Usha arghya, jal ki bhent.",
+   "visual": "Wide: the sun climbs the seam from the water line; the woman tips the soop and a thin water stream runs to the sun, with a ring on the touch; tile 'Usha arghya'; narrator at the left edge, hands lift on 'bhent'.",
+   "beat_word": "bhent",
+   "scene": "sunrise",
+   "cast": [],
+   "show": {
+    "kind": "cu_wide_bhent"
+   },
+   "mood": "+4%",
+   "i": 2,
+   "start": 8.106,
+   "end": 12.211,
+   "next": 12.431
+  },
+  {
+   "say": "बाद में: सूरज ऊपर है, और पारण का समय आ गया।",
+   "cap": "Baad mein: suraj upar hai, aur parana ka samay aa gaya.",
+   "visual": "Plan view from above: river strip at the top, steps as bands, soop set down, family seated in a half circle round it; tile 'Parana' lights on the beat; narrator at the right, small nod.",
+   "beat_word": "parana",
+   "scene": "sunrise",
+   "cast": [],
+   "show": {
+    "kind": "cu_plan_parana"
+   },
+   "mood": "+4%",
+   "i": 3,
+   "start": 12.431,
+   "end": 14.922,
+   "next": 15.142
+  },
+  {
+   "say": "सहापीडिया के अनुसार, पूजा के बाद ही व्रत खुलता है।",
+   "cap": "Sahapedia ke hisaab se, puja ke baad hi vrat khulta hai.",
+   "visual": "Diagram: big 'Sahapedia' chip at the top with a gold tick; one timeline 'Puja' to 'Baad' cut by the seam; the gold tick lands on 'Baad' on the beat; text 'Puja ke baad'; narrator at the bottom right points up at the chip.",
+   "beat_word": "baad",
+   "scene": "sunrise",
+   "cast": [],
+   "show": {
+    "kind": "cu_source_baad"
+   },
+   "mood": "+4%",
+   "i": 4,
+   "start": 15.142,
+   "end": 18.173,
+   "next": 18.393
+  },
+  {
+   "say": "यह दिन चौथा है: सोमवार, सोलह नवंबर, दो हज़ार छब्बीस।",
+   "cap": "Yeh Din 4 hai: Monday, 16 November 2026.",
+   "visual": "Big word: 'Din 4' across the stage, the seam behind at 30 percent; date pill 'Monday 16 Nov 2026' drops in on the beat below; narrator bottom left points up.",
+   "beat_word": "Monday",
+   "scene": "sunrise",
+   "cast": [],
+   "show": {
+    "kind": "cu_din4_big"
+   },
+   "mood": "+4%",
+   "i": 5,
+   "start": 18.393,
+   "end": 21.935,
+   "next": 22.155
+  },
+  {
+   "say": "बदलाव लाने वाली चीज़: उषा अर्घ्य।",
+   "cap": "Badlav laane wali cheez: Usha arghya.",
+   "visual": "Transform: the sun sits on the seam; on 'arghya' the dim left half brightens from grey-blue to gold and the seam flashes once; tile 'Usha arghya' at 96 px; narrator on the seam nods firmly.",
+   "beat_word": "arghya",
+   "scene": "sunrise",
+   "cast": [],
+   "show": {
+    "kind": "cu_seam_arghya"
+   },
+   "mood": "+4%",
+   "i": 6,
+   "start": 22.155,
+   "end": 24.497,
+   "next": 24.717
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "Four day tiles in a row, day 4 lit in gold and the rest plain; shared end card on top, unchanged.",
+   "beat_word": "behtar",
+   "scene": "sunrise",
+   "cast": [],
+   "show": {
+    "kind": "cu_day_row_end"
+   },
+   "mood": "+22%",
+   "i": 7,
+   "start": 24.717,
+   "end": 26.68,
+   "next": 27.579
+  }
+ ]
+}

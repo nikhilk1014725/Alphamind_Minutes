@@ -1,0 +1,287 @@
+{
+  "id": "30-sita-agni-pariksha",
+  "one_idea": "Sita chose to walk into the fire, calm and with her dignity. The fire itself declared her free of sin, and the witnesses spoke for her, so she came out untouched (told as tradition, no judgement on anyone).",
+  "persistent_object": "THE PYRE FIRE: a stacked log pile on a stone fire pit at the centre-right of every shot. Unlit on frame 0 (the test is waiting), walked up to and lit from line 5 as a tall calm flame with no face, shaped into an arch round Sita on line 6, speaking by gold arcs to Ram on line 7, embers low at the bottom edge on line 8, and sinking into one small diya on the closing line 9. Fire is flames and a pit only: no figure of Agni or any god.",
+  "frame0": "Canvas 1080x1920, everything drawn at t=0, nothing scales in. Copper Rose dusk. Sky y 36-700: Copper Rose gradient (top #7C557A, mid #D2706A, horizon #F6B26B); low sun disc at (840,880) r 120 with ring and 14 faint rays, half behind the fort domes; two swirl clouds (150,520) and (930,440) in #F8B88A at 70%; three birds at (400,470). Lanka back wall y 900-1330 mixed 35% toward the horizon: palace facade with six cusped-arch niches, two chhatris, a fort with domes and kalash tips at the right edge (x 820-1040) with two saffron flags, tallest dome at about 55% of stage height. Plaza floor y 1330-1880: Copper Rose ground (#D9965A to #A96640), stone tiles in perspective, faint light path (#E8B374) from the bottom centre to the pit. Far crowd: 14 faceless silhouettes (feet y 1260, h 440, fill #4A2B3C, rim #7A4A52 on the sun side, x 80-1000), no spears or flags. The pyre, unlit, centre-right: log pile about 260 px wide, 130 px tall (logs #7A4A2A, shade #5A3320) on a stone fire pit (ring of eight stones, ellipse 340x60, centre y 1540); no flame, no smoke. Sita, front lane, feet (330,1590), h 920 (about 850 px tall), calm face, eyes to the pyre (look +0.5), palms joined at chest (namaste), braid with jasmine, saree #D95B52 with gold hem. Plaque y 256-386: 'Aag ka imtihan' (62 px, no track). Caption tablet y 124-236: first chunk 'Sita ne aag mein' popped. ALPHAMIND mark at y 84; ornamental border on top; paper grain 12%. Sound off the viewer reads: a calm woman, a courtyard, an unlit fire with a crowd far back, and the title question.",
+  "world": "Reusable Epic Miniature world: scripts/visuals/29-surpanakha-panchavati/epic-v3/concepts.md, section 'Epic miniature world' (W1 rules, W2 grid and lanes, W3 palettes, W4 border, W5 character sheet, W6 backdrop kit, W7 type, W8 motion, W9 shot conventions, W11 story safety). Palettes: copper-rose (dusk) for lines 0-4 and indigo-lamp (night) for lines 5-9; the change is a warm dip at the line 5 cut. Nothing new in the look; additions are listed under new_to_build (see concepts.md 'New to build').",
+  "grid": {
+    "mark_y": 84,
+    "caption_tablet_y": [124, 236],
+    "plaque_slot_y": [256, 386],
+    "stage_y": [420, 1600],
+    "no_faces_or_text_below_y": 1600,
+    "lanes": {"front": {"feet_y": 1590, "h": 860, "sita_h": 920}, "mid": {"feet_y": 1470, "h": 700}, "back": {"feet_y": 1350, "h": 560}, "far": {"feet_y": 1260, "h": 440}, "closeup": "half-length, head centre y 800, h about 1150 to 1230 (arch or macro)"},
+    "screen_direction": "Ram and his side on the LEFT; the pyre and the Lanka wall on the RIGHT; Sita enters from the centre-left and walks to the pit (left to right) on line 5."
+  },
+  "timing_note": "No timeline.json for video 30 yet. Beats are fractions of each shot (0 to 1); the editor snaps them to word times. Key words are the winner's beat_word values.",
+  "lines": [
+    {
+      "i": 0,
+      "composition": "wide",
+      "hero": "Sita, calm, front-left, palms joined, facing the unlit pyre (centre-right) in a Lanka courtyard at dusk",
+      "key_word": "kyun",
+      "card_text": ["Aag ka imtihan"],
+      "narrator": "Sita (braid, saree): calm, eyes on the pyre, namaste at the chest, breath and blink only.",
+      "camera": "push",
+      "palette": "copper-rose",
+      "window": {"start": 0.0, "end": 1.0},
+      "layers": ["sky, low sun (840,880), swirl clouds, birds", "Lanka palace wall with six arch niches and fort at right", "plaza tiles and light path", "far crowd of 14 faceless silhouettes", "unlit pyre: log pile and stone pit", "Sita front-left", "plaque, caption tablet, mark, border"],
+      "cast": [
+        {"who": "sita", "x": 330, "feet_y": 1590, "h": 920, "faces": "right", "pose": "namaste", "mood": "calm", "look": 0.5, "note": "premise face, still"},
+        {"who": "crowd", "lane": "far", "feet_y": 1260, "h": 440, "count": 14, "faceless": true, "x_from": 80, "x_to": 1000}
+      ],
+      "beats": [
+        {"t_frac": "0.0", "what": "frame 0 complete and readable; sun sinks 20 px over the shot; birds drift"},
+        {"t_frac": "0.6 to 0.85", "cue": "kyun", "what": "the camera pushes 4% toward the pyre; the caption's hot word lands; the pit gets the light"}
+      ],
+      "new_to_build": ["#1 Courtyard scene (dusk)", "#2 Pyre prop (unlit)", "#4 garland on Sita", "#11 shot file"],
+      "scores": {"S": 2, "F": 2, "R": 2, "D": 2, "M": 1, "T": 2, "B": 1},
+      "score": 12
+    },
+    {
+      "i": 1,
+      "composition": "macro",
+      "hero": "Sita half-length in the centre, head lowered in respect, chin level, after the war; Ram cropped at the left edge",
+      "key_word": "khadi",
+      "card_text": ["Lanka", "Yuddh ke baad"],
+      "narrator": "Sita: quiet, head lowers 6 degrees on 'sir jhukaye' and holds, hands folded low. Ram (cropped): still, saffron sash and gold armlet at the left edge.",
+      "camera": "none",
+      "palette": "copper-rose",
+      "window": {"start": 0.0, "end": 1.0},
+      "layers": ["Lanka courtyard in the blur behind (palace arches, dusk sky)", "pyre pit stones at the bottom edge (unlit)", "Ram's sash and armlet at the left edge", "Sita half-length at centre", "plaque 'Lanka', card 'Yuddh ke baad', caption, mark, border"],
+      "cast": [
+        {"who": "sita", "x": 540, "feet_y": 1560, "h": 1200, "closeup": true, "faces": "right", "pose": "foldlow", "lean": 6, "mood": "quiet", "look": 0.0, "note": "head lowers on 'sir jhukaye' (about 0.55 of shot), holds to 'khadi'"},
+        {"who": "ram", "x": 60, "feet_y": 1560, "h": 900, "cropped": true, "pose": "rest", "mood": "calm", "note": "only sash, armlet and shoulder in frame"}
+      ],
+      "beats": [
+        {"t_frac": "0.0 to 0.2", "what": "plaque 'Lanka' drops in (8 f); Sita still, breathing"},
+        {"t_frac": "0.5 to 0.7", "cue": "sir jhukaye", "what": "head lowers 6 degrees and stops; chin stays level (no collapse)"},
+        {"t_frac": "0.9", "cue": "khadi", "what": "hold; the card 'Yuddh ke baad' appears under the plaque"}
+      ],
+      "new_to_build": ["#1 Courtyard scene (dusk)", "#11 shot file"],
+      "scores": {"S": 2, "F": 2, "R": 2, "D": 2, "M": 1, "T": 2, "B": 1},
+      "score": 12
+    },
+    {
+      "i": 2,
+      "composition": "split",
+      "hero": "Two panels: Sita steady and calm on the left, Ram turned away with doubt on the right, a stone pillar between",
+      "key_word": "shak",
+      "card_text": ["Valmiki ke anusaar"],
+      "narrator": "Sita (left): calm, hands low at the chest, eyes on Ram, does not move. Ram (right): quiet and a little sad, face turned away (look -0.9), hands low at his sides, no raised palm.",
+      "camera": "drift",
+      "palette": "copper-rose",
+      "window": {"start": 0.0, "end": 1.0},
+      "layers": ["two panels with the same courtyard kit (left and right)", "stone pillar at x 540", "Sita left panel, front, h 920", "Ram right panel, front, h 900", "far crowd faint in both panels (not in front of either hero)", "card, caption, mark, border"],
+      "cast": [
+        {"who": "sita", "panel": "left", "x": 300, "feet_y": 1590, "h": 920, "faces": "right", "pose": "foldlow", "mood": "calm", "look": 0.8, "note": "steady, eyes on Ram"},
+        {"who": "ram", "panel": "right", "x": 780, "feet_y": 1590, "h": 900, "faces": "left", "pose": "rest", "mood": "quiet", "mood2": "sad", "moodT": 0.4, "look": -0.9, "note": "turns away on 'Ram ne kaha'; no raised palm"}
+      ],
+      "beats": [
+        {"t_frac": "0.0 to 0.2", "what": "Ram's panel starts with Ram facing Sita; pillar in place"},
+        {"t_frac": "0.2 to 0.45", "cue": "Ram ne kaha", "what": "Ram turns his face away (ease 0.5 s); Sita does not move"},
+        {"t_frac": "0.45 to 0.6", "cue": "shak", "what": "hold on the gap: pillar between two faces; drift 30 px"}
+      ],
+      "new_to_build": ["#1 Courtyard scene (dusk), two panels", "#11 shot file"],
+      "scores": {"S": 2, "F": 2, "R": 2, "D": 2, "M": 1, "T": 2, "B": 1},
+      "score": 12
+    },
+    {
+      "i": 3,
+      "composition": "macro",
+      "hero": "Sita in one cusped arch, half-length, a tear on her cheek, chin level, right hand on her chest",
+      "key_word": "raha",
+      "card_text": ["Mann aapke paas"],
+      "narrator": "Sita: quiet, sad 50%, tear rolls on 'ro padi', hand stays on chest, chin level, eyes forward to the right.",
+      "camera": "push",
+      "palette": "copper-rose",
+      "window": {"start": 0.0, "end": 1.0},
+      "layers": ["arch frame (cusped, 468 px wide) with cream-gold sill", "inside the arch: dusk sky and Lanka domes in haze", "Sita half-length at head y 800", "card, caption, mark, border"],
+      "cast": [
+        {"who": "sita", "arch": true, "x": 540, "feet_y": 1560, "h": 1200, "closeup": true, "faces": "right", "pose": "chest", "mood": "quiet", "mood2": "sad", "moodT": 0.5, "look": 0.3, "note": "tear on 'ro padi'; no glow on her"}
+      ],
+      "beats": [
+        {"t_frac": "0.0 to 0.2", "what": "arch rises (12 f); Sita's face already calm"},
+        {"t_frac": "0.2 to 0.45", "cue": "ro padi", "what": "tear forms and slides down the cheek over 0.8 s"},
+        {"t_frac": "0.7 to 1.0", "cue": "raha", "what": "push 4%; hand stays on chest; chin level"}
+      ],
+      "new_to_build": ["#5 tear prop", "#11 shot file"],
+      "scores": {"S": 2, "F": 2, "R": 2, "D": 2, "M": 2, "T": 2, "B": 1},
+      "score": 13
+    },
+    {
+      "i": 4,
+      "composition": "wide",
+      "hero": "Sita walks a short half-circle round Ram, then stands front-left with both open palms raised to three witness tokens (flame, sun, wind) in the quiet sky; Lakshman stacks logs at the pyre",
+      "key_word": "bulaya",
+      "card_text": ["Teen saakshi"],
+      "narrator": "Sita: calm with a resolve (stern 20%), arms up with open palms on 'bulaya'. Lakshman: stacks the logs, then looks across to Ram (stern-calm). Ram: calm, stands still, palm open low at his side, no halo; a small nod on 'chita'.",
+      "camera": "drift",
+      "palette": "copper-rose",
+      "window": {"start": 0.0, "end": 1.0},
+      "layers": ["sky and low sun, swirl clouds, birds", "palace wall and fort", "far crowd", "pyre (log pile, pit) centre-right", "witness tokens: flame at x 260, sun disc at x 540, wind swirl at x 820, y 500-640", "Ram back-left, Lakshman mid-right, Sita front-left", "card, caption, mark, border"],
+      "cast": [
+        {"who": "sita", "x": 300, "feet_y": 1590, "h": 920, "faces": "right", "pose": "arms-up", "mood": "calm", "mood2": "stern", "moodT": 0.2, "look": 0.2, "note": "walks round Ram first with palms joined; then palms open, not pointing"},
+        {"who": "lakshman", "x": 740, "feet_y": 1560, "h": 860, "faces": "left", "pose": "carry", "mood": "calm", "look": 0.7, "note": "stacks logs (0.3 to 0.8), looks to Ram at 0.85"},
+        {"who": "ram", "x": 170, "feet_y": 1350, "h": 560, "faces": "right", "pose": "stand", "mood": "calm", "look": 0.5, "note": "stands still, palm open low at his side, no halo; Sita walks round him; nod on 'chita'"}
+      ],
+      "beats": [
+        {"t_frac": "0.0 to 0.3", "cue": "chita banwane", "what": "Lakshman starts stacking logs"},
+        {"t_frac": "0.3 to 0.55", "cue": "parikrama ki", "what": "Sita walks a short half-circle round Ram (out past his right side and back, about 120 px across), palms joined; Ram stays still"},
+        {"t_frac": "0.6", "cue": "Agni", "what": "flame token appears in the sky (fade 0.1 s)"},
+        {"t_frac": "0.7", "cue": "Surya", "what": "sun disc token appears"},
+        {"t_frac": "0.8", "cue": "Vayu", "what": "wind swirl token appears"},
+        {"t_frac": "0.85 to 0.92", "cue": "bulaya", "what": "Sita's palms rise to the tokens; hold"}
+      ],
+      "new_to_build": ["#6 arms-up and carry poses", "#7 witness tokens", "#9 short half-circle walk round Ram", "#11 shot file"],
+      "scores": {"S": 2, "F": 2, "R": 2, "D": 2, "M": 2, "T": 2, "B": 1},
+      "score": 13
+    },
+    {
+      "i": 5,
+      "composition": "transform",
+      "hero": "Sita walks straight to the unlit pyre and steps to its rim; the flame rises in front of her and closes; no body in the fire",
+      "key_word": "gayi",
+      "card_text": ["Bina ruke"],
+      "narrator": "Sita: calm, steady pace, no hurry; steps in at the rim and is hidden by the flame. Lakshman (right of pit): folded hands, still. Ram (back-left): folded hands, still witness. Crowd: two lean back on the flare.",
+      "camera": "punch",
+      "palette": "indigo-lamp",
+      "window": {"start": 0.0, "end": 1.0},
+      "layers": ["night sky (#1E2250 to #8E5C8A), moon (260,560) and stars", "palace wall at night, fort lit", "plaza in night tones with fire light pool", "far crowd", "pyre: log pile to lit flame column", "Ram back-left, Lakshman right of pit, Sita on the walk path", "card, caption, mark, border"],
+      "cast": [
+        {"who": "sita", "path": "straight line from x 300 to the rim at x 640, front lane", "feet_y": 1590, "h": 920, "faces": "right", "gait": "walk", "gait_speed": 0.34, "pose": "walk", "mood": "calm", "note": "steps in at the rim (0.55 to 0.7); then hidden by the flame"},
+        {"who": "lakshman", "x": 900, "feet_y": 1560, "h": 860, "faces": "left", "pose": "foldlow", "mood": "calm", "look": -0.5},
+        {"who": "ram", "x": 200, "feet_y": 1350, "h": 600, "faces": "right", "pose": "namaste", "mood": "calm", "look": 0.4},
+        {"who": "crowd", "lane": "far", "feet_y": 1260, "h": 440, "count": 14, "faceless": true, "note": "two rise and lean back on the flare"}
+      ],
+      "beats": [
+        {"t_frac": "0.0", "what": "warm dip (6 f) from Copper Rose to Indigo Lamp at the cut; moon rises; pyre still unlit"},
+        {"t_frac": "0.1 to 0.55", "cue": "chita ki or badhi", "what": "Sita walks straight to the pit, steady pace, no pause"},
+        {"t_frac": "0.55 to 0.7", "cue": "agni mein", "what": "she reaches the rim; the log pile lights and the flame column rises in front of her and closes (no figure in the fire)"},
+        {"t_frac": "0.7", "cue": "agni mein utar gayi", "what": "punch 6% on the flare; crowd leans back; glow holds"},
+        {"t_frac": "0.85 to 1.0", "cue": "gayi", "what": "calm glow; Lakshman and Ram hold still"}
+      ],
+      "new_to_build": ["#2 Pyre prop (lit flame)", "#1 Courtyard scene (night)"],
+      "scores": {"S": 2, "F": 2, "R": 2, "D": 2, "M": 2, "T": 2, "B": 1},
+      "score": 13
+    },
+    {
+      "i": 6,
+      "composition": "macro",
+      "hero": "Sita half-length inside an arch of three flame tongues, calm, jasmine garland and gold bangles whole and bright; the arch lifts her gently",
+      "key_word": "thi",
+      "card_text": ["Gehne waise ke waise"],
+      "narrator": "Sita: calm, 15% toward quiet, still, hands folded at the chest (namaste). No figure of Agni. No touch of flame on her.",
+      "camera": "none",
+      "palette": "indigo-lamp",
+      "window": {"start": 0.0, "end": 1.0},
+      "layers": ["night sky and moon in haze", "flame arch (three tongues, cusped, 60 px gap around Sita)", "warm light pool on the ground", "Sita half-length at head y 800", "card, caption, mark, border"],
+      "cast": [
+        {"who": "sita", "x": 540, "feet_y": 1560, "h": 1200, "closeup": true, "faces": "right", "pose": "namaste", "mood": "calm", "mood2": "quiet", "moodT": 0.15, "garland": true, "look": 0.0, "note": "no glow on her; garland and bangles lit by the fire from below"}
+      ],
+      "beats": [
+        {"t_frac": "0.0", "what": "Sita already inside the flame arch, calm"},
+        {"t_frac": "0.1 to 0.5", "what": "the arch base lifts 40 px over 1.2 s (the 'carry'); tongues curl away from her"},
+        {"t_frac": "0.5 to 0.6", "cue": "thi", "what": "garland and bangles hold still, bright; slow push 3%"}
+      ],
+      "new_to_build": ["#3 flame arch with lift", "#4 garland", "#11 shot file"],
+      "scores": {"S": 2, "F": 2, "R": 2, "D": 2, "M": 2, "T": 2, "B": 1},
+      "score": 13
+    },
+    {
+      "i": 7,
+      "composition": "wide",
+      "hero": "The fire speaks: a tall flame at centre sends three gold arcs to Ram, who steps forward and opens a palm toward Sita",
+      "key_word": "nahi",
+      "card_text": ["Inmein koi paap nahi"],
+      "narrator": "Ram (front-left): calm with a gentle smile 20%, steps 40 px forward on the arcs, right palm open toward Sita. Sita (mid-right): calm, hands folded, eyes on Ram. Crowd: far, still.",
+      "camera": "push",
+      "palette": "indigo-lamp",
+      "window": {"start": 0.0, "end": 1.0},
+      "layers": ["night sky, moon, stars", "palace wall at night, fort lit", "plaza with fire light pool", "far crowd", "flame column at centre (no face, flicker tied to the voice)", "three gold speech arcs from the flame top to Ram", "Ram front-left, Sita mid-right", "card, caption, mark, border"],
+      "cast": [
+        {"who": "ram", "x": 330, "feet_y": 1590, "h": 900, "faces": "right", "pose": "palm", "mood": "calm", "mood2": "smile", "moodT": 0.2, "look": 0.6, "note": "steps forward 40 px as the arcs reach him (0.6 to 0.85)"},
+        {"who": "sita", "x": 760, "feet_y": 1490, "h": 800, "faces": "left", "pose": "namaste", "mood": "calm", "look": -0.4, "note": "still, eyes on Ram"},
+        {"who": "crowd", "lane": "far", "feet_y": 1260, "h": 440, "count": 14, "faceless": true}
+      ],
+      "beats": [
+        {"t_frac": "0.0 to 0.3", "what": "flame column tall at centre, flicker with the voice"},
+        {"t_frac": "0.3 to 0.6", "cue": "nahi", "what": "three gold dotted arcs travel from the flame top to Ram (0.25 s each)"},
+        {"t_frac": "0.6 to 0.85", "what": "Ram steps forward 40 px and opens his right palm toward Sita"},
+        {"t_frac": "0.85 to 1.0", "what": "flame settles to a calm height; push 4%"}
+      ],
+      "new_to_build": ["#8 speech arcs and voice flicker", "#2 Pyre prop (tall flame)", "#1 Courtyard scene (night)"],
+      "scores": {"S": 2, "F": 2, "R": 2, "D": 2, "M": 2, "T": 2, "B": 1},
+      "score": 13
+    },
+    {
+      "i": 8,
+      "composition": "macro",
+      "hero": "Ram half-length, calm and knowing, a gentle closed smile; three world tokens (heaven sun, earth hill, under wave) in the sky; Sita cropped at the right edge",
+      "key_word": "tha",
+      "card_text": ["Teeno lok"],
+      "narrator": "Ram: calm, closed smile 25%, right hand on his own chest, still. Sita: cropped, pallu edge and bangles only.",
+      "camera": "drift",
+      "palette": "indigo-lamp",
+      "window": {"start": 0.0, "end": 1.0},
+      "layers": ["night sky with stars and moon in haze", "three world tokens in the quiet sky (y 460-640): sun disc, hill with a tree, wave lines", "palace wall in haze at the back", "pit embers low at the bottom right", "Ram half-length left-centre", "Sita pallu and bangles at the right edge", "card, caption, mark, border"],
+      "cast": [
+        {"who": "ram", "x": 380, "feet_y": 1560, "h": 1200, "closeup": true, "faces": "right", "pose": "chest", "mood": "calm", "mood2": "smile", "moodT": 0.25, "look": 0.0, "note": "still, closed smile"},
+        {"who": "sita", "x": 1000, "feet_y": 1560, "h": 900, "faces": "left", "pose": "namaste", "mood": "calm", "note": "cropped at the right edge: pallu and bangles only"}
+      ],
+      "beats": [
+        {"t_frac": "0.0 to 0.3", "what": "Ram's face already calm and smiling; drift 20 px"},
+        {"t_frac": "0.6 to 0.8", "cue": "teeno lokon", "what": "three world tokens appear one by one (sun, hill, wave), 0.1 s apart"},
+        {"t_frac": "0.9", "cue": "tha", "what": "all three tokens visible; Ram holds"}
+      ],
+      "new_to_build": ["#7 world tokens", "#11 shot file"],
+      "scores": {"S": 2, "F": 2, "R": 2, "D": 2, "M": 1, "T": 2, "B": 1},
+      "score": 12
+    },
+    {
+      "i": 9,
+      "composition": "transform",
+      "hero": "The tall pyre flame sinks over the shot into one small diya flame on a stone ledge, below the EndCard block; shared EndCard on top",
+      "key_word": "behtar",
+      "card_text": [],
+      "narrator": "No people. The lamp flickers; pit embers dim to a few dots.",
+      "camera": "none",
+      "palette": "indigo-lamp",
+      "window": {"start": 0.0, "end": 1.0},
+      "layers": ["night sky, moon and stars", "palace wall in haze", "pit embers at the bottom", "tall flame sinking to diya", "stone ledge with diya at (540,1380)", "shared EndCard (y 560-1080 clear)"],
+      "cast": [],
+      "beats": [
+        {"t_frac": "0.0 to 0.5", "cue": "Roz 1 minute", "what": "tall flame steady at the pit"},
+        {"t_frac": "0.5 to 0.85", "cue": "Kal se behtar", "what": "flame sinks over 2.5 s into one small diya flame on the ledge; embers shrink to a few dots"},
+        {"t_frac": "0.9 to 1.0", "cue": "behtar", "what": "diya steady; EndCard holds"}
+      ],
+      "new_to_build": ["#2 Pyre prop (size 1 to 0.15)", "#10 stone ledge", "shared EndCard (wired by the render, see open question 7)"],
+      "scores": {"S": 2, "F": 1, "R": 2, "D": 2, "M": 2, "T": 2, "B": 1},
+      "score": 12
+    }
+  ],
+  "new_to_build_list": [
+    "#1 [M] Courtyard scene (Lanka plaza, palace facade, far crowd row, dusk sun and night moon by TimeCtx).",
+    "#2 [M] Pyre prop (log pile unlit and lit, stone pit, flame column with three tongues, flicker, light pool, embers, size 0 to 1).",
+    "#3 [M] Flame arch with a base lift (0 to 40 px) for line 6.",
+    "#4 [S] Garland prop on Sita (jasmine dots, garland flag on Person).",
+    "#5 [S] Tear prop (slides down the cheek 0.8 s) for Sita, line 3.",
+    "#6 [S] Poses arms-up and carry (hand targets in POSE2).",
+    "#7 [S] Witness tokens (flame, sun disc, wind swirl) and world tokens (sun, hill, wave), plain fills, no glow.",
+    "#8 [S] Speech arcs (three gold dotted arcs) and voice-tied flicker.",
+    "#9 [S] Walk paths: a short half-circle for Sita round Ram (line index 4); a straight walk to the pit rim for line index 5 (existing gait).",
+    "#10 [S] Stone ledge for the diya (line 9).",
+    "#11 [M] Shot file for video 30 (shots30.tsx from the shots.tsx pattern, CAMS, PLAQUES, registry entry)."
+  ],
+  "open_questions": [
+    "Time of day: plan uses dusk (lines 0-4) and night (5-9); the scripter's 'dawn light' note is dropped. Confirm (concepts.md open question 1).",
+    "Verdict fix ('Ram ki parikrama', revision audit 2026-11-05): the step moved into line index 4, so Sita now walks a half-circle round Ram there. Line index 5 walks straight to the pit rim, no circle. Owner to check the picture reads as respect.",
+    "Scripter's gold glow over Sita's heart (line 3) dropped (no glow on Sita, W11). Owner to confirm the tear and hand on chest carry 'mann'.",
+    "Agni and the gods: Agni never drawn (flame and gold arcs only); Surya and Vayu as symbols. Confirm for the Puranas lane too (29 open question 9).",
+    "Ram's doubt on line 2: turned face and low hands, no raised palm. Owner to check it reads as doubt, not rejection.",
+    "Sound: whoosh on the flame arch lift (line 6) and a crackle under the flare (line 5) would help; sfx flag is the day's plan.",
+    "Shared EndCard: who wires it into this video (29 open question 7 still open). Lamp kept at y 1300-1480, clear of the block.",
+    "No timeline.json yet: beats are fractions; shot windows come from the real timeline (story length 50 to 100 s, rule 18).",
+    "Pictures of lines 5 and 6 (index 4 and 5) were revised after the revision audit (2026-11-05): index 4 gets the half-circle walk round Ram, index 5 walks straight to the rim."
+  ]
+}

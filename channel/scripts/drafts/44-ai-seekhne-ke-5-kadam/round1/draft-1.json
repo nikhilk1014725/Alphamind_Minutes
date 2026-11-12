@@ -1,0 +1,69 @@
+{
+ "id": "44-ai-seekhne-ke-5-kadam",
+ "draft": 1,
+ "angle": "everyday scene",
+ "hook_type": "question",
+ "hook_alt": [
+  "Das tab khule hain, AI seekhna ek bhi nahi hua.",
+  "Das tab band kijiye, bas paanch kadam rakhiye."
+ ],
+ "title": "AI kahan se seekhein? Meri raay mein 5 kadam",
+ "topic": "ai",
+ "goal": "none",
+ "cta": "",
+ "idea": "AI seekhne ka ek seedha raasta, paanch kadam, meri raay ke roop mein (bank #4, FO376, our own words)",
+ "facts": "no numbers, no income promise, no tool names; the five steps are the channel's own opinion path (bank #4, FO376 idea in our words), worded as 'meri raay mein'. Nothing to verify.",
+ "features": {
+  "frame0": true
+ },
+ "lines": [
+  {
+   "say": "दस टैब खुले हैं। AI कहाँ से सीखें?",
+   "cap": "Das tab khule hain. AI kahan se seekhein?",
+   "visual": "Laptop screen with ten crowded browser tabs, a student looking lost beside it.",
+   "beat_word": "tab"
+  },
+  {
+   "say": "मेरी राय में, सब बंद कीजिए और एक-एक कदम चलिए।",
+   "cap": "Meri raay mein, sab band kijiye aur ek ek kadam chaliye.",
+   "visual": "Student closes tabs one by one until a single clean window is left.",
+   "beat_word": "kadam"
+  },
+  {
+   "say": "पहला: AI के टूल्स से खेलिए।",
+   "cap": "Pehla: AI ke tools se khelo, bas dekho kya karte hain.",
+   "visual": "Student typing a casual question into a chat window, smiling.",
+   "beat_word": "khelo"
+  },
+  {
+   "say": "दूसरा: समझिए कि वे कैसे चलते हैं।",
+   "cap": "Doosra: samjho ki woh kaise chalte hain.",
+   "visual": "Simple diagram of input going in, a box, and an answer coming out.",
+   "beat_word": "chalte"
+  },
+  {
+   "say": "तीसरा: साफ़ लिखना सीखिए, जवाब बेहतर मिलेगा।",
+   "cap": "Teesra: saaf likhna seekho, jawab behtar milega.",
+   "visual": "Two messages side by side, a vague one and a clear one, clear one marked with a tick.",
+   "beat_word": "likhna"
+  },
+  {
+   "say": "चौथा: इमेज, वीडियो और ऑडियो बनाइए।",
+   "cap": "Chautha: image, video aur audio banakar dekho.",
+   "visual": "Three small tiles on screen: a picture, a clip, a sound wave.",
+   "beat_word": "audio"
+  },
+  {
+   "say": "पाँचवाँ: अपना छोटा प्रोडक्ट बनाइए।",
+   "cap": "Paanchva: apna chhota product ya agent banao.",
+   "visual": "Student holding a small handmade app on a phone screen.",
+   "beat_word": "product"
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "Small desk lamp glowing beside a closed laptop and a tidy notebook, calm night.",
+   "beat_word": "behtar"
+  }
+ ]
+}

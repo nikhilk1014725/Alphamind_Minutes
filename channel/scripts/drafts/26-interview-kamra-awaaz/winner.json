@@ -1,0 +1,69 @@
+{
+ "id": "26-interview-kamra-awaaz",
+ "draft": 5,
+ "angle": "one question, answered step by step",
+ "hook_type": "promise",
+ "hook_alt": [
+  "Interview mein samne wale ko aap kaise dikhte hain?",
+  "Interview mein pehle kamra aur awaaz bolte hain."
+ ],
+ "title": "Interview mein aap kaise dikhte hain? 3 minute, 3 check 🎤",
+ "topic": "career",
+ "goal": "none",
+ "cta": "",
+ "idea": "Idea R4 (ideas/bank.md, research-2026-10-31.md item C): online interview mein kamra aur awaaz, a 3 minute checklist. Search phrases 'interview tips hindi', 'online interview tips' [S] (audience-bank.md, list 3 item 10). Different angle from video 02 (AI interview rehearsal). Our own words.",
+ "facts": "No statistics. 'Teen minute' and 'teen cheezein' are the size of our own checklist, not a measured number. The tips (camera at eye level, light in front of the face, quiet room with earphones) are common video-call advice, worded as opinion ('mere hisaab se', 'shayad', 'aksar'); not verified against a named source in this run. No claim about what interviewers or companies decide. Scenes are made-up everyday examples, not real cases.",
+ "features": {
+  "frame0": true
+ },
+ "lines": [
+  {
+   "say": "इंटरव्यू से पहले तीन मिनट: सामने वाले की नज़र से देखिए।",
+   "cap": "Interview se pehle teen minute: samne wale ki nazar se dekhiye.",
+   "visual": "A video-call screen seen from the interviewer's side, the candidate in the window and a three-minute timer in the corner.",
+   "beat_word": "nazar"
+  },
+  {
+   "say": "एक सवाल: आप उन्हें कैसे दिखते और सुनाई देते हैं?",
+   "cap": "Ek sawaal: aap unhein kaise dikhte aur sunayi dete hain?",
+   "visual": "A big question mark over the candidate window, a small eye and a small ear icon beside it.",
+   "beat_word": "sawaal"
+  },
+  {
+   "say": "मेरे हिसाब से उनकी नज़र पहले आपके कमरे पर जाती है।",
+   "cap": "Mere hisaab se unki nazar pehle aapke kamre par jaati hai.",
+   "visual": "The interviewer's eye icon moving over the candidate's desk, wall and lamp before the face.",
+   "beat_word": "kamre"
+  },
+  {
+   "say": "दिखना: लैपटॉप ऊँचा रखिए, लेंस आँखों के बराबर।",
+   "cap": "Dikhna: laptop ooncha rakhiye, lens aankhon ke barabar.",
+   "visual": "Answer one: the laptop raised on books, the face on screen level, a tick.",
+   "beat_word": "dikhna"
+  },
+  {
+   "say": "रोशनी: लैंप या खिड़की को चेहरे के सामने रखिए।",
+   "cap": "Roshni: lamp ya khidki ko chehre ke saamne rakhiye.",
+   "visual": "Answer two: a lamp in front lighting the face evenly, a tick.",
+   "beat_word": "roshni"
+  },
+  {
+   "say": "सुनाई: इयरफ़ोन लगाइए और अपनी आवाज़ एक बार सुन लीजिए।",
+   "cap": "Sunayi: earphone lagaiye aur apni awaaz ek baar sun lijiye.",
+   "visual": "Answer three: earphones plugged in, clean sound wave on playback, a tick.",
+   "beat_word": "sunayi"
+  },
+  {
+   "say": "तीन जवाब मिल गए: दिखना, रोशनी, सुनाई।",
+   "cap": "Teen jawab mil gaye: dikhna, roshni, sunayi.",
+   "visual": "The three ticks side by side under the question mark, the timer at zero.",
+   "beat_word": "jawab"
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "Sunrise end card with a small laptop and a desk lamp, quiet and finished.",
+   "beat_word": "behtar"
+  }
+ ]
+}

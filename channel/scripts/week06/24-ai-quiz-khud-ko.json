@@ -1,0 +1,151 @@
+{
+ "id": "24-ai-quiz-khud-ko",
+ "hook_type": "question",
+ "title": "Padhai Se Pehle AI Se Sawaal Maangiye",
+ "topic": "ai",
+ "goal": "none",
+ "cta": "",
+ "idea": "AI se jawab maangne ki jagah AI se sawaal maangna: khud ko quiz karwana (research-2026-11-01 C, idea R8, bank #8, our words)",
+ "facts": "No numbers. Opinion, worded as 'aksar' (often). Idea from research-2026-11-01 section C, ideas/research R8, bank #8 and H49 (our words). Scenes and examples are made-up everyday ones, not real cases. Not verified against any outside study.",
+ "features": {
+  "frame0": true
+ },
+ "lines": [
+  {
+   "say": "पढ़ने बैठे, और AI से सीधा जवाब माँग लिया?",
+   "cap": "Padhne baithe, aur AI se seedha jawab maang liya?",
+   "visual": "A student at a desk with open notes, phone showing a long AI answer, Bolt the robot peeking over the shoulder.",
+   "beat_word": "jawab",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "qz_answer_sheet"
+   },
+   "mood": "+10%"
+  },
+  {
+   "say": "जवाब पढ़कर लगता है कि सब समझ आ गया।",
+   "cap": "Jawab padhkar lagta hai ki sab samajh aa gaya.",
+   "visual": "The student nodding at the phone, a green tick floating above the notes.",
+   "beat_word": "samajh",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "qz_read_tick"
+   },
+   "mood": "+4%"
+  },
+  {
+   "say": "अब उल्टा करके देखिए: AI से सिर्फ़ सवाल माँगिए।",
+   "cap": "Ab ulta karke dekhiye: AI se sirf sawaal maangiye.",
+   "visual": "The answer card on the phone flips over and turns into a question card with a question mark.",
+   "beat_word": "sawaal",
+   "scene": "lab",
+   "cast": [],
+   "show": {
+    "kind": "qz_flip_question"
+   },
+   "mood": "+4%"
+  },
+  {
+   "say": "लिखिए: इस चैप्टर पर पाँच सवाल पूछो।",
+   "cap": "Likhiye: is chapter par paanch sawaal poochho.",
+   "visual": "A three-line prompt on a small board, Bolt holding five question cards fanned out.",
+   "beat_word": "paanch",
+   "scene": "lab",
+   "cast": [],
+   "show": {
+    "kind": "qz_five_deal"
+   },
+   "mood": "+4%"
+  },
+  {
+   "say": "पहले आप जवाब लिखिए, फिर AI से चेक करवाइए।",
+   "cap": "Pehle aap jawab likhiye, phir AI se check karwaiye.",
+   "visual": "Student writing an answer in a notebook, Bolt holding a red pen ready to check.",
+   "beat_word": "likhiye",
+   "scene": "lab",
+   "cast": [],
+   "show": {
+    "kind": "qz_pen_split"
+   },
+   "mood": "+4%"
+  },
+  {
+   "say": "जहाँ ग़लती निकले, वही आपका अगला पेज है।",
+   "cap": "Jahan galti nikle, wahi aapka agla page hai.",
+   "visual": "One circled wrong answer on a self-test sheet, an arrow pointing to the next notebook page.",
+   "beat_word": "galti",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "qz_wrong_next"
+   },
+   "mood": "+4%"
+  },
+  {
+   "say": "अक्सर खुद जवाब निकालने से चीज़ ज़्यादा याद रहती है।",
+   "cap": "Aksar khud jawab nikalne se cheez zyada yaad rehti hai.",
+   "visual": "The student smiling with a tick on the self-test sheet, the notebook full of own words.",
+   "beat_word": "yaad",
+   "scene": "sunrise",
+   "cast": [],
+   "show": {
+    "kind": "qz_own_ink"
+   },
+   "mood": "+6%"
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "A stack of checked sheets on the sunrise; one more sheet drops onto the top on 'Kal'; the shared end card sits above it.",
+   "beat_word": "Kal",
+   "scene": "sunrise",
+   "cast": [],
+   "show": {
+    "kind": "qz_stack_end"
+   },
+   "mood": "+32%"
+  }
+ ],
+ "music": "brand/music/calm.wav",
+ "voice": {
+  "engine": "gemini_or_edge",
+  "name": "en-us-knox",
+  "style": "Warm and neutral delivery with micro-pauses",
+  "fallback": "hi-IN-MadhurNeural"
+ },
+ "visual_tags": [
+  "quiz-self-test"
+ ],
+ "pops": [
+  {
+   "t": 1.27,
+   "why": "caption chunk swap 'Padhne baithe' -> 'aur AI se' (checked on contact sheet)"
+  },
+  {
+   "t": 5.17,
+   "why": "caption chunk swap 'sab samajh aa' -> 'gaya.' (checked)"
+  },
+  {
+   "t": 9.57,
+   "why": "card lands: first of five question cards dealt (line 3, frame 24) (checked)"
+  },
+  {
+   "t": 10.37,
+   "why": "card lands: third question card dealt (line 3, frame 48) (checked)"
+  },
+  {
+   "t": 15.6,
+   "why": "red arrow leaves the circle (line 5, frame 32) (checked)"
+  },
+  {
+   "t": 16.43,
+   "why": "Mitra lit back as the arrow lands on the next page (line 5, frame 58) (checked)"
+  },
+  {
+   "t": 21.03,
+   "why": "green tick and sparkle pop on 'Kal' (line 7, frame 34) (checked)"
+  }
+ ]
+}

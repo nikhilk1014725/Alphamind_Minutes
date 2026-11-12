@@ -1,0 +1,64 @@
+{
+ "id": "20-padhne-ki-habit",
+ "draft": 1,
+ "angle": "everyday scene",
+ "hook_type": "claim",
+ "hook_alt": [
+  "Padhne ki habit kitaab dikhne se shuru hoti hai.",
+  "Ek chhota badlav, aur kitaab khud khulne lagegi."
+ ],
+ "title": "Kitaab Nazar Ke Saamne Rakhiye",
+ "topic": "self-growth",
+ "idea": "Idea: a book kept in sight gets opened more; our own everyday observation, opinion.",
+ "facts": "no numbers; worded as opinion (bank R2, research-2026-10-31 row 2)",
+ "lines": [
+  {
+   "say": "किताब अलमारी में है, इसलिए पढ़ी नहीं जाती।",
+   "cap": "Kitaab almaari mein hai, isliye padhi nahi jaati.",
+   "visual": "A closed book at the back of a dark cupboard shelf, dust on the spine.",
+   "beat_word": "almaari"
+  },
+  {
+   "say": "अक्सर जो चीज़ नज़र आती है, वही हम उठाते हैं।",
+   "cap": "Aksar jo cheez nazar aati hai, wahi hum uthate hain.",
+   "visual": "A table with a remote, keys and phone in sight, a hand reaching for them.",
+   "beat_word": "nazar"
+  },
+  {
+   "say": "किताब को तकिये के पास रख दीजिए।",
+   "cap": "Kitaab ko takiye ke paas rakh dijiye.",
+   "visual": "A book placed on a pillow beside a bed lamp.",
+   "beat_word": "takiye"
+  },
+  {
+   "say": "रात को फ़ोन उठाने से पहले हाथ किताब पर जाएगा।",
+   "cap": "Raat ko phone uthane se pehle haath kitaab par jaayega.",
+   "visual": "A hand reaching past a phone and picking up the book on the pillow.",
+   "beat_word": "kitaab"
+  },
+  {
+   "say": "चाय के कप के साथ भी एक किताब रख दीजिए।",
+   "cap": "Chai ke cup ke saath bhi ek kitaab rakh dijiye.",
+   "visual": "A steaming chai cup with a paperback leaning next to it on a kitchen counter.",
+   "beat_word": "chai"
+  },
+  {
+   "say": "दिखेगी तो खुलेगी, और खुलेगी तो कुछ पन्ने हो ही जाएँगे।",
+   "cap": "Dikhegi toh khulegi, aur khulegi toh kuch panne ho hi jaayenge.",
+   "visual": "The book opens by itself in a hand, pages turning slowly.",
+   "beat_word": "panne"
+  },
+  {
+   "say": "Tip: आज किताब को अपने बिस्तर पर रख दीजिए।",
+   "cap": "Tip: aaj kitaab ko apne bistar par rakh dijiye.",
+   "visual": "A hand placing a book on a neatly made bed at sunrise.",
+   "beat_word": "bistar"
+  },
+  {
+   "say": "रोज़ 1 मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "End card.",
+   "beat_word": "behtar"
+  }
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "id": "01-mon-self-growth",
+ "title": "2 Minute Rule",
+ "topic": "self-growth",
+ "duration": 43.415,
+ "lines": [
+  {
+   "say": "रोज़ कुछ नया शुरू करते हैं, और तीसरे दिन छोड़ देते हैं?",
+   "cap": "Roz kuch naya shuru karte hain, aur teesre din chhod dete hain?",
+   "scene": "room",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "streak",
+    "fail": true
+   },
+   "mood": "+10%",
+   "i": 0,
+   "start": 0.35,
+   "end": 3.671,
+   "next": 4.091
+  },
+  {
+   "say": "तो ये trick आज़माइए। Two minute rule.",
+   "cap": "To ye trick aazmaiye. Two minute rule.",
+   "scene": "room",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "two_minute_ring"
+   },
+   "mood": "+6%",
+   "i": 1,
+   "start": 4.091,
+   "end": 6.96,
+   "next": 7.18
+  },
+  {
+   "say": "कोई भी नई आदत, शुरुआत में सिर्फ़ दो मिनट की होनी चाहिए।",
+   "cap": "Koi bhi nayi aadat, shuruaat mein sirf 2 minute ki honi chahiye.",
+   "scene": "room",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "tiny_start_bar"
+   },
+   "mood": "+4%",
+   "i": 2,
+   "start": 7.18,
+   "end": 10.693,
+   "next": 10.913
+  },
+  {
+   "say": "रोज़ पढ़ना है? बस एक page पढ़िए।",
+   "cap": "Roz padhna hai? Bas ek page padhiye.",
+   "scene": "room",
+   "cast": [
+    "narrator",
+    "teacher"
+   ],
+   "show": {
+    "kind": "book_page"
+   },
+   "mood": "+6%",
+   "i": 3,
+   "start": 10.913,
+   "end": 14.39,
+   "next": 14.73
+  },
+  {
+   "say": "Gym जाना है? बस जूते पहन लीजिए।",
+   "cap": "Gym jaana hai? Bas joote pehen lijiye.",
+   "scene": "city",
+   "cast": [
+    "narrator",
+    "trainer"
+   ],
+   "show": {
+    "kind": "gym_shoes"
+   },
+   "mood": "+6%",
+   "i": 4,
+   "start": 14.73,
+   "end": 18.068,
+   "next": 18.288
+  },
+  {
+   "say": "पढ़ाई करनी है? बस notes खोल लीजिए।",
+   "cap": "Padhai karni hai? Bas notes khol lijiye.",
+   "scene": "city",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "notes_open"
+   },
+   "mood": "+6%",
+   "i": 5,
+   "start": 18.288,
+   "end": 21.755,
+   "next": 22.095
+  },
+  {
+   "say": "ये बहुत छोटा लगता है, और यही इसकी ताकत है।",
+   "cap": "Ye bahut chhota lagta hai, aur yahi iski taakat hai.",
+   "scene": "sunrise",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "seed_to_tree"
+   },
+   "mood": "+0%",
+   "i": 6,
+   "start": 22.095,
+   "end": 25.251,
+   "next": 25.591
+  },
+  {
+   "say": "असली लड़ाई काम की नहीं, शुरुआत करने की है।",
+   "cap": "Asli ladaai kaam ki nahi, shuruaat karne ki hai.",
+   "scene": "stage",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "start_line"
+   },
+   "mood": "+4%",
+   "i": 7,
+   "start": 25.591,
+   "end": 28.364,
+   "next": 28.704
+  },
+  {
+   "say": "एक बार शुरू कर दिया, तो आगे बढ़ना आसान हो जाता है।",
+   "cap": "Ek baar shuru kar diya, to aage badhna aasaan ho jaata hai.",
+   "scene": "city",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "momentum_ball"
+   },
+   "mood": "+6%",
+   "i": 8,
+   "start": 28.704,
+   "end": 32.074,
+   "next": 32.294
+  },
+  {
+   "say": "पहले रोज़ शुरू करना सीखिए, बेहतर बाद में बनिए।",
+   "cap": "Pehle roz shuru karna seekhiye, behtar baad mein baniye.",
+   "scene": "city",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "streak"
+   },
+   "mood": "+2%",
+   "i": 9,
+   "start": 32.294,
+   "end": 35.397,
+   "next": 35.737
+  },
+  {
+   "say": "आज अपनी एक आदत चुनिए, और उसका दो मिनट वाला version लिखिए।",
+   "cap": "Aaj apni ek aadat chuniye, aur uska 2 minute wala version likhiye.",
+   "scene": "room",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "note_card",
+    "text": "Meri 2 minute wali aadat: ..."
+   },
+   "mood": "+4%",
+   "i": 10,
+   "start": 35.737,
+   "end": 39.935,
+   "next": 40.275
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "scene": "sunrise",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "endcard"
+   },
+   "mood": "+22%",
+   "i": 11,
+   "start": 40.275,
+   "end": 42.515,
+   "next": 43.415
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "id": "23-diwali-diya",
+ "video": "/Users/nikhilkumar/Projects/AplhaMinds/channel/out/week06/23 - Diwali Diya Andhera Darwaaza Roshan v5.mp4",
+ "audited_at": "2026-11-02 20:56:09",
+ "render_mtime": 1793633019.761442,
+ "facts": {
+  "duration": 29.55,
+  "lufs": -16.1,
+  "true_peak": -4.2,
+  "closing_chars_per_s": 15.44,
+  "median_chars_per_s": 12.58,
+  "features": {
+   "frame0": true
+  },
+  "frame0_fill": 0.321,
+  "line0_fill": 0.369,
+  "pop_scan": {
+   "events": 15,
+   "unexplained": 7,
+   "last_frame_jump": false
+  }
+ },
+ "sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/23-diwali-diya/sheet.jpg",
+ "beats_sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/23-diwali-diya/beats.jpg",
+ "nudges": 1,
+ "frame_review": "done",
+ "verdict": "PASS",
+ "issues": [
+  {
+   "severity": "warn",
+   "check": "thumbnail",
+   "fix": "thumbnail",
+   "time": null,
+   "line": null,
+   "message": "Script changed after the thumbnail was made. Check the headline still fits the video, then re-run make_thumbs.py."
+  },
+  {
+   "severity": "warn",
+   "check": "frame0",
+   "fix": "voice",
+   "time": 0.0,
+   "line": 0,
+   "message": "features.frame0 is on but line 0 starts at 0.35s (lead-in 0.35s). First caption and voice should start by 0.3 s."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 7.6,
+   "line": null,
+   "message": "Unexplained sudden change at 7.60-7.60s (change 3.1, 28.2x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 23-diwali-diya`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 9.1,
+   "line": null,
+   "message": "Unexplained sudden change at 9.10-9.40s (change 3.0, 9.1x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 23-diwali-diya`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 10.033333,
+   "line": null,
+   "message": "Unexplained sudden change at 10.03-10.27s (change 13.0, 124.9x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 23-diwali-diya`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 15.0,
+   "line": null,
+   "message": "Unexplained sudden change at 15.00-15.00s (change 3.2, 12.2x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 23-diwali-diya`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 16.8,
+   "line": null,
+   "message": "Unexplained sudden change at 16.80-16.80s (change 2.8, 11.4x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 23-diwali-diya`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 21.766667,
+   "line": null,
+   "message": "Unexplained sudden change at 21.77-22.00s (change 5.7, 19.8x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 23-diwali-diya`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": null,
+   "line": null,
+   "message": "1 more unexplained changes not listed. Run tools/pop_scan.py."
+  }
+ ]
+}

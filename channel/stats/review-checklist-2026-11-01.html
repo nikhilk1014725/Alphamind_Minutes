@@ -1,0 +1,114 @@
+<title>Manager Review Checklist</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: single column worksheet. One card per inbox file, pick-one chips per decision, a notes box, one copy button at the end. */
+:root{
+  --bg:#f6f7f5; --panel:#ffffff; --fg:#1d2420; --muted:#5d6a63; --line:#d9dfdb;
+  --accent:#1f6f5c; --accent-fg:#ffffff; --pick:#e3f1ec; --warn:#a85a00;
+  --font:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121715; --panel:#1b221f; --fg:#e8eeea; --muted:#9aa8a0; --line:#2e3833;
+  --accent:#5cc3a6; --accent-fg:#0d1512; --pick:#21332d; --warn:#e0a050; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#121715; --panel:#1b221f; --fg:#e8eeea; --muted:#9aa8a0; --line:#2e3833;
+  --accent:#5cc3a6; --accent-fg:#0d1512; --pick:#21332d; --warn:#e0a050; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--font);font-size:15px;line-height:1.5;
+  padding-block:24px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+main{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+h1{font-size:24px;margin:0;text-wrap:balance}
+h2{font-size:16px;margin:0;word-break:break-word}
+p{margin:0}
+.sub{color:var(--muted)}
+.progress{font-family:var(--mono);font-size:13px;color:var(--muted)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:16px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.file{font-family:var(--mono);font-size:12px;color:var(--muted);word-break:break-all}
+.verdict{font-weight:600}
+.q{display:flex;flex-direction:column;gap:8px;padding-top:12px;border-top:1px solid var(--line)}
+.q:first-of-type{border-top:0;padding-top:0}
+.qt{font-weight:600}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts label{position:relative}
+.opts input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.opts span{display:inline-block;border:1px solid var(--line);border-radius:4px;padding:6px 12px;cursor:pointer}
+.opts input:checked + span{background:var(--accent);color:var(--accent-fg);border-color:var(--accent)}
+.opts input:focus-visible + span{outline:2px solid var(--accent);outline-offset:2px}
+textarea,select{width:100%;font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:8px}
+textarea{min-height:56px;resize:vertical}
+button{font:inherit;font-weight:600;background:var(--accent);color:var(--accent-fg);border:0;border-radius:4px;padding:10px 18px;cursor:pointer}
+button:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
+pre{margin:0;white-space:pre-wrap;word-break:break-word;font-family:var(--mono);font-size:12.5px;background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:12px;max-height:320px;overflow:auto}
+.note{color:var(--warn);font-size:13px}
+</style>
+
+<main>
+  <header>
+    <h1>Manager review, 1 Nov 2026 (evening)</h1>
+    <p class="sub">2 files waiting. Pick one chip per question. Press Copy at the bottom and paste the result into chat. Nothing is marked reviewed until you paste.</p>
+    <p class="progress" id="prog">0 of 0 answered</p>
+  </header>
+  <section class="card" data-file="ideas/research-2026-11-01.md">
+    <h2>Weekly research topics</h2>
+    <p class="file">ideas/research-2026-11-01.md</p>
+    <p class="verdict">10 topics survive. Top pick Rani Lakshmibai (19 Nov, 6 outlier Shorts in 30 days, score 10 of 12). Close second C. V. Raman (7 Nov, tight date). Proof is real but thin on dated topics.</p>
+    <div class="q" data-id="rani"><p class="qt">Topic A: Rani Lakshmibai, post 17 to 19 Nov.</p><div class="opts"><label><input type="radio" name="rani" value="APPROVE"><span>Approve</span></label><label><input type="radio" name="rani" value="REJECT"><span>Reject</span></label><label><input type="radio" name="rani" value="CHANGE ANGLE"><span>Change angle</span></label><label><input type="radio" name="rani" value="LATER"><span>Later</span></label></div></div>
+    <div class="q" data-id="raman"><p class="qt">Topic B: C. V. Raman, why the sea looks blue (7 Nov).</p><div class="opts"><label><input type="radio" name="raman" value="APPROVE"><span>Approve</span></label><label><input type="radio" name="raman" value="SWAP FOR GITA 6.5"><span>Swap for Gita 6.5</span></label><label><input type="radio" name="raman" value="REJECT"><span>Reject</span></label><label><input type="radio" name="raman" value="LATER"><span>Later</span></label></div></div>
+    <div class="q" data-id="aiquiz"><p class="qt">Topic C: AI se khud ko quiz karwao (close to videos 18 and 21).</p><div class="opts"><label><input type="radio" name="aiquiz" value="APPROVE"><span>Approve</span></label><label><input type="radio" name="aiquiz" value="REJECT"><span>Reject</span></label><label><input type="radio" name="aiquiz" value="CHANGE"><span>Change</span></label><label><input type="radio" name="aiquiz" value="LATER"><span>Later</span></label></div></div>
+    <div class="q" data-id="diwali"><p class="qt">Diwali one-liner (8 Nov, only works if it jumps the week 05 queue).</p><div class="opts"><label><input type="radio" name="diwali" value="PUSH AHEAD OF WEEK05"><span>Push ahead of week05</span></label><label><input type="radio" name="diwali" value="SKIP THIS YEAR"><span>Skip this year</span></label></div></div>
+    <div class="q" data-id="research"><p class="qt">The file itself:</p><div class="opts"><label><input type="radio" name="research" value="MARK REVIEWED"><span>Mark reviewed</span></label><label><input type="radio" name="research" value="KEEP OPEN"><span>Keep open</span></label></div></div>
+    <textarea id="n-research" placeholder="Suggestion (optional)"></textarea>
+  </section>
+  <section class="card" data-file="stats/report-2026-11-01.md">
+    <h2>Sunday growth report</h2>
+    <p class="file">stats/report-2026-11-01.md</p>
+    <p class="verdict">Needs a decision. YouTube: 11 views across 14 public Shorts. Instagram: 15 posts, 5 followers (down from 6), 100 to 2,191 plays per Reel. Monetization: 11 of 10,000,000 views. Video 03 (Kalam) still missing from the YouTube API, third day.</p>
+    <div class="q" data-id="order"><p class="qt">Upload order for videos 19, 20, 21.</p><div class="opts"><label><input type="radio" name="order" value="APPROVE 19 FIRST"><span>Approve 19 first</span></label><label><input type="radio" name="order" value="NUMERIC ORDER"><span>Numeric order</span></label><label><input type="radio" name="order" value="HOLD ALL"><span>Hold all</span></label><label><input type="radio" name="order" value="LATER"><span>Later</span></label></div></div>
+    <div class="q" data-id="hookmix"><p class="qt">Next week's hook mix: 2 Question, 2 Story, 1 Claim.</p><div class="opts"><label><input type="radio" name="hookmix" value="APPROVE"><span>Approve</span></label><label><input type="radio" name="hookmix" value="CHANGE"><span>Change</span></label><label><input type="radio" name="hookmix" value="LATER"><span>Later</span></label></div></div>
+    <div class="q" data-id="kalam"><p class="qt">Video 03 Kalam visibility.</p><div class="opts"><label><input type="radio" name="kalam" value="MARK CHECKED IN STUDIO"><span>Mark checked in Studio</span></label><label><input type="radio" name="kalam" value="RE-UPLOAD"><span>Re-upload</span></label><label><input type="radio" name="kalam" value="KEEP OPEN"><span>Keep open</span></label></div></div>
+    <div class="q" data-id="report"><p class="qt">The file itself:</p><div class="opts"><label><input type="radio" name="report" value="MARK REVIEWED"><span>Mark reviewed</span></label><label><input type="radio" name="report" value="KEEP OPEN"><span>Keep open</span></label></div></div>
+    <textarea id="n-report" placeholder="Suggestion (optional)"></textarea>
+  </section>
+  <section class="card">
+    <h2>Anything else</h2>
+    <textarea id="n-extra" placeholder="Any other suggestion for the manager"></textarea>
+    <div><button id="copy" type="button">Copy my answers</button></div>
+    <pre id="out" aria-live="polite">Your answers appear here.</pre>
+  </section>
+</main>
+<script>
+(function(){
+  var qs=[].slice.call(document.querySelectorAll('.q[data-id]'));
+  var radios=qs.filter(function(q){return q.querySelector('input[type=radio]')});
+  function val(q){var c=q.querySelector('input:checked');return c?c.value:null}
+  function build(){
+    var out=['REVIEW ANSWERS 2026-11-01'];
+    [].slice.call(document.querySelectorAll('section.card[data-file]')).forEach(function(sec){
+      out.push('', sec.getAttribute('data-file'));
+      [].slice.call(sec.querySelectorAll('.q')).forEach(function(q){
+        var t=q.querySelector('.qt').textContent.replace(/\s+/g,' ').trim();
+        out.push('- '+t+' -> '+(val(q)||'NO ANSWER'));
+      });
+      var n=sec.querySelector('textarea');
+      if(n&&n.value.trim())out.push('- Suggestion: '+n.value.trim());
+    });
+    var x=document.getElementById('n-extra').value.trim();
+    if(x)out.push('Extra: '+x);
+    return out.join('\n');
+  }
+  function refresh(){
+    var done=radios.filter(function(q){return val(q)}).length;
+    document.getElementById('prog').textContent=done+' of '+radios.length+' answered';
+    document.getElementById('out').textContent=build();
+  }
+  document.addEventListener('input',refresh);
+  document.addEventListener('change',refresh);
+  document.getElementById('copy').addEventListener('click',function(){
+    var b=this, txt=build();
+    function fallback(){var r=document.createRange();r.selectNodeContents(document.getElementById('out'));var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected. Press copy.'}
+    try{navigator.clipboard.writeText(txt).then(function(){b.textContent='Copied. Paste in chat.'},fallback)}catch(e){fallback()}
+  });
+  refresh();
+})();
+</script>

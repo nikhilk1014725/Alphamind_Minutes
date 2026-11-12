@@ -1,0 +1,69 @@
+{
+  "id": "38-chhath-usha-arghya",
+  "draft": 4,
+  "angle": "before and after",
+  "hook_type": "question",
+  "hook_alt": [
+    "Arghya se pehle vrat chal raha hai, baad mein khul jaata hai.",
+    "Chhath ke chauthe din ka farq, do tasveeron mein."
+  ],
+  "title": "Chhath din 4: arghya se pehle aur baad",
+  "topic": "wisdom",
+  "goal": "none",
+  "cta": "",
+  "idea": "The same morning seen before and after the Usha arghya, with the fast as the thing that changes (topic approved in chat 2026-11-03). Angle: before and after.",
+  "facts": "Sahapedia (https://www.sahapedia.org/chhath-puja, read 2026-11-03): day 4 is the Usha arghya, the morning offering to the rising sun; the fast is broken only after this puja. Day 2: women fast all day and break it after sunset. Owner-supplied list (source not named; not verified from an official page): Day 4 Usha Arghya and Parana, Monday 16 November 2026: offerings to the rising sun at dawn, followed by breaking the fast. Numbers used: 4 (day 4), 16 and 2026 (16 November 2026, Monday, from the owner-supplied list only). Plain word meanings, not sourced: arghya = offering to the sun, parana = breaking the fast, Usha = dawn. 'Before' and 'after' are picture panels for the same morning, not a timed claim. No health claim, no origin story, no verse, no quote, no other number. Soop, ghat and riverside scenes are visual only; the family is made up.",
+  "features": {
+    "frame0": true
+  },
+  "lines": [
+    {
+      "say": "अर्घ्य से पहले और बाद में, व्रत में क्या बदलता है?",
+      "cap": "Arghya se pehle aur baad mein, vrat mein kya badalta hai?",
+      "visual": "Frame 0 premise: split panel; left panel 'Pehle' with a dim dawn sky and a standing woman holding the soop; right panel 'Baad' with full sun above the river; a thin gold line between. Text: Pehle | Baad.",
+      "beat_word": "badalta"
+    },
+    {
+      "say": "पहले: सूरज अभी नहीं निकला, और व्रत चल रहा है।",
+      "cap": "Pehle: suraj abhi nahin nikla, vrat chal raha hai.",
+      "visual": "Before panel: sky grey-blue, sun not up; the woman with the soop on the steps; a tile 'Vrat chal raha' in plain type.",
+      "beat_word": "chal"
+    },
+    {
+      "say": "बीच में: उगते सूरज को उषा अर्घ्य, जल की भेंट।",
+      "cap": "Beech mein: ugte suraj ko Usha arghya, jal ki bhent.",
+      "visual": "Middle beat: the sun clears the line; a thin stream of water from the soop toward the disc; a ring on the touch.",
+      "beat_word": "bhent"
+    },
+    {
+      "say": "बाद में: सूरज ऊपर है, और पारण का समय आ गया।",
+      "cap": "Baad mein: suraj upar hai, aur parana ka samay aa gaya.",
+      "visual": "After panel: full sun above the river; the family sits on the steps with the soop set down; tile 'Parana' lit.",
+      "beat_word": "parana"
+    },
+    {
+      "say": "सहापीडिया के अनुसार, पूजा के बाद ही व्रत खुलता है।",
+      "cap": "Sahapedia ke hisaab se, puja ke baad hi vrat khulta hai.",
+      "visual": "Source chip 'Sahapedia' with a gold tick under 'puja ke baad'; the chip sits beside the after panel.",
+      "beat_word": "baad"
+    },
+    {
+      "say": "यह दिन चौथा है: सोमवार, सोलह नवंबर, दो हज़ार छब्बीस।",
+      "cap": "Yeh Din 4 hai: Monday, 16 November 2026.",
+      "visual": "Calendar tile 'Din 4' with 'Monday 16 Nov 2026' over the split frame.",
+      "beat_word": "Monday"
+    },
+    {
+      "say": "फ़र्क एक ही चीज़ का है: उषा अर्घ्य।",
+      "cap": "Farq ek hi cheez ka hai: Usha arghya.",
+      "visual": "Gold line between the two panels, marked 'Usha arghya' at the middle; the sun sits on the line.",
+      "beat_word": "arghya"
+    },
+    {
+      "say": "रोज़ एक मिनट। कल से बेहतर।",
+      "cap": "Roz 1 minute. Kal se behtar.",
+      "visual": "Four day tiles in a row, day 4 lit, full sun over the river; shared end card on top, unchanged.",
+      "beat_word": "behtar"
+    }
+  ]
+}

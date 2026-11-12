@@ -1,0 +1,69 @@
+{
+ "id": "41-salim-ali-parinde",
+ "draft": 1,
+ "angle": "everyday scene",
+ "hook_type": "claim",
+ "hook_alt": [
+  "Kya ek aadmi poore Hindustan ke parinde jaan sakta hai?",
+  "Salim Ali ki kahani teen kadam mein yaad ho jaati hai."
+ ],
+ "title": "Salim Ali: Parinde Jaanne Wala Insaan, 12 November",
+ "topic": "heroes",
+ "goal": "none",
+ "cta": "",
+ "idea": "Everyday scene: a man at dawn with binoculars, one bird at a time. Dated video for 12 Nov (his birthday).",
+ "facts": "Born 12 Nov 1896 (SACON profile sacon.in/salim-ali-profile; Wikipedia Salim Ali, read 2026-11-10). Nickname 'Birdman of India' (SACON). Proposed regional bird surveys of little-studied areas, mainly princely states, for BNHS, and travelled the subcontinent about two decades (SACON). The Book of Indian Birds first published 1941 and still a key reference for learners (Wikipedia, SACON). No bird counts, no quotes, no awards used (SACON says Padma Shri, Wikipedia says Padma Bhushan 1958: sources differ, not used).",
+ "features": {
+  "frame0": true
+ },
+ "lines": [
+  {
+   "say": "एक आदमी ने पूरे हिंदुस्तान के परिंदे जानने की ठान ली।",
+   "cap": "Ek aadmi ne poore Hindustan ke parinde jaanne ki thaan li.",
+   "visual": "Frame 0: drawn birdwatcher in khaki with binoculars at his eyes standing in a green field at sunrise, a sparrow on a fence post and a kingfisher on a branch, calendar card '12 November 1896' on the top corner. Fully drawn.",
+   "beat_word": "thaan"
+  },
+  {
+   "say": "सुबह वो दूरबीन लेकर खेत में खड़े रहते थे।",
+   "cap": "Subah woh doorbeen lekar khet mein khade rehte the.",
+   "visual": "Close drawing: the same man crouched at a field edge, binoculars up, a sparrow on a stalk in the distance.",
+   "beat_word": "doorbeen"
+  },
+  {
+   "say": "उनका जन्म बारह नवंबर अठारह सौ छियानवे को हुआ।",
+   "cap": "Unka janm 12 November 1896 ko hua.",
+   "visual": "Calendar card '12 November 1896' fills the frame, small drawn kingfisher sitting on its corner.",
+   "beat_word": "1896"
+  },
+  {
+   "say": "वो उन इलाक़ों में गए जहाँ परिंदों के बारे में कम पता था।",
+   "cap": "Woh un ilaakon mein gaye jahan parinde kam jaane the.",
+   "visual": "Map of India with a few dots lighting up in the less-known regions, a small walking figure drawn on the map.",
+   "beat_word": "kam"
+  },
+  {
+   "say": "बीस साल के क़रीब वो पूरे उपमहाद्वीप में घूमे।",
+   "cap": "Lagbhag bees saal woh poore upmahadweep mein ghoome.",
+   "visual": "The map dots join into a long travelling path, the birdwatcher small at the end of it.",
+   "beat_word": "ghoome"
+  },
+  {
+   "say": "उनकी Book of Indian Birds आज भी सीखने वालों की ज़रूरी किताब मानी जाती है।",
+   "cap": "Unki Book of Indian Birds aaj bhi seekhne walon ki zaroori kitaab maani jaati hai.",
+   "visual": "Drawn book with a bird on its cover opens on a desk beside a notebook with tally-style marks drawn as plain pencil strokes.",
+   "beat_word": "kitaab"
+  },
+  {
+   "say": "इसीलिए उन्हें बर्डमैन ऑफ़ इंडिया कहते हैं।",
+   "cap": "Isiliye unhein Birdman of India kehte hain.",
+   "visual": "The birdwatcher, binoculars lowered, smiling at a sparrow on his hand-drawn shoulder; text band 'Birdman of India'.",
+   "beat_word": "Birdman"
+  },
+  {
+   "say": "रोज़ 1 मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "Shared end card over the same field at sunrise; one sparrow on the fence; text 'Roz 1 minute'.",
+   "beat_word": "behtar"
+  }
+ ]
+}

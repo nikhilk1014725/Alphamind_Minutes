@@ -1,0 +1,24 @@
+{
+ "id": "27-birsa-munda-v2",
+ "draft": 4,
+ "angle": "the name, word by word",
+ "hook_type": "question",
+ "hook_alt": ["Is naam ke teen shabd, teen alag matlab rakhte hain.", "Teen shabd, teen matlab: 15 November ka naam samjhiye."],
+ "title": "Janjatiya Gaurav Divas: 3 shabd, kya matlab hai?",
+ "topic": "heroes",
+ "goal": "none",
+ "cta": "",
+ "idea": "Remake of video 19 (Birsa Munda, Janjatiya Gaurav Divas) with a question hook (owner order 2026-11-02, decision.md). Angle: the three words of the name explained one by one, then the date; not 19's before-and-after.",
+ "facts": "Cabinet declared 15 Nov as Janjatiya Gaurav Divas. Union Cabinet decision on Wednesday 10 Nov 2021 (Organiser, article dated 11 Nov 2021, read through search and fetch; the PM India Cabinet page returned 403 and was NOT opened, so a human must confirm it there). The day is Birsa Munda's birth anniversary (Organiser). Stated purpose, Organiser's words: 'dedicated to the memory of brave tribal freedom fighters so that coming generations could know about their sacrifices'. Part of 75 years of Independence (Drishti IAS, 11 Nov 2021, from video 19's facts). Word meanings: Janjatiya = tribal (from janjati, tribe), Gaurav = pride and honour, Divas = day; basic Hindi, no web page read for them. No other numbers, quotes or claims.",
+ "features": {"frame0": true},
+ "lines": [
+  {"say": "जनजातीय गौरव दिवस का मतलब क्या होता है?", "cap": "Janjatiya Gaurav Divas ka matlab kya hota hai?", "visual": "Frame 0 cover: three word cards with the full name Janjatiya Gaurav Divas, the first card glowing. No face.", "beat_word": "matlab"},
+  {"say": "नाम के तीन शब्द, एक-एक करके देखते हैं।", "cap": "Naam ke teen shabd, ek ek karke dekhte hain.", "visual": "Three word cards slide in from the left, one after another.", "beat_word": "dekhte"},
+  {"say": "जनजातीय का मतलब है आदिवासी समाज से जुड़ा।", "cap": "Janjatiya matlab aadivasi samaj se judi hui.", "visual": "First card: the word Janjatiya over a small group of people in traditional clothes. No faces.", "beat_word": "samaj"},
+  {"say": "गौरव का मतलब है मान और गर्व।", "cap": "Gaurav matlab maan aur garv.", "visual": "Second card: the word Gaurav beside a small gold medal.", "beat_word": "garv"},
+  {"say": "दिवस का मतलब दिन है। 2021 में कैबिनेट ने 15 नवंबर को तय किया।", "cap": "Divas matlab din. 2021 mein Cabinet ne 15 November ko tay kiya.", "visual": "Third card: the word Divas, then a calendar 15 November with a Cabinet stamp.", "beat_word": "tay"},
+  {"say": "पूरा नाम एक बात कहता है: आदिवासी समाज की इज़्ज़त का दिन।", "cap": "Poora naam ek baat kehta hai: aadivasi samaj ki izzat ka din.", "visual": "The three cards join into one banner across the calendar 15 November box.", "beat_word": "izzat"},
+  {"say": "अब 15 नवंबर आए, तो नाम का मतलब याद आएगा।", "cap": "Ab 15 November aaye, toh naam ka matlab yaad aayega.", "visual": "Phone calendar with 15 November highlighted; the banner label stays beside it.", "beat_word": "matlab"},
+  {"say": "रोज़ 1 मिनट। कल से बेहतर।", "cap": "Roz 1 minute. Kal se behtar.", "visual": "End card.", "beat_word": "behtar"}
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "id": "43-guru-nanak-ghaal-khaye",
+ "draft": 3,
+ "angle": "three small steps",
+ "hook_type": "question",
+ "hook_alt": [
+  "Ang 1245 ki ek line mein teen kadam chhupe hain.",
+  "Guru Nanak ki ek line, teen chhote kadam."
+ ],
+ "title": "Guru Nanak Dev Ji ki ek line, teen kadam mein: Ang 1245",
+ "topic": "wisdom",
+ "goal": "none",
+ "cta": "",
+ "idea": "Dated Wisdom video, bank R14: split the line into three words and three steps.",
+ "facts": "Line 'Ghaal khaye kichh hathhu dey' is on Guru Granth Sahib Ang 1245, writer Guru Nanak Dev Ji, Raag Saarang (BaniDB api.banidb.com/v2/angs/1245/G, translation: 'One who works for what he eats, and gives some of what he has'; 'ghaal' = mehnat per Prof Sahib Singh word meaning). Jayanti date Tue 24 Nov 2026 (Drik Panchang; one site says 25 Nov, recheck before posting), not said in the script. No numbers besides Ang 1245. Meaning lines worded as plain reading of the line.",
+ "features": {
+  "frame0": true
+ },
+ "lines": [
+  {
+   "say": "गुरु नानक देव जी की एक पंक्ति तीन कदम में कैसे समझें?",
+   "cap": "Guru Nanak Dev Ji ki ek line teen kadam mein kaise samjhein?",
+   "visual": "Guru Nanak Dev Ji in warm light with three small stepping stones ahead of him.",
+   "beat_word": "teen"
+  },
+  {
+   "say": "अंग 1245: घालि खाइ किछु हथहु देइ।",
+   "cap": "Ang 1245: ghaal khaye kichh hathhu dey.",
+   "visual": "The line on an open Guru Granth Sahib page, three words glowing: ghaal, khaye, hathhu dey.",
+   "beat_word": "1245"
+  },
+  {
+   "say": "पहला कदम: घालि, यानी मेहनत से कमाना।",
+   "cap": "Pehla kadam: ghaal, yaani mehnat se kamana.",
+   "visual": "Stone one: hands at honest work, a plough and a loom.",
+   "beat_word": "kamana"
+  },
+  {
+   "say": "दूसरा कदम: खाइ, यानी अपनी कमाई की रोटी खाना।",
+   "cap": "Doosra kadam: khaye, yaani apni kamai ki roti khana.",
+   "visual": "Stone two: a family sharing a simple meal at home.",
+   "beat_word": "khana"
+  },
+  {
+   "say": "तीसरा कदम: हथहु देइ, यानी अपने हाथ से कुछ देना।",
+   "cap": "Teesra kadam: hathhu dey, yaani apne haath se kuch dena.",
+   "visual": "Stone three: a hand passing a small share to another hand.",
+   "beat_word": "dena"
+  },
+  {
+   "say": "तीनों कर लिए, तो नानक के शब्दों में राह पहचानता है।",
+   "cap": "Teeno kar liye, toh Nanak ke shabdon mein raah pehchanta hai.",
+   "visual": "The three stones join into a lit road.",
+   "beat_word": "raah"
+  },
+  {
+   "say": "जयंती पर यह पंक्ति याद रखिए।",
+   "cap": "Jayanti par yeh line yaad rakhiye.",
+   "visual": "A small diya beside the open page.",
+   "beat_word": "yaad"
+  },
+  {
+   "say": "आज बस एक कदम चुनिए।",
+   "cap": "Aaj bas ek kadam chuniye.",
+   "visual": "One stone glows, a foot about to step on it.",
+   "beat_word": "ek"
+  },
+  {
+   "say": "रोज़ 1 मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "End card.",
+   "beat_word": "behtar"
+  }
+ ]
+}

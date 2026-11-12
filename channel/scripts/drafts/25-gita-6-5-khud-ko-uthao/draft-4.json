@@ -1,0 +1,69 @@
+{
+ "id": "25-gita-6-5-khud-ko-uthao",
+ "draft": 4,
+ "angle": "before and after",
+ "hook_type": "question",
+ "hook_alt": [
+  "Gita ki ek line aapki subah badal sakti hai.",
+  "Gita 6.5 se khud ko uthana ek line mein seekhiye."
+ ],
+ "title": "Kal Raat Khud Se Kya Kaha? Gita 6.5 Ka Ek Fark",
+ "topic": "wisdom",
+ "goal": "none",
+ "cta": "",
+ "idea": "Idea R10 (ideas/bank.md): Gita 6.5, khud ko khud hi uthana hai, one clear meaning. Our own words.",
+ "facts": "Verse BG 6.5 checked in one edition: Swami Mukundananda, 'Bhagavad Gita: The Song of God' (JKYog), holy-bhagavad-gita.org/chapter/6/verse/5/en, read 2026-11-02. Sanskrit (Roman): uddhared atmanatmanam natmanam avasadayet / atmaiva hy atmano bandhur atmaiva ripur atmanah. Meaning in that edition: one should lift oneself up by one's own mind and not degrade oneself; the mind alone is a person's friend and also their enemy. No numbers. Daily-life scenes are made-up everyday examples, not real cases. Applications are worded as our reading, not as a claim of the verse. Speaker (Shri Krishna to Arjun) not re-verified on the page; script does not name the speaker.",
+ "features": {
+  "frame0": true
+ },
+ "lines": [
+  {
+   "say": "कल रात आपने खुद को क्या कहा था, सच में?",
+   "cap": "Kal raat aapne khud ko kya kaha tha, sach mein?",
+   "visual": "A person at a bedside lamp at night, a grey thought bubble above them with a blurred sentence.",
+   "beat_word": "kya"
+  },
+  {
+   "say": "पहले: यह मुझसे नहीं होगा, मैं ही कमज़ोर हूँ।",
+   "cap": "Pehle: yeh mujhse nahi hoga, main hi kamzor hoon.",
+   "visual": "Before panel: grey bubble reading mujhse nahi hoga, shoulders low.",
+   "beat_word": "kamzor"
+  },
+  {
+   "say": "फिर गीता 6.5: खुद को अपने मन से उठाओ।",
+   "cap": "Phir Gita 6.5: khud ko apne mann se uthao.",
+   "visual": "After panel: the Gita verse glows, the same person standing a little straighter.",
+   "beat_word": "uthao"
+  },
+  {
+   "say": "वही मन जो गिराता था, दोस्त भी बन सकता है।",
+   "cap": "Wahi mann jo girata tha, dost bhi ban sakta hai.",
+   "visual": "The grey bubble slowly turns warm gold, edges softening.",
+   "beat_word": "dost"
+  },
+  {
+   "say": "बस एक लाइन बदलनी है: मैं सीख रहा हूँ।",
+   "cap": "Bas ek line badalni hai: main seekh raha hoon.",
+   "visual": "The sentence main seekh raha hoon written in a notebook.",
+   "beat_word": "seekh"
+  },
+  {
+   "say": "श्लोक के हिसाब से मन ही दोस्त, मन ही दुश्मन।",
+   "cap": "Shlok ke hisaab se mann hi dost, mann hi dushman.",
+   "visual": "A scale with friend and enemy faces balanced on one mind-lamp.",
+   "beat_word": "dushman"
+  },
+  {
+   "say": "आज रात सोने से पहले, एक लाइन बदल दो।",
+   "cap": "Aaj raat sone se pehle, ek line badal do.",
+   "visual": "A pencil changing one line on a bedside notebook, lamp glowing.",
+   "beat_word": "badal"
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "Sunrise end card with a small diya.",
+   "beat_word": "behtar"
+  }
+ ]
+}

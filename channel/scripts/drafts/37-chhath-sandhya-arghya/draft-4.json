@@ -1,0 +1,69 @@
+{
+  "id": "37-chhath-sandhya-arghya",
+  "draft": 4,
+  "angle": "before and after",
+  "hook_type": "question",
+  "hook_alt": [
+    "Chhath ka naam sunkar pehle sirf bheed dikhti thi.",
+    "Chhath ke teesre din ki poori tasveer, shuru se aakhir tak."
+  ],
+  "title": "15 November: Chhath ka teesra din, naam se tasveer tak",
+  "topic": "wisdom",
+  "goal": "none",
+  "cta": "",
+  "idea": "Owner topic 2026-11-03 (Chhath Day 3, Sandhya Arghya), research 2026-11-03 row 1. Angle: the viewer's first picture of Chhath (question to them), then the same day seen clearly.",
+  "facts": "Owner-supplied list (source not named; not verified from an official page): Day 3 Sandhya Arghya, Sunday 15 November 2026: the main festival day; offerings are made to the setting sun at river ghats. Sahapedia (https://www.sahapedia.org/chhath-puja, read 2026-11-03) does NOT describe day 3 and does not name Sandhya Arghya, so it is not a source for any line. Numbers used: 3 (day 3), 15 and 2026 (date from the owner list). The 'before' picture is a made-up contrast, marked as opinion ('shayad'). 'Shaam' (evening) is our word for the setting-sun time. No origin story, no health claim about the fast, no quote, no verse, no other number.",
+  "features": {
+    "frame0": true
+  },
+  "lines": [
+    {
+      "say": "छठ सुनकर आपके मन में सबसे पहले क्या आता है?",
+      "cap": "Chhath sunkar aapke man mein sabse pehle kya aata hai?",
+      "visual": "Frame 0 premise: left, a blurred crowd and lights (before); right, a clean river at dusk with a setting sun (after); a bar between them. Text: Pehle / Ab.",
+      "beat_word": "pehle"
+    },
+    {
+      "say": "पहले शायद बस एक त्योहार का नाम था।",
+      "cap": "Pehle shayad bas ek tyohar ka naam tha.",
+      "visual": "Before card: a faded tile reads 'Chhath' beside a blank calendar; grey tones. Text: Pehle: naam.",
+      "beat_word": "naam"
+    },
+    {
+      "say": "अब तीसरा दिन दिखता है: दिन तीन, संध्या अर्घ्य।",
+      "cap": "Ab teesra din dikhta hai: Din 3, Sandhya Arghya.",
+      "visual": "After card: the tile lights gold with 'Din 3, Sandhya Arghya'; colour returns to the river.",
+      "beat_word": "dikhta"
+    },
+    {
+      "say": "तारीख़ पंद्रह नवंबर, दो हज़ार छब्बीस, रविवार: छठ का मुख्य दिन।",
+      "cap": "Tareekh 15 November 2026, Sunday: Chhath ka main din.",
+      "visual": "Calendar page with 15 circled; the 'main' chip glows beside it.",
+      "beat_word": "main"
+    },
+    {
+      "say": "अर्घ्य नदी के घाट पर, डूबते सूरज को।",
+      "cap": "Arghya nadi ke ghat par, doobte suraj ko.",
+      "visual": "Ghat steps down to the river; a brass pot lifted toward the sun on the water line; ripple on the beat.",
+      "beat_word": "doobte"
+    },
+    {
+      "say": "अब दिखता है: घाट, नदी और ढलता सूरज।",
+      "cap": "Ab dikhta hai: ghat, nadi, aur dhalta suraj.",
+      "visual": "The three things merge into one wide dusk picture; the sun sits on the water line. Text: Ghat / Nadi / Suraj.",
+      "beat_word": "dhalta"
+    },
+    {
+      "say": "पहले सिर्फ़ नाम था, अब तीसरे दिन की पूरी तस्वीर है।",
+      "cap": "Pehle sirf naam tha, ab teesre din ki poori tasveer hai.",
+      "visual": "The before tile fades out; the after picture fills the frame; the sun drops to the water.",
+      "beat_word": "poori"
+    },
+    {
+      "say": "रोज़ एक मिनट। कल से बेहतर।",
+      "cap": "Roz 1 minute. Kal se behtar.",
+      "visual": "Full dusk picture holds; shared end card on top, unchanged.",
+      "beat_word": "behtar"
+    }
+  ]
+}

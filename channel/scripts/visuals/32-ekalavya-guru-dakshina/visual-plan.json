@@ -1,0 +1,518 @@
+{
+  "id": "32-ekalavya-guru-dakshina",
+  "engine": "epic-mini",
+  "one_idea": "Turned away by Drona, Ekalavya made him his guru out of clay, learned to shoot like a master, and gave the fee Drona asked without complaint: a story of what devotion costs (the script's own view).",
+  "persistent_object": "THE CLAY DRONA: one small clay figure of Drona on a low mound in the forest clearing, same place and size from frame 0 and from line 6 on; Ekalavya bows to it, shoots before it, points to it; it ends alone with one diya.",
+  "frame0": "Haze Gold dawn forest clearing, low pale sun upper right, birds, haze, a small hut far left. Ekalavya (young Nishad, leaf-green sash, feather in hair knot, quiver) front lane left of centre, h about 820, three-quarters view, bow lowered in left hand, right hand in a small pranam at the chest, calm hopeful face. Clay Drona on a clay mound right of centre, about 560 px tall, ochre and terracotta, closed calm eyes, wild-flower garland. Plaque 'Mitti ke guru'. Mark y 84, caption tablet y 124-236, plaque y 256-386, nothing below y 1600. No halo.",
+  "world": "Epic Miniature (PRINCIPLES 19), world sheet in scripts/visuals/29-surpanakha-panchavati/epic-v3/concepts.md. Haze Gold throughout; Copper Rose only on lines 12 and 13; back to Haze Gold on 16 and 17. Series continuity with 29/30/31: same border, caption tablet, plaque, engine. New own-design characters: Ekalavya, Drona, Arjun and two princes, Hiranyadhanu, dog.",
+  "restraint": "Thumb moment is never drawn as a cut: no blade, no blood, no wound, no pain face, no thumb away from the hand. Line 13 shows an open hand; line 14 an offering (kneeling, bow laid down, both palms raised with a leaf-cup and a cream cloth, calm face, Drona moved); line 15 a four-finger draw with a plain cream wrap. Fallback for 14: macro of a bow laid on the grass and two joined palms.",
+  "timing_note": "No timeline.json yet. Beats are fractions of the shot (0 to 1); the editor snaps them to word times. Entry i 10.5 is OPTIONAL: build it only if the voice runs under 50 s and the auditor has checked the Pandavas-find-the-archer beat against the source; otherwise drop the entry. 18 core entries (i 0 to 17) plus the optional one.",
+  "lines": [
+    {
+      "i": 0,
+      "composition": "wide",
+      "hero": "Ekalavya facing the clay Drona at dawn",
+      "key_word": "seekha",
+      "card_text": [
+        "Mitti ke guru"
+      ],
+      "narrator": "Ekalavya: hopeful, still, then lifts the bow a little; a petal falls",
+      "camera": "drift",
+      "new_to_build": [
+        "Ekalavya",
+        "Clay Drona prop and mound",
+        "Clearing low sun"
+      ],
+      "beats": "0.0 frame is finished; 0.6 bow lifts on 'seekha'",
+      "scores": {
+        "S": 2,
+        "F": 2,
+        "R": 2,
+        "D": 2,
+        "M": 2,
+        "T": 2,
+        "B": 1
+      },
+      "score": 13
+    },
+    {
+      "i": 1,
+      "composition": "macro",
+      "hero": "Palm-leaf OpenBook with a bow and a tiny clay figure inked on it",
+      "key_word": "aati",
+      "card_text": [
+        "Adi Parva"
+      ],
+      "narrator": "none (the page turns)",
+      "camera": "push",
+      "new_to_build": [
+        "Ink drawings for the book page (reuse OpenBook)"
+      ],
+      "beats": "0.0 book opens; 0.6 page turns on 'aati'",
+      "scores": {
+        "S": 2,
+        "F": 2,
+        "R": 2,
+        "D": 2,
+        "M": 2,
+        "T": 2,
+        "B": 2
+      },
+      "score": 14
+    },
+    {
+      "i": 2,
+      "composition": "split",
+      "hero": "Two roundels: Nishad raja Hiranyadhanu and his son Ekalavya, a gold thread between them, forest village behind",
+      "key_word": "beta",
+      "card_text": [
+        "Nishad raja ka beta"
+      ],
+      "narrator": "Ekalavya: gentle pride; father: kind smile",
+      "camera": "none",
+      "new_to_build": [
+        "Hiranyadhanu (re-dress of the raja Ekalavya rig)"
+      ],
+      "beats": "0.0 father roundel; 0.5 son roundel on 'beta', thread draws",
+      "scores": {
+        "S": 2,
+        "F": 1,
+        "R": 2,
+        "D": 2,
+        "M": 1,
+        "T": 2,
+        "B": 1
+      },
+      "score": 11
+    },
+    {
+      "i": 3,
+      "composition": "wide",
+      "hero": "Ashram under a big tree: Drona seated on a mat, Ekalavya standing with palms joined",
+      "key_word": "chahta",
+      "card_text": [
+        "Drona se vidya"
+      ],
+      "narrator": "Ekalavya: hopeful, bows head; Drona: calm, listening",
+      "camera": "drift",
+      "new_to_build": [
+        "Drona character",
+        "Ashram dressing (Mat, bow rack) on Clearing"
+      ],
+      "beats": "0.0 enters; 0.5 palms join on 'chahta'",
+      "scores": {
+        "S": 2,
+        "F": 2,
+        "R": 2,
+        "D": 2,
+        "M": 2,
+        "T": 2,
+        "B": 2
+      },
+      "score": 14
+    },
+    {
+      "i": 4,
+      "composition": "macro",
+      "hero": "Two faces: Drona in profile turning away with quiet sorrow; Ekalavya large at the right, eyes lower, no anger",
+      "key_word": "banaya",
+      "card_text": [
+        "Shishya nahi"
+      ],
+      "narrator": "Drona: sorrowful, turns away; Ekalavya: quiet hurt",
+      "camera": "push",
+      "new_to_build": [
+        "Mood 'quiet' on Drona and Ekalavya faces"
+      ],
+      "beats": "0.0 face to face; 0.6 Drona turns on 'banaya'",
+      "scores": {
+        "S": 2,
+        "F": 2,
+        "R": 2,
+        "D": 2,
+        "M": 2,
+        "T": 2,
+        "B": 2
+      },
+      "score": 14
+    },
+    {
+      "i": 5,
+      "composition": "wide",
+      "hero": "Ekalavya walking from behind on a gold path into the forest, ashram shrinking behind",
+      "key_word": "chhodi",
+      "card_text": [
+        "Lagan"
+      ],
+      "narrator": "Ekalavya: steady shoulders, one turn back at half, then forward",
+      "camera": "drift",
+      "new_to_build": [
+        "Walking-away pose from behind (reuse gait 'walk')"
+      ],
+      "beats": "0.5 turns his head; 0.85 on 'chhodi' steps on",
+      "scores": {
+        "S": 2,
+        "F": 2,
+        "R": 2,
+        "D": 2,
+        "M": 2,
+        "T": 2,
+        "B": 2
+      },
+      "score": 14
+    },
+    {
+      "i": 6,
+      "composition": "transform",
+      "hero": "Ekalavya's hands pat wet clay: lump grows to a seated Drona in three stages",
+      "key_word": "murti",
+      "card_text": [
+        "Mitti ki murti"
+      ],
+      "narrator": "Ekalavya: intent, hands working, face at the left",
+      "camera": "push",
+      "new_to_build": [
+        "Clay-making transform (three stages)",
+        "Clay Drona prop"
+      ],
+      "beats": "0.0 lump; 0.4 body; 0.8 face and topknot on 'murti'",
+      "scores": {
+        "S": 2,
+        "F": 2,
+        "R": 2,
+        "D": 2,
+        "M": 2,
+        "T": 2,
+        "B": 1
+      },
+      "score": 13
+    },
+    {
+      "i": 7,
+      "composition": "transform",
+      "hero": "Same clearing in three suns (low, high, low): he bows to the clay Drona, draws, hits a target; garland and diya grow at the mound",
+      "key_word": "chalata",
+      "card_text": [
+        "Abhyaas"
+      ],
+      "narrator": "Ekalavya: focused, bow then draw, three times",
+      "camera": "none",
+      "new_to_build": [
+        "Three-sun day-passing sky",
+        "Target on a tree",
+        "Garland and diya growth on the clay mound"
+      ],
+      "beats": "0.0 sun 1; 0.4 sun 2; 0.8 sun 3 on 'chalata'",
+      "scores": {
+        "S": 2,
+        "F": 2,
+        "R": 2,
+        "D": 2,
+        "M": 2,
+        "T": 2,
+        "B": 1
+      },
+      "score": 13
+    },
+    {
+      "i": 8,
+      "composition": "wide",
+      "hero": "Dog barking in the front lane; three Pandav princes far back on the path; Ekalavya's hut far right",
+      "key_word": "bhaunka",
+      "card_text": [
+        "Kutta bhaunka"
+      ],
+      "narrator": "Dog: barks, ears back; princes: curious, far away",
+      "camera": "drift",
+      "new_to_build": [
+        "Dog prop",
+        "Pandav princes (small, back lane)"
+      ],
+      "beats": "0.3 bark; 0.7 princes stop on 'bhaunka'",
+      "scores": {
+        "S": 2,
+        "F": 2,
+        "R": 2,
+        "D": 1,
+        "M": 2,
+        "T": 2,
+        "B": 1
+      },
+      "score": 12
+    },
+    {
+      "i": 9,
+      "composition": "macro",
+      "hero": "Dog's open mouth with seven neat arrows in a fan, dog calm and unhurt, tail wagging",
+      "key_word": "lagi",
+      "card_text": [
+        "Saat teer"
+      ],
+      "narrator": "Dog: wide calm eyes, tail wags; shown, not Ekalavya",
+      "camera": "punch",
+      "new_to_build": [
+        "Seven-arrow fan prop",
+        "Seven counting dots"
+      ],
+      "beats": "0.0 to 0.7 arrows fly in one by one; 0.8 on 'lagi' dog wags",
+      "scores": {
+        "S": 2,
+        "F": 2,
+        "R": 2,
+        "D": 2,
+        "M": 2,
+        "T": 2,
+        "B": 1
+      },
+      "score": 13
+    },
+    {
+      "i": 10,
+      "composition": "wide",
+      "hero": "Three Pandav princes in front lane, mouths open, bows lowered; Arjun nearest; the dog with arrows trots to them",
+      "key_word": "gaye",
+      "card_text": [
+        "Pandav hairan"
+      ],
+      "narrator": "Princes: surprise, brows up; Arjun leads",
+      "camera": "push",
+      "new_to_build": [
+        "Arjun and two prince variants",
+        "Mood 'surprise' on front-lane faces"
+      ],
+      "beats": "0.0 they stop; 0.7 bows lower on 'gaye'",
+      "scores": {
+        "S": 2,
+        "F": 2,
+        "R": 2,
+        "D": 2,
+        "M": 2,
+        "T": 2,
+        "B": 2
+      },
+      "score": 14
+    },
+    {
+      "i": 11,
+      "composition": "wide",
+      "hero": "Two-shot at the clay mound: Ekalavya with an open palm toward the clay Drona (60 percent of the height), Arjun listening at the far right",
+      "key_word": "hain",
+      "card_text": [
+        "Mere guru Drona"
+      ],
+      "narrator": "Ekalavya: humble pride, palm open to the clay; Arjun: listens",
+      "camera": "drift",
+      "new_to_build": [
+        "Open-palm pose (reuse palmS)"
+      ],
+      "beats": "0.4 palm lifts; 0.8 on 'hain' Arjun looks at the clay",
+      "scores": {
+        "S": 2,
+        "F": 2,
+        "R": 2,
+        "D": 2,
+        "M": 2,
+        "T": 2,
+        "B": 1
+      },
+      "score": 13
+    },
+    {
+      "i": 12,
+      "composition": "wide",
+      "hero": "Low wide: Drona big in front lane with an open palm out; Ekalavya mid lane, head bowed, palms joined; clay Drona in the back; Copper Rose light begins",
+      "key_word": "do",
+      "card_text": [
+        "Dakshina do"
+      ],
+      "narrator": "Drona: grave, palm out, not angry; Ekalavya: willing, bowed",
+      "camera": "push",
+      "new_to_build": [
+        "Copper Rose late-light variant of Clearing"
+      ],
+      "beats": "0.0 Drona arrives; 0.7 palm opens on 'do'",
+      "scores": {
+        "S": 2,
+        "F": 2,
+        "R": 2,
+        "D": 1,
+        "M": 2,
+        "T": 2,
+        "B": 2
+      },
+      "score": 13
+    },
+    {
+      "i": 13,
+      "composition": "macro",
+      "hero": "Ekalavya's right hand, open palm up, thumb straight, soft-lit on a dark-gold field; small calm-eyes roundel at the top",
+      "key_word": "maanga",
+      "card_text": [
+        "Daaya angootha"
+      ],
+      "narrator": "Ekalavya: calm; only the hand and the eyes roundel show",
+      "camera": "push",
+      "new_to_build": [
+        "Hand macro (mitten hand with thumb, from Person rig, enlarged)",
+        "Eyes roundel"
+      ],
+      "beats": "0.0 hand rises; 0.7 soft light on the thumb on 'maanga'",
+      "scores": {
+        "S": 2,
+        "F": 2,
+        "R": 2,
+        "D": 2,
+        "M": 2,
+        "T": 2,
+        "B": 1
+      },
+      "score": 13
+    },
+    {
+      "i": 14,
+      "composition": "wide",
+      "hero": "Ekalavya kneels, bow laid on the grass, both palms raised with a folded leaf-cup and a cream cloth; Drona stands, hand on heart, moved; clay Drona behind",
+      "key_word": "diya",
+      "card_text": [
+        "Bina ruke"
+      ],
+      "narrator": "Ekalavya: calm, steady, eyes on Drona (no pain); Drona: moved, sorrowful",
+      "camera": "push",
+      "new_to_build": [
+        "Kneel pose",
+        "Leaf-cup and cream cloth",
+        "Hand-on-heart pose for Drona"
+      ],
+      "beats": "0.0 kneels; 0.5 palms rise; 0.85 on 'diya' picture warms to gold; never a cut, blade, blood or wound",
+      "scores": {
+        "S": 2,
+        "F": 2,
+        "R": 2,
+        "D": 2,
+        "M": 2,
+        "T": 2,
+        "B": 1
+      },
+      "score": 13
+    },
+    {
+      "i": 15,
+      "composition": "diagram",
+      "hero": "Two arrow paths over the clearing: a pale gold ghost trail (straight, fast, before) and the real arrow (slow, soft dip, now); Ekalavya draws with four fingers, cream wrap on the right hand",
+      "key_word": "chale",
+      "card_text": [
+        "Pehle jaisa nahi"
+      ],
+      "narrator": "Ekalavya: quiet, steady, draws, no complaint",
+      "camera": "drift",
+      "new_to_build": [
+        "Ghost arrow trail",
+        "Four-finger draw pose with cream wrap"
+      ],
+      "beats": "0.2 ghost trail; 0.6 real arrow on 'chale' falls slower",
+      "scores": {
+        "S": 2,
+        "F": 2,
+        "R": 2,
+        "D": 2,
+        "M": 2,
+        "T": 2,
+        "B": 1
+      },
+      "score": 13
+    },
+    {
+      "i": 16,
+      "composition": "macro",
+      "hero": "Clay Drona alone on its mound, one lit diya at its feet, wild flowers, golden dusk, no people",
+      "key_word": "keemat",
+      "card_text": [
+        "Bhakti ki keemat"
+      ],
+      "narrator": "none; the diya flame is the only mover",
+      "camera": "push",
+      "new_to_build": [
+        "Clay mound with diya and flowers (reuse Diya)"
+      ],
+      "beats": "0.0 dusk; 0.7 diya brightens on 'keemat'",
+      "scores": {
+        "S": 2,
+        "F": 2,
+        "R": 2,
+        "D": 2,
+        "M": 2,
+        "T": 2,
+        "B": 2
+      },
+      "score": 14
+    },
+    {
+      "i": 17,
+      "composition": "macro",
+      "hero": "Small lit diya on a stone ledge at dawn, shown below the shared EndCard",
+      "key_word": "behtar",
+      "card_text": [],
+      "narrator": "none; the flame flickers, a petal drifts",
+      "camera": "none",
+      "new_to_build": [
+        "Stone ledge (reuse from video 30 if built)"
+      ],
+      "beats": "Shared EndCard on top; the diya picture below y 1080",
+      "scores": {
+        "S": 2,
+        "F": 1,
+        "R": 2,
+        "D": 2,
+        "M": 2,
+        "T": 2,
+        "B": 2
+      },
+      "score": 13
+    }
+  ],
+  "new_to_build_list": [
+    "#1 [M] Clay Drona prop (mound, ochre figure, closed eyes, garland and diya slots)",
+    "#2 [M] Ekalavya character (forest-green sash, feather, quiver)",
+    "#3 [M] Drona character (grey topknot, short beard, saffron-white dhoti, sacred thread)",
+    "#4 [S] Arjun and two Pandav prince variants (re-dress raja rig)",
+    "#5 [S] Dog prop (bark, tail wag, open mouth, unhurt)",
+    "#6 [S] Seven-arrow fan prop and a gold ghost arrow trail",
+    "#7 [S] Clay-making transform and three-sun day-passing sky",
+    "#8 [S] Leaf-cup, cream cloth, kneel pose, namaste bow, four-finger draw, hand-on-heart pose",
+    "#9 [S] Hiranyadhanu (re-dress of the raja Ekalavya rig, forest crown)",
+    "#10 [M] shots32.tsx (one component per line, CAMS, PLAQUES) and registry entry '32-ekalavya-guru-dakshina'. Reuse Clearing, ClearingFront, Hut, LeafTree, Mat, OpenBook, Diya, Petals, Birds, EndCard."
+  ],
+  "open_questions": [
+    "Optional beat 10.5 needs a scripter line and a source check (verdict fix 3). If dropped, remove the entry.",
+    "Line 7 may be softened to 'pranam karke teer chalata'; the picture stays.",
+    "Line 14: if the leaf-cup and cloth read as a wound in the render, use the fallback (bow laid down, two joined palms).",
+    "Suggested feature flag: none."
+  ],
+  "optional_lines": [
+    {
+      "i": 10.5,
+      "optional": true,
+      "composition": "plan",
+      "hero": "From above: a gold line of arrows along the forest floor, the princes follow and meet a plain forest archer beside a clay figure",
+      "key_word": "dhanurdhari",
+      "card_text": [],
+      "narrator": "Princes: curious steps; Ekalavya: calm, bow lowered",
+      "camera": "drift",
+      "new_to_build": [
+        "Overhead forest floor with arrow line (reuse Mounds, LeafTree)"
+      ],
+      "beats": "0.0 arrows glow; 0.6 princes arrive; 0.9 archer turns",
+      "scores": {
+        "S": 2,
+        "F": 2,
+        "R": 2,
+        "D": 2,
+        "M": 2,
+        "T": 2,
+        "B": 1
+      },
+      "score": 13
+    }
+  ],
+  "optional_note": "Optional beat after line 10 (Pandavas follow the arrows). Not used: voice is 52.2 s, over the 50 s story minimum. Kept here, outside 'lines', so the plan matches the 18-line script."
+}

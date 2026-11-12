@@ -1,0 +1,66 @@
+{
+ "id": "23-diwali-diya",
+ "draft": 4,
+ "angle": "before and after: a dark doorway, then one diya, then a row",
+ "hook_type": "claim",
+ "hook_alt": [
+  "Andhere darwaaze par ek diya kya badal deta hai?",
+  "Is Diwali bachchon ko diye ki vajah ek line mein bataiye."
+ ],
+ "title": "Diwali Diya: Andhera Darwaaza Roshan",
+ "topic": "wisdom",
+ "goal": "none",
+ "cta": "",
+ "idea": "Why the diya, as tradition, shown as a before and after of one doorway, plus passing the reason to a child (research-2026-11-01 row 4, our words).",
+ "facts": "No numbers, no date on screen (Diwali 2026 is 8 Nov per most panchang sources; no government list found, so lines say 'is Diwali'). Belief 1, worded 'maana jaata hai': diyas are lit on the new-moon (amavasya) night of Diwali to invite / welcome Lakshmi and help her find the way into homes (Britannica 'Diwali' print article https://www.britannica.com/print/article/166786; Al Jazeera 2023-11-11 rituals explainer). Belief 2, worded 'kaha jaata hai': the lamp stands for light winning over darkness (Royal Ontario Museum blog 'Good Over Evil: Diwali, Festival of Lights'; Wikipedia 'Diya (lamp)'). Read from web search snippets 2026-11-01, full pages not opened (Britannica returned 403). Practice varies by region and community. No history or science claim, no Ramayana story, no religion comparison, no firecracker or pollution claim, no quote or scripture. The small action at the end is our own suggestion (opinion), not part of the tradition. Family scenes are made-up everyday examples, not real people.",
+ "lines": [
+  {
+   "say": "अंधेरा दरवाज़ा और जलता दिया, फ़र्क़ बस एक तीली का है।",
+   "cap": "Andhera darwaaza aur jalta diya, farq bas ek teeli ka hai.",
+   "visual": "Split frame: a dark doorway on the left, the same doorway with one diya on the right; a matchstick between.",
+   "beat_word": "teeli"
+  },
+  {
+   "say": "पहले: अमावस्या की रात, दरवाज़ा अंधेरे में।",
+   "cap": "Pehle: amavasya ki raat, darwaaza andhere mein.",
+   "visual": "A moonless sky, a quiet house, its doorway fully dark.",
+   "beat_word": "andhere"
+  },
+  {
+   "say": "एक दिया जलता है, और दरवाज़ा रोशनी से भर जाता है।",
+   "cap": "Ek diya jalta hai, aur darwaaza roshni se bhar jaata hai.",
+   "visual": "A match strikes, one diya lights, and the doorway fills with warm yellow light.",
+   "beat_word": "roshni"
+  },
+  {
+   "say": "माना जाता है, यही रोशनी लक्ष्मी जी को रास्ता दिखाती है।",
+   "cap": "Maana jaata hai, yahi roshni Lakshmi ji ko raasta dikhati hai.",
+   "visual": "The glow from the doorway spills onto the lane like a path leading in.",
+   "beat_word": "raasta"
+  },
+  {
+   "say": "एक से दूसरा, और पूरी कतार जल उठती है।",
+   "cap": "Ek se doosra, aur poori kataar jal uthti hai.",
+   "visual": "Diya lights diya along the wall until a full row glows.",
+   "beat_word": "kataar"
+  },
+  {
+   "say": "कहा जाता है, यही अंधेरे पर रोशनी की जीत है।",
+   "cap": "Kaha jaata hai, yahi andhere par roshni ki jeet hai.",
+   "visual": "Wide shot: the whole house at night outlined in diyas.",
+   "beat_word": "jeet"
+  },
+  {
+   "say": "इस दिवाली, दिया जलाते हुए बच्चों को ये वजह बताइए।",
+   "cap": "Is Diwali, diya jalate hue bachchon ko yeh vajah bataiye.",
+   "visual": "A parent and a small child lighting a diya together; a small speech bubble with a lamp in it.",
+   "beat_word": "vajah"
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "End card.",
+   "beat_word": "behtar"
+  }
+ ]
+}

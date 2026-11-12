@@ -1,0 +1,42 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+}
+
+def localProps = new Properties()
+def localFile = rootProject.file('local.properties')
+if (localFile.exists()) localFile.withInputStream { localProps.load(it) }
+
+android {
+    namespace 'com.alphamind.app'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.alphamind.app'
+        minSdk 26
+        targetSdk 35
+        versionCode 1
+        versionName '0.1.0'
+
+        // RevenueCat PUBLIC Android key (starts with goog_). Leave it out of local.properties and payments stay off.
+        buildConfigField 'String', 'REVENUECAT_API_KEY', "\"${localProps.getProperty('revenuecat.apiKey', '')}\""
+    }
+
+    buildFeatures {
+        buildConfig = true
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    kotlinOptions {
+        jvmTarget = '17'
+    }
+}
+
+dependencies {
+    implementation 'com.revenuecat.purchases:purchases:10.30.0'
+    testImplementation 'junit:junit:4.13.2'
+}

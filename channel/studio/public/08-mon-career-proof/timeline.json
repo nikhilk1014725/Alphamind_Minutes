@@ -1,0 +1,144 @@
+{
+ "id": "08-mon-career-proof",
+ "title": "Degree Ya Kaam Ka Saboot",
+ "topic": "money",
+ "duration": 28.652,
+ "lines": [
+  {
+   "say": "Degree ज़रूरी है, या काम का सबूत?",
+   "cap": "Degree zaroori hai, ya kaam ka saboot?",
+   "scene": "workshop",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "cap_vs_toolbox"
+   },
+   "mood": "+10%",
+   "i": 0,
+   "start": 0.35,
+   "end": 2.174,
+   "next": 2.714
+  },
+  {
+   "say": "एक सोच ये है: बड़े institutes की value इसलिए है, क्योंकि वहाँ पहुँचना मुश्किल है।",
+   "cap": "Ek soch ye hai: bade institutes ki value isliye hai, kyunki wahan pahunchna mushkil hai.",
+   "scene": "city",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "gate_crowd",
+    "label": "Mushkil entry"
+   },
+   "mood": "+4%",
+   "i": 1,
+   "start": 2.714,
+   "end": 7.96,
+   "next": 8.3
+  },
+  {
+   "say": "उनका कहना है, बाकी जगह सिर्फ़ काग़ज़ काफ़ी नहीं।",
+   "cap": "Unka kehna hai, baaki jagah sirf kaagaz kaafi nahi.",
+   "scene": "workshop",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "certificate",
+    "text": "Degree"
+   },
+   "mood": "+4%",
+   "i": 2,
+   "start": 8.3,
+   "end": 11.32,
+   "next": 11.54
+  },
+  {
+   "say": "Degree लीजिए, कोई मना नहीं है। पर अपना समय बनाने में भी लगाइए।",
+   "cap": "Degree lijiye, koi mana nahi hai. Par apna samay banane mein bhi lagaiye.",
+   "scene": "workshop",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "desk_build"
+   },
+   "mood": "+4%",
+   "i": 3,
+   "start": 11.54,
+   "end": 16.798,
+   "next": 17.138
+  },
+  {
+   "say": "जिस company में जाना है, उसके लिए कुछ छोटे tool बनाइए।",
+   "cap": "Jis company mein jana hai, uske liye kuch chhote tool banaiye.",
+   "scene": "workshop",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "tool_cards",
+    "items": [
+     "Caption tool",
+     "Script idea tool",
+     "Apna idea"
+    ]
+   },
+   "mood": "+4%",
+   "i": 4,
+   "start": 17.138,
+   "end": 20.567,
+   "next": 20.787
+  },
+  {
+   "say": "AI से सीखिए, और AI से बनाइए।",
+   "cap": "AI se seekhiye, aur AI se banaiye.",
+   "scene": "workshop",
+   "cast": [
+    "narrator",
+    "robot"
+   ],
+   "show": {
+    "kind": "bot_helper_build"
+   },
+   "mood": "+6%",
+   "i": 5,
+   "start": 20.787,
+   "end": 23.216,
+   "next": 23.556
+  },
+  {
+   "say": "काम दिखेगा, तो बात बनेगी।",
+   "cap": "Kaam dikhega, to baat banegi.",
+   "scene": "workshop",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "portfolio_door"
+   },
+   "mood": "+6%",
+   "i": 6,
+   "start": 23.556,
+   "end": 25.307,
+   "next": 25.647
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "scene": "sunrise",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "endcard"
+   },
+   "mood": "+30%",
+   "i": 7,
+   "start": 25.647,
+   "end": 27.752,
+   "next": 28.652
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "id": "25-gita-6-5-khud-ko-uthao",
+ "draft": 3,
+ "angle": "three small steps",
+ "hook_type": "question",
+ "hook_alt": [
+  "Gita ki ek line aapki subah badal sakti hai.",
+  "Gita 6.5 se khud ko uthana ek line mein seekhiye."
+ ],
+ "title": "Khud Ko Uthane Ke 3 Chhote Kadam: Gita 6.5",
+ "topic": "wisdom",
+ "goal": "none",
+ "cta": "",
+ "idea": "Idea R10 (ideas/bank.md): Gita 6.5, khud ko khud hi uthana hai, one clear meaning. Our own words.",
+ "facts": "Verse BG 6.5 checked in one edition: Swami Mukundananda, 'Bhagavad Gita: The Song of God' (JKYog), holy-bhagavad-gita.org/chapter/6/verse/5/en, read 2026-11-02. Sanskrit (Roman): uddhared atmanatmanam natmanam avasadayet / atmaiva hy atmano bandhur atmaiva ripur atmanah. Meaning in that edition: one should lift oneself up by one's own mind and not degrade oneself; the mind alone is a person's friend and also their enemy. No numbers. Daily-life scenes are made-up everyday examples, not real cases. Applications are worded as our reading, not as a claim of the verse. Speaker (Shri Krishna to Arjun) not re-verified on the page; script does not name the speaker.",
+ "features": {
+  "frame0": true
+ },
+ "lines": [
+  {
+   "say": "खुद को उठाने के तीन छोटे कदम क्या हैं?",
+   "cap": "Khud ko uthane ke teen chhote kadam kya hain?",
+   "visual": "Three stone steps rising toward a sunrise, a small person at the bottom, Gita 6.5 carved on the first stone.",
+   "beat_word": "teen"
+  },
+  {
+   "say": "पहला: देखो, आज आप खुद से क्या कह रहे हो।",
+   "cap": "Pehla: dekho, aaj aap khud se kya keh rahe ho.",
+   "visual": "A notebook page with one line circled: main kya keh raha hoon.",
+   "beat_word": "dekho"
+  },
+  {
+   "say": "दूसरा: गिराने वाली लाइन को एक सीधी लाइन में बदलो।",
+   "cap": "Doosra: girane wali line ko ek seedhi line mein badlo.",
+   "visual": "The line main kar nahi sakta crossed out, replaced by main ek kaam karunga.",
+   "beat_word": "badlo"
+  },
+  {
+   "say": "तीसरा: एक काम करो जो कल तक टाल रहे थे।",
+   "cap": "Teesra: ek kaam karo jo kal tak taal rahe the.",
+   "visual": "A long-pending task card with a tick drawn on it.",
+   "beat_word": "taal"
+  },
+  {
+   "say": "गीता 6.5 की सीख यही है: मन ही दोस्त, मन ही दुश्मन।",
+   "cap": "Gita 6.5 ki seekh yahi hai: mann hi dost, mann hi dushman.",
+   "visual": "A glowing Gita verse over the three steps, mind drawn as a lamp.",
+   "beat_word": "dost"
+  },
+  {
+   "say": "दोस्त बनोगे तो वही मन आपको आगे ले जाएगा।",
+   "cap": "Dost banoge toh wahi mann aapko aage le jayega.",
+   "visual": "The lamp leading the person up the stairs with its light.",
+   "beat_word": "aage"
+  },
+  {
+   "say": "बस आज एक कदम, बाकी कल की बात है।",
+   "cap": "Bas aaj ek kadam, baaki kal ki baat hai.",
+   "visual": "One footprint on the next step, a faint footprint on the one after.",
+   "beat_word": "kadam"
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "Sunrise end card with a small diya.",
+   "beat_word": "behtar"
+  }
+ ]
+}

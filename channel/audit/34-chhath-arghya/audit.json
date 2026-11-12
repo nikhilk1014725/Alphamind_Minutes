@@ -1,0 +1,102 @@
+{
+  "id": "34-chhath-arghya",
+  "video": "/Users/nikhilkumar/Projects/AplhaMinds/channel/out/week08/34 - Chhath ke 4 din kis suraj ko kab arghya v2.mp4",
+  "audited_at": "2026-11-10 10:50:35",
+  "render_mtime": 1794287976.263157,
+  "facts": {
+    "duration": 32.23,
+    "lufs": -16.3,
+    "true_peak": -4.2,
+    "closing_chars_per_s": 16.15,
+    "median_chars_per_s": 15.52,
+    "features": {
+      "frame0": true
+    },
+    "frame0_fill": 0.771,
+    "line0_fill": 0.771,
+    "pop_scan": {
+      "events": 11,
+      "unexplained": 4,
+      "last_frame_jump": false
+    }
+  },
+  "sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/34-chhath-arghya/sheet.jpg",
+  "beats_sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/34-chhath-arghya/beats.jpg",
+  "nudges": 1,
+  "frame_review": "done",
+  "verdict": "PASS",
+  "issues": [
+    {
+      "severity": "warn",
+      "check": "delivery",
+      "fix": "copy",
+      "time": null,
+      "line": null,
+      "message": "Not in /Users/nikhilkumar/Movies/AlphaMind - Shorts/ready or /uploaded. Rule 5: every finished video goes to ready/, and moves to uploaded/ once it is on YouTube and Instagram."
+    },
+    {
+      "severity": "warn",
+      "check": "frame0",
+      "fix": "voice",
+      "time": 0.0,
+      "line": 0,
+      "message": "features.frame0 is on but line 0 starts at 0.35s (lead-in 0.35s). First caption and voice should start by 0.3 s."
+    },
+    {
+      "severity": "warn",
+      "check": "pop-scan",
+      "fix": "render",
+      "time": 5.4,
+      "line": null,
+      "message": "Unexplained sudden change at 5.40-5.40s (change 2.8, 42.5x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 34-chhath-arghya`."
+    },
+    {
+      "severity": "warn",
+      "check": "pop-scan",
+      "fix": "render",
+      "time": 9.7,
+      "line": null,
+      "message": "Unexplained sudden change at 9.70-9.70s (change 2.6, 13.2x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 34-chhath-arghya`."
+    },
+    {
+      "severity": "warn",
+      "check": "pop-scan",
+      "fix": "render",
+      "time": 15.5,
+      "line": null,
+      "message": "Unexplained sudden change at 15.50-15.50s (change 2.7, 118.8x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 34-chhath-arghya`."
+    },
+    {
+      "severity": "warn",
+      "check": "pop-scan",
+      "fix": "render",
+      "time": 19.866667,
+      "line": null,
+      "message": "Unexplained sudden change at 19.87-19.87s (change 3.4, 104.5x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 34-chhath-arghya`."
+    },
+    {
+      "severity": "warn",
+      "check": "frame-review",
+      "fix": "card",
+      "time": "8.5",
+      "line": 2,
+      "message": "Din 1 wave icon is now fully inside the white body, clear of the header border, on frame 0, ~8.5 s and the end strip (~30 s). Earlier blocker fixed. Minor: the lower wave nearly touches the top of 'Din 1' on frame 0 and 8.5 s (same as Din 2 dish); not a defect."
+    },
+    {
+      "severity": "warn",
+      "check": "facts",
+      "fix": "script",
+      "time": "",
+      "line": "",
+      "message": "Dates 13 to 16 Nov 2026 come from calendar sites, not an official calendar. Flag only."
+    },
+    {
+      "severity": "warn",
+      "check": "pop-scan",
+      "fix": "render",
+      "time": "5.4,9.7,15.5,19.9",
+      "line": "",
+      "message": "4 unexplained events are caption word swaps (previous audit opened them); owner rule 2026-11-06, never blocks."
+    }
+  ]
+}

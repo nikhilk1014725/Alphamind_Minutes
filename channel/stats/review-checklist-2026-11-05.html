@@ -1,0 +1,170 @@
+<title>Manager Review Checklist</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: single column worksheet. One card for the one inbox file, pick-one chips per decision, a notes box, one copy button at the end. */
+:root{
+  --bg:#f6f7f5; --panel:#ffffff; --fg:#1d2420; --muted:#5d6a63; --line:#d9dfdb;
+  --accent:#1f6f5c; --accent-fg:#ffffff; --pick:#e3f1ec; --warn:#a85a00;
+  --font:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121715; --panel:#1b221f; --fg:#e8eeea; --muted:#9aa8a0; --line:#2e3833;
+  --accent:#5cc3a6; --accent-fg:#0d1512; --pick:#21332d; --warn:#e0a050; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#121715; --panel:#1b221f; --fg:#e8eeea; --muted:#9aa8a0; --line:#2e3833;
+  --accent:#5cc3a6; --accent-fg:#0d1512; --pick:#21332d; --warn:#e0a050; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--font);font-size:15px;line-height:1.5;
+  padding-block:24px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+main{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+h1{font-size:24px;margin:0;text-wrap:balance}
+h2{font-size:16px;margin:0;word-break:break-word}
+p{margin:0}
+ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+.sub{color:var(--muted)}
+.progress{font-family:var(--mono);font-size:13px;color:var(--muted)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:16px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.file{font-family:var(--mono);font-size:12px;color:var(--muted);word-break:break-all}
+.verdict{font-weight:600}
+.q{display:flex;flex-direction:column;gap:8px;padding-top:12px;border-top:1px solid var(--line)}
+.qt{font-weight:600}
+.why{color:var(--muted);font-size:13px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts label{position:relative}
+.opts input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.opts span{display:inline-block;border:1px solid var(--line);border-radius:4px;padding:6px 12px;cursor:pointer}
+.opts input:checked + span{background:var(--accent);color:var(--accent-fg);border-color:var(--accent)}
+.opts input:focus-visible + span{outline:2px solid var(--accent);outline-offset:2px}
+textarea{width:100%;font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:8px}
+textarea{min-height:56px;resize:vertical}
+button{font:inherit;font-weight:600;background:var(--accent);color:var(--accent-fg);border:0;border-radius:4px;padding:10px 18px;cursor:pointer}
+button:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
+pre{margin:0;white-space:pre-wrap;word-break:break-word;font-family:var(--mono);font-size:12.5px;background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:12px;max-height:320px;overflow:auto}
+.note{color:var(--warn);font-size:13px}
+</style>
+
+<main>
+  <header>
+    <h1>Manager review, 5 Nov 2026</h1>
+    <p class="sub">1 file waiting. Har sawal mein ek chip chuno. Chaho to suggestion likho. Neeche Copy dabao aur answers chat mein paste karo. Paste ke baad hi file reviewed mark hogi.</p>
+    <p class="progress" id="prog">0 of 0 answered</p>
+  </header>
+
+  <section class="card" data-file="creative/ideas-2026-11-04.md">
+    <h2>Creative ideas, 4 Nov</h2>
+    <p class="file">creative/ideas-2026-11-04.md</p>
+    <p class="verdict">Frame 0 se Instagram ya saves nahi badhe. YouTube pe tiny hi hai. Ek free test (I14, save line) recommend hua hai.</p>
+    <ul>
+      <li>Video 18: YouTube <strong>5 views at 43.2 h</strong> (7.4 h pe bhi 5 the, flat). Instagram <strong>131 plays, 0 saves, 0 follows</strong>. Video 05: 6.1 saves per 1,000 plays, video 14: 14.3.</li>
+      <li>Video 19 at 48 h: YouTube <strong>3 views</strong>, Instagram <strong>146 plays, 0 saves</strong>. Dono frame-0 videos ka shape same hai.</li>
+      <li>Sirf 1 se 3 videos ka naya data hai (18, 19, plus early reads of 24 aur 22). Baseline abhi nahi hai, to sab hint hai, result nahi.</li>
+      <li>Check nahi hua: koi live page nahi khola, 20 se 23 aur 25, 26 ke numbers nahi, Facebook 1 Nov ke baad nahi.</li>
+    </ul>
+    <p class="note">Video 24 ka 48 h read 6 Nov subah ~9:30 IST ko due hai. I14 ka jawab uske baad kaam aayega.</p>
+
+    <div class="q" data-id="i14">
+      <p class="qt">I14: video 24 ke caption mein save line lagao (test).</p>
+      <p class="why">Free hai. Jeet: 14.3 ya zyada saves per 1,000 plays at 48 h. Miss: 6.1 se kam. Ek video = sirf hint.</p>
+      <div class="opts">
+        <label><input type="radio" name="i14" value="APPROVE"><span>Approve</span></label>
+        <label><input type="radio" name="i14" value="REJECT"><span>Reject</span></label>
+        <label><input type="radio" name="i14" value="USE VIDEO 26 INSTEAD"><span>Video 26 pe karo</span></label>
+        <label><input type="radio" name="i14" value="LATER"><span>Later</span></label>
+      </div>
+    </div>
+
+    <div class="q" data-id="y16">
+      <p class="qt">Y16: ek frame-0 video ka title frame-0 ke words jaisa rakho.</p>
+      <p class="why">Title style 14 din ke liye fixed hai, isliye ye day 15 pe hi hoga jab tak tum haan na bolo. Editor cost 0.</p>
+      <div class="opts">
+        <label><input type="radio" name="y16" value="APPROVE FOR DAY 15"><span>Approve for day 15</span></label>
+        <label><input type="radio" name="y16" value="REJECT"><span>Reject</span></label>
+        <label><input type="radio" name="y16" value="LATER"><span>Later</span></label>
+      </div>
+    </div>
+
+    <div class="q" data-id="i17">
+      <p class="qt">I17: log mein "saves per 1,000 plays" aur "follows per 1,000 plays" ke 2 columns jodo.</p>
+      <p class="why">Abhi ye numbers har run mein haath se nikalne padte hain. Manager <code>stats/log.md</code> mein jodega.</p>
+      <div class="opts">
+        <label><input type="radio" name="i17" value="APPROVE"><span>Approve</span></label>
+        <label><input type="radio" name="i17" value="REJECT"><span>Reject</span></label>
+        <label><input type="radio" name="i17" value="LATER"><span>Later</span></label>
+      </div>
+    </div>
+
+    <div class="q" data-id="hook34">
+      <p class="qt">Video 34 (Chhath, Arghya) ka hook kaunsa?</p>
+      <p class="why">Question: script ki current line, 6 videos ne use kiya. Claim: 19 se 23 lagatar 5 videos. Promise: sirf video 26 ne use kiya, sabse kam data. Manager ki pasand Question hai.</p>
+      <div class="opts">
+        <label><input type="radio" name="hook34" value="QUESTION"><span>Question</span></label>
+        <label><input type="radio" name="hook34" value="CLAIM"><span>Claim</span></label>
+        <label><input type="radio" name="hook34" value="PROMISE"><span>Promise</span></label>
+      </div>
+    </div>
+
+    <div class="q" data-id="y14">
+      <p class="qt">Y14: posting rate (abhi bhi open).</p>
+      <p class="why">Jab tak ye tay nahi hota, saaf reads nahi milte.</p>
+      <div class="opts">
+        <label><input type="radio" name="y14" value="KEEP 1 A DAY"><span>Keep 1 a day</span></label>
+        <label><input type="radio" name="y14" value="SWITCH TO 4 A DAY"><span>4 a day</span></label>
+        <label><input type="radio" name="y14" value="2 A DAY"><span>2 a day</span></label>
+        <label><input type="radio" name="y14" value="LATER"><span>Later</span></label>
+      </div>
+    </div>
+
+    <div class="q" data-id="file">
+      <p class="qt">Ye file:</p>
+      <div class="opts">
+        <label><input type="radio" name="file" value="MARK REVIEWED"><span>Mark reviewed</span></label>
+        <label><input type="radio" name="file" value="KEEP OPEN"><span>Keep open</span></label>
+      </div>
+    </div>
+    <textarea id="n-file" placeholder="Suggestion (optional)"></textarea>
+  </section>
+
+  <section class="card">
+    <h2>Anything else</h2>
+    <textarea id="n-extra" placeholder="Manager ke liye koi aur suggestion"></textarea>
+    <div><button id="copy" type="button">Copy my answers</button></div>
+    <pre id="out" aria-live="polite">Your answers appear here.</pre>
+  </section>
+</main>
+
+<script>
+(function(){
+  var qs=[].slice.call(document.querySelectorAll('.q[data-id]'));
+  var radios=qs.filter(function(q){return q.querySelector('input[type=radio]')});
+  function val(q){var c=q.querySelector('input:checked');return c?c.value:null}
+  function build(){
+    var out=['REVIEW ANSWERS 2026-11-05'];
+    [].slice.call(document.querySelectorAll('section.card[data-file]')).forEach(function(sec){
+      out.push('', sec.getAttribute('data-file'));
+      [].slice.call(sec.querySelectorAll('.q')).forEach(function(q){
+        var t=q.querySelector('.qt').textContent.replace(/\s+/g,' ').trim();
+        out.push('- '+t+' -> '+(val(q)||'NO ANSWER'));
+      });
+      var n=sec.querySelector('textarea');
+      if(n&&n.value.trim())out.push('- Suggestion: '+n.value.trim());
+    });
+    var x=document.getElementById('n-extra').value.trim();
+    if(x)out.push('', 'Extra: '+x);
+    return out.join('\n');
+  }
+  function refresh(){
+    var done=radios.filter(function(q){return val(q)}).length;
+    document.getElementById('prog').textContent=done+' of '+radios.length+' answered';
+    document.getElementById('out').textContent=build();
+  }
+  document.addEventListener('input',refresh);
+  document.addEventListener('change',refresh);
+  document.getElementById('copy').addEventListener('click',function(){
+    var b=this, txt=build();
+    function fallback(){var r=document.createRange();r.selectNodeContents(document.getElementById('out'));var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected. Press copy.'}
+    try{navigator.clipboard.writeText(txt).then(function(){b.textContent='Copied. Paste in chat.'},fallback)}catch(e){fallback()}
+  });
+  refresh();
+})();
+</script>

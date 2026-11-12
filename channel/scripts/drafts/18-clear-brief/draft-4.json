@@ -1,0 +1,64 @@
+{
+ "id": "18-clear-brief",
+ "draft": 4,
+ "angle": "before and after",
+ "hook_type": "question",
+ "hook_alt": [
+  "Do sawaal, ek kaam, aur jawab bilkul alag aate hain.",
+  "Ek hi kaam ko do tareeke se poochiye, farak khud dekhiye."
+ ],
+ "title": "Ek Kaam Do Sawaal Farak Dekhiye",
+ "topic": "ai",
+ "idea": "AI needs a clear brief (FO376 wide-pass #5, our own words, product-manager angle dropped)",
+ "facts": "no numbers beyond the three parts (what, who, shape); worded as opinion ('aksar'); no tool names; examples on cards are made-up everyday ones",
+ "lines": [
+  {
+   "say": "एक ही काम, दो सवाल। कौनसा बेहतर जवाब लाएगा?",
+   "cap": "Ek hi kaam, do sawaal. Kaunsa behtar jawab laayega?",
+   "visual": "Screen split in two prompt boxes, labelled Pehle and Baad mein, both empty.",
+   "beat_word": "kaunsa"
+  },
+  {
+   "say": "पहला सवाल, एक गिफ़्ट आइडिया बताओ।",
+   "cap": "Pehla sawaal, ek gift idea batao.",
+   "visual": "Left box reads Ek gift idea batao.",
+   "beat_word": "gift"
+  },
+  {
+   "say": "जवाब अक्सर लंबा और सबके लिए एक जैसा होता है।",
+   "cap": "Jawab aksar lamba aur sabke liye ek jaisa hota hai.",
+   "visual": "Left answer card is a long grey block with the same plain gift icon repeated.",
+   "beat_word": "jaisa"
+  },
+  {
+   "say": "दूसरा, दादी के लिए, छोटे बजट में, तीन आइडिया।",
+   "cap": "Doosra, dadi ke liye, chhote budget mein, teen idea.",
+   "visual": "Right box reads Dadi ke liye, chhote budget mein, teen idea.",
+   "beat_word": "budget"
+  },
+  {
+   "say": "अब काम साफ़ है, किसी के लिए है।",
+   "cap": "Ab kaam saaf hai, kisi ke liye hai.",
+   "visual": "Right side shows a small grandmother avatar with a warm glow.",
+   "beat_word": "kisi"
+  },
+  {
+   "say": "और जवाब तीन आइडिया की लिस्ट में आता है।",
+   "cap": "Aur jawab teen ideas ki list mein aata hai.",
+   "visual": "Right answer card is a neat list of three small gift pictures.",
+   "beat_word": "list"
+  },
+  {
+   "say": "फ़र्क AI में नहीं, ब्रीफ़ में था।",
+   "cap": "Farak AI mein nahi, brief mein tha.",
+   "visual": "Both sides side by side, the right one clearly sharper, the word Brief circled.",
+   "beat_word": "brief"
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "End card.",
+   "beat_word": "minute"
+  }
+ ]
+}

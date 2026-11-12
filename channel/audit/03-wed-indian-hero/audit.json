@@ -1,0 +1,124 @@
+{
+ "id": "03-wed-indian-hero",
+ "video": "/Users/nikhilkumar/Projects/AplhaMinds/channel/out/week01/03 - Kalam Seat Nahi Mili v4.mp4",
+ "audited_at": "2026-11-02 13:49:26",
+ "render_mtime": 1793352855.4825506,
+ "facts": {
+  "duration": 51.05,
+  "lufs": -16.0,
+  "true_peak": -4.2,
+  "closing_chars_per_s": 15.67,
+  "median_chars_per_s": 13.91,
+  "features": {},
+  "frame0_fill": 0.762,
+  "line0_fill": 0.788,
+  "pop_scan": {
+   "events": 25,
+   "unexplained": 11,
+   "last_frame_jump": true
+  }
+ },
+ "sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/03-wed-indian-hero/sheet.jpg",
+ "beats_sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/03-wed-indian-hero/beats.jpg",
+ "nudges": 2,
+ "frame_review": "done",
+ "verdict": "PASS",
+ "issues": [
+  {
+   "severity": "warn",
+   "check": "cover",
+   "fix": "script",
+   "time": 0.0,
+   "line": 0,
+   "message": "features.frame0 is off. New videos set `\"features\": {\"frame0\": true}` so frame 0 shows the premise as the Instagram cover (PRINCIPLES 16)."
+  },
+  {
+   "severity": "warn",
+   "check": "invented-number",
+   "fix": "card",
+   "time": 13.994,
+   "line": 4,
+   "message": "Card shows '9' but it is not in the script or facts. Small number: check it is a count of drawn items or an ordinal from the line."
+  },
+  {
+   "severity": "warn",
+   "check": "invented-number",
+   "fix": "card",
+   "time": 13.994,
+   "line": 4,
+   "message": "Card shows '9' but it is not in the script or facts. Small number: check it is a count of drawn items or an ordinal from the line."
+  },
+  {
+   "severity": "warn",
+   "check": "invented-number",
+   "fix": "card",
+   "time": 24.336,
+   "line": 7,
+   "message": "Card shows '3' but it is not in the script or facts. Small number: check it is a count of drawn items or an ordinal from the line."
+  },
+  {
+   "severity": "warn",
+   "check": "last-frame",
+   "fix": "render",
+   "time": 51.0,
+   "line": null,
+   "message": "Hard jump on the last frame (change 108.7, 1543.2x local median at 51.0s). The Short should end on a held frame or one that loops back to frame 0, not a cut. Check the last frame in beats.jpg."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 1.566667,
+   "line": null,
+   "message": "Unexplained sudden change at 1.57-1.57s (change 4.9, 65.2x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 03-wed-indian-hero`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 2.0,
+   "line": null,
+   "message": "Unexplained sudden change at 2.00-2.00s (change 3.8, 35.6x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 03-wed-indian-hero`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 3.933333,
+   "line": null,
+   "message": "Unexplained sudden change at 3.93-4.57s (change 8.9, 4.6x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 03-wed-indian-hero`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 5.366667,
+   "line": null,
+   "message": "Unexplained sudden change at 5.37-5.37s (change 2.6, 9.6x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 03-wed-indian-hero`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 6.2,
+   "line": null,
+   "message": "Unexplained sudden change at 6.20-6.20s (change 4.1, 56.4x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 03-wed-indian-hero`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 8.233333,
+   "line": null,
+   "message": "Unexplained sudden change at 8.23-8.23s (change 2.9, 44.3x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 03-wed-indian-hero`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": null,
+   "line": null,
+   "message": "5 more unexplained changes not listed. Run tools/pop_scan.py."
+  }
+ ]
+}

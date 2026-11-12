@@ -1,0 +1,177 @@
+{
+  "id": "01-mon-self-growth",
+  "title": "2 Minute Rule",
+  "topic": "self-growth",
+  "idea": "The 2-Minute Rule, James Clear (Atomic Habits) - written fresh in our words",
+  "facts": "Rule as stated by James Clear: 'When you start a new habit, it should take less than two minutes to do.' Examples (read one page, put on running shoes, open notes) from https://jamesclear.com/how-to-stop-procrastinating",
+  "music": "brand/music/upbeat.wav",
+  "voice": {
+    "engine": "edge",
+    "name": "hi-IN-MadhurNeural"
+  },
+  "lines": [
+    {
+      "say": "रोज़ कुछ नया शुरू करते हैं, और तीसरे दिन छोड़ देते हैं?",
+      "cap": "Roz kuch naya shuru karte hain, aur teesre din chhod dete hain?",
+      "scene": "room",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "streak",
+        "fail": true
+      },
+      "mood": "+10%",
+      "visual": "A week of habit days ticking, then the chain breaks on day three."
+    },
+    {
+      "say": "तो ये trick आज़माइए। Two minute rule.",
+      "cap": "To ye trick aazmaiye. Two minute rule.",
+      "scene": "room",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "two_minute_ring"
+      },
+      "mood": "+6%",
+      "visual": "A ring with a small two-minute slice filling, big 2 and the word minute."
+    },
+    {
+      "say": "कोई भी नई आदत, शुरुआत में सिर्फ़ दो मिनट की होनी चाहिए।",
+      "cap": "Koi bhi nayi aadat, shuruaat mein sirf 2 minute ki honi chahiye.",
+      "scene": "room",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "tiny_start_bar"
+      },
+      "mood": "+4%",
+      "visual": "A long bar for the big task and a tiny bar for the two-minute start."
+    },
+    {
+      "say": "रोज़ पढ़ना है? बस एक page पढ़िए।",
+      "cap": "Roz padhna hai? Bas ek page padhiye.",
+      "scene": "room",
+      "cast": [
+        "narrator",
+        "teacher"
+      ],
+      "show": {
+        "kind": "book_page"
+      },
+      "mood": "+6%",
+      "visual": "A tall stack of books turning into one open page."
+    },
+    {
+      "say": "Gym जाना है? बस जूते पहन लीजिए।",
+      "cap": "Gym jaana hai? Bas joote pehen lijiye.",
+      "scene": "city",
+      "cast": [
+        "narrator",
+        "trainer"
+      ],
+      "show": {
+        "kind": "gym_shoes"
+      },
+      "mood": "+6%",
+      "visual": "Heavy dumbbells turning into a pair of running shoes."
+    },
+    {
+      "say": "पढ़ाई करनी है? बस notes खोल लीजिए।",
+      "cap": "Padhai karni hai? Bas notes khol lijiye.",
+      "scene": "city",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "notes_open"
+      },
+      "mood": "+6%",
+      "visual": "A pile of textbooks turning into one notebook opening."
+    },
+    {
+      "say": "ये बहुत छोटा लगता है, और यही इसकी ताकत है।",
+      "cap": "Ye bahut chhota lagta hai, aur yahi iski taakat hai.",
+      "scene": "sunrise",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "seed_to_tree"
+      },
+      "mood": "+0%",
+      "visual": "A small seed in soil growing into a tree."
+    },
+    {
+      "say": "असली लड़ाई काम की नहीं, शुरुआत करने की है।",
+      "cap": "Asli ladaai kaam ki nahi, shuruaat karne ki hai.",
+      "scene": "stage",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "start_line"
+      },
+      "mood": "+4%",
+      "visual": "A runner at a start line with a GO button."
+    },
+    {
+      "say": "एक बार शुरू कर दिया, तो आगे बढ़ना आसान हो जाता है।",
+      "cap": "Ek baar shuru kar diya, to aage badhna aasaan ho jaata hai.",
+      "scene": "city",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "momentum_ball"
+      },
+      "mood": "+6%",
+      "visual": "A ball rolling down a slope, gaining speed."
+    },
+    {
+      "say": "पहले रोज़ शुरू करना सीखिए, बेहतर बाद में बनिए।",
+      "cap": "Pehle roz shuru karna seekhiye, behtar baad mein baniye.",
+      "scene": "city",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "streak"
+      },
+      "mood": "+2%",
+      "visual": "A habit chain of days growing day by day."
+    },
+    {
+      "say": "आज अपनी एक आदत चुनिए, और उसका दो मिनट वाला version लिखिए।",
+      "cap": "Aaj apni ek aadat chuniye, aur uska 2 minute wala version likhiye.",
+      "scene": "room",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "note_card",
+        "text": "Meri 2 minute wali aadat: ..."
+      },
+      "mood": "+4%",
+      "visual": "A notebook card with a checkbox and the two-minute habit being written."
+    },
+    {
+      "say": "रोज़ एक मिनट। कल से बेहतर।",
+      "cap": "Roz 1 minute. Kal se behtar.",
+      "scene": "sunrise",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "endcard"
+      },
+      "mood": "+22%",
+      "visual": "End card."
+    }
+  ],
+  "visual_tags": [
+    "habit"
+  ]
+}

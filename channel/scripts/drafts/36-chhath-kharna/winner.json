@@ -1,0 +1,78 @@
+{
+  "id": "36-chhath-kharna",
+  "draft": 3,
+  "angle": "three small steps",
+  "hook_type": "question",
+  "hook_alt": [
+    "Kharna ki kheer teen kaam mein poori hoti hai: banana, chadhana, baantna.",
+    "Ek minute mein Kharna ka prasad: teen kadam."
+  ],
+  "title": "Kharna 14 Nov: kheer ke teen kadam",
+  "topic": "wisdom",
+  "goal": "none",
+  "cta": "",
+  "idea": "Day 2 prasad as three steps: make, offer, share (Sahapedia day 2).",
+  "facts": "Date: Kharna Saturday 14 Nov 2026 per hindutone.com/festivals/chhath-puja-2026 (read 2026-11-06), smartpuja.com, hindu-blog.com, navbharatlive.com; Manyavar blog says 15 Nov (outlier, off by one vs its own list; no official calendar checked). Sahapedia (https://www.sahapedia.org/chhath-puja, read 2026-11-03): day 2 women fast all day and break it after sunset. Hindutone: Kharna prasad is rasiao kheer (rice, milk, jaggery) and roti, often on a new clay stove with mango wood, usually without salt; offered to the Sun, eaten first by the vratin in quiet, then shared with family and neighbours; 36-hour waterless fast begins after Kharna and runs to Usha Arghya on 16 Nov. All worded as parampara, 'maana jaata hai', 'aksar'. Numbers: 14 Nov 2026, 36 ghante. No health claim, no verse, no quote. Family and kitchen scenes are made-up everyday pictures.",
+  "features": {
+    "frame0": true
+  },
+  "lines": [
+    {
+      "say": "खरना की खीर बनती कैसे है और सबसे पहले किसे मिलती है?",
+      "cap": "Kharna ki kheer banti kaise hai aur sabse pehle kise milti hai?",
+      "visual": "Finished picture: a steel pot of kheer on a clay stove, a rotis stack, setting sun behind; three numbered tiles 1 2 3 across the bottom. Text: Teen kadam.",
+      "beat_word": "pehle"
+    },
+    {
+      "say": "कदम एक: मिट्टी के चूल्हे पर दूध, चावल और गुड़।",
+      "cap": "Kadam ek: mitti ke chulhe par doodh, chawal aur gur.",
+      "visual": "Tile 1 lit: clay stove, milk, rice and jaggery going into the pot.",
+      "beat_word": "gur"
+    },
+    {
+      "say": "आम की लकड़ी पर पकती है, अक्सर बिना नमक की रोटी के साथ।",
+      "cap": "Aam ki lakdi par pakti hai, aksar bina namak ki roti ke saath.",
+      "visual": "Mango-wood sticks under the stove, a plain roti puffing on a griddle.",
+      "beat_word": "namak"
+    },
+    {
+      "say": "कदम दो: पहले सूरज को चढ़ाते हैं।",
+      "cap": "Kadam do: pehle suraj ko chadhate hain.",
+      "visual": "Tile 2 lit: plate raised toward the setting sun.",
+      "beat_word": "suraj"
+    },
+    {
+      "say": "फिर व्रती शांति से पहला निवाला लेती हैं।",
+      "cap": "Phir vrati shaanti se pehla niwala leti hain.",
+      "visual": "The woman alone at a quiet corner, taking the first bite.",
+      "beat_word": "niwala"
+    },
+    {
+      "say": "कदम तीन: बचा प्रसाद परिवार और पड़ोस में बँटता है।",
+      "cap": "Kadam teen: bacha prasad parivaar aur pados mein bantta hai.",
+      "visual": "Tile 3 lit: small leaf bowls handed over a gate.",
+      "beat_word": "pados"
+    },
+    {
+      "say": "यह दिन है खरना, चौदह नवंबर, शनिवार।",
+      "cap": "Yeh din hai Kharna, 14 November, Saturday.",
+      "visual": "Calendar tile Din 2 with 14 Nov, Saturday, over the dusk courtyard.",
+      "beat_word": "Saturday"
+    },
+    {
+      "say": "रोज़ एक मिनट। कल से बेहतर।",
+      "cap": "Roz 1 minute. Kal se behtar.",
+      "visual": "Four small tiles lit in a row, Din 2 glowing, clay stove glow behind; shared end card on top, unchanged.",
+      "beat_word": "behtar"
+    }
+  ],
+  "music": "brand/music/calm.wav",
+  "voice": {
+    "engine": "gemini_or_edge",
+    "name": "auto",
+    "fallback": "hi-IN-MadhurNeural"
+  },
+  "visual_tags": [
+    "chhath"
+  ]
+}

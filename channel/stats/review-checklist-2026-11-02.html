@@ -1,0 +1,210 @@
+<title>Manager Review Checklist</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: single column worksheet. One card per inbox file, pick-one chips per decision, a notes box, one copy button at the end. */
+:root{
+  --bg:#f6f7f5; --panel:#ffffff; --fg:#1d2420; --muted:#5d6a63; --line:#d9dfdb;
+  --accent:#1f6f5c; --accent-fg:#ffffff; --pick:#e3f1ec; --warn:#a85a00;
+  --font:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121715; --panel:#1b221f; --fg:#e8eeea; --muted:#9aa8a0; --line:#2e3833;
+  --accent:#5cc3a6; --accent-fg:#0d1512; --pick:#21332d; --warn:#e0a050; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#121715; --panel:#1b221f; --fg:#e8eeea; --muted:#9aa8a0; --line:#2e3833;
+  --accent:#5cc3a6; --accent-fg:#0d1512; --pick:#21332d; --warn:#e0a050; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--font);font-size:15px;line-height:1.5;
+  padding-block:24px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+main{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+h1{font-size:24px;margin:0;text-wrap:balance}
+h2{font-size:16px;margin:0;word-break:break-word}
+p{margin:0}
+.sub{color:var(--muted)}
+.progress{font-family:var(--mono);font-size:13px;color:var(--muted)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:16px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.file{font-family:var(--mono);font-size:12px;color:var(--muted);word-break:break-all}
+.verdict{font-weight:600}
+.q{display:flex;flex-direction:column;gap:8px;padding-top:12px;border-top:1px solid var(--line)}
+.q:first-of-type{border-top:0;padding-top:0}
+.qt{font-weight:600}
+.why{color:var(--muted);font-size:13px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts label{position:relative}
+.opts input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.opts span{display:inline-block;border:1px solid var(--line);border-radius:4px;padding:6px 12px;cursor:pointer}
+.opts input:checked + span{background:var(--accent);color:var(--accent-fg);border-color:var(--accent)}
+.opts input:focus-visible + span{outline:2px solid var(--accent);outline-offset:2px}
+textarea,select{width:100%;font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:8px}
+textarea{min-height:56px;resize:vertical}
+button{font:inherit;font-weight:600;background:var(--accent);color:var(--accent-fg);border:0;border-radius:4px;padding:10px 18px;cursor:pointer}
+button:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
+pre{margin:0;white-space:pre-wrap;word-break:break-word;font-family:var(--mono);font-size:12.5px;background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:12px;max-height:320px;overflow:auto}
+.note{color:var(--warn);font-size:13px}
+.done{color:var(--accent);font-size:13px;font-weight:600}
+</style>
+
+<main>
+  <header>
+    <h1>Manager review, 2 Nov 2026</h1>
+    <p class="sub">2 files waiting. Pick one chip per question. Add a suggestion if you want. Press Copy at the bottom and paste the result into chat. Nothing is marked reviewed until you paste.</p>
+    <p class="progress" id="prog">0 of 0 answered</p>
+  </header>
+
+  <section class="card" data-file="creative/ideas-2026-11-01.md">
+    <h2>Creative ideas, 1 Nov night run</h2>
+    <p class="file">creative/ideas-2026-11-01.md</p>
+    <p class="verdict">Instagram gets reach but no follows: 2,080 plays, 1 follow on 4 Reels at 48 h. YouTube is stalled at 14 views on 16 Shorts. Recommended next test: pin video 01 on Instagram (I10).</p>
+    <p class="note">All numbers are from the log. No live page was opened. One test per Reel is a hint only.</p>
+    <div class="q" data-id="i10">
+      <p class="qt">I10: pin video 01 (1,315 plays, 13 saves) to the Instagram profile. Win = 3 or more new followers in 7 days.</p>
+      <p class="why">Live profile change. Touches none of the 14-day held settings. Followers fell 6 to 5 in 2 days.</p>
+      <div class="opts">
+        <label><input type="radio" name="i10" value="APPROVE"><span>Approve</span></label>
+        <label><input type="radio" name="i10" value="REJECT"><span>Reject</span></label>
+        <label><input type="radio" name="i10" value="CHANGE"><span>Change</span></label>
+        <label><input type="radio" name="i10" value="LATER"><span>Later</span></label>
+      </div>
+    </div>
+    <div class="q" data-id="y10">
+      <p class="qt">Y10: one YouTube upload a day, never 3 inside an hour.</p>
+      <p class="why">5 Shorts went public on Nov 1 and got 0, 1, 1, 0, 0 views. The daily rhythm may already cover this.</p>
+      <div class="opts">
+        <label><input type="radio" name="y10" value="APPROVE"><span>Approve</span></label>
+        <label><input type="radio" name="y10" value="REJECT"><span>Reject</span></label>
+        <label><input type="radio" name="y10" value="ALREADY SETTLED BY DAILY RHYTHM"><span>Already settled</span></label>
+        <label><input type="radio" name="y10" value="LATER"><span>Later</span></label>
+      </div>
+    </div>
+    <div class="q" data-id="y12">
+      <p class="qt">Y12: post Birsa Munda (video 19) inside Nov 13 to 15 as a timely reach test.</p>
+      <p class="why">Same question as decision 2 in the Week 06 brief below. Answer both the same way.</p>
+      <div class="opts">
+        <label><input type="radio" name="y12" value="APPROVE"><span>Approve</span></label>
+        <label><input type="radio" name="y12" value="REJECT"><span>Reject</span></label>
+        <label><input type="radio" name="y12" value="CHANGE"><span>Change</span></label>
+        <label><input type="radio" name="y12" value="LATER"><span>Later</span></label>
+      </div>
+    </div>
+    <div class="q" data-id="y6">
+      <p class="qt">Y6: Made for Kids = No on videos 16 and 18.</p>
+      <p class="why">Best case so far (Yes group: 1, 1, 1 views at 48 h). Breaks the 14-day hold on that setting.</p>
+      <div class="opts">
+        <label><input type="radio" name="y6" value="DO IT NOW (BREAKS 14-DAY HOLD)"><span>Do it now</span></label>
+        <label><input type="radio" name="y6" value="WAIT FOR DAY 15"><span>Wait for day 15</span></label>
+        <label><input type="radio" name="y6" value="REJECT"><span>Reject</span></label>
+      </div>
+    </div>
+    <div class="q" data-id="i11i13">
+      <p class="qt">I11 (save prompt on a how-to video) and I13 (sequel to the 2 Minute Rule).</p>
+      <p class="why">Both clash with the 14-day feature plan. I11 adds a caption line. I13 looks templated.</p>
+      <div class="opts">
+        <label><input type="radio" name="i11i13" value="APPROVE I11"><span>Approve I11</span></label>
+        <label><input type="radio" name="i11i13" value="APPROVE I13"><span>Approve I13</span></label>
+        <label><input type="radio" name="i11i13" value="LATER"><span>Later</span></label>
+        <label><input type="radio" name="i11i13" value="REJECT"><span>Reject</span></label>
+      </div>
+    </div>
+    <div class="q" data-id="ideas">
+      <p class="qt">The file itself:</p>
+      <div class="opts">
+        <label><input type="radio" name="ideas" value="MARK REVIEWED"><span>Mark reviewed</span></label>
+        <label><input type="radio" name="ideas" value="KEEP OPEN"><span>Keep open</span></label>
+      </div>
+    </div>
+    <textarea id="n-ideas" placeholder="Suggestion (optional)"></textarea>
+  </section>
+
+  <section class="card" data-file="metadata/week06-brief.md">
+    <h2>Week 06 brief, Mon 2 Nov</h2>
+    <p class="file">metadata/week06-brief.md</p>
+    <p class="verdict">Needs a decision. This week tests one thing: the daily feature on new videos 24, 25, 26. Instagram reach is real. YouTube is near zero.</p>
+    <p class="done">Decision 1 already answered: daily features on new videos 24, 25, 26 = Approve.</p>
+    <div class="q" data-id="d2">
+      <p class="qt">Decision 2: video 19 (title says 15 November) posts today at 12:30 PM by queue order.</p>
+      <p class="note">Time-sensitive. If you pick "Let it post" nothing changes. "Skip #19" moves it to Nov 13 to 15.</p>
+      <div class="opts">
+        <label><input type="radio" name="d2" value="LET IT POST"><span>Let it post</span></label>
+        <label><input type="radio" name="d2" value="SKIP #19 UNTIL NOV 13"><span>Skip #19 until Nov 13</span></label>
+        <label><input type="radio" name="d2" value="LATER"><span>Later</span></label>
+      </div>
+    </div>
+    <div class="q" data-id="d3">
+      <p class="qt">Decision 3: posting rate. Now 4 a day, one voice, 5 of 6 queued videos are Claim hooks.</p>
+      <p class="why">Against 14 YouTube views in total this matches the batch pattern the playbook warns about.</p>
+      <div class="opts">
+        <label><input type="radio" name="d3" value="KEEP 4 A DAY"><span>Keep 4 a day</span></label>
+        <label><input type="radio" name="d3" value="DROP TO 2 A DAY"><span>Drop to 2 a day</span></label>
+        <label><input type="radio" name="d3" value="LATER"><span>Later</span></label>
+      </div>
+    </div>
+    <div class="q" data-id="d4">
+      <p class="qt">Decision 4: new slots 24 AI quiz, 25 Gita 6.5, 26 Interview setup.</p>
+      <div class="opts">
+        <label><input type="radio" name="d4" value="KEEP ALL"><span>Keep all</span></label>
+        <label><input type="radio" name="d4" value="SWAP ONE"><span>Swap one</span></label>
+        <label><input type="radio" name="d4" value="REJECT"><span>Reject</span></label>
+      </div>
+    </div>
+    <div class="q" data-id="d5">
+      <p class="qt">Decision 5: video 03 Kalam is still missing from the YouTube API list (third day).</p>
+      <div class="opts">
+        <label><input type="radio" name="d5" value="MARK CHECKED IN STUDIO"><span>Mark checked in Studio</span></label>
+        <label><input type="radio" name="d5" value="RE-UPLOAD"><span>Re-upload</span></label>
+        <label><input type="radio" name="d5" value="KEEP OPEN"><span>Keep open</span></label>
+      </div>
+    </div>
+    <div class="q" data-id="brief">
+      <p class="qt">The file itself:</p>
+      <div class="opts">
+        <label><input type="radio" name="brief" value="MARK REVIEWED"><span>Mark reviewed</span></label>
+        <label><input type="radio" name="brief" value="KEEP OPEN"><span>Keep open</span></label>
+      </div>
+    </div>
+    <textarea id="n-brief" placeholder="Suggestion (optional)"></textarea>
+  </section>
+
+  <section class="card">
+    <h2>Anything else</h2>
+    <textarea id="n-extra" placeholder="Any other suggestion for the manager"></textarea>
+    <div><button id="copy" type="button">Copy my answers</button></div>
+    <pre id="out" aria-live="polite">Your answers appear here.</pre>
+  </section>
+</main>
+
+<script>
+(function(){
+  var qs=[].slice.call(document.querySelectorAll('.q[data-id]'));
+  var radios=qs.filter(function(q){return q.querySelector('input[type=radio]')});
+  function val(q){var c=q.querySelector('input:checked');return c?c.value:null}
+  function build(){
+    var out=['REVIEW ANSWERS 2026-11-02'];
+    [].slice.call(document.querySelectorAll('section.card[data-file]')).forEach(function(sec){
+      out.push('', sec.getAttribute('data-file'));
+      [].slice.call(sec.querySelectorAll('.q')).forEach(function(q){
+        var t=q.querySelector('.qt').textContent.replace(/\s+/g,' ').trim();
+        out.push('- '+t+' -> '+(val(q)||'NO ANSWER'));
+      });
+      var n=sec.querySelector('textarea');
+      if(n&&n.value.trim())out.push('- Suggestion: '+n.value.trim());
+    });
+    var x=document.getElementById('n-extra').value.trim();
+    if(x)out.push('', 'Extra: '+x);
+    return out.join('\n');
+  }
+  function refresh(){
+    var done=radios.filter(function(q){return val(q)}).length;
+    document.getElementById('prog').textContent=done+' of '+radios.length+' answered';
+    document.getElementById('out').textContent=build();
+  }
+  document.addEventListener('input',refresh);
+  document.addEventListener('change',refresh);
+  document.getElementById('copy').addEventListener('click',function(){
+    var b=this, txt=build();
+    function fallback(){var r=document.createRange();r.selectNodeContents(document.getElementById('out'));var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected. Press copy.'}
+    try{navigator.clipboard.writeText(txt).then(function(){b.textContent='Copied. Paste in chat.'},fallback)}catch(e){fallback()}
+  });
+  refresh();
+})();
+</script>

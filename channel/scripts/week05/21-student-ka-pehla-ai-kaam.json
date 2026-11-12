@@ -1,0 +1,166 @@
+{
+ "id": "21-student-ka-pehla-ai-kaam",
+ "hook_type": "claim",
+ "title": "Student Ka Pehla Chhota Message",
+ "topic": "ai",
+ "idea": "Student ka pehla AI wala chhota kaam: ek chhoti skill, ek namuna, ek insaan. Steps, not money (research-2026-10-31 3B, our words).",
+ "facts": "No numbers, no income or earning claim. Idea from research-2026-10-31 section 3B; steps are our own opinion, worded as opinion ('aksar', 'meri raay'). Examples (notes to slides, poster text) are made-up everyday examples, not real cases. Not verified against any outside source.",
+ "music": "brand/music/calm.wav",
+ "voice": {
+  "engine": "gemini_or_edge",
+  "name": "en-us-knox",
+  "style": "Warm and neutral delivery with micro-pauses",
+  "fallback": "hi-IN-MadhurNeural"
+ },
+ "lines": [
+  {
+   "say": "पहला काम अक्सर एक छोटे संदेश से शुरू होता है।",
+   "cap": "Pehla kaam aksar ek chhote sandesh se shuru hota hai.",
+   "visual": "Dost chat screen fills the frame: banner 'Naya sandesh aaya' and typing dots; the banner squashes on sandesh.",
+   "beat_word": "sandesh",
+   "scene": "room",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "fai_chat_banner",
+    "castFront": true
+   },
+   "mood": "+10%"
+  },
+  {
+   "say": "मान लीजिए किसी ने पूछा: क्या आप मेरे नोट्स साफ़ कर देंगे?",
+   "cap": "Maan lijiye kisi ne poocha: kya aap mere notes saaf kar denge?",
+   "visual": "Overhead desk: phone with the Dost thread; bubbles 'Kya aap mere notes' and 'saaf kar denge?' pop in; notes pile at right.",
+   "beat_word": "poocha",
+   "scene": "room",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "fai_question_plan",
+    "castFront": true
+   },
+   "mood": "+4%"
+  },
+  {
+   "say": "पहला: साफ़ बताइए कि आप क्या करेंगे और क्या नहीं।",
+   "cap": "Pehla: saaf bataiye ki aap kya karenge aur kya nahi.",
+   "visual": "Two bubble panels: mint Haan with a green tick (notes saaf), pale red Nahi with a red cross (poori kitaab).",
+   "beat_word": "saaf",
+   "scene": "lab",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "fai_haan_nahi_split",
+    "castFront": true
+   },
+   "mood": "+4%"
+  },
+  {
+   "say": "दूसरा: AI से पहला ड्राफ़्ट बनवाइए, फिर ख़ुद जाँचिए।",
+   "cap": "Doosra: AI se pehla draft banwaiye, phir khud jaanchiye.",
+   "visual": "AI draft page; Bolt the robot reacts; a teal pencil ticks lines 1 to 3 and circles line 4 in red.",
+   "beat_word": "jaanchiye",
+   "scene": "lab",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "fai_draft_check",
+    "castFront": true
+   },
+   "mood": "+4%"
+  },
+  {
+   "say": "तीसरा: समय बताइए और सीधे भेज दीजिए।",
+   "cap": "Teesra: samay bataiye aur seedhe bhej dijiye.",
+   "visual": "Big clock with a sweeping hand, gold flash on the time; a teal arrow flies into the docked Dost tile on bhej.",
+   "beat_word": "bhej",
+   "scene": "room",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "fai_send_clock",
+    "castFront": true
+   },
+   "mood": "+4%"
+  },
+  {
+   "say": "छोटा, साफ़ जवाब अक्सर सामने वाले को भरोसा देता है।",
+   "cap": "Chhota, saaf jawab aksar saamne wale ko bharosa deta hai.",
+   "visual": "Yellow poster block: grey reply bubble 'Haan, theek hai' and a big white thumbs-up that pops on bharosa.",
+   "beat_word": "bharosa",
+   "scene": "sunrise",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "fai_trust_thumbs",
+    "castFront": true
+   },
+   "mood": "+4%"
+  },
+  {
+   "say": "Tip: एक ऐसा जवाब आज ही लिखकर रख लीजिए।",
+   "cap": "Tip: ek aisa jawab aaj hi likhkar rakh lijiye.",
+   "visual": "Mint reply bubble lifts off the docked tile and morphs into a yellow note 'Mera pehla jawab' with three ruled lines.",
+   "beat_word": "jawab",
+   "scene": "room",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "fai_note_transform",
+    "castFront": true
+   },
+   "mood": "+6%"
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "Gold timer ring draws one full turn around the Dost tile; the shared end card sits on top.",
+   "beat_word": "behtar",
+   "scene": "sunrise",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "fai_minute_ring",
+    "castFront": true,
+    "castH": 420
+   },
+   "mood": "+32%"
+  }
+ ],
+ "visual_tags": [
+  "first-ai-task"
+ ],
+ "features": {
+  "frame0": true
+ },
+ "pops": [
+  {
+   "t": 2.07,
+   "why": "line 0: banner squashes and two sparkles pop on 'sandesh' (frame 61 of the card, 2.04 s). Intended beat."
+  },
+  {
+   "t": 16.53,
+   "why": "line 4: gold set-ring flash round the clock when the time is set (frame 30 of the card, 1.00 s). Intended beat."
+  },
+  {
+   "t": 18.03,
+   "why": "line 4: teal arrow in flight from the clock into the docked tile (frames 67 to 85 of the card). Intended beat."
+  },
+  {
+   "t": 21.37,
+   "why": "line 5: thumbs-up pops with overshoot on 'bharosa' (2.48 s), ImpactRing and sparkles. Intended beat."
+  },
+  {
+   "t": 23.63,
+   "why": "line 6: 'Haan, notes saaf' text fades out (card frames 26 to 38) while the note words fade in (frames 34 to 46) as the bubble becomes the note. Intended beat (v5 glitch fix, no blank card)."
+  }
+ ]
+}

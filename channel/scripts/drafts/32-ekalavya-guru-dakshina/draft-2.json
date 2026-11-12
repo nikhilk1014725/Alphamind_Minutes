@@ -1,0 +1,127 @@
+{
+ "id": "32-ekalavya-guru-dakshina",
+ "draft": 2,
+ "angle": "one question answered step by step: what is dakshina and what did he give",
+ "hook_type": "question",
+ "hook_alt": [
+  "Dakshina ka matlab samjho, phir Ekalavya ki kahani suno.",
+  "Ek shishya ne guru ko apni sabse badi cheez di."
+ ],
+ "title": "Ekalavya ne guru-dakshina mein kya diya? Mahabharat",
+ "topic": "mahabharat",
+ "lane": "Epic stories",
+ "goal": "none",
+ "cta": "",
+ "idea": "Ekalavya story told as: what dakshina means, then what he gave. Epic stories tracker M03 (Adi Parva). Owner approved 2026-11-03: devotion and its cost, no caste angle, no villain.",
+ "facts": "Source: Mahabharata Adi Parva, Sambhava Parva, Ekalavya episode (K M Ganguli translation, Section CXXXIV in the mahabharataonline/sacred-texts numbering; section numbers differ by edition). Read only via web-search summary of Ganguli plus the Wikipedia 'Ekalavya' article (Adi Parva summary); the original pages returned 404/403, so NOT read in full and NOT checked against the critical edition. Facts used: Ekalavya is son of Hiranyadhanus, king of the Nishadas; asks Drona to teach archery, Drona declines (reason NOT stated in the script); Ekalavya makes a clay image of Drona in the forest and trains before it; the Pandavas' dog barks at him and he fills its open mouth with seven arrows without hurting it; Arjuna learns he calls himself Drona's pupil; Drona goes to him, says if he is his pupil he must give his fee, asks the right thumb; Ekalavya cuts it off without hesitation and gives it; later his shooting loses its former lightness. Not used: Drona's reason for refusing, any caste motive, Drona's earlier promise to Arjuna (not verified), later fate of Ekalavya. Lines marked 'mere hisaab se' are our opinion. No numbers beyond 'saat teer' (seven arrows), same sources.",
+ "features": {
+  "frame0": true
+ },
+ "engine": "epic-mini",
+ "voice": {
+  "engine": "gemini_or_edge",
+  "name": "auto",
+  "fallback": "hi-IN-MadhurNeural"
+ },
+ "visual_tags": [
+  "mahabharat"
+ ],
+ "lines": [
+  {
+   "say": "गुरु-दक्षिणा में एकलव्य ने क्या दिया?",
+   "cap": "Guru-dakshina mein Ekalavya ne kya diya?",
+   "visual": "Frame 0 cover: Ekalavya offering both open hands to Drona, thumb softly lit. Card text: Guru-dakshina.",
+   "beat_word": "diya"
+  },
+  {
+   "say": "दक्षिणा यानी सीखने के बाद गुरु को दिया जाने वाला उपहार।",
+   "cap": "Dakshina yaani seekhne ke baad guru ko diya jaane wala uphaar.",
+   "visual": "A simple plate with flowers and a coin placed before a teacher. Card text: Dakshina kya hai.",
+   "beat_word": "uphaar"
+  },
+  {
+   "say": "यह कहानी महाभारत के आदि पर्व में आती है।",
+   "cap": "Yeh kahani Mahabharat ke Adi Parva mein aati hai.",
+   "visual": "An open palm-leaf book, a bow drawn on its page. Card text: Adi Parva.",
+   "beat_word": "aati"
+  },
+  {
+   "say": "एकलव्य निषाद राजा का बेटा था, और धनुष का प्रेमी।",
+   "cap": "Ekalavya Nishad raja ka beta tha, aur dhanush ka premi.",
+   "visual": "Young Ekalavya tests a bow string in the forest. Card text: Dhanush ka premi.",
+   "beat_word": "premi"
+  },
+  {
+   "say": "द्रोण ने उसे नहीं सिखाया, पर उसने उन्हें फिर भी गुरु माना।",
+   "cap": "Drona ne use nahi sikhaya, par usne unhe phir bhi guru maana.",
+   "visual": "Drona walks off; Ekalavya bows to his back. Card text: Phir bhi guru.",
+   "beat_word": "maana"
+  },
+  {
+   "say": "जंगल में मिट्टी की मूर्ति के सामने वह अकेले अभ्यास करता रहा।",
+   "cap": "Jungle mein mitti ki murti ke saamne wo akele abhyaas karta raha.",
+   "visual": "Alone before a clay Drona, arrow after arrow, seasons turning. Card text: Akele abhyaas.",
+   "beat_word": "raha"
+  },
+  {
+   "say": "उसका निशाना ऐसा बना कि कुत्ते के मुँह में सात तीर भर दिए।",
+   "cap": "Uska nishana aisa bana ki kutte ke munh mein saat teer bhar diye.",
+   "visual": "Seven arrows in a neat row in a dog's open mouth. Card text: Saat teer.",
+   "beat_word": "diye"
+  },
+  {
+   "say": "अर्जुन ने सुना, एकलव्य खुद को द्रोण का शिष्य कहता है।",
+   "cap": "Arjun ne suna, Ekalavya khud ko Drona ka shishya kehta hai.",
+   "visual": "Arjun listens, thoughtful, not angry. Card text: Drona ka shishya.",
+   "beat_word": "hai"
+  },
+  {
+   "say": "द्रोण वहाँ पहुँचे, और बोले, मेरा शुल्क दो।",
+   "cap": "Drona wahan pahunche, aur bole, mera shulk do.",
+   "visual": "Drona arrives at the clearing, Ekalavya bows. Card text: Mera shulk do.",
+   "beat_word": "do"
+  },
+  {
+   "say": "उन्होंने दाएँ हाथ का अँगूठा माँगा।",
+   "cap": "Unhone daaye haath ka angootha maanga.",
+   "visual": "Close on Ekalavya's right hand. Card text: Daaya angootha.",
+   "beat_word": "maanga"
+  },
+  {
+   "say": "एकलव्य ने बिना झिझके वह दे दिया।",
+   "cap": "Ekalavya ne bina jhijhke wo de diya.",
+   "visual": "Ekalavya offers it, steady eyes. Card text: Bina jhijhke.",
+   "beat_word": "diya"
+  },
+  {
+   "say": "सोचिए, जो हुनर सालों में बना, वह एक पल में बदल गया।",
+   "cap": "Sochiye, jo hunar saalon mein bana, wo ek pal mein badal gaya.",
+   "visual": "Seasons turning over a bow, then one still moment. Card text: Ek pal.",
+   "beat_word": "gaya"
+  },
+  {
+   "say": "मेरे हिसाब से, उसके लिए वचन हुनर से बड़ा था।",
+   "cap": "Mere hisaab se, uske liye vachan hunar se bada tha.",
+   "visual": "The bow rests on the grass beside a lit diya. Card text: Vachan bada.",
+   "beat_word": "bada"
+  },
+  {
+   "say": "बाद में उँगलियों से चलाए तीर में पहले वाली हल्की चाल नहीं रही।",
+   "cap": "Baad mein ungliyon se chalaye teer mein pehle wali halki chaal nahi rahi.",
+   "visual": "Ekalavya draws with four fingers, the arrow slower. Card text: Halki chaal nahi.",
+   "beat_word": "rahi"
+  },
+  {
+   "say": "हर भक्ति की एक कीमत होती है, और यहाँ वह साफ दिखती है।",
+   "cap": "Har bhakti ki ek keemat hoti hai, aur yahan wo saaf dikhti hai.",
+   "visual": "The clay figure at dusk, a single flower at its feet. Card text: Bhakti ki keemat.",
+   "beat_word": "dikhti"
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "No people. A small diya on a stone ledge at dawn, below the shared EndCard block. No card text.",
+   "beat_word": "behtar"
+  }
+ ]
+}

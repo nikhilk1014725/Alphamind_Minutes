@@ -1,0 +1,515 @@
+{
+ "id": "14-thu-kickstart",
+ "title": "Mood Ka Intezaar Mat Kijiye",
+ "topic": "self-growth",
+ "duration": 26.242,
+ "lines": [
+  {
+   "say": "मूड बनने का इंतज़ार कर रहे हैं?",
+   "cap": "Mood banne ka intezaar kar rahe hain?",
+   "scene": "room",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "waiting_sofa"
+   },
+   "mood": "+10%",
+   "visual": "Someone on a sofa watching an almost empty Mood meter, a faint thought cloud.",
+   "i": 0,
+   "start": 0.35,
+   "end": 2.082,
+   "next": 2.622,
+   "words": [
+    {
+     "w": "Mood",
+     "s": 0.35,
+     "e": 0.47
+    },
+    {
+     "w": "banne",
+     "s": 0.47,
+     "e": 0.71
+    },
+    {
+     "w": "ka",
+     "s": 0.71,
+     "e": 0.931
+    },
+    {
+     "w": "intezaar",
+     "s": 0.931,
+     "e": 1.471
+    },
+    {
+     "w": "kar",
+     "s": 1.471,
+     "e": 1.641
+    },
+    {
+     "w": "rahe",
+     "s": 1.641,
+     "e": 1.922
+    },
+    {
+     "w": "hain?",
+     "s": 1.922,
+     "e": 2.082
+    }
+   ]
+  },
+  {
+   "say": "अक्सर जोश शुरू करने के बाद आता है, पहले नहीं।",
+   "cap": "Aksar josh shuru karne ke baad aata hai, pehle nahi.",
+   "scene": "city",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "excite_after_start"
+   },
+   "mood": "+4%",
+   "visual": "A line chart that stays flat until a Start flag, then climbs.",
+   "i": 1,
+   "start": 2.622,
+   "end": 5.607,
+   "next": 5.827,
+   "words": [
+    {
+     "w": "Aksar",
+     "s": 2.622,
+     "e": 3.003
+    },
+    {
+     "w": "josh",
+     "s": 3.003,
+     "e": 3.133
+    },
+    {
+     "w": "shuru",
+     "s": 3.133,
+     "e": 3.423
+    },
+    {
+     "w": "karne",
+     "s": 3.423,
+     "e": 3.844
+    },
+    {
+     "w": "ke",
+     "s": 3.844,
+     "e": 3.994
+    },
+    {
+     "w": "baad",
+     "s": 3.994,
+     "e": 4.205
+    },
+    {
+     "w": "aata",
+     "s": 4.205,
+     "e": 4.635
+    },
+    {
+     "w": "hai,",
+     "s": 4.635,
+     "e": 4.776
+    },
+    {
+     "w": "pehle",
+     "s": 4.776,
+     "e": 5.246
+    },
+    {
+     "w": "nahi.",
+     "s": 5.246,
+     "e": 5.607
+    }
+   ]
+  },
+  {
+   "say": "पहला धक्का सबसे भारी लगता है, फिर गाड़ी खुद चलने लगती है।",
+   "cap": "Pehla dhakka sabse bhaari lagta hai, phir gaadi chalne lagti hai.",
+   "scene": "city",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "push_car"
+   },
+   "mood": "+4%",
+   "visual": "A person pushing a car that gets easier to push as it starts rolling.",
+   "i": 2,
+   "start": 5.827,
+   "end": 9.687,
+   "next": 10.027,
+   "words": [
+    {
+     "w": "Pehla",
+     "s": 5.827,
+     "e": 6.158
+    },
+    {
+     "w": "dhakka",
+     "s": 6.158,
+     "e": 6.599
+    },
+    {
+     "w": "sabse",
+     "s": 6.599,
+     "e": 6.95
+    },
+    {
+     "w": "bhaari",
+     "s": 6.95,
+     "e": 7.16
+    },
+    {
+     "w": "lagta",
+     "s": 7.16,
+     "e": 7.632
+    },
+    {
+     "w": "hai,",
+     "s": 7.632,
+     "e": 7.802
+    },
+    {
+     "w": "phir",
+     "s": 7.802,
+     "e": 8.273
+    },
+    {
+     "w": "gaadi",
+     "s": 8.273,
+     "e": 8.584
+    },
+    {
+     "w": "chalne",
+     "s": 8.584,
+     "e": 9.015
+    },
+    {
+     "w": "lagti",
+     "s": 9.015,
+     "e": 9.537
+    },
+    {
+     "w": "hai.",
+     "s": 9.537,
+     "e": 9.687
+    }
+   ]
+  },
+  {
+   "say": "काम को इतना छोटा कीजिए कि मना करना मुश्किल हो।",
+   "cap": "Kaam ko itna chhota kijiye ki mana karna mushkil ho.",
+   "scene": "stage",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "tiny_task_gate"
+   },
+   "mood": "+4%",
+   "visual": "A big mountain shrinking into a small pebble next to a person.",
+   "i": 3,
+   "start": 10.027,
+   "end": 12.946,
+   "next": 13.286,
+   "words": [
+    {
+     "w": "Kaam",
+     "s": 10.027,
+     "e": 10.187
+    },
+    {
+     "w": "ko",
+     "s": 10.187,
+     "e": 10.298
+    },
+    {
+     "w": "itna",
+     "s": 10.298,
+     "e": 10.779
+    },
+    {
+     "w": "chhota",
+     "s": 10.779,
+     "e": 11.171
+    },
+    {
+     "w": "kijiye",
+     "s": 11.171,
+     "e": 11.652
+    },
+    {
+     "w": "ki",
+     "s": 11.652,
+     "e": 11.843
+    },
+    {
+     "w": "mana",
+     "s": 11.843,
+     "e": 12.113
+    },
+    {
+     "w": "karna",
+     "s": 12.113,
+     "e": 12.424
+    },
+    {
+     "w": "mushkil",
+     "s": 12.424,
+     "e": 12.796
+    },
+    {
+     "w": "ho.",
+     "s": 12.796,
+     "e": 12.946
+    }
+   ]
+  },
+  {
+   "say": "शुरू होते ही अक्सर मन लगने लगता है।",
+   "cap": "Shuru hote hi aksar mann lagne lagta hai.",
+   "scene": "room",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "brain_click"
+   },
+   "mood": "+4%",
+   "visual": "A head with a gear that spins and clicks into place, text Shuru karo, mann lagega.",
+   "i": 4,
+   "start": 13.286,
+   "end": 15.517,
+   "next": 15.857,
+   "words": [
+    {
+     "w": "Shuru",
+     "s": 13.286,
+     "e": 13.576
+    },
+    {
+     "w": "hote",
+     "s": 13.576,
+     "e": 13.886
+    },
+    {
+     "w": "hi",
+     "s": 13.886,
+     "e": 14.196
+    },
+    {
+     "w": "aksar",
+     "s": 14.196,
+     "e": 14.437
+    },
+    {
+     "w": "mann",
+     "s": 14.437,
+     "e": 14.667
+    },
+    {
+     "w": "lagne",
+     "s": 14.667,
+     "e": 14.977
+    },
+    {
+     "w": "lagta",
+     "s": 14.977,
+     "e": 15.367
+    },
+    {
+     "w": "hai.",
+     "s": 15.367,
+     "e": 15.517
+    }
+   ]
+  },
+  {
+   "say": "आज बस पहली लाइन लिखिए, पहला कदम उठाइए।",
+   "cap": "Aaj bas pehli line likhiye, pehla kadam uthaiye.",
+   "scene": "city",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "first_line_page"
+   },
+   "mood": "+4%",
+   "visual": "A blank lined page where only the first line is being typed.",
+   "i": 5,
+   "start": 15.857,
+   "end": 18.77,
+   "next": 19.11,
+   "words": [
+    {
+     "w": "Aaj",
+     "s": 15.857,
+     "e": 16.037
+    },
+    {
+     "w": "bas",
+     "s": 16.037,
+     "e": 16.127
+    },
+    {
+     "w": "pehli",
+     "s": 16.127,
+     "e": 16.498
+    },
+    {
+     "w": "line",
+     "s": 16.498,
+     "e": 16.808
+    },
+    {
+     "w": "likhiye,",
+     "s": 16.808,
+     "e": 17.359
+    },
+    {
+     "w": "pehla",
+     "s": 17.359,
+     "e": 17.769
+    },
+    {
+     "w": "kadam",
+     "s": 17.769,
+     "e": 18.229
+    },
+    {
+     "w": "uthaiye.",
+     "s": 18.229,
+     "e": 18.77
+    }
+   ]
+  },
+  {
+   "say": "Tip: timer लगाइए, शुरू कीजिए, मूड को बाद में आने दीजिए।",
+   "cap": "Tip: timer lagaiye, shuru kijiye, mood ko baad mein aane dijiye.",
+   "scene": "sunrise",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "timer_then_mood"
+   },
+   "mood": "+6%",
+   "visual": "A running timer first, then a little Mood train arriving late.",
+   "i": 6,
+   "start": 19.11,
+   "end": 22.882,
+   "next": 23.102,
+   "words": [
+    {
+     "w": "Tip:",
+     "s": 19.11,
+     "e": 19.43
+    },
+    {
+     "w": "timer",
+     "s": 19.43,
+     "e": 19.7
+    },
+    {
+     "w": "lagaiye,",
+     "s": 19.7,
+     "e": 20.191
+    },
+    {
+     "w": "shuru",
+     "s": 20.191,
+     "e": 20.691
+    },
+    {
+     "w": "kijiye,",
+     "s": 20.691,
+     "e": 21.271
+    },
+    {
+     "w": "mood",
+     "s": 21.271,
+     "e": 21.421
+    },
+    {
+     "w": "ko",
+     "s": 21.421,
+     "e": 21.611
+    },
+    {
+     "w": "baad",
+     "s": 21.611,
+     "e": 21.761
+    },
+    {
+     "w": "mein",
+     "s": 21.761,
+     "e": 21.972
+    },
+    {
+     "w": "aane",
+     "s": 21.972,
+     "e": 22.332
+    },
+    {
+     "w": "dijiye.",
+     "s": 22.332,
+     "e": 22.882
+    }
+   ]
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "scene": "sunrise",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "endcard"
+   },
+   "mood": "+22%",
+   "visual": "End card.",
+   "i": 7,
+   "start": 23.102,
+   "end": 25.342,
+   "next": 26.242,
+   "words": [
+    {
+     "w": "Roz",
+     "s": 23.102,
+     "e": 23.273
+    },
+    {
+     "w": "1",
+     "s": 23.273,
+     "e": 23.353
+    },
+    {
+     "w": "minute.",
+     "s": 23.353,
+     "e": 24.669
+    },
+    {
+     "w": "Kal",
+     "s": 24.669,
+     "e": 24.85
+    },
+    {
+     "w": "se",
+     "s": 24.85,
+     "e": 25.031
+    },
+    {
+     "w": "behtar.",
+     "s": 25.031,
+     "e": 25.342
+    }
+   ]
+  }
+ ]
+}

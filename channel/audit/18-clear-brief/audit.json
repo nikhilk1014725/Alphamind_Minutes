@@ -1,0 +1,62 @@
+{
+ "id": "18-clear-brief",
+ "video": "/Users/nikhilkumar/Projects/AplhaMinds/channel/out/week04/18 - Ek Kaam Do Sawaal v5.mp4",
+ "audited_at": "2026-11-02 13:49:50",
+ "render_mtime": 1793607412.958333,
+ "facts": {
+  "duration": 24.53,
+  "lufs": -15.9,
+  "true_peak": -4.3,
+  "closing_chars_per_s": 15.67,
+  "median_chars_per_s": 13.6,
+  "features": {
+   "frame0": true
+  },
+  "frame0_fill": 0.367,
+  "line0_fill": 0.378,
+  "pop_scan": {
+   "events": 8,
+   "unexplained": 0,
+   "last_frame_jump": false
+  }
+ },
+ "sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/18-clear-brief/sheet.jpg",
+ "beats_sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/18-clear-brief/beats.jpg",
+ "nudges": 2,
+ "frame_review": "done",
+ "verdict": "PASS",
+ "issues": [
+  {
+   "severity": "warn",
+   "check": "cover",
+   "fix": "card",
+   "time": 0.0,
+   "line": 0,
+   "message": "Line 0's card is described as empty or blank. Frame 0 is the Instagram cover: draw the card with real content from frame 0 (PRINCIPLES 16)."
+  },
+  {
+   "severity": "warn",
+   "check": "frame0",
+   "fix": "voice",
+   "time": 0.0,
+   "line": 0,
+   "message": "features.frame0 is on but line 0 starts at 0.35s (lead-in 0.35s). First caption and voice should start by 0.3 s."
+  },
+  {
+   "severity": "warn",
+   "check": "cover-test",
+   "fix": "scene",
+   "time": 0.0,
+   "line": 0,
+   "message": "Frame 0 shows both prompts and both answers already filled (script visual says two empty boxes). Not a miss for the cover test (real content, clearly different from 19 and 22), but it gives away the payoff on the first frame. Optional: keep as is."
+  },
+  {
+   "severity": "warn",
+   "check": "end-card",
+   "fix": "card",
+   "time": null,
+   "line": 7,
+   "message": "End card says 'Subscribe' only (proposed rule R-F). Same on other videos; informational."
+  }
+ ]
+}

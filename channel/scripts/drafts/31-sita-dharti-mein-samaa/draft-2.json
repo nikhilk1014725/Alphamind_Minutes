@@ -1,0 +1,79 @@
+{
+  "id": "31-sita-dharti-mein-samaa",
+  "draft": 2,
+  "angle": "what Valmiki says, and where traditions differ",
+  "hook_alt": [
+    "Sita ke dharti mein samane ki kahani sab alag sunate hain.",
+    "Ek ghatna, teen baat jo Valmiki mein saaf hain."
+  ],
+  "title": "Sita dharti mein kaise samayi? Valmiki kya kehte hain",
+  "idea": "Epic stories tracker R18: the owner asked that the script say traditions differ. This draft separates what the Valmiki chapter says from what a viewer may have heard elsewhere, without naming other texts.",
+  "facts": "Source: Valmiki Ramayana, Uttara Kanda, sarga 97 'Sita Descends into the Earth' (Hari Prasad Shastri translation, wisdomlib.org, summary read by the scripter 2026-11-05; the page has no verse numbers; sarga numbering differs by edition, check the printed edition before any public post). Facts used: Valmiki and gods, rishis, nagas are present with Rama; Valmiki vouches for her purity; Rama agrees and says he sent her away out of fear of public criticism, and acknowledges Kusha and Lava as his sons; Sita in yellow robe, head bowed, palms joined, swears she never thought of anyone but Rama and asks the Earth goddess to receive her if true; a celestial throne rises on the heads of nagas; the Earth goddess takes her in her arms and seats her; flowers rain, gods praise, earth trembles. The page does not describe Rama's reaction; sarga 98 is titled Rama's anger and grief (page title only, not read in full). Traditions differ on this episode; the script says so. Sarga 97 not checked against valmikiramayan.net (page 404 on the guessed URL). No numbers used. Not verified: which other tellings differ and how; the script only says details differ, it names none.",
+  "lines": [
+    {
+      "say": "सीता के धरती में समाने की कहानी, सब एक जैसी सुनाते हैं?",
+      "cap": "Sita ke dharti mein samane ki kahani, sab ek jaisi sunate hain?",
+      "visual": "Frame 0 cover: Sita in yellow, head bowed, half-length, a thin crack of gold light in the ground before her; two small book icons at the top. Plaque: Dharti mein. Card text: Ek kahani, kai sur.",
+      "beat_word": "kahani"
+    },
+    {
+      "say": "पहली बात, वाल्मीकि के अनुसार यह एक सभा में हुआ, जहाँ देवता और ऋषि मौजूद थे।",
+      "cap": "Pehli baat, Valmiki ke anusaar yeh ek sabha mein hua, jahan devta aur rishi maujood the.",
+      "visual": "Wide assembly: Ram at right, Valmiki at left, rows of sages and soft light-shapes of gods above, Sita small at the centre. Card text: Sabha mein.",
+      "beat_word": "the"
+    },
+    {
+      "say": "दूसरी बात, राम ने खुद माना कि लोगों के डर से उन्होंने सीता को दूर किया था।",
+      "cap": "Doosri baat, Ram ne khud maana ki logon ke dar se unhone Sita ko door kiya tha.",
+      "visual": "Ram half-length, head bowed, open hand at his side, quiet; Valmiki's hand on his shoulder, cropped. Card text: Ram ne maana.",
+      "beat_word": "tha"
+    },
+    {
+      "say": "तीसरी बात, सीता ने कहा, मैंने राम के सिवा किसी को नहीं सोचा, तो धरती मुझे ले ले।",
+      "cap": "Teesri baat, Sita ne kaha, maine Ram ke siwa kisi ko nahi socha, toh dharti mujhe le le.",
+      "visual": "Sita in yellow, palms joined, looks up, chin level, steady; the stone floor beneath her glows faintly. Card text: Sita ka sach.",
+      "beat_word": "le"
+    },
+    {
+      "say": "तब धरती से सिंहासन उठा, और धरती देवी ने उन्हें प्यार से बिठाया।",
+      "cap": "Tab dharti se singhasan utha, aur dharti devi ne unhe pyaar se bithaya.",
+      "visual": "Gold throne rising on naga hoods; Earth goddess in green-brown seats Sita gently; petals fall. Card text: Dharti ki godi.",
+      "beat_word": "bithaya"
+    },
+    {
+      "say": "दूसरी जगहों पर कहानी का रूप थोड़ा बदल जाता है, और परंपराएँ अलग हैं।",
+      "cap": "Doosri jagah kahani ka roop thoda badal jaata hai, aur paramparayein alag hain.",
+      "visual": "Three small lamps on a stone ledge, each with a slightly different flame colour, one book open behind them. Card text: Parampara alag.",
+      "beat_word": "alag"
+    },
+    {
+      "say": "मेरे हिसाब से यह कथा सीता की सच्चाई और उनके आत्म-सम्मान की है।",
+      "cap": "Mere hisaab se yeh katha Sita ki sachchai aur unke aatm-samman ki hai.",
+      "visual": "Sita half-length at dawn, calm, a small smile of rest, green-gold light on her face. Card text: Aatm-samman.",
+      "beat_word": "aatm-samman"
+    },
+    {
+      "say": "रोज़ एक मिनट। कल से बेहतर।",
+      "cap": "Roz 1 minute. Kal se behtar.",
+      "visual": "No people. A small diya on a stone ledge at dawn, below the shared EndCard block (clear y 560 to 1080). No card text.",
+      "beat_word": "behtar"
+    }
+  ],
+  "hook_type": "question",
+  "topic": "ramayan",
+  "lane": "Epic stories",
+  "goal": "none",
+  "cta": "",
+  "features": {
+    "frame0": true
+  },
+  "engine": "epic-mini",
+  "voice": {
+    "engine": "gemini_or_edge",
+    "name": "auto",
+    "fallback": "hi-IN-MadhurNeural"
+  },
+  "visual_tags": [
+    "ramayan"
+  ]
+}

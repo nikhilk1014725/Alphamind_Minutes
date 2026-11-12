@@ -1,0 +1,69 @@
+{
+ "id": "44-ai-seekhne-ke-5-kadam",
+ "draft": 2,
+ "angle": "myth versus what is true",
+ "hook_type": "question",
+ "hook_alt": [
+  "Meri raay mein AI seekhne ke liye coding pehle zaroori nahi.",
+  "AI seekhne ka raasta coding se nahi, khelne se shuru hota hai."
+ ],
+ "title": "AI seekhne ke liye coding zaroori hai? 5 kadam",
+ "topic": "ai",
+ "goal": "none",
+ "cta": "",
+ "idea": "AI seekhne ka ek seedha raasta, paanch kadam, meri raay ke roop mein (bank #4, FO376, our own words)",
+ "facts": "no numbers, no income promise, no tool names; the five steps are the channel's own opinion path (bank #4, FO376 idea in our words), worded as 'meri raay mein'. Nothing to verify.",
+ "features": {
+  "frame0": true
+ },
+ "lines": [
+  {
+   "say": "क्या AI सीखने के लिए पहले कोडिंग ज़रूरी है?",
+   "cap": "Kya AI seekhne ke liye pehle coding zaroori hai?",
+   "visual": "Person at a desk with a thick coding book on one side and a phone with a chat app on the other.",
+   "beat_word": "coding"
+  },
+  {
+   "say": "मेरी राय में, नहीं। शुरुआत खेलने से होती है।",
+   "cap": "Meri raay mein, nahi. Shuruaat khelne se hoti hai, roz thoda.",
+   "visual": "Book pushed aside, hand tapping the chat app on the phone.",
+   "beat_word": "khelne"
+  },
+  {
+   "say": "पहला कदम: टूल्स से खेलिए।",
+   "cap": "Pehla kadam: tools se khelo.",
+   "visual": "Hand trying a tool, a friendly response bubble appearing.",
+   "beat_word": "khelo"
+  },
+  {
+   "say": "फिर समझिए, वे कैसे चलते हैं।",
+   "cap": "Phir samjho, woh kaise chalte hain.",
+   "visual": "Simple box diagram with arrows in and out.",
+   "beat_word": "samjho"
+  },
+  {
+   "say": "फिर साफ़ लिखिए, यानी प्रॉम्प्टिंग।",
+   "cap": "Phir prompting: saaf likho, toh jawab behtar aayega.",
+   "visual": "Clear typed request and a neat reply beside it.",
+   "beat_word": "prompting"
+  },
+  {
+   "say": "फिर इमेज, वीडियो, ऑडियो आज़माइए।",
+   "cap": "Phir image, video aur audio try karo.",
+   "visual": "Three tiles: picture, clip, sound wave.",
+   "beat_word": "audio"
+  },
+  {
+   "say": "आख़िर में अपना छोटा प्रोडक्ट या एजेंट।",
+   "cap": "Aakhir mein apna chhota product ya agent banao.",
+   "visual": "A small finished app card standing on the desk, lamp glowing.",
+   "beat_word": "agent"
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "Small desk lamp glowing beside a closed laptop and a tidy notebook, calm night.",
+   "beat_word": "behtar"
+  }
+ ]
+}

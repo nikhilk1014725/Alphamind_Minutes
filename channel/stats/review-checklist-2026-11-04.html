@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manager Review Checklist</title>
+<style>
+:root{
+  --bg:#f6f7f5; --panel:#ffffff; --fg:#1d2420; --muted:#5d6a63; --line:#d9dfdb;
+  --accent:#1f6f5c; --accent-fg:#ffffff; --warn:#a85a00;
+  --font:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121715; --panel:#1b221f; --fg:#e8eeea; --muted:#9aa8a0; --line:#2e3833;
+  --accent:#5cc3a6; --accent-fg:#0d1512; --warn:#e0a050; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#121715; --panel:#1b221f; --fg:#e8eeea; --muted:#9aa8a0; --line:#2e3833;
+  --accent:#5cc3a6; --accent-fg:#0d1512; --warn:#e0a050; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--font);font-size:15px;line-height:1.5;
+  margin:0;padding-block:24px 64px;padding-left:16px;padding-right:16px}
+main{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+h1{font-size:24px;margin:0;text-wrap:balance}
+h2{font-size:16px;margin:0;word-break:break-word}
+p{margin:0}
+.sub{color:var(--muted)}
+.progress{font-family:var(--mono);font-size:13px;color:var(--muted)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:16px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.file{font-family:var(--mono);font-size:12px;color:var(--muted);word-break:break-all}
+.verdict{font-weight:600}
+.q{display:flex;flex-direction:column;gap:8px;padding-top:12px;border-top:1px solid var(--line)}
+.q:first-of-type{border-top:0;padding-top:0}
+.qt{font-weight:600}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts label{position:relative}
+.opts input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.opts span{display:inline-block;border:1px solid var(--line);border-radius:4px;padding:6px 12px;cursor:pointer}
+.opts input:checked + span{background:var(--accent);color:var(--accent-fg);border-color:var(--accent)}
+.opts input:focus-visible + span{outline:2px solid var(--accent);outline-offset:2px}
+textarea{width:100%;font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:8px;min-height:56px;resize:vertical}
+button{font:inherit;font-weight:600;background:var(--accent);color:var(--accent-fg);border:0;border-radius:4px;padding:10px 18px;cursor:pointer}
+button:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
+pre{margin:0;white-space:pre-wrap;word-break:break-word;font-family:var(--mono);font-size:12.5px;background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:12px;max-height:320px;overflow:auto}
+.note{color:var(--warn);font-size:13px}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Manager review, 4 Nov 2026</h1>
+    <p class="sub">2 files waiting. Pick one chip per question. Add a suggestion if you want. Press Copy at the bottom and paste the result into chat. Nothing is marked reviewed until you paste and the manager acks it.</p>
+    <p class="progress" id="prog">0 of 0 answered</p>
+  </header>
+
+  <section class="card" data-file="creative/ideas-2026-11-04.md">
+    <h2>Creative ideas, 4 Nov</h2>
+    <p class="file">channel/creative/ideas-2026-11-04.md</p>
+    <p class="verdict">Video 18 is the only new data: 5 YouTube views at 43 h (same as at 7 h). Instagram 131 plays, 0 saves, 0 follows. Thin: one video. Recommended test: a save line on video 24's caption.</p>
+    <div class="q" data-id="i14">
+      <p class="qt">I14: add a save line to video 24's caption (recommended test).</p>
+      <div class="opts">
+        <label><input type="radio" name="i14" value="APPROVE"><span>Approve</span></label>
+        <label><input type="radio" name="i14" value="REJECT"><span>Reject</span></label>
+        <label><input type="radio" name="i14" value="USE VIDEO 26 INSTEAD"><span>Use video 26 instead</span></label>
+        <label><input type="radio" name="i14" value="LATER"><span>Later</span></label>
+      </div>
+    </div>
+    <div class="q" data-id="y16">
+      <p class="qt">Y16: title echoes the frame-0 text on one video (waits for day 15).</p>
+      <div class="opts">
+        <label><input type="radio" name="y16" value="APPROVE FOR DAY 15"><span>Approve for day 15</span></label>
+        <label><input type="radio" name="y16" value="REJECT"><span>Reject</span></label>
+        <label><input type="radio" name="y16" value="LATER"><span>Later</span></label>
+      </div>
+    </div>
+    <div class="q" data-id="i17">
+      <p class="qt">I17: add saves and follows per 1,000 plays to the stats log.</p>
+      <div class="opts">
+        <label><input type="radio" name="i17" value="APPROVE"><span>Approve</span></label>
+        <label><input type="radio" name="i17" value="REJECT"><span>Reject</span></label>
+        <label><input type="radio" name="i17" value="LATER"><span>Later</span></label>
+      </div>
+    </div>
+    <div class="q" data-id="hook34">
+      <p class="qt">Hook for video 34 (Chhath). Manager suggests Question; Promise has the least data.</p>
+      <div class="opts">
+        <label><input type="radio" name="hook34" value="QUESTION"><span>Question</span></label>
+        <label><input type="radio" name="hook34" value="CLAIM"><span>Claim</span></label>
+        <label><input type="radio" name="hook34" value="PROMISE"><span>Promise</span></label>
+      </div>
+    </div>
+    <div class="q" data-id="y14">
+      <p class="qt">Y14: posting rate (still open, blocks clean reads).</p>
+      <div class="opts">
+        <label><input type="radio" name="y14" value="KEEP 1 A DAY"><span>Keep 1 a day</span></label>
+        <label><input type="radio" name="y14" value="SWITCH TO 4 A DAY"><span>Switch to 4 a day</span></label>
+        <label><input type="radio" name="y14" value="2 A DAY"><span>2 a day</span></label>
+        <label><input type="radio" name="y14" value="LATER"><span>Later</span></label>
+      </div>
+    </div>
+    <div class="q" data-id="creative">
+      <p class="qt">The file itself:</p>
+      <div class="opts">
+        <label><input type="radio" name="creative" value="MARK REVIEWED"><span>Mark reviewed</span></label>
+        <label><input type="radio" name="creative" value="KEEP OPEN"><span>Keep open</span></label>
+      </div>
+    </div>
+    <textarea id="n-creative" placeholder="Suggestion (optional)"></textarea>
+  </section>
+
+  <section class="card" data-file="publish-review/2026-11-03-1900.md">
+    <h2>Upload review, 3 Nov 7 PM slot</h2>
+    <p class="file">channel/publish-review/2026-11-03-1900.md</p>
+    <p class="verdict">2 of 3 posted: #21 on YouTube and Instagram. Facebook blocked twice by the auto-mode classifier. Safety checks passed. Video #21 stays next in the queue.</p>
+    <p class="note">Judgment call to confirm: 2 audit pop-scan jumps (1.50 s, 3.03 s) were treated as covered by your own frame review.</p>
+    <div class="q" data-id="ig21">
+      <p class="qt">#21 on Instagram.</p>
+      <div class="opts">
+        <label><input type="radio" name="ig21" value="RETRY NEXT RUN"><span>Retry on next run</span></label>
+        <label><input type="radio" name="ig21" value="I POST BY HAND"><span>I will post by hand</span></label>
+        <label><input type="radio" name="ig21" value="POST NOW FROM LIVE CHAT"><span>Post now from live chat</span></label>
+        <label><input type="radio" name="ig21" value="SKIP THIS PLATFORM"><span>Skip this platform</span></label>
+      </div>
+    </div>
+    <div class="q" data-id="fb21">
+      <p class="qt">#21 on Facebook.</p>
+      <div class="opts">
+        <label><input type="radio" name="fb21" value="RETRY NEXT RUN"><span>Retry on next run</span></label>
+        <label><input type="radio" name="fb21" value="I POST BY HAND"><span>I will post by hand</span></label>
+        <label><input type="radio" name="fb21" value="POST NOW FROM LIVE CHAT"><span>Post now from live chat</span></label>
+        <label><input type="radio" name="fb21" value="SKIP THIS PLATFORM"><span>Skip this platform</span></label>
+      </div>
+    </div>
+    <div class="q" data-id="perms">
+      <p class="qt">Auto-mode blocks the publisher calls: allow them in the permission rules?</p>
+      <div class="opts">
+        <label><input type="radio" name="perms" value="ALLOW PUBLISHER CALLS"><span>Allow publisher calls</span></label>
+        <label><input type="radio" name="perms" value="KEEP AS IS"><span>Keep as is, I post by hand</span></label>
+        <label><input type="radio" name="perms" value="LATER"><span>Later</span></label>
+      </div>
+    </div>
+    <div class="q" data-id="upload">
+      <p class="qt">The file itself:</p>
+      <div class="opts">
+        <label><input type="radio" name="upload" value="MARK REVIEWED"><span>Mark reviewed</span></label>
+        <label><input type="radio" name="upload" value="KEEP OPEN"><span>Keep open</span></label>
+      </div>
+    </div>
+    <textarea id="n-upload" placeholder="Anything else to change in the publishing steps (optional)"></textarea>
+  </section>
+
+  <section class="card">
+    <h2>Anything else</h2>
+    <textarea id="n-extra" placeholder="Any other suggestion for the manager"></textarea>
+    <div><button id="copy" type="button">Copy my answers</button></div>
+    <pre id="out" aria-live="polite">Your answers appear here.</pre>
+  </section>
+</main>
+
+<script>
+(function(){
+  var qs=[].slice.call(document.querySelectorAll('.q[data-id]'));
+  function val(q){var c=q.querySelector('input:checked');return c?c.value:null}
+  function build(){
+    var out=['REVIEW ANSWERS 2026-11-04'];
+    [].slice.call(document.querySelectorAll('section.card[data-file]')).forEach(function(sec){
+      out.push('', sec.getAttribute('data-file'));
+      [].slice.call(sec.querySelectorAll('.q')).forEach(function(q){
+        var t=q.querySelector('.qt').textContent.replace(/\s+/g,' ').trim();
+        out.push('- '+t+' -> '+(val(q)||'NO ANSWER'));
+      });
+      var n=sec.querySelector('textarea');
+      if(n&&n.value.trim())out.push('- Suggestion: '+n.value.trim());
+    });
+    var x=document.getElementById('n-extra').value.trim();
+    if(x)out.push('', 'Extra: '+x);
+    return out.join('\n');
+  }
+  function refresh(){
+    var done=qs.filter(function(q){return val(q)}).length;
+    document.getElementById('prog').textContent=done+' of '+qs.length+' answered';
+    document.getElementById('out').textContent=build();
+  }
+  document.addEventListener('input',refresh);
+  document.addEventListener('change',refresh);
+  document.getElementById('copy').addEventListener('click',function(){
+    var b=this, txt=build();
+    function fallback(){var r=document.createRange();r.selectNodeContents(document.getElementById('out'));var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected. Press copy.'}
+    try{navigator.clipboard.writeText(txt).then(function(){b.textContent='Copied. Paste in chat.'},fallback)}catch(e){fallback()}
+  });
+  refresh();
+})();
+</script>
+</body>
+</html>

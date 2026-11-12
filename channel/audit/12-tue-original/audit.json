@@ -1,0 +1,60 @@
+{
+ "id": "12-tue-original",
+ "video": "/Users/nikhilkumar/Projects/AplhaMinds/channel/out/week03/12 - Copy Ya Naya Idea v2.mp4",
+ "audited_at": "2026-11-02 13:49:41",
+ "render_mtime": 1793378052.5426922,
+ "facts": {
+  "duration": 29.74,
+  "lufs": -15.9,
+  "true_peak": -4.3,
+  "closing_chars_per_s": 14.58,
+  "median_chars_per_s": 12.63,
+  "features": {},
+  "frame0_fill": 0.076,
+  "line0_fill": 0.36,
+  "pop_scan": {
+   "events": 9,
+   "unexplained": 1,
+   "last_frame_jump": false
+  }
+ },
+ "sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/12-tue-original/sheet.jpg",
+ "beats_sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/12-tue-original/beats.jpg",
+ "nudges": 0,
+ "frame_review": "done",
+ "verdict": "PASS",
+ "issues": [
+  {
+   "severity": "warn",
+   "check": "thumbnail",
+   "fix": "thumbnail",
+   "time": null,
+   "line": null,
+   "message": "Script changed after the thumbnail was made. Check the headline still fits the video, then re-run make_thumbs.py."
+  },
+  {
+   "severity": "warn",
+   "check": "cover",
+   "fix": "script",
+   "time": 0.0,
+   "line": 0,
+   "message": "features.frame0 is off. New videos set `\"features\": {\"frame0\": true}` so frame 0 shows the premise as the Instagram cover (PRINCIPLES 16)."
+  },
+  {
+   "severity": "warn",
+   "check": "frame0",
+   "fix": "render",
+   "time": 0.0,
+   "line": 0,
+   "message": "Frame 0 looks mostly empty background (about 8% of the middle band is drawn vs 36% in line 0). Frame 0 is the Instagram cover and the first thing a viewer sees: it should show the premise. Look at frame 0 in beats.jpg (proposed rule R-B)."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 13.6,
+   "line": null,
+   "message": "Unexplained sudden change at 13.60-13.60s (change 2.9, 10.8x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 12-tue-original`."
+  }
+ ]
+}

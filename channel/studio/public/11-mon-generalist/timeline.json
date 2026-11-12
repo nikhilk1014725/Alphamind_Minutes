@@ -1,0 +1,146 @@
+{
+ "id": "11-mon-generalist",
+ "title": "AI Generalist Kai Skills",
+ "topic": "money",
+ "duration": 33.187,
+ "lines": [
+  {
+   "say": "सिर्फ़ एक ही skill में expert होना, क्या अब काफ़ी नहीं?",
+   "cap": "Sirf ek hi skill mein expert hona, kya ab kaafi nahi?",
+   "scene": "city",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "one_tool_lane"
+   },
+   "mood": "+10%",
+   "visual": "A person on a narrow road holding one tool, high walls on both sides, sign Ek hi skill.",
+   "i": 0,
+   "start": 0.35,
+   "end": 3.372,
+   "next": 3.912
+  },
+  {
+   "say": "पहले चार लोग चार काम करते थे। अब AI इसमें हाथ बँटा सकता है।",
+   "cap": "Pehle chaar log, chaar kaam. Ab AI haath bata sakta hai.",
+   "scene": "lab",
+   "cast": [
+    "narrator",
+    "robot"
+   ],
+   "show": {
+    "kind": "four_hats"
+   },
+   "mood": "+6%",
+   "visual": "A person with four small jobs around them: design, writing, accounts, talking. Bolt helps.",
+   "i": 1,
+   "start": 3.912,
+   "end": 9.022,
+   "next": 9.362
+  },
+  {
+   "say": "कुछ लोग मानते हैं: कई छोटे skills, और थोड़ी गहराई, ज़्यादा काम आ सकती है।",
+   "cap": "Kuch log maante hain: kai chhote skills, thodi gehraai.",
+   "scene": "room",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "wide_skill_bar"
+   },
+   "mood": "+4%",
+   "visual": "A wide bar of four coloured skills with a short deep stem below it, label Faelav plus thodi gehraai.",
+   "i": 2,
+   "start": 9.362,
+   "end": 14.401,
+   "next": 14.741
+  },
+  {
+   "say": "Design, लिखना, हिसाब, बोलना: थोड़ा-थोड़ा सब सीखिए।",
+   "cap": "Design, likhna, hisaab, bolna: thoda-thoda sab seekhiye.",
+   "scene": "workshop",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "skill_basket"
+   },
+   "mood": "+4%",
+   "visual": "A basket collecting four small skill tokens one by one.",
+   "i": 3,
+   "start": 14.741,
+   "end": 18.339,
+   "next": 18.679
+  },
+  {
+   "say": "AI से पूछिए: मुझे ये सीखना है, पहला कदम क्या है?",
+   "cap": "AI se poochiye: mujhe ye seekhna hai, pehla kadam kya?",
+   "scene": "lab",
+   "cast": [
+    "narrator",
+    "robot"
+   ],
+   "show": {
+    "kind": "bot_first_step"
+   },
+   "mood": "+4%",
+   "visual": "Bolt answers a question bubble; stairs with the first step lit and a person on it.",
+   "i": 4,
+   "start": 18.679,
+   "end": 22.14,
+   "next": 22.68
+  },
+  {
+   "say": "एक problem उठाइए, और अलग-अलग skills से उसे सुलझाइए।",
+   "cap": "Ek problem uthaiye, aur alag-alag skills se suljhaiye.",
+   "scene": "city",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "problem_toolkit"
+   },
+   "mood": "+4%",
+   "visual": "One problem box in the middle with three different skill circles moving toward it.",
+   "i": 5,
+   "start": 22.68,
+   "end": 26.223,
+   "next": 26.563
+  },
+  {
+   "say": "Tip: एक असली problem को शुरू से आख़िर तक पूरा कीजिए।",
+   "cap": "Tip: ek asli problem ko shuru se aakhir tak poora kijiye.",
+   "scene": "sunrise",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "problem_start_end"
+   },
+   "mood": "+6%",
+   "visual": "A path from a Start flag to a Finish flag with checkpoints ticking on.",
+   "i": 6,
+   "start": 26.563,
+   "end": 29.827,
+   "next": 30.047
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "scene": "sunrise",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "endcard"
+   },
+   "mood": "+22%",
+   "visual": "End card.",
+   "i": 7,
+   "start": 30.047,
+   "end": 32.287,
+   "next": 33.187
+  }
+ ]
+}

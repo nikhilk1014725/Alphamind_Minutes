@@ -1,0 +1,64 @@
+{
+ "id": "18-clear-brief",
+ "draft": 3,
+ "angle": "three small steps",
+ "hook_type": "question",
+ "hook_alt": [
+  "Teen cheezein likhne se AI ka jawab aksar badal jaata hai.",
+  "Agli baar AI ko sawaal bhejne se pehle teen line likhiye."
+ ],
+ "title": "AI Se Behtar Jawab Ke Liye 3 Cheezein",
+ "topic": "ai",
+ "idea": "AI needs a clear brief (FO376 wide-pass #5, our own words, product-manager angle dropped)",
+ "facts": "no numbers beyond the three parts (what, who, shape); worded as opinion ('aksar'); no tool names; examples on cards are made-up everyday ones",
+ "lines": [
+  {
+   "say": "AI से बेहतर जवाब चाहिए? तीन चीज़ें लिखिए।",
+   "cap": "AI se behtar jawab chahiye? Teen cheezein likhiye.",
+   "visual": "Three empty lines in a prompt box, each with a small dot waiting.",
+   "beat_word": "teen"
+  },
+  {
+   "say": "एक: आपको क्या चाहिए, एक साफ़ लाइन में।",
+   "cap": "Ek: aapko kya chahiye, ek saaf line mein.",
+   "visual": "First line fills in: Birthday ka chhota invite likho.",
+   "beat_word": "chahiye"
+  },
+  {
+   "say": "दो: यह किसके लिए है, जैसे बच्चे या ग्राहक।",
+   "cap": "Do: yeh kiske liye hai, jaise bachche ya customer.",
+   "visual": "Second line fills in with a small child avatar: Bachchon ke liye.",
+   "beat_word": "liye"
+  },
+  {
+   "say": "तीन: जवाब कैसा दिखे, जैसे लिस्ट या छोटा पैराग्राफ़।",
+   "cap": "Teen: jawab kaisa dikhe, jaise list ya chhota paragraph.",
+   "visual": "Third line fills in: Chaar line ki list; a list icon appears.",
+   "beat_word": "dikhe"
+  },
+  {
+   "say": "तीनों साथ लिखिए, तो AI को अंदाज़ा नहीं लगाना पड़ता।",
+   "cap": "Teeno saath likhiye, toh AI ko andaza nahi lagana padta.",
+   "visual": "A robot with a guess bubble crossed out because all three lines are visible.",
+   "beat_word": "andaza"
+  },
+  {
+   "say": "इससे अक्सर पहली बार में काम का जवाब मिलता है।",
+   "cap": "Isse aksar pehli baar mein kaam ka jawab milta hai.",
+   "visual": "A clean answer card arrives on the first try with a tick.",
+   "beat_word": "pehli"
+  },
+  {
+   "say": "लिखने में बस थोड़ी देर लगती है।",
+   "cap": "Likhne mein bas thodi der lagti hai.",
+   "visual": "A small hand-drawn clock with a short sliver shaded.",
+   "beat_word": "thodi"
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "End card.",
+   "beat_word": "minute"
+  }
+ ]
+}

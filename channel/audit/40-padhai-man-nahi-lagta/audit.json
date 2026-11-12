@@ -1,0 +1,110 @@
+{
+ "id": "40-padhai-man-nahi-lagta",
+ "video": "/Users/nikhilkumar/Projects/AplhaMinds/channel/out/week08/40 - Man Nahi Lagta Pehle 5 Minute Aise Shuru Karein v3.mp4",
+ "audited_at": "2026-11-10 09:38:55",
+ "render_mtime": 1794283684.183396,
+ "facts": {
+  "duration": 26.07,
+  "lufs": -16.1,
+  "true_peak": -4.3,
+  "closing_chars_per_s": 15.38,
+  "median_chars_per_s": 14.96,
+  "features": {
+   "frame0": true
+  },
+  "frame0_fill": 0.258,
+  "line0_fill": 0.262,
+  "pop_scan": {
+   "events": 11,
+   "unexplained": 4,
+   "last_frame_jump": false
+  }
+ },
+ "sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/40-padhai-man-nahi-lagta/sheet.jpg",
+ "beats_sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/40-padhai-man-nahi-lagta/beats.jpg",
+ "nudges": 0,
+ "frame_review": "done",
+ "verdict": "PASS",
+ "issues": [
+  {
+   "severity": "warn",
+   "check": "delivery",
+   "fix": "copy",
+   "time": null,
+   "line": null,
+   "message": "Not in /Users/nikhilkumar/Movies/AlphaMind - Shorts/ready or /uploaded. Rule 5: every finished video goes to ready/, and moves to uploaded/ once it is on YouTube and Instagram."
+  },
+  {
+   "severity": "warn",
+   "check": "thumbnail",
+   "fix": "thumbnail",
+   "time": null,
+   "line": null,
+   "message": "Script changed after the thumbnail was made. Check the headline still fits the video, then re-run make_thumbs.py."
+  },
+  {
+   "severity": "warn",
+   "check": "frame0",
+   "fix": "voice",
+   "time": 0.0,
+   "line": 0,
+   "message": "features.frame0 is on but line 0 starts at 0.35s (lead-in 0.35s). First caption and voice should start by 0.3 s."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 7.233333,
+   "line": null,
+   "message": "Unexplained sudden change at 7.23-7.23s (change 2.6, 83.5x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 40-padhai-man-nahi-lagta`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 10.3,
+   "line": null,
+   "message": "Unexplained sudden change at 10.30-10.30s (change 2.9, 66.5x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 40-padhai-man-nahi-lagta`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 12.633333,
+   "line": null,
+   "message": "Unexplained sudden change at 12.63-12.63s (change 2.7, 215.0x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 40-padhai-man-nahi-lagta`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 15.366667,
+   "line": null,
+   "message": "Unexplained sudden change at 15.37-15.37s (change 2.6, 7.1x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 40-padhai-man-nahi-lagta`."
+  },
+  {
+   "severity": "warn",
+   "check": "endcard-chip",
+   "fix": "scene",
+   "time": 24.5,
+   "line": 7,
+   "message": "Tagline chip 'Roz 1 minute. Kal se behtar.' touches the top of the narrator's hair on the EndCard. Face stays clear. Shared EndCard layout, same on other videos; owner decides."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan-reviewed",
+   "fix": "render",
+   "time": null,
+   "line": null,
+   "message": "Pop-scan 4 unexplained (7.2, 10.3, 12.6, 15.4 s) all fall about 0.1-0.4 s before line starts 7.86/10.79/14.66: card/scene settle for the next line. Frames show no ghost, no jitter. Judged false flags; pop-scan never blocks (owner 2026-11-06)."
+  },
+  {
+   "severity": "warn",
+   "check": "timeline-handedit",
+   "fix": "none",
+   "time": null,
+   "line": 7,
+   "message": "timeline.json hand-edit checked: line 7 kind endcard, start 23.058 end 25.134 equals line_07.wav 2.075 s, voice.wav 26.079 s, render 26.07 s. Voice whole, picture and audio line up. Levels measured, not heard: owner does final listen."
+  }
+ ]
+}

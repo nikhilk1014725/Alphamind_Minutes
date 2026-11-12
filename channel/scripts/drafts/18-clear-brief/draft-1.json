@@ -1,0 +1,64 @@
+{
+ "id": "18-clear-brief",
+ "draft": 1,
+ "angle": "everyday scene",
+ "hook_type": "question",
+ "hook_alt": [
+  "Aksar AI ka bekaar jawab, adhoore sawaal se aata hai.",
+  "Ek line badalne se AI ka jawab aksar kaam ka ban jaata hai."
+ ],
+ "title": "Meena Ka AI Jawab Bekaar Kyun Aaya",
+ "topic": "ai",
+ "idea": "AI needs a clear brief (FO376 wide-pass #5, our own words, product-manager angle dropped)",
+ "facts": "no numbers beyond the three parts (what, who, shape); worded as opinion ('aksar'); no tool names; examples on cards are made-up everyday ones",
+ "lines": [
+  {
+   "say": "मीना ने AI से कहा, एक पोस्ट लिखो। जवाब कैसा आया?",
+   "cap": "Meena ne AI se kaha, ek post likho. Jawab kaisa aaya?",
+   "visual": "Meena at a laptop typing the short words Ek post likho, a blurry long answer card on screen.",
+   "beat_word": "kaisa"
+  },
+  {
+   "say": "लंबा, अजीब और किसी के काम का नहीं।",
+   "cap": "Lamba, ajeeb aur kisi ke kaam ka nahi.",
+   "visual": "The answer card is a long messy wall of text with a small cross.",
+   "beat_word": "nahi"
+  },
+  {
+   "say": "गलती AI की कम, सवाल की अक्सर ज़्यादा होती है।",
+   "cap": "Galti AI ki kam, sawaal ki aksar zyada hoti hai.",
+   "visual": "The text box close up, the sentence stops halfway, cursor blinking.",
+   "beat_word": "sawaal"
+  },
+  {
+   "say": "अब उसने लिखा, चाय की दुकान के लिए छोटी पोस्ट।",
+   "cap": "Ab usne likha, chaay ki dukaan ke liye chhoti post.",
+   "visual": "Text box now reads Chaay ki dukaan ke liye chhoti post; the answer card gets sharper.",
+   "beat_word": "dukaan"
+  },
+  {
+   "say": "पढ़ने वाले आस-पास के लोग हैं।",
+   "cap": "Padhne wale aas-paas ke log hain.",
+   "visual": "A small customer avatar beside the text box tagged Aas-paas ke log.",
+   "beat_word": "log"
+  },
+  {
+   "say": "और जवाब तीन लाइन में चाहिए।",
+   "cap": "Aur jawab teen line mein chahiye.",
+   "visual": "Answer card snaps into three neat short lines with a tick.",
+   "beat_word": "teen"
+  },
+  {
+   "say": "अब जवाब सीधा काम का आया।",
+   "cap": "Ab jawab seedha kaam ka aaya.",
+   "visual": "Meena smiling, the three-line post pinned on the tea stall board.",
+   "beat_word": "kaam"
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "End card.",
+   "beat_word": "minute"
+  }
+ ]
+}

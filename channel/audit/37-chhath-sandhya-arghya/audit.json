@@ -1,0 +1,126 @@
+{
+  "id": "37-chhath-sandhya-arghya",
+  "video": "/Users/nikhilkumar/Projects/AplhaMinds/channel/out/week08/37 - 15 Nov Chhath mein arghya sirf subah ka Teesra din alag v1.mp4",
+  "audited_at": "2026-11-10 10:43:27",
+  "render_mtime": 1794286599.378988,
+  "facts": {
+    "duration": 32.0,
+    "lufs": -16.6,
+    "true_peak": -4.3,
+    "closing_chars_per_s": 17.8,
+    "median_chars_per_s": 15.12,
+    "features": {
+      "frame0": true
+    },
+    "frame0_fill": 0.527,
+    "line0_fill": 0.502,
+    "pop_scan": {
+      "events": 22,
+      "unexplained": 15,
+      "last_frame_jump": false
+    }
+  },
+  "sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/37-chhath-sandhya-arghya/sheet.jpg",
+  "beats_sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/37-chhath-sandhya-arghya/beats.jpg",
+  "nudges": 0,
+  "frame_review": "done",
+  "verdict": "PASS",
+  "issues": [
+    {
+      "severity": "warn",
+      "check": "delivery",
+      "fix": "copy",
+      "time": null,
+      "line": null,
+      "message": "Not in /Users/nikhilkumar/Movies/AlphaMind - Shorts/ready or /uploaded. Rule 5: every finished video goes to ready/, and moves to uploaded/ once it is on YouTube and Instagram."
+    },
+    {
+      "severity": "warn",
+      "check": "frame0",
+      "fix": "voice",
+      "time": 0.0,
+      "line": 0,
+      "message": "features.frame0 is on but line 0 starts at 0.35s (lead-in 0.35s). First caption and voice should start by 0.3 s."
+    },
+    {
+      "severity": "warn",
+      "check": "pop-scan",
+      "fix": "render",
+      "time": 2.033333,
+      "line": null,
+      "message": "Unexplained sudden change at 2.03-2.03s (change 3.2, 21.2x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 37-chhath-sandhya-arghya`."
+    },
+    {
+      "severity": "warn",
+      "check": "pop-scan",
+      "fix": "render",
+      "time": 4.466667,
+      "line": null,
+      "message": "Unexplained sudden change at 4.47-4.47s (change 3.5, 107.2x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 37-chhath-sandhya-arghya`."
+    },
+    {
+      "severity": "warn",
+      "check": "pop-scan",
+      "fix": "render",
+      "time": 7.033333,
+      "line": null,
+      "message": "Unexplained sudden change at 7.03-7.03s (change 3.5, 19.2x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 37-chhath-sandhya-arghya`."
+    },
+    {
+      "severity": "warn",
+      "check": "pop-scan",
+      "fix": "render",
+      "time": 7.9,
+      "line": null,
+      "message": "Unexplained sudden change at 7.90-7.90s (change 2.6, 24.0x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 37-chhath-sandhya-arghya`."
+    },
+    {
+      "severity": "warn",
+      "check": "pop-scan",
+      "fix": "render",
+      "time": 10.533333,
+      "line": null,
+      "message": "Unexplained sudden change at 10.53-10.53s (change 4.9, 22.4x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 37-chhath-sandhya-arghya`."
+    },
+    {
+      "severity": "warn",
+      "check": "pop-scan",
+      "fix": "render",
+      "time": 11.466667,
+      "line": null,
+      "message": "Unexplained sudden change at 11.47-11.47s (change 3.3, 37.6x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 37-chhath-sandhya-arghya`."
+    },
+    {
+      "severity": "warn",
+      "check": "pop-scan",
+      "fix": "render",
+      "time": null,
+      "line": null,
+      "message": "9 more unexplained changes not listed. Run tools/pop_scan.py."
+    },
+    {
+      "severity": "warn",
+      "check": "frame-review",
+      "fix": "card",
+      "time": "15.8",
+      "line": 3,
+      "message": "'Doobta suraj' text band touches the right card edge (no margin). Narrow it a little. Not cut."
+    },
+    {
+      "severity": "warn",
+      "check": "facts",
+      "fix": "script",
+      "time": "17-24",
+      "line": 4,
+      "message": "Date 15 Nov 2026 and 'main din' come from the owner list, not an official calendar (facts field says so). Flag only. Sahapedia does not support day 3 lines."
+    },
+    {
+      "severity": "warn",
+      "check": "pop-scan",
+      "fix": "render",
+      "time": "various",
+      "line": null,
+      "message": "15 unexplained pops opened at full size (2 checked: 19.2 date card, 23.6 ghat): all single-frame, change 3-5 vs 20+ for real card pops, line up with caption chunk swaps. No ghost, flash, jump or leftover element found. Judged false flags."
+    }
+  ]
+}

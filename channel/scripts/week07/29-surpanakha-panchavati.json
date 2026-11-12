@@ -1,0 +1,152 @@
+{
+  "id": "29-surpanakha-panchavati",
+  "draft": 5,
+  "angle": "one question, answered step by step by place",
+  "hook_type": "question",
+  "hook_alt": [
+    "Gussa Panchavati se Lanka tak pahunch gaya.",
+    "Teen padaav, aur har padaav par ek keemat."
+  ],
+  "title": "Surpanakha ka gussa kitni door gaya?",
+  "topic": "ramayan",
+  "lane": "Epic stories",
+  "goal": "none",
+  "cta": "",
+  "idea": "Epic stories tracker R07 (Aranya Kanda, Panchavati): Surpanakha's anger and its cost, told with respect. Owner approved 2026-11-03. Angle: one question (how far does anger go?) answered by three places on a map.",
+  "facts": "Source: Valmiki Ramayana, Aranya Kanda, read by the scripter on 2026-11-04 at valmikiramayan.net (Sanskrit text and English translation; verse numbers 3.sarga.verse as on that site). Cross-check: the Sanskrit text on sanskritdocuments.org (Kyoto digital text) numbers these sargas one lower (its 3.17.21 is the site's 3.18.21). Check the printed edition before any public post. Facts used: Surpanakha is Ravan's sister (3.17.6); she asks Ram to marry her (3.17.24-26); Ram says he is married and sends her to Lakshman (3.18.2-4); Lakshman declines (3.18.9-12); she dashes at Sita (3.18.16-17); Ram speaks to Lakshman about disfiguring her (3.18.19-20); Lakshman cuts her nose and ears (3.18.21); she cries out and flees into the forest (3.18.22); she goes to Khara, who is in Janasthan with his band of demons (3.18.25); Khara sends fourteen demons (3.19.21); the fourteen fall to Ram's arrows (3.20.21-22); the sages speak of Khara's army as fourteen thousand (3.24.22-23; see also 3.33.12); Dushan and Khara are killed (3.26.24; 3.33.12); Surpanakha hurries to Lanka, a city ruled by Ravan, and tells him her misfortune among his ministers (3.32.3; 3.32.23-25). Only numbers used: 14 and 14,000. Wording: 'disfigure' is softened; no gore on screen; the insults in the text are not repeated; Sita is not blamed. Opinions are marked 'mere hisaab se'.",
+  "features": {
+    "frame0": true
+  },
+  "music": "brand/music/calm.wav",
+  "voice": {
+    "engine": "gemini_or_edge",
+    "name": "auto",
+    "fallback": "hi-IN-MadhurNeural"
+  },
+  "visual_tags": [
+    "ramayan"
+  ],
+  "lines": [
+    {
+      "say": "शूर्पणखा का गुस्सा कितनी दूर गया?",
+      "cap": "Surpanakha ka gussa kitni door gaya?",
+      "visual": "Frame 0 cover: route map card. A leaf hut at upper left with the gold dot on it; one gold dotted line runs from the hut through Janasthan to a fort on an island at lower right (Lanka). Labels Panchavati, Janasthan, Lanka. Card text: Ek gussa, kitni door? Mitra small, bottom left. The gold dot travels to Lanka on door.",
+      "beat_word": "door",
+      "scene": "room",
+      "cast": [],
+      "show": {
+        "kind": "rm_route_map"
+      },
+      "mood": "+4%"
+    },
+    {
+      "say": "पहला पड़ाव: पंचवटी की कुटिया। यहाँ रावण की बहन शूर्पणखा ने सीधे राम से शादी माँगी।",
+      "cap": "Pehla pada: Panchavati ki kutiya. Yahan Ravan ki behen Surpanakha ne seedha Ram se shaadi maangi.",
+      "visual": "Panchavati clearing with the leaf hut. Surpanakha walks in from the left to Ram at the hut and stops; her palm opens toward Ram on maangi. Strip across the top with Panchavati lit. Card text: Seedha shaadi maangi.",
+      "beat_word": "maangi",
+      "scene": "room",
+      "cast": [],
+      "show": {
+        "kind": "rm_hut_walk"
+      },
+      "mood": "+4%"
+    },
+    {
+      "say": "राम ने मुस्कुराकर कहा, मैं शादीशुदा हूँ। लक्ष्मण ने भी साफ़ मना कर दिया।",
+      "cap": "Ram ne muskurakar kaha, main shaadishuda hoon. Lakshman ne bhi saaf mana kar diya.",
+      "visual": "Two calm faces, large: Ram smiling, Lakshman steady. Lakshman shakes his head once on diya (about 0.8 s); Ram stays still. Card text: Main shaadishuda; Lakshman ne mana.",
+      "beat_word": "diya",
+      "scene": "room",
+      "cast": [],
+      "show": {
+        "kind": "rm_faces_no"
+      },
+      "mood": "+4%"
+    },
+    {
+      "say": "गुस्से में वह सीता की ओर झपटी, और राम ने लक्ष्मण से कहा, इसे सबक सिखाओ।",
+      "cap": "Gusse mein woh Sita ki taraf jhapti, aur Ram ne Lakshman se kaha ise sabak sikhao.",
+      "visual": "Surpanakha winds up, then lunges across the clearing toward Sita; Sita steps back calmly. Ram turns his open palm toward Lakshman on sikhao. Strip with Panchavati lit. Card text: Sabak sikhao. No close-ups, Sita is not pointed at.",
+      "beat_word": "sikhao",
+      "scene": "room",
+      "cast": [],
+      "show": {
+        "kind": "rm_lunge_sita"
+      },
+      "mood": "+4%"
+    },
+    {
+      "say": "लक्ष्मण ने उसकी नाक और कान काट दिए, और वह चिल्लाती हुई जंगल में भागी।",
+      "cap": "Lakshman ne uski naak aur kaan kaat diye, aur woh chillati hui jungle mein bhaagi.",
+      "visual": "Calm clearing. On kaat diye a sword flash at the far left edge: the cut is off-screen, no body, no wound. Leaves shake, then the picture cuts. Surpanakha runs from the centre into the trees on the left, cloth flying, one hand at her cheek. Card text: Jungle mein bhaagi.",
+      "beat_word": "bhaagi",
+      "scene": "room",
+      "cast": [],
+      "show": {
+        "kind": "rm_run_into_trees"
+      },
+      "mood": "+4%"
+    },
+    {
+      "say": "दूसरा पड़ाव: जनस्थान, जहाँ खर अपने राक्षसों के साथ रहता था। उसने चौदह राक्षस भेजे।",
+      "cap": "Doosra pada: Janasthan, jahan Khara apne rakshason ke saath rehta tha. Usne chaudah rakshas bheje.",
+      "visual": "Route band across the top with Janasthan lit. Khara sits on a stone and lifts a hand on bheje. Fourteen small dark silhouettes stand one by one and march along the band. Card text: Janasthan: Khara; Chaudah rakshas bheje.",
+      "beat_word": "bheje",
+      "scene": "room",
+      "cast": [],
+      "show": {
+        "kind": "rm_janasthan_march"
+      },
+      "mood": "+4%"
+    },
+    {
+      "say": "वे चौदह भी राम के तीरों से मारे गए, फिर चौदह हज़ार की सेना आई। और खर व दूषण भी मारे गए।",
+      "cap": "Woh chaudah bhi Ram ke teeron se maare gaye, phir chaudah hazaar ki sena aayi. Aur Khara aur Dushan bhi maare gaye.",
+      "visual": "The fourteen fall one by one, arrows stuck upright, no blood. On aayi a dense crowd rises behind them. On bhi maare gaye two larger dark silhouettes, labelled Khara and Dushan, drop with a squash-fall and lie still. Card text: Chaudah hazaar; Khara, Dushan maare gaye.",
+      "beat_word": "gaye",
+      "scene": "room",
+      "cast": [],
+      "show": {
+        "kind": "rm_fallen_army"
+      },
+      "mood": "+4%"
+    },
+    {
+      "say": "तीसरा पड़ाव: लंका, जहाँ रावण उसका भाई था। वहाँ शूर्पणखा ने दरबार में अपनी हालत सुनाई।",
+      "cap": "Teesra pada: Lanka, jahan Ravan uska bhai tha. Wahan Surpanakha ne darbaar mein apni haalat sunayi.",
+      "visual": "Ravan's court in Lanka: Ravan seated on a throne with one helmet shape, ministers in a half ring. Surpanakha at the left third, one hand raised, speaking on sunayi; the ministers turn toward her. Strip with Lanka lit. Card text: Lanka: Ravan ka darbaar.",
+      "beat_word": "sunayi",
+      "scene": "room",
+      "cast": [],
+      "show": {
+        "kind": "rm_lanka_court"
+      },
+      "mood": "+4%"
+    },
+    {
+      "say": "कुटिया से लंका तक, गुस्सा बहुत दूर गया। मेरे हिसाब से, कीमत उसने खुद चुकाई।",
+      "cap": "Kutiya se Lanka tak, gussa bahut door gaya. Mere hisaab se, keemat usne khud chukayi.",
+      "visual": "Route map end state: the gold line glows from the hut to Lanka (the cause); the hut dot dims on chukayi (the effect). Mitra opens a palm on the opinion. Card text: Mere hisaab se; Keemat usne khud chukayi.",
+      "beat_word": "chukayi",
+      "scene": "room",
+      "cast": [],
+      "show": {
+        "kind": "rm_route_end"
+      },
+      "mood": "+4%"
+    },
+    {
+      "say": "रोज़ एक मिनट। कल से बेहतर।",
+      "cap": "Roz 1 minute. Kal se behtar.",
+      "visual": "Shared end card over the leaf hut at dusk, lamp lit, Mitra waves. No bespoke layout (shared EndCard). Hut kept clear of the EndCard block.",
+      "beat_word": "behtar",
+      "scene": "sunrise",
+      "cast": [],
+      "show": {
+        "kind": "rm_hut_dusk"
+      },
+      "mood": "+32%"
+    }
+  ],
+  "engine": "epic-mini"
+}

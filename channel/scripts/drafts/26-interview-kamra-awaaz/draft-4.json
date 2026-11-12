@@ -1,0 +1,69 @@
+{
+ "id": "26-interview-kamra-awaaz",
+ "draft": 4,
+ "angle": "before and after",
+ "hook_type": "promise",
+ "hook_alt": [
+  "Interview mein aap kaise dikhte aur sunayi dete hain?",
+  "Interview mein pehle kamra aur awaaz bolte hain."
+ ],
+ "title": "Interview wala kamra: pehle aur baad mein, 3 badlav 🎤",
+ "topic": "career",
+ "goal": "none",
+ "cta": "",
+ "idea": "Idea R4 (ideas/bank.md, research-2026-10-31.md item C): online interview mein kamra aur awaaz, a 3 minute checklist. Search phrases 'interview tips hindi', 'online interview tips' [S] (audience-bank.md, list 3 item 10). Different angle from video 02 (AI interview rehearsal). Our own words.",
+ "facts": "No statistics. 'Teen minute' and 'teen cheezein' are the size of our own checklist, not a measured number. The tips (camera at eye level, light in front of the face, quiet room with earphones) are common video-call advice, worded as opinion ('mere hisaab se', 'shayad', 'aksar'); not verified against a named source in this run. No claim about what interviewers or companies decide. Scenes are made-up everyday examples, not real cases.",
+ "features": {
+  "frame0": true
+ },
+ "lines": [
+  {
+   "say": "तीन छोटे बदलाव, और आपका इंटरव्यू वाला कमरा बदल जाएगा।",
+   "cap": "Teen chhote badlav, aur aapka interview wala kamra badal jayega.",
+   "visual": "A split picture, a messy low-angle desk on the left and a tidy raised-laptop desk on the right, a title strip above.",
+   "beat_word": "badlav"
+  },
+  {
+   "say": "पहले: लैपटॉप झुका हुआ, पीछे खिड़की, माइक दूर, कमरे में गूँज।",
+   "cap": "Pehle: laptop jhuka hua, peeche khidki, mic door, kamre mein goonj.",
+   "visual": "A tilted laptop, a bright window behind, a far-off mic and wavy echo lines on bare walls.",
+   "beat_word": "goonj"
+  },
+  {
+   "say": "सामने वाले को शायद आप नीचे से और धुंधले दिखते हैं।",
+   "cap": "Samne wale ko shayad aap neeche se aur dhundhle dikhte hain.",
+   "visual": "The call screen from the interviewer's side showing a dim face seen from below.",
+   "beat_word": "dhundhle"
+  },
+  {
+   "say": "बदलाव एक: लैपटॉप किताबों पर, लेंस आँखों के बराबर।",
+   "cap": "Badlav ek: laptop kitaabon par, lens aankhon ke barabar.",
+   "visual": "The laptop on a stack of books with the lens level with the eyes, a tick for change one.",
+   "beat_word": "kitaabon"
+  },
+  {
+   "say": "बदलाव दो: लैंप या खिड़की चेहरे के सामने।",
+   "cap": "Badlav do: lamp ya khidki chehre ke saamne.",
+   "visual": "A lamp placed in front of the face, window moved aside, a tick for change two.",
+   "beat_word": "lamp"
+  },
+  {
+   "say": "बदलाव तीन: इयरफ़ोन लगाइए, और आवाज़ एक बार सुन लीजिए।",
+   "cap": "Badlav teen: earphone lagaiye, aur awaaz ek baar sun lijiye.",
+   "visual": "Earphones and a quiet room door closed, clean sound line, a tick for change three.",
+   "beat_word": "earphone"
+  },
+  {
+   "say": "अब वही आप हैं: सीधी नज़र, साफ़ चेहरा, साफ़ आवाज़।",
+   "cap": "Ab wahi aap hain: seedhi nazar, saaf chehra, saaf awaaz.",
+   "visual": "The same person on the call, now straight, bright and clear, the tidy desk behind.",
+   "beat_word": "saaf"
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "Sunrise end card with a small laptop and a desk lamp, quiet and finished.",
+   "beat_word": "behtar"
+  }
+ ]
+}

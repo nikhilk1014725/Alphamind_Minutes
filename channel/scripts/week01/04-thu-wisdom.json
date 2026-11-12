@@ -1,0 +1,187 @@
+{
+  "id": "04-thu-wisdom",
+  "title": "Gita 2.47: Result Ki Tension Chhodo",
+  "topic": "wisdom",
+  "idea": "Bhagavad Gita 2.47 applied to everyday work and exams",
+  "facts": "Verse text and meaning from https://www.holy-bhagavad-gita.org/chapter/2/verse/47 : कर्मण्येवाधिकारस्ते मा फलेषु कदाचन । मा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि ॥ - right to action only, never to its fruits; do not be attached to inaction. Spoken by Shri Krishna to Arjun.",
+  "music": "brand/music/calm.wav",
+  "voice": {
+    "engine": "edge",
+    "name": "hi-IN-MadhurNeural"
+  },
+  "lines": [
+    {
+      "say": "Result की tension में, काम ही नहीं हो पाता?",
+      "cap": "Result ki tension mein, kaam hi nahi ho paata?",
+      "scene": "room",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "worry_mind"
+      },
+      "mood": "+8%",
+      "visual": "A worried head with swirling thoughts and word bubbles like Result and Kya hoga."
+    },
+    {
+      "say": "भगवद् गीता में, श्रीकृष्ण अर्जुन से कहते हैं।",
+      "cap": "Bhagavad Gita mein, Shri Krishna Arjun se kehte hain.",
+      "scene": "kurukshetra",
+      "cast": [
+        "krishna",
+        "arjuna"
+      ],
+      "show": {
+        "kind": "none"
+      },
+      "mood": "-2%",
+      "visual": "Existing topic card."
+    },
+    {
+      "say": "कर्मण्येवाधिकारस्ते, मा फलेषु कदाचन।",
+      "cap": "Karmanye vadhikaraste, ma phaleshu kadachana.",
+      "scene": "kurukshetra",
+      "cast": [
+        "krishna",
+        "arjuna"
+      ],
+      "show": {
+        "kind": "verse",
+        "items": [
+          "Karmanye vadhikaraste ma phaleshu kadachana.",
+          "Ma karma-phala-hetur bhur ma te sango 'stv akarmani."
+        ],
+        "highlight": 0
+      },
+      "mood": "-10%",
+      "visual": "Existing topic card."
+    },
+    {
+      "say": "मतलब, आपका हक़ सिर्फ़ अपने कर्म पर है, उसके फल पर नहीं।",
+      "cap": "Matlab, aapka haq sirf apne karm par hai, uske phal par nahi.",
+      "scene": "kurukshetra",
+      "cast": [
+        "krishna",
+        "arjuna"
+      ],
+      "show": {
+        "kind": "karm_phal",
+        "items": [
+          "Phal",
+          "Karm"
+        ]
+      },
+      "mood": "+0%",
+      "visual": "A fruit floating away on one side, a hand tool working on the other."
+    },
+    {
+      "say": "Exam का result, आपके हाथ में नहीं।",
+      "cap": "Exam ka result, aapke haath mein nahi.",
+      "scene": "room",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "result_sheet",
+        "items": [
+          "Exam result"
+        ]
+      },
+      "mood": "+4%",
+      "visual": "An exam result sheet locked behind glass, out of reach."
+    },
+    {
+      "say": "पर आज की दो घंटे की पढ़ाई, पूरी तरह आपके हाथ में है।",
+      "cap": "Par aaj ki 2 ghante ki padhai, poori tarah aapke haath mein hai.",
+      "scene": "room",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "study_desk",
+        "items": [
+          "Exam result",
+          "Aaj ki padhai"
+        ]
+      },
+      "mood": "+4%",
+      "visual": "A study desk with a lamp, a book and a clock: today's study."
+    },
+    {
+      "say": "और इसी श्लोक की अगली line कहती है, काम छोड़ देना भी रास्ता नहीं।",
+      "cap": "Aur isi shlok ki agli line kehti hai, kaam chhod dena bhi raasta nahi.",
+      "scene": "kurukshetra",
+      "cast": [
+        "krishna",
+        "arjuna"
+      ],
+      "show": {
+        "kind": "verse",
+        "items": [
+          "Karmanye vadhikaraste ma phaleshu kadachana.",
+          "Ma karma-phala-hetur bhur ma te sango 'stv akarmani."
+        ],
+        "highlight": 1
+      },
+      "mood": "+2%",
+      "visual": "Existing topic card."
+    },
+    {
+      "say": "तो डर को side में रखिए, और पूरा ध्यान काम पर लगाइए।",
+      "cap": "To darr ko side mein rakhiye, aur poora dhyaan kaam par lagaiye.",
+      "scene": "city",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "arrow_target"
+      },
+      "mood": "+6%",
+      "visual": "An arrow flying to a bullseye target: full focus on the work."
+    },
+    {
+      "say": "फल की चिंता कम होगी, तो काम अपने आप बेहतर होगा।",
+      "cap": "Phal ki chinta kam hogi, to kaam apne aap behtar hoga.",
+      "scene": "city",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "weight_off"
+      },
+      "mood": "+4%",
+      "visual": "A heavy worry weight falling off a bar while the work block rises."
+    },
+    {
+      "say": "आज बस इतना सोचिए। मेरे हाथ में अभी क्या है?",
+      "cap": "Aaj bas itna sochiye. Mere haath mein abhi kya hai?",
+      "scene": "room",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "open_hands",
+        "text": "Mere haath mein abhi kya hai?"
+      },
+      "mood": "+0%",
+      "visual": "Two open hands with sparkles under the question."
+    },
+    {
+      "say": "रोज़ एक मिनट। कल से बेहतर।",
+      "cap": "Roz 1 minute. Kal se behtar.",
+      "scene": "sunrise",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "endcard"
+      },
+      "mood": "+22%",
+      "visual": "End card."
+    }
+  ],
+  "visual_tags": [
+    "gita",
+    "wisdom"
+  ]
+}

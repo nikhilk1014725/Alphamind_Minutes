@@ -1,0 +1,62 @@
+[
+ {
+  "file": "/Users/nikhilkumar/Projects/AplhaMinds/channel/scripts/drafts/38-chhath-usha-arghya/draft-1.json",
+  "draft": 1,
+  "angle": "everyday scene",
+  "hook_type": "question",
+  "words": 72,
+  "lines": 8,
+  "blockers": 0,
+  "warns": 0,
+  "findings": [],
+  "auto_ok": true
+ },
+ {
+  "file": "/Users/nikhilkumar/Projects/AplhaMinds/channel/scripts/drafts/38-chhath-usha-arghya/draft-2.json",
+  "draft": 2,
+  "angle": "myth versus what is true",
+  "hook_type": "question",
+  "words": 64,
+  "lines": 8,
+  "blockers": 0,
+  "warns": 0,
+  "findings": [],
+  "auto_ok": true
+ },
+ {
+  "file": "/Users/nikhilkumar/Projects/AplhaMinds/channel/scripts/drafts/38-chhath-usha-arghya/draft-3.json",
+  "draft": 3,
+  "angle": "three small steps",
+  "hook_type": "question",
+  "words": 67,
+  "lines": 9,
+  "blockers": 0,
+  "warns": 0,
+  "findings": [],
+  "auto_ok": true
+ },
+ {
+  "file": "/Users/nikhilkumar/Projects/AplhaMinds/channel/scripts/drafts/38-chhath-usha-arghya/draft-4.json",
+  "draft": 4,
+  "angle": "before and after",
+  "hook_type": "question",
+  "words": 74,
+  "lines": 8,
+  "blockers": 0,
+  "warns": 0,
+  "findings": [],
+  "auto_ok": true
+ },
+ {
+  "file": "/Users/nikhilkumar/Projects/AplhaMinds/channel/scripts/drafts/38-chhath-usha-arghya/draft-5.json",
+  "draft": 5,
+  "angle": "one question, answered step by step",
+  "hook_type": "question",
+  "words": 66,
+  "lines": 8,
+  "blockers": 0,
+  "warns": 0,
+  "findings": [],
+  "auto_ok": true
+ }
+]

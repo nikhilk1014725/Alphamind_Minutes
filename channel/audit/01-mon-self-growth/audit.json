@@ -1,0 +1,76 @@
+{
+ "id": "01-mon-self-growth",
+ "video": "/Users/nikhilkumar/Projects/AplhaMinds/channel/out/week01/01 - 2 Minute Rule v4.mp4",
+ "audited_at": "2026-11-02 13:49:22",
+ "render_mtime": 1793352648.636166,
+ "facts": {
+  "duration": 43.44,
+  "lufs": -16.1,
+  "true_peak": -4.3,
+  "closing_chars_per_s": 15.67,
+  "median_chars_per_s": 13.21,
+  "features": {},
+  "frame0_fill": 0.289,
+  "line0_fill": 0.255,
+  "pop_scan": {
+   "events": 16,
+   "unexplained": 4,
+   "last_frame_jump": true
+  }
+ },
+ "sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/01-mon-self-growth/sheet.jpg",
+ "beats_sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/01-mon-self-growth/beats.jpg",
+ "nudges": 2,
+ "frame_review": "done",
+ "verdict": "PASS",
+ "issues": [
+  {
+   "severity": "warn",
+   "check": "cover",
+   "fix": "script",
+   "time": 0.0,
+   "line": 0,
+   "message": "features.frame0 is off. New videos set `\"features\": {\"frame0\": true}` so frame 0 shows the premise as the Instagram cover (PRINCIPLES 16)."
+  },
+  {
+   "severity": "warn",
+   "check": "last-frame",
+   "fix": "render",
+   "time": 43.4,
+   "line": null,
+   "message": "Hard jump on the last frame (change 115.9, 1609.9x local median at 43.4s). The Short should end on a held frame or one that loops back to frame 0, not a cut. Check the last frame in beats.jpg."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 17.533333,
+   "line": null,
+   "message": "Unexplained sudden change at 17.53-17.53s (change 2.8, 20.2x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 01-mon-self-growth`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 19.966667,
+   "line": null,
+   "message": "Unexplained sudden change at 19.97-19.97s (change 2.5, 11.2x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 01-mon-self-growth`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 31.966667,
+   "line": null,
+   "message": "Unexplained sudden change at 31.97-32.57s (change 14.0, 17.9x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 01-mon-self-growth`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 35.133333,
+   "line": null,
+   "message": "Unexplained sudden change at 35.13-35.13s (change 2.8, 16.9x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 01-mon-self-growth`."
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "id": "36-chhath-kharna",
+ "title": "Kharna 14 Nov: kheer ke teen kadam",
+ "topic": "wisdom",
+ "features": {
+  "frame0": true
+ },
+ "voice_engine": "gemini",
+ "pops": [],
+ "duration": 30.722,
+ "lines": [
+  {
+   "say": "खरना की खीर सबसे पहले किसे मिलती है?",
+   "cap": "Kharna ki kheer sabse pehle kise milti hai?",
+   "visual": "Frame 0 premise: finished picture, a steel KheerPot on a clay stove with a stack of rotis and a low setting sun behind; three outlined numbered tiles 1 2 3 across the bottom (unlit). Text band: Teen kadam. Narrator bottom-right, question hand on 'pehle'.",
+   "beat_word": "pehle",
+   "scene": "sky",
+   "cast": [],
+   "show": {
+    "kind": "ck_premise_pot"
+   },
+   "mood": "+4%",
+   "i": 0,
+   "start": 0.35,
+   "end": 3.094,
+   "next": 3.514
+  },
+  {
+   "say": "कदम एक: अक्सर मिट्टी के चूल्हे पर दूध, चावल और गुड़।",
+   "cap": "Kadam ek: aksar mitti ke chulhe par doodh, chawal aur gur.",
+   "visual": "Tile 1 lit: milk, rice and gur stream into the KheerPot one by one from above; the pot fills to the rim. Narrator on the left edge, nods as the gur drops.",
+   "beat_word": "gur",
+   "scene": "sky",
+   "cast": [],
+   "show": {
+    "kind": "ck_pot_fill"
+   },
+   "mood": "+4%",
+   "i": 1,
+   "start": 3.514,
+   "end": 8.029,
+   "next": 8.249
+  },
+  {
+   "say": "आम की लकड़ी पर पकती है, अमूमन बिना नमक की रोटी के साथ।",
+   "cap": "Aam ki lakdi par pakti hai, amooman bina namak ki roti ke saath.",
+   "visual": "Side view, macro: low flame between mango-wood sticks under the KheerPot, steam wisp; a plain roti puffs on a griddle at the right; a small crossed-out salt pinch on 'namak'.",
+   "beat_word": "namak",
+   "scene": "sky",
+   "cast": [],
+   "show": {
+    "kind": "ck_flame_macro"
+   },
+   "mood": "+4%",
+   "i": 2,
+   "start": 8.249,
+   "end": 12.168,
+   "next": 12.388
+  },
+  {
+   "say": "कदम दो: पहले सूरज को चढ़ाते हैं।",
+   "cap": "Kadam do: pehle suraj ko chadhate hain.",
+   "visual": "Low-angle wide: two hands lift a plate of kheer toward the big low setting sun; sun rays pulse on 'suraj'; tile 2 lights.",
+   "beat_word": "suraj",
+   "scene": "sky",
+   "cast": [],
+   "show": {
+    "kind": "ck_sun_lift"
+   },
+   "mood": "+4%",
+   "i": 3,
+   "start": 12.388,
+   "end": 14.904,
+   "next": 15.244
+  },
+  {
+   "say": "फिर व्रती शांति से पहला निवाला लेती हैं, ऐसा माना जाता है।",
+   "cap": "Phir vrati shaanti se pehla niwala leti hain, aisa maana jaata hai.",
+   "visual": "Macro: a woman's face and one hand at a dim quiet corner, spoon at her lips, eyes closed; the KheerPot sits small beside her with one scoop gone. Narrator absent on this line (the picture is the quiet beat).",
+   "beat_word": "niwala",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "ck_first_bite"
+   },
+   "mood": "+4%",
+   "i": 4,
+   "start": 15.244,
+   "end": 19.432,
+   "next": 19.772
+  },
+  {
+   "say": "कदम तीन: बचा प्रसाद परिवार और पड़ोस में बँटता है।",
+   "cap": "Kadam teen: bacha prasad parivaar aur pados mein bantta hai.",
+   "visual": "Plan view from above: a courtyard and a gate; small leaf bowls travel in arcs from the pot across the gate line to neighbour hands; tile 3 lights on 'pados'. Narrator bottom-left, open palm toward the gate.",
+   "beat_word": "pados",
+   "scene": "sky",
+   "cast": [],
+   "show": {
+    "kind": "ck_gate_plan"
+   },
+   "mood": "+4%",
+   "i": 5,
+   "start": 19.772,
+   "end": 23.481,
+   "next": 23.701
+  },
+  {
+   "say": "यह दिन है खरना, चौदह नवंबर, शनिवार।",
+   "cap": "Yeh din hai Kharna, 14 November, Saturday.",
+   "visual": "Tear-off calendar page, huge '14' with 'Nov, Saturday' under it; the page peels on 'Saturday'; a small steaming KheerPot sits at its foot on a dusk courtyard strip; date pill CK36_DATE. Narrator bottom-right points up at the date.",
+   "beat_word": "Saturday",
+   "scene": "sky",
+   "cast": [],
+   "show": {
+    "kind": "ck_date_calendar"
+   },
+   "mood": "+4%",
+   "i": 6,
+   "start": 23.701,
+   "end": 27.035,
+   "next": 27.255
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "Four day tiles in a row, Din 2 lit gold with a tiny KheerPot icon, a clay-stove glow behind; shared end card on top, unchanged.",
+   "beat_word": "behtar",
+   "scene": "sky",
+   "cast": [],
+   "show": {
+    "kind": "ck_day_tiles_end"
+   },
+   "mood": "+22%",
+   "i": 7,
+   "start": 27.255,
+   "end": 29.822,
+   "next": 30.722
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+[
+ {
+  "file": "/Users/nikhilkumar/Projects/AplhaMinds/channel/scripts/drafts/41-salim-ali-parinde/draft-1.json",
+  "draft": 1,
+  "angle": "everyday scene",
+  "hook_type": "claim",
+  "words": 73,
+  "lines": 8,
+  "blockers": 0,
+  "warns": 0,
+  "findings": [],
+  "auto_ok": true
+ },
+ {
+  "file": "/Users/nikhilkumar/Projects/AplhaMinds/channel/scripts/drafts/41-salim-ali-parinde/draft-2.json",
+  "draft": 2,
+  "angle": "myth versus what is true",
+  "hook_type": "claim",
+  "words": 74,
+  "lines": 8,
+  "blockers": 0,
+  "warns": 0,
+  "findings": [],
+  "auto_ok": true
+ },
+ {
+  "file": "/Users/nikhilkumar/Projects/AplhaMinds/channel/scripts/drafts/41-salim-ali-parinde/draft-3.json",
+  "draft": 3,
+  "angle": "three small steps",
+  "hook_type": "claim",
+  "words": 74,
+  "lines": 7,
+  "blockers": 0,
+  "warns": 0,
+  "findings": [],
+  "auto_ok": true
+ }
+]

@@ -1,0 +1,69 @@
+{
+  "id": "38-chhath-usha-arghya",
+  "draft": 2,
+  "angle": "myth versus what is true",
+  "hook_type": "question",
+  "hook_alt": [
+    "Chauthe din ka vrat shaam ko nahin, subah ko khulta hai.",
+    "Chhath ka chautha din: vrat kab khulta hai, ek saaf jawab."
+  ],
+  "title": "Chhath din 4: vrat shaam ko nahin khulta",
+  "topic": "wisdom",
+  "goal": "none",
+  "cta": "",
+  "idea": "Myth versus truth, using the four-day sequence and the day 2 break as the contrast (topic approved in chat 2026-11-03). Angle: myth versus what is true.",
+  "facts": "Sahapedia (https://www.sahapedia.org/chhath-puja, read 2026-11-03): day 4 is the Usha arghya, the morning offering to the rising sun; the fast is broken only after this puja. Day 2: women fast all day and break it after sunset (the page calls the day 2 rite lohanda). Day 1: a dip in a river or pond in the morning. Owner-supplied list (source not named; not verified from an official page): Day 4 Usha Arghya and Parana, Monday 16 November 2026: offerings to the rising sun at dawn, followed by breaking the fast. Numbers used: 2 (day 2), 4 (day 4), 16 and 2026 (16 November 2026, Monday, from the owner-supplied list only). Plain word meanings, not sourced: arghya = offering to the sun, parana = breaking the fast, Usha = dawn. 'Manyata hai' marks the belief that every day breaks the fast the same way; it is an opinion, not a sourced claim. No health claim, no origin story, no verse, no quote, no other number. Soop, ghat and riverside scenes are visual only.",
+  "features": {
+    "frame0": true
+  },
+  "lines": [
+    {
+      "say": "छठ के चौथे दिन भी क्या व्रत शाम को खुलता है?",
+      "cap": "Kya chauthe din ka vrat bhi shaam ko khulta hai?",
+      "visual": "Frame 0 premise: split frame; left half labelled 'Din 2' with a dusk sun on the water; right half labelled 'Din 4' with a dawn sun over the river; a question mark over the seam. Text: Shaam ya subah?",
+      "beat_word": "shaam"
+    },
+    {
+      "say": "मान्यता है कि सब दिनों का व्रत एक जैसा खुलता है।",
+      "cap": "Manyata hai: sab din ka vrat ek jaisa khulta hai.",
+      "visual": "Ink card: one sun icon stamped over all four day tiles, drawn as a speech bubble and then crossed out; the four tiles stay visible under the cross. Text: Manyata.",
+      "beat_word": "jaisa"
+    },
+    {
+      "say": "सच यह है: दूसरे दिन का व्रत सूर्यास्त के बाद खुलता है।",
+      "cap": "Sach: Din 2 ka vrat sunset ke baad khulta hai.",
+      "visual": "Dusk river, sun touching the water line; a brass lamp lights on the step on the beat; tile 'Din 2' lit. Text: Din 2: shaam.",
+      "beat_word": "sunset"
+    },
+    {
+      "say": "चौथे दिन का पारण उषा अर्घ्य के बाद होता है।",
+      "cap": "Din 4 ka parana alag hai: Usha arghya ke baad.",
+      "visual": "Dawn river, sun clearing the line; tile 'Din 4' lit with an arghya ring; a parana plate set on the step. Text: Din 4: subah.",
+      "beat_word": "alag"
+    },
+    {
+      "say": "यानी उगते सूरज को अर्घ्य, सुबह के समय, फिर पारण।",
+      "cap": "Subah, ugte suraj ko arghya, phir parana.",
+      "visual": "Wide dawn: sun rising from the river line, the soop lifted on the beat; the family seated on the steps behind it.",
+      "beat_word": "phir"
+    },
+    {
+      "say": "इसलिए जवाब: शाम नहीं, सुबह।",
+      "cap": "Isliye jawab: shaam nahin, subah.",
+      "visual": "Big type: 'Shaam nahin' crossed out in ink; 'Subah' underlined in gold; sun above the river.",
+      "beat_word": "subah"
+    },
+    {
+      "say": "सोमवार, सोलह नवंबर, यही चौथा दिन है।",
+      "cap": "Date: Monday, 16 November, Din 4.",
+      "visual": "Calendar strip with 16 Nov and Monday circled; tile 'Din 4' beside it.",
+      "beat_word": "Monday"
+    },
+    {
+      "say": "रोज़ एक मिनट। कल से बेहतर।",
+      "cap": "Roz 1 minute. Kal se behtar.",
+      "visual": "Four day tiles in a row, day 4 lit, full sun over the river; shared end card on top, unchanged.",
+      "beat_word": "behtar"
+    }
+  ]
+}

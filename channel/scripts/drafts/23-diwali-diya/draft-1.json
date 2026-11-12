@@ -1,0 +1,66 @@
+{
+ "id": "23-diwali-diya",
+ "draft": 1,
+ "angle": "everyday scene: Dadi lights the first diya at the door",
+ "hook_type": "claim",
+ "hook_alt": [
+  "Diwali par pehla diya darwaaze par hi kyun rakha jaata hai?",
+  "Is Diwali ek diye se kisi ka ghar roshan kijiye."
+ ],
+ "title": "Diwali Diya Kyun: Is Baar Ek Chhota Kaam",
+ "topic": "wisdom",
+ "goal": "none",
+ "cta": "",
+ "idea": "Why the diya at Diwali, as tradition, seen through one family doorway, plus one small action (research-2026-11-01 row 4, our words).",
+ "facts": "No numbers, no date on screen (Diwali 2026 is 8 Nov per most panchang sources; no government list found, so lines say 'is Diwali'). Belief 1, worded 'maana jaata hai': diyas are lit on the new-moon (amavasya) night of Diwali to invite / welcome Lakshmi and help her find the way into homes (Britannica 'Diwali' print article https://www.britannica.com/print/article/166786; Al Jazeera 2023-11-11 rituals explainer). Belief 2, worded 'kaha jaata hai': the lamp stands for light winning over darkness (Royal Ontario Museum blog 'Good Over Evil: Diwali, Festival of Lights'; Wikipedia 'Diya (lamp)'). Read from web search snippets 2026-11-01, full pages not opened (Britannica returned 403). Practice varies by region and community. No history or science claim, no Ramayana story, no religion comparison, no firecracker or pollution claim, no quote or scripture. The small action at the end is our own suggestion (opinion), not part of the tradition. Family scenes are made-up everyday examples, not real people.",
+ "lines": [
+  {
+   "say": "एक छोटा सा दिया, पर इसका काम सिर्फ़ रोशनी नहीं।",
+   "cap": "Ek chhota sa diya, par iska kaam sirf roshni nahi.",
+   "visual": "One small clay diya on a dark floor, its flame just catching.",
+   "beat_word": "roshni"
+  },
+  {
+   "say": "दिवाली की शाम, दादी पहला दिया दरवाज़े पर रखती हैं।",
+   "cap": "Diwali ki shaam, Dadi pehla diya darwaaze par rakhti hain.",
+   "visual": "An old woman in a saree bending to place a lit diya on the doorstep of a dark house.",
+   "beat_word": "darwaaze"
+  },
+  {
+   "say": "माना जाता है, रोशनी देखकर लक्ष्मी जी घर आती हैं।",
+   "cap": "Maana jaata hai, roshni dekhkar Lakshmi ji ghar aati hain.",
+   "visual": "The dark doorway turning warm gold as the light spreads in; soft lotus pattern on the threshold.",
+   "beat_word": "aati"
+  },
+  {
+   "say": "इसलिए हर कोने में दिया रखने की परंपरा है।",
+   "cap": "Isliye har kone mein diya rakhne ki parampara hai.",
+   "visual": "Diyas appearing one by one in the corners of a small home: window, stairs, kitchen shelf.",
+   "beat_word": "parampara"
+  },
+  {
+   "say": "और कहा जाता है, दिया अंधेरे पर रोशनी की जीत है।",
+   "cap": "Aur kaha jaata hai, diya andhere par roshni ki jeet hai.",
+   "visual": "A wall of darkness pushed back by a single flame, the light winning the frame.",
+   "beat_word": "jeet"
+  },
+  {
+   "say": "इस दिवाली एक छोटा काम: एक दिया ज़्यादा जलाइए।",
+   "cap": "Is Diwali ek chhota kaam: ek diya zyada jalaiye.",
+   "visual": "Two hands lighting one extra diya from the first one.",
+   "beat_word": "zyada"
+  },
+  {
+   "say": "वो दिया उस पड़ोसी को दीजिए, जो अकेले रहते हैं।",
+   "cap": "Woh diya us padosi ko dijiye, jo akele rehte hain.",
+   "visual": "A child carrying the extra diya across the lane to an elderly neighbour's dark door; it turns warm.",
+   "beat_word": "akele"
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "End card.",
+   "beat_word": "behtar"
+  }
+ ]
+}

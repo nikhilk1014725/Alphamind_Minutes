@@ -1,0 +1,36 @@
+{
+ "id": "15-fri-ai-levels",
+ "video": "/Users/nikhilkumar/Projects/AplhaMinds/channel/out/week03/15 - AI Seekhna Hai Paanch Level v2.mp4",
+ "audited_at": "2026-11-02 13:49:46",
+ "render_mtime": 1793378151.545156,
+ "facts": {
+  "duration": 29.27,
+  "lufs": -16.2,
+  "true_peak": -4.2,
+  "closing_chars_per_s": 15.67,
+  "median_chars_per_s": 13.08,
+  "features": {},
+  "frame0_fill": 0.13,
+  "line0_fill": 0.45,
+  "pop_scan": {
+   "events": 8,
+   "unexplained": 0,
+   "last_frame_jump": false
+  }
+ },
+ "sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/15-fri-ai-levels/sheet.jpg",
+ "beats_sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/15-fri-ai-levels/beats.jpg",
+ "nudges": 0,
+ "frame_review": "done",
+ "verdict": "PASS",
+ "issues": [
+  {
+   "severity": "warn",
+   "check": "cover",
+   "fix": "script",
+   "time": 0.0,
+   "line": 0,
+   "message": "features.frame0 is off. New videos set `\"features\": {\"frame0\": true}` so frame 0 shows the premise as the Instagram cover (PRINCIPLES 16)."
+  }
+ ]
+}

@@ -1,0 +1,173 @@
+{
+ "id": "30-sita-agni-pariksha",
+ "title": "Sita ne aag mein kadam kyun rakha? Valmiki ka jawab",
+ "topic": "ramayan",
+ "features": {
+  "frame0": true
+ },
+ "voice_engine": "gemini",
+ "pops": [],
+ "duration": 66.956,
+ "lines": [
+  {
+   "say": "सीता ने आग में कदम क्यों रखा?",
+   "cap": "Sita ne aag mein kadam kyun rakha?",
+   "visual": "Frame 0 cover (plan, Copper Rose dusk): Sita calm, front-left, palms joined, facing the unlit pyre (centre-right) in a Lanka courtyard; far crowd of faceless silhouettes; plaque 'Aag ka imtihan'; caption tablet shows 'Sita ne aag mein'. Card text: Aag ka imtihan.",
+   "beat_word": "kyun",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 0,
+   "start": 0.35,
+   "end": 2.237,
+   "next": 2.657
+  },
+  {
+   "say": "रावण के हारने पर युद्ध समाप्त हुआ, और सीता सिर झुकाए राम के सामने खड़ी थीं।",
+   "cap": "Ravan ke haarne par yuddh samapt hua, aur Sita sir jhukaye Ram ke saamne khadi thi.",
+   "visual": "Sita half-length in the centre, head lowered in respect, chin level, after the war; Ram cropped at the left edge (sash and armlet only). Plaque: Lanka. Card text: Yuddh ke baad.",
+   "beat_word": "khadi",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 1,
+   "start": 2.657,
+   "end": 8.411,
+   "next": 8.631
+  },
+  {
+   "say": "वाल्मीकि के अनुसार, वानरों और राक्षसों के बीच राम ने कहा, चरित्र पर शक है, मैं उन्हें वापस नहीं ले सकता।",
+   "cap": "Valmiki ke anusaar, vanaron aur rakshason ke beech Ram ne kaha, charitra par shak hai, main unhe waapas nahi le sakta.",
+   "visual": "Two panels: Sita steady and calm on the left, eyes on Ram; Ram on the right turned away with doubt, quiet, hands low, no raised palm; a stone pillar between. Card text: Valmiki ke anusaar.",
+   "beat_word": "shak",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 2,
+   "start": 8.631,
+   "end": 16.754,
+   "next": 16.974
+  },
+  {
+   "say": "सीता रो पड़ीं, पर राम से बोलीं, मैं लाचार थी, मेरा मन आपके पास ही रहा।",
+   "cap": "Sita ro padi, par Ram se boli, main laachar thi, mera mann aapke paas hi raha.",
+   "visual": "Sita in one cusped arch, half-length, a tear on her cheek on 'ro padi', chin level, right hand on her chest; no glow on her. Card text: Mann aapke paas.",
+   "beat_word": "raha",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 3,
+   "start": 16.974,
+   "end": 23.293,
+   "next": 23.513
+  },
+  {
+   "say": "फिर उन्होंने लक्ष्मण से चिता बनवाने को कहा, राम की परिक्रमा की, और अग्नि, सूर्य और वायु को साक्षी बुलाया।",
+   "cap": "Phir unhone Lakshman se chita banwane ko kaha, Ram ki parikrama ki, aur Agni, Surya aur Vayu ko saakshi bulaya.",
+   "visual": "Lakshman stacks wood, looks to Ram. Sita walks once round Ram, then raises both hands to three small symbols: flame, sun, wind. Card text: Teen saakshi.",
+   "beat_word": "bulaya",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 4,
+   "start": 23.513,
+   "end": 31.083,
+   "next": 31.303
+  },
+  {
+   "say": "वे चिता की ओर बढ़ीं, बिना एक पल रुके, सबके सामने अग्नि में उतर गईं।",
+   "cap": "Woh chita ki or badhi, bina ek pal ruke, sabke saamne agni mein utar gayi.",
+   "visual": "Sita walks straight to the unlit pyre and steps to its rim; the flame rises in front of her and closes; no body in the fire. Lakshman right of the pit, Ram back-left, faceless crowd leans back on the flare. Card text: Bina ruke.",
+   "beat_word": "gayi",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 5,
+   "start": 31.303,
+   "end": 36.323,
+   "next": 36.543
+  },
+  {
+   "say": "तभी अग्नि देव उन्हें बाँहों में लेकर बाहर निकले, गहने और मालाएँ वैसी की वैसी थीं।",
+   "cap": "Tabhi Agni dev unhe baahon mein lekar baahar nikle, gehne aur malayein waisi ki waisi thi.",
+   "visual": "Sita half-length inside an arch of three flame tongues, calm, jasmine garland and gold bangles whole and bright; the arch lifts her gently. No figure of Agni. Card text: Gehne waise ke waise.",
+   "beat_word": "thi",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 6,
+   "start": 36.543,
+   "end": 42.26,
+   "next": 42.48
+  },
+  {
+   "say": "अग्नि देव ने राम से कहा, ये आपकी सीता हैं। इनमें कोई भी पाप नहीं है। इन्हें वापस स्वीकार कीजिए।",
+   "cap": "Agni dev ne Ram se kaha, ye aapki Sita hain. Inmein koi bhi paap nahi hai. Inhe waapas sweekar kijiye.",
+   "visual": "The fire speaks: a tall flame at centre sends three gold arcs to Ram, who steps forward and opens his right palm toward Sita; Sita mid-right, calm, hands folded. No figure of Agni. Card text: Inmein koi paap nahi.",
+   "beat_word": "nahi",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 7,
+   "start": 42.48,
+   "end": 50.129,
+   "next": 50.329
+  },
+  {
+   "say": "राम ने कहा, सीता मुझसे अलग नहीं, जैसे सूर्य का प्रकाश सूर्य से अलग नहीं होता। पर तीनों लोकों को विश्वास दिलाना था।",
+   "cap": "Ram ne kaha, Sita mujhse alag nahi, jaise Surya ka prakash Surya se alag nahi hota. Par teeno lokon ko vishwas dilana tha.",
+   "visual": "Ram half-length, calm and knowing, a gentle closed smile, right hand on his chest; three world tokens (sun, hill, wave) in the quiet sky; Sita cropped at the right edge. Card text: Teeno lok.",
+   "beat_word": "tha",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+4%",
+   "i": 8,
+   "start": 50.329,
+   "end": 60.9,
+   "next": 63.488
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "No people. The tall pyre flame sinks over the shot into one small diya on a stone ledge, below the shared EndCard block (clear y 560 to 1080). Shared EndCard on top; no host in this video. No card text.",
+   "beat_word": "behtar",
+   "scene": "sunrise",
+   "cast": [],
+   "show": {
+    "kind": "none"
+   },
+   "mood": "+32%",
+   "i": 9,
+   "start": 63.488,
+   "end": 66.056,
+   "next": 66.956
+  }
+ ]
+}

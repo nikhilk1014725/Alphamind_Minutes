@@ -1,0 +1,90 @@
+{
+  "id": "30-sita-agni-pariksha",
+  "draft": 5,
+  "angle": "everyday scene: one courtyard, one woman, one answer",
+  "hook_type": "question",
+  "hook_alt": [
+    "Sita ne bheed ke saamne aag chuni, apni sachchai ke liye.",
+    "Ek aurat, ek chita, aur teen gawah."
+  ],
+  "title": "Sita ne aag mein kadam kyun rakha? Valmiki ka jawab",
+  "topic": "ramayan",
+  "lane": "Epic stories",
+  "goal": "none",
+  "cta": "",
+  "idea": "Epic stories tracker R16 (Yuddha Kanda): Sita's fire test, told as one scene in the courtyard after Lanka. Owner approved 2026-11-03.",
+  "facts": "Source: Valmiki Ramayana, Yuddha Kanda, read by the scripter on 2026-11-05 at valmikiramayan.net (K.M.K. Murthy translation; sarga.verse as on that site; check the printed edition before any public post; some editions number or order sargas differently). Facts used: after the war Sita stands before Ram with bowed head (6.115.1); Ram speaks of doubt about her character and says he cannot take her back (6.115.17-21); she weeps and answers that she was helpless and her heart stayed with him (6.116.6-9); she asks Lakshman for a pyre (6.116.17-19); Lakshman builds it, reading Ram's wish from his face (6.116.21); she calls the fire-god, sun, wind and others to witness (6.116.25-28); she enters without hesitation (6.116.29); Agni rises with her in his arms, ornaments and garlands unharmed (6.118.1-4); Agni says there is no sin in her and tells Ram to take her back (6.118.5-10); Ram says he knew her purity and the fire was so the three worlds would be convinced (6.118.13-17). Added in draft 4 (from verdict.md, verse check of sarga 116 read by the auditor on 2026-11-05): before she enters, Sita circles Ram and prays (no verse number checked; the printed edition is to be checked). Wording: told as tradition, no judgement on anyone, Sita keeps her dignity, Ram's harsh words are summarised not quoted, no body shown, flames are shown as a calm glow. No numbers used. Added in draft 5 (scripter, 2026-11-05, from valmikiramayan.net prose pages read with WebFetch summaries; verse numbers not checked; check the printed edition): sarga 115, Sita stands bowing low and Ram speaks among monkeys and demons, the assembly (say line 2, 'sabke beech'); sarga 116, she enters the blazing fire in the presence of all people (say line 5, 'sabke saamne'); sarga 118, Agni says 'Here is your Seetha' (say line 7, 'ye aapki Sita hain'); sarga 118, Ram names Seetha as the daughter of Janaka (say line 8, 'Janak-putri'). No numbers added.",
+  "features": {
+    "frame0": true
+  },
+  "voice": {
+    "engine": "gemini_or_edge",
+    "name": "auto",
+    "fallback": "hi-IN-MadhurNeural"
+  },
+  "visual_tags": [
+    "ramayan"
+  ],
+  "lines": [
+    {
+      "say": "सीता ने आग में कदम क्यों रखा?",
+      "cap": "Sita ne aag mein kadam kyun rakha?",
+      "visual": "Frame 0 cover: Sita stands calm in a courtyard, palms joined, a tall unlit pyre behind her, a crowd in soft silhouette. Card text: Sita ne aag mein kadam kyun rakha?",
+      "beat_word": "kyun"
+    },
+    {
+      "say": "रावण के हारने पर युद्ध समाप्त हुआ, और सीता सिर झुकाए राम के सामने खड़ी थीं।",
+      "cap": "Ravan ke haarne par yuddh samapt hua, aur Sita sir jhukaye Ram ke saamne khadi thi.",
+      "visual": "Courtyard in Lanka, dawn light. Sita with bowed head before Ram; the crowd watches in silence. Card text: Lanka, yuddh ke baad.",
+      "beat_word": "khadi"
+    },
+    {
+      "say": "वाल्मीकि के अनुसार, सबके बीच राम ने कहा, चरित्र पर शक है, मैं उन्हें वापस नहीं ले सकता।",
+      "cap": "Valmiki ke anusaar, sabke beech Ram ne kaha, charitra par shak hai, main unhe waapas nahi le sakta.",
+      "visual": "Ram turns his face slightly away, hand raised; Sita steady. Card text: Valmiki ke anusaar.",
+      "beat_word": "shak"
+    },
+    {
+      "say": "सीता रो पड़ीं, पर राम से बोलीं, मैं लाचार थी, मेरा मन आपके पास ही रहा।",
+      "cap": "Sita ro padi, par Ram se boli, main laachar thi, mera mann aapke paas hi raha.",
+      "visual": "Close on Sita's face, tears, chin up. A small gold glow over her heart on mann. Card text: Mera mann aapke paas raha.",
+      "beat_word": "raha"
+    },
+    {
+      "say": "फिर उन्होंने लक्ष्मण से चिता बनवाने को कहा, राम की परिक्रमा की, और अग्नि, सूर्य और वायु को साक्षी बुलाया।",
+      "cap": "Phir unhone Lakshman se chita banwane ko kaha, Ram ki parikrama ki, aur Agni, Surya aur Vayu ko saakshi bulaya.",
+      "visual": "Lakshman stacks wood, looks to Ram. Sita walks once round Ram, then raises both hands to three small symbols: flame, sun, wind. Card text: Teen saakshi.",
+      "beat_word": "bulaya"
+    },
+    {
+      "say": "वे चिता की ओर बढ़ीं, बिना एक पल रुके, सबके सामने अग्नि में उतर गईं।",
+      "cap": "Woh chita ki or badhi, bina ek pal ruke, sabke saamne agni mein utar gayi.",
+      "visual": "Sita walks to the pyre and steps into it; flames rise as a calm glow, no body shown. Crowd gasps in outline. Card text: Bina ruke.",
+      "beat_word": "gayi"
+    },
+    {
+      "say": "तभी अग्नि देव उन्हें बाँहों में लेकर बाहर निकले, गहने और मालाएँ वैसी की वैसी थीं।",
+      "cap": "Tabhi Agni dev unhe baahon mein lekar baahar nikle, gehne aur malayein waisi ki waisi thi.",
+      "visual": "Agni, a golden figure, rises from the glow carrying Sita; her garland and ornaments shine untouched. Card text: Gehne waise ke waise.",
+      "beat_word": "thi"
+    },
+    {
+      "say": "अग्नि देव ने कहा, ये आपकी सीता हैं। इनमें कोई भी पाप नहीं है। इन्हें वापस स्वीकार कीजिए।",
+      "cap": "Agni dev ne kaha, ye aapki Sita hain. Inmein koi bhi paap nahi hai. Inhe waapas sweekar kijiye.",
+      "visual": "Agni lifts a palm toward Ram, Sita beside him. Card text: Inmein koi paap nahi.",
+      "beat_word": "nahi"
+    },
+    {
+      "say": "राम ने कहा, मैं जनक-पुत्री सीता की शुद्धता जानता था, पर तीनों लोकों को विश्वास दिलाना था।",
+      "cap": "Ram ne kaha, main Janak-putri Sita ki shuddhata jaanta tha, par teeno lokon ko vishwas dilana tha.",
+      "visual": "Ram steps forward, joins Sita; three small world icons glow above. Card text: Teeno lok.",
+      "beat_word": "tha"
+    },
+    {
+      "say": "रोज़ एक मिनट। कल से बेहतर।",
+      "cap": "Roz 1 minute. Kal se behtar.",
+      "visual": "Shared end card over a small oil lamp burning steadily on a stone ledge at dusk; Mitra waves. Shared EndCard, lamp kept clear of the block.",
+      "beat_word": "behtar"
+    }
+  ]
+}

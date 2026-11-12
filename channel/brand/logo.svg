@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 200 200">
+  <defs><radialGradient id="aBg" cx="50%" cy="40%" r="70%"><stop offset="0" stop-color="#1A2340"/><stop offset="1" stop-color="#0B1020"/></radialGradient></defs>
+  <circle cx="100" cy="100" r="100" fill="url(#aBg)"/>
+  <circle cx="100" cy="100" r="70" fill="none" stroke="#2A3354" stroke-width="10"/>
+  <path d="M100 30 A70 70 0 1 1 39.4 65" fill="none" stroke="#FFD400" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="39.4" cy="65" r="9" fill="#FFD400"/>
+  <text x="100" y="117" text-anchor="middle" font-family="Avenir Next, Helvetica Neue, Arial" font-weight="800" font-size="50" fill="#fff" letter-spacing="-1">AM</text>
+</svg>

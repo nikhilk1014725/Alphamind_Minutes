@@ -1,0 +1,92 @@
+{
+ "id": "09-tue-shop-whatsapp",
+ "video": "/Users/nikhilkumar/Projects/AplhaMinds/channel/out/week02/09 - Dukaan Ka WhatsApp Channel v4.mp4",
+ "audited_at": "2026-11-02 13:49:36",
+ "render_mtime": 1793352131.1666715,
+ "facts": {
+  "duration": 31.94,
+  "lufs": -15.9,
+  "true_peak": -4.2,
+  "closing_chars_per_s": 16.67,
+  "median_chars_per_s": 13.91,
+  "features": {},
+  "frame0_fill": 0.33,
+  "line0_fill": 0.612,
+  "pop_scan": {
+   "events": 14,
+   "unexplained": 6,
+   "last_frame_jump": true
+  }
+ },
+ "sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/09-tue-shop-whatsapp/sheet.jpg",
+ "beats_sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/09-tue-shop-whatsapp/beats.jpg",
+ "nudges": 0,
+ "frame_review": "done",
+ "verdict": "PASS",
+ "issues": [
+  {
+   "severity": "warn",
+   "check": "cover",
+   "fix": "script",
+   "time": 0.0,
+   "line": 0,
+   "message": "features.frame0 is off. New videos set `\"features\": {\"frame0\": true}` so frame 0 shows the premise as the Instagram cover (PRINCIPLES 16)."
+  },
+  {
+   "severity": "warn",
+   "check": "last-frame",
+   "fix": "render",
+   "time": 31.9,
+   "line": null,
+   "message": "Hard jump on the last frame (change 115.4, 1638.9x local median at 31.9s). The Short should end on a held frame or one that loops back to frame 0, not a cut. Check the last frame in beats.jpg."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 6.966667,
+   "line": null,
+   "message": "Unexplained sudden change at 6.97-6.97s (change 3.4, 14.7x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 09-tue-shop-whatsapp`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 8.6,
+   "line": null,
+   "message": "Unexplained sudden change at 8.60-8.97s (change 3.8, 7.0x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 09-tue-shop-whatsapp`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 10.8,
+   "line": null,
+   "message": "Unexplained sudden change at 10.80-11.63s (change 11.1, 7.3x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 09-tue-shop-whatsapp`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 15.333333,
+   "line": null,
+   "message": "Unexplained sudden change at 15.33-15.33s (change 3.5, 16.4x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 09-tue-shop-whatsapp`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 17.833333,
+   "line": null,
+   "message": "Unexplained sudden change at 17.83-17.83s (change 2.8, 11.3x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 09-tue-shop-whatsapp`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 24.833333,
+   "line": null,
+   "message": "Unexplained sudden change at 24.83-25.63s (change 11.0, 7.9x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 09-tue-shop-whatsapp`."
+  }
+ ]
+}

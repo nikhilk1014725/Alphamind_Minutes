@@ -1,0 +1,24 @@
+{
+ "id": "28-roz-ek-english-line",
+ "draft": 5,
+ "angle": "one question, answered step by step",
+ "hook_type": "promise",
+ "hook_alt": ["Jab kuch soojhe hi nahi, to English mein kya bolun?", "English mein bolna shuru hota hai, sochne se nahi, bolne se."],
+ "title": "English mein kya bolun? 3 steps dekhiye",
+ "topic": "self-growth",
+ "goal": "none",
+ "cta": "",
+ "idea": "One question answered step by step: how to build one line from what is in front of you, then say it once out loud (research 2026-11-01 row 6; our own method, not a phrase list).",
+ "facts": "No statistics. '10 second' is our own suggested length (research 2026-11-01 row 6), not a measured result. The 3 steps are our own method for building one line from your own day, not a study. 'I am reading a book.' and the other example lines are simple, correct English used as the content taught. No claim of fluency, jobs or income. 'Mere hisaab se' marks opinion.",
+ "features": {"frame0": true},
+ "lines": [
+  {"say": "जब कुछ सूझे ही नहीं, तो यह तरीका आज़माइए।", "cap": "Jab kuch soojhe hi nahi, to ye tarika aazmaiye.", "visual": "A big speech bubble with a question mark in it, a stopwatch at 10 seconds beside it, three steps lined up below. All drawn at frame 0.", "beat_word": "tarika"},
+  {"say": "सवाल: रोज़ इंग्लिश में क्या बोलूँ, और कैसे?", "cap": "Sawaal: roz English mein kya bolun, aur kaise?", "visual": "A person with an empty dotted bubble and a question mark floating above their head.", "beat_word": "kaise"},
+  {"say": "पहला: 'आई एम' या 'आई हैव' से शुरू कीजिए।", "cap": "Pehla: 'I am' ya 'I have' se shuru kijiye.", "visual": "Two short tiles, 'I am' and 'I have', slide onto a strip labelled 'Pehla'.", "beat_word": "shuru"},
+  {"say": "दूसरा: जो आपके हाथ में है, उसका नाम लीजिए।", "cap": "Dusra: jo aapke haath mein hai, uska naam lijiye.", "visual": "A hand holds a book; a tag 'Dusra' sticks to it, and a speech bubble shows the first word 'I'.", "beat_word": "naam"},
+  {"say": "जैसे: आई एम रीडिंग अ बुक।", "cap": "Jaise: I am reading a book.", "visual": "The bubble completes: 'I am reading a book.' with a small open book drawn beside it.", "beat_word": "book"},
+  {"say": "तीसरा: एक बार ज़ोर से बोलिए, दस सेकंड में, बस।", "cap": "Teesra: ek baar zor se boliye, 10 second mein, bas.", "visual": "A stopwatch running from 10 to zero, a speech bubble with sound lines, a tag 'Teesra'.", "beat_word": "zor"},
+  {"say": "मेरे हिसाब से, जो अभी हो रहा है, वही बोलिए।", "cap": "Mere hisaab se, jo abhi ho raha hai, wahi boliye.", "visual": "Next day: the same person with a notebook in hand, a new bubble filling with a new line; a green tick.", "beat_word": "wahi"},
+  {"say": "रोज़ एक मिनट। कल से बेहतर।", "cap": "Roz 1 minute. Kal se behtar.", "visual": "End card.", "beat_word": "behtar"}
+ ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "38-chhath-usha-arghya",
+  "draft": 1,
+  "angle": "everyday scene",
+  "hook_type": "question",
+  "hook_alt": [
+    "Chauthe din ka vrat subah ke arghya ke baad hi khulta hai.",
+    "Chhath ka chautha din, ek subah, seedhe shabdon mein."
+  ],
+  "title": "Chhath din 4: vrat kab khulta hai?",
+  "topic": "wisdom",
+  "goal": "none",
+  "cta": "",
+  "idea": "One made-up woman on the ghat before sunrise as the way in, then day 4 in order (topic approved in chat 2026-11-03). Angle: everyday scene.",
+  "facts": "Sahapedia (https://www.sahapedia.org/chhath-puja, read 2026-11-03): day 4 is the Usha arghya, the morning offering to the rising sun; the fast is broken only after this puja. Day 2: women fast all day and break it after sunset (the page calls the day 2 rite lohanda). Day 1: a dip in a river or pond in the morning. Owner-supplied list (source not named; not verified from an official page): Day 4 Usha Arghya and Parana, Monday 16 November 2026: offerings to the rising sun at dawn, followed by breaking the fast. Numbers used: 16 and 2026 (16 November 2026, Monday, from the owner-supplied list only), 2 (day 2), 4 (day 4), 1 (day 1). Plain word meanings, not sourced: arghya = offering to the sun, parana = breaking the fast, Usha = dawn. No health claim, no origin story, no verse, no quote, no other number. Opinions are worded as 'manyata hai' or 'aksar'. Soop, ghat and riverside scenes are visual only; the woman is a made-up everyday example, not a real person.",
+  "features": {
+    "frame0": true
+  },
+  "lines": [
+    {
+      "say": "सूरज अभी निकला नहीं, फिर भी घाट पर कौन खड़ा है?",
+      "cap": "Suraj abhi nikla nahin, phir bhi ghaat par kaun khada hai?",
+      "visual": "Frame 0 premise: dark blue dawn over a still river; one woman in a plain saree stands on the lowest ghat step, a bamboo soop in both hands; a thin orange line on the far bank, sun not up yet. Text: Suraj abhi nahin.",
+      "beat_word": "khada"
+    },
+    {
+      "say": "छठ का चौथा दिन। सोमवार, सोलह नवंबर, सुबह।",
+      "cap": "Chhath ka chautha din: Monday, 16 November, subah.",
+      "visual": "Calendar tile 'Din 4' pinned over the river, with 'Monday 16 Nov' printed on it; the same woman small on the steps below.",
+      "beat_word": "chautha"
+    },
+    {
+      "say": "नदी शांत है। दीदी सूप उठाकर उतरती है।",
+      "cap": "Nadi shaant hai. Didi soop uthakar utarti hai.",
+      "visual": "Wide view of the ghat steps from the water side; the woman lifts the bamboo soop and steps down; a second, faint figure waits in the shallows.",
+      "beat_word": "utarti"
+    },
+    {
+      "say": "यह उषा अर्घ्य है, यानी उगते सूरज को, सुबह के समय।",
+      "cap": "Yeh Usha arghya hai, yaani ugte suraj ko, subah ke samay.",
+      "visual": "The sun clears the far bank in a flat arc; the woman's soop raised toward it; a small brass vessel beside her. Text: Usha arghya.",
+      "beat_word": "ugte"
+    },
+    {
+      "say": "सूरज निकलते ही वह हाथ से जल चढ़ाती है।",
+      "cap": "Suraj nikalte hi, woh haath se jal chadhati hai.",
+      "visual": "Sun full above the river line; a thin arc of water leaves her cupped hands toward the sun; a ring appears on the disc on the beat.",
+      "beat_word": "jal"
+    },
+    {
+      "say": "अर्घ्य के बाद ही पारण होता है, यानी व्रत खुलता है।",
+      "cap": "Arghya ke baad hi parana hota hai, vrat khulta hai.",
+      "visual": "Tile 'Parana' lights on the beat, after the arghya frame; the woman sits on the step with the soop set down. Text: Arghya ke baad.",
+      "beat_word": "baad"
+    },
+    {
+      "say": "दीदी ने अर्घ्य दे दिया, अब पारण की बारी है।",
+      "cap": "Didi ne arghya diya, ab parana ki baari hai.",
+      "visual": "Two-shot on the steps: the woman smiles, a plate set beside her, full sun above; a tick chip on 'parana'.",
+      "beat_word": "parana"
+    },
+    {
+      "say": "रोज़ एक मिनट। कल से बेहतर।",
+      "cap": "Roz 1 minute. Kal se behtar.",
+      "visual": "Four day tiles in a row, day 4 lit, full sun over the river; shared end card on top, unchanged.",
+      "beat_word": "behtar"
+    }
+  ]
+}

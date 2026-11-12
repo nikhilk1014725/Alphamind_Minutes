@@ -1,0 +1,157 @@
+{
+ "id": "05-fri-creator-hooks",
+ "title": "Ek Video Paanch Hook",
+ "topic": "creator",
+ "duration": 30.062,
+ "lines": [
+  {
+   "say": "एक ही video, अलग-अलग शुरुआत। कौन सी चलेगी?",
+   "cap": "Ek hi video, alag-alag shuruaat. Kaun si chalegi?",
+   "scene": "studio",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "film_strip_hooks"
+   },
+   "mood": "+10%",
+   "i": 0,
+   "start": 0.35,
+   "end": 3.872,
+   "next": 4.292
+  },
+  {
+   "say": "कुछ creators एक ही video के पाँच अलग hook बनाते हैं।",
+   "cap": "Kuch creators ek hi video ke paanch alag hook banate hain.",
+   "scene": "studio",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "hook_five"
+   },
+   "mood": "+4%",
+   "i": 1,
+   "start": 4.292,
+   "end": 7.583,
+   "next": 7.923
+  },
+  {
+   "say": "फिर हर hook को छोटे test account पर डालते हैं।",
+   "cap": "Phir har hook ko chhote test account par dalte hain.",
+   "scene": "studio",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "phones_test"
+   },
+   "mood": "+4%",
+   "i": 2,
+   "start": 7.923,
+   "end": 10.517,
+   "next": 10.737
+  },
+  {
+   "say": "देखते हैं: पहले तीन second में लोग रुके या नहीं।",
+   "cap": "Dekhte hain: pehle teen second mein log ruke ya nahi.",
+   "scene": "studio",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "stopwatch_3s"
+   },
+   "mood": "+4%",
+   "i": 3,
+   "start": 10.737,
+   "end": 13.807,
+   "next": 14.027
+  },
+  {
+   "say": "Retention कैसी रही, और share कितने हुए।",
+   "cap": "Retention kaisi rahi, aur share kitne hue.",
+   "scene": "studio",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "metrics_bars",
+    "items": [
+     "Pehli jhalak",
+     "Retention",
+     "Share"
+    ]
+   },
+   "mood": "+4%",
+   "i": 4,
+   "start": 14.027,
+   "end": 16.649,
+   "next": 16.989
+  },
+  {
+   "say": "जो hook सबसे आगे निकले, वही सबको दिखाते हैं।",
+   "cap": "Jo hook sabse aage nikle, wahi sabko dikhate hain.",
+   "scene": "studio",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "trophy_hook"
+   },
+   "mood": "+6%",
+   "i": 5,
+   "start": 16.989,
+   "end": 20.021,
+   "next": 20.361
+  },
+  {
+   "say": "आपको पाँच की ज़रूरत नहीं। दो hook बनाइए, और देखिए।",
+   "cap": "Aapko paanch ki zaroorat nahi. Do hook banaiye, aur dekhiye.",
+   "scene": "studio",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "ab_phones"
+   },
+   "mood": "+6%",
+   "i": 6,
+   "start": 20.361,
+   "end": 24.689,
+   "next": 24.909
+  },
+  {
+   "say": "अंदाज़ा नहीं, नतीजा देखिए।",
+   "cap": "Andaza nahi, nateeja dekhiye.",
+   "scene": "studio",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "chart_lens"
+   },
+   "mood": "+4%",
+   "i": 7,
+   "start": 24.909,
+   "end": 26.717,
+   "next": 27.057
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "scene": "sunrise",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "endcard"
+   },
+   "mood": "+30%",
+   "i": 8,
+   "start": 27.057,
+   "end": 29.162,
+   "next": 30.062
+  }
+ ]
+}

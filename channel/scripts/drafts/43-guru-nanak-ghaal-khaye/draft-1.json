@@ -1,0 +1,75 @@
+{
+ "id": "43-guru-nanak-ghaal-khaye",
+ "draft": 1,
+ "angle": "everyday scene",
+ "hook_type": "question",
+ "hook_alt": [
+  "Din bhar ki kamai mein se shaam ko kisi ko kuch dena, yahi Guru Nanak ki line hai.",
+  "Ek line mein Guru Nanak Dev Ji ki kamai aur baantne ki seekh."
+ ],
+ "title": "Guru Nanak ki Ang 1245 wali ek line: kamaao aur baanto",
+ "topic": "wisdom",
+ "goal": "none",
+ "cta": "",
+ "idea": "Dated Wisdom video for Guru Nanak Jayanti, bank R14: one line, shown through a shopkeeper's evening.",
+ "facts": "Line 'Ghaal khaye kichh hathhu dey' is on Guru Granth Sahib Ang 1245, writer Guru Nanak Dev Ji, Raag Saarang (BaniDB api.banidb.com/v2/angs/1245/G, translation: 'One who works for what he eats, and gives some of what he has'; 'ghaal' = mehnat per Prof Sahib Singh word meaning). Jayanti date Tue 24 Nov 2026 (Drik Panchang; one site says 25 Nov, recheck before posting), not said in the script. No numbers besides Ang 1245. Meaning lines worded as plain reading of the line.",
+ "features": {
+  "frame0": true
+ },
+ "lines": [
+  {
+   "say": "दिन भर कमाया। शाम को किसी को कुछ दिया?",
+   "cap": "Din bhar kamaya. Shaam ko kisi ko kuch diya?",
+   "visual": "A small shopkeeper at dusk counting the day's coins on the counter, a neighbour's child waiting at the shop door.",
+   "beat_word": "diya"
+  },
+  {
+   "say": "गुरु नानक देव जी की एक पंक्ति यही पूछती है।",
+   "cap": "Guru Nanak Dev Ji ki ek line yahi poochhti hai.",
+   "visual": "Portrait of Guru Nanak Dev Ji, calm, in warm lamplight beside the shop.",
+   "beat_word": "poochhti"
+  },
+  {
+   "say": "गुरु ग्रंथ साहिब, अंग 1245: घालि खाइ किछु हथहु देइ।",
+   "cap": "Guru Granth Sahib, Ang 1245: ghaal khaye kichh hathhu dey.",
+   "visual": "An open Guru Granth Sahib page with the line lit, number 1245 at the corner.",
+   "beat_word": "1245"
+  },
+  {
+   "say": "मतलब: जो मेहनत की रोटी खाता है, और हाथ से कुछ देता है।",
+   "cap": "Matlab: jo mehnat ki roti khaata hai, aur haath se kuch deta hai.",
+   "visual": "A hand holding a roti, another hand passing a small share across.",
+   "beat_word": "deta"
+  },
+  {
+   "say": "पहले मेहनत से कमाना।",
+   "cap": "Pehle mehnat se kamana.",
+   "visual": "The shopkeeper tired but steady, hands at work.",
+   "beat_word": "kamana"
+  },
+  {
+   "say": "फिर कमाई में से कुछ बाँटना।",
+   "cap": "Phir kamai mein se kuch baantna.",
+   "visual": "He hands a small packet of food to the child at the door.",
+   "beat_word": "baantna"
+  },
+  {
+   "say": "गुरु नानक के शब्दों में, वही सही राह पहचानता है।",
+   "cap": "Guru Nanak ke shabdon mein, wahi sahi raah pehchanta hai.",
+   "visual": "A lit road at dusk, the shopkeeper walking it with the child.",
+   "beat_word": "raah"
+  },
+  {
+   "say": "आज एक छोटी चीज़ बाँट दीजिए।",
+   "cap": "Aaj ek chhoti cheez baant dijiye.",
+   "visual": "One small hand-to-hand gift, warm sunrise light.",
+   "beat_word": "baant"
+  },
+  {
+   "say": "रोज़ 1 मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "End card.",
+   "beat_word": "behtar"
+  }
+ ]
+}

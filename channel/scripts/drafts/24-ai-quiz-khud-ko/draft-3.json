@@ -1,0 +1,69 @@
+{
+ "id": "24-ai-quiz-khud-ko",
+ "draft": 3,
+ "angle": "three small steps",
+ "hook_type": "question",
+ "hook_alt": [
+  "AI se khud ko quiz karwana teen kadam ka kaam hai.",
+  "Teen kadam: notes dijiye, sawaal maangiye, jawab likhiye."
+ ],
+ "title": "AI Se Quiz Karwane Ke 3 Kadam",
+ "topic": "ai",
+ "goal": "none",
+ "cta": "",
+ "idea": "AI se jawab maangne ki jagah AI se sawaal maangna: khud ko quiz karwana (research-2026-11-01 C, idea R8, bank #8, our words)",
+ "facts": "No numbers. Opinion, worded as 'aksar' (often). Idea from research-2026-11-01 section C, ideas/research R8, bank #8 and H49 (our words). Scenes and examples are made-up everyday ones, not real cases. Not verified against any outside study.",
+ "features": {
+  "frame0": true
+ },
+ "lines": [
+  {
+   "say": "AI से खुद को क्विज़ कैसे करवाएँ, तीन कदम में?",
+   "cap": "AI se khud ko quiz kaise karwayein, teen kadam mein?",
+   "visual": "A desk with notes, a phone, and three numbered steps drawn as stepping stones, Bolt standing at the first one.",
+   "beat_word": "teen"
+  },
+  {
+   "say": "पहला: अपना चैप्टर या नोट्स AI को दीजिए।",
+   "cap": "Pehla: apna chapter ya notes AI ko dijiye.",
+   "visual": "Notes pages sliding from a notebook into the phone screen, step one lit up.",
+   "beat_word": "notes"
+  },
+  {
+   "say": "दूसरा: कहिए, पाँच सवाल पूछो, जवाब मत बताना।",
+   "cap": "Doosra: kahiye, paanch sawaal poochho, jawab mat batana.",
+   "visual": "Bolt with five question cards, a small hand over the answer side of each card.",
+   "beat_word": "sawaal"
+  },
+  {
+   "say": "तीसरा: अपना जवाब लिखिए, फिर AI से चेक करवाइए।",
+   "cap": "Teesra: apna jawab likhiye, phir AI se check karwaiye.",
+   "visual": "Student writing in a notebook, Bolt ticking correct ones with a pen.",
+   "beat_word": "likhiye"
+  },
+  {
+   "say": "ग़लत जवाब वाले सवाल एक अलग लिस्ट में डालिए।",
+   "cap": "Galat jawab wale sawaal ek alag list mein daaliye.",
+   "visual": "A short list titled with the missed questions, three lines written, one circled.",
+   "beat_word": "list"
+  },
+  {
+   "say": "अगले दिन वही लिस्ट दोबारा AI से पुछवाइए।",
+   "cap": "Agle din wahi list dobara AI se puchwaiye.",
+   "visual": "A calendar page flipping to the next day, the same short list on the student's desk.",
+   "beat_word": "dobara"
+  },
+  {
+   "say": "अक्सर खुद को परखना पढ़ने से ज़्यादा याद दिलाता है।",
+   "cap": "Aksar khud ko parakhna padhne se zyada yaad dilata hai.",
+   "visual": "A self-test sheet with ticks next to an untouched highlighted textbook, the student content.",
+   "beat_word": "parakhna"
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "End card.",
+   "beat_word": "Kal"
+  }
+ ]
+}

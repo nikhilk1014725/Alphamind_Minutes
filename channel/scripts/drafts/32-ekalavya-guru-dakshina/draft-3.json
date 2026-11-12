@@ -1,0 +1,127 @@
+{
+ "id": "32-ekalavya-guru-dakshina",
+ "draft": 3,
+ "angle": "three small steps (three stops of devotion)",
+ "hook_type": "question",
+ "hook_alt": [
+  "Mitti ki murti, saat teer, ek angootha.",
+  "Teen padav, aur teeno mein bhakti sabse upar."
+ ],
+ "title": "Ekalavya ki bhakti ke teen padav: Mahabharat ki kahani",
+ "topic": "mahabharat",
+ "lane": "Epic stories",
+ "goal": "none",
+ "cta": "",
+ "idea": "Ekalavya story as three stops: clay figure, seven arrows, the thumb. Epic stories tracker M03 (Adi Parva). Owner approved 2026-11-03: devotion and its cost, no caste angle, no villain.",
+ "facts": "Source: Mahabharata Adi Parva, Sambhava Parva, Ekalavya episode (K M Ganguli translation, Section CXXXIV in the mahabharataonline/sacred-texts numbering; section numbers differ by edition). Read only via web-search summary of Ganguli plus the Wikipedia 'Ekalavya' article (Adi Parva summary); the original pages returned 404/403, so NOT read in full and NOT checked against the critical edition. Facts used: Ekalavya is son of Hiranyadhanus, king of the Nishadas; asks Drona to teach archery, Drona declines (reason NOT stated in the script); Ekalavya makes a clay image of Drona in the forest and trains before it; the Pandavas' dog barks at him and he fills its open mouth with seven arrows without hurting it; Arjuna learns he calls himself Drona's pupil; Drona goes to him, says if he is his pupil he must give his fee, asks the right thumb; Ekalavya cuts it off without hesitation and gives it; later his shooting loses its former lightness. Not used: Drona's reason for refusing, any caste motive, Drona's earlier promise to Arjuna (not verified), later fate of Ekalavya. Lines marked 'mere hisaab se' are our opinion. No numbers beyond 'saat teer' (seven arrows), same sources.",
+ "features": {
+  "frame0": true
+ },
+ "engine": "epic-mini",
+ "voice": {
+  "engine": "gemini_or_edge",
+  "name": "auto",
+  "fallback": "hi-IN-MadhurNeural"
+ },
+ "visual_tags": [
+  "mahabharat"
+ ],
+ "lines": [
+  {
+   "say": "एकलव्य की भक्ति के तीन पड़ाव कौन से थे?",
+   "cap": "Ekalavya ki bhakti ke teen padav kaun se the?",
+   "visual": "Frame 0 cover: three small panels in a row: clay figure, seven arrows, a thumb; Ekalavya below them. Card text: Teen padav.",
+   "beat_word": "the"
+  },
+  {
+   "say": "यह कहानी महाभारत के आदि पर्व में आती है।",
+   "cap": "Yeh kahani Mahabharat ke Adi Parva mein aati hai.",
+   "visual": "An open palm-leaf book, a bow drawn on its page. Card text: Adi Parva.",
+   "beat_word": "aati"
+  },
+  {
+   "say": "पहला पड़ाव, मिट्टी की मूर्ति।",
+   "cap": "Pehla padav, mitti ki murti.",
+   "visual": "Clay figure of Drona in a forest clearing. Card text: Pehla padav.",
+   "beat_word": "murti"
+  },
+  {
+   "say": "मेरे हिसाब से, उसने शिकायत नहीं की, बस अभ्यास चुना।",
+   "cap": "Mere hisaab se, usne shikayat nahi ki, bas abhyaas chuna.",
+   "visual": "Ekalavya chooses the bow over turning back. Card text: Abhyaas chuna.",
+   "beat_word": "chuna"
+  },
+  {
+   "say": "द्रोण ने सिखाने से मना किया, तो उसने जंगल में उनकी मूर्ति बना ली।",
+   "cap": "Drona ne sikhane se mana kiya, toh usne jungle mein unki murti bana li.",
+   "visual": "Ekalavya shapes the clay quietly, no anger on his face. Card text: Murti bana li.",
+   "beat_word": "li"
+  },
+  {
+   "say": "दूसरा पड़ाव, सात तीर।",
+   "cap": "Doosra padav, saat teer.",
+   "visual": "A dog stands with seven arrows in its open mouth, unhurt. Card text: Doosra padav.",
+   "beat_word": "teer"
+  },
+  {
+   "say": "रोज़ के अभ्यास से उसका निशाना ऐसा हुआ कि कुत्ते को खरोंच तक नहीं आई।",
+   "cap": "Roz ke abhyaas se uska nishana aisa hua ki kutte ko kharonch tak nahi aayi.",
+   "visual": "Ekalavya lowers his bow, calm; the dog wags. Card text: Kharonch nahi.",
+   "beat_word": "aayi"
+  },
+  {
+   "say": "उसका हुनर अकेले उगा था, किसी मंच पर नहीं।",
+   "cap": "Uska hunar akele uga tha, kisi manch par nahi.",
+   "visual": "A lone sapling beside the clay figure. Card text: Akele uga.",
+   "beat_word": "nahi"
+  },
+  {
+   "say": "अर्जुन ने जाना, यह खुद को द्रोण का शिष्य कहता है।",
+   "cap": "Arjun ne jaana, yeh khud ko Drona ka shishya kehta hai.",
+   "visual": "Arjun and Ekalavya face each other, curious. Card text: Drona ka shishya.",
+   "beat_word": "kehta"
+  },
+  {
+   "say": "तीसरा पड़ाव, दक्षिणा।",
+   "cap": "Teesra padav, dakshina.",
+   "visual": "Drona stands before Ekalavya, hand out. Card text: Teesra padav.",
+   "beat_word": "dakshina"
+  },
+  {
+   "say": "द्रोण ने कहा, अगर मेरे शिष्य हो, तो अपना दायाँ अँगूठा दो।",
+   "cap": "Drona ne kaha, agar mere shishya ho, toh apna daayan angootha do.",
+   "visual": "Close on Drona's hand and Ekalavya's right thumb. Card text: Daayan angootha.",
+   "beat_word": "do"
+  },
+  {
+   "say": "एकलव्य ने बिना देर किए उसे काटकर दे दिया।",
+   "cap": "Ekalavya ne bina der kiye use kaatkar de diya.",
+   "visual": "Ekalavya offers it with both hands; the cut is not shown. Card text: Bina der kiye.",
+   "beat_word": "diya"
+  },
+  {
+   "say": "यह दक्षिणा उसके हुनर के बिल्कुल बीच में लगी।",
+   "cap": "Yeh dakshina uske hunar ke bilkul beech mein lagi.",
+   "visual": "Close on the right hand, the bow beside it. Card text: Hunar ke beech.",
+   "beat_word": "lagi"
+  },
+  {
+   "say": "उसके बाद उसके तीर में पहले जैसी हल्की चाल नहीं रही।",
+   "cap": "Uske baad uske teer mein pehle jaisi halki chaal nahi rahi.",
+   "visual": "Four-finger draw, a slower arrow. Card text: Halki chaal nahi.",
+   "beat_word": "rahi"
+  },
+  {
+   "say": "मेरे हिसाब से, तीनों पड़ावों में भक्ति पहले आई, कीमत बाद में।",
+   "cap": "Mere hisaab se, teeno padavon mein bhakti pehle aayi, keemat baad mein.",
+   "visual": "Three small diyas lit in a row before the clay figure. Card text: Bhakti, phir keemat.",
+   "beat_word": "keemat"
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "No people. A small diya on a stone ledge at dawn, below the shared EndCard block. No card text.",
+   "beat_word": "behtar"
+  }
+ ]
+}

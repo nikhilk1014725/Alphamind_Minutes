@@ -1,0 +1,74 @@
+{
+ "id": "42-roz-50-bachao",
+ "draft": 3,
+ "angle": "three small steps",
+ "hook_type": "promise",
+ "hook_alt": [
+  "Roz Rs 50 bachane se saal mein Rs 18,250 ban sakte hain.",
+  "Kya sirf Rs 50 roz bachane se saal bhar mein kuch banta hai?"
+ ],
+ "title": "Roz Rs 50 bachaiye: 3 kadam, saal mein Rs 18,250",
+ "topic": "money",
+ "goal": "none",
+ "cta": "",
+ "idea": "Research 2026-11-09 #6: plain saving arithmetic, Rs 50 a day over a year. Audience bank item 9 'paise kaise bachaye'.",
+ "facts": "50 x 365 = 18,250 (our own arithmetic, 365 days, assumes the same Rs 50 saved every day). No returns, no interest, no investing claim; plain saving only.",
+ "features": {
+  "frame0": true
+ },
+ "lines": [
+  {
+   "say": "रोज़ सिर्फ़ पचास रुपये बचाइए। साल भर में कितना होगा?",
+   "cap": "Roz sirf Rs 50 bachaiye. Saal bhar mein kitna hoga?",
+   "visual": "A glass jar labelled Rs 50 roz on a shelf, a hand holding a coin above it, calendar beside.",
+   "beat_word": "hoga"
+  },
+  {
+   "say": "तीन कदम में बात समझिए।",
+   "cap": "Teen kadam mein baat samajhiye.",
+   "visual": "Three numbered stones on a path leading to a jar.",
+   "beat_word": "Teen"
+  },
+  {
+   "say": "पहला: एक डिब्बा चुनिए, जहाँ रोज़ नज़र पड़े।",
+   "cap": "Pehla: ek dabba chuniye, jahan roz nazar pade.",
+   "visual": "A jar placed next to a study lamp where it is seen every day.",
+   "beat_word": "dabba"
+  },
+  {
+   "say": "दूसरा: रोज़ पचास रुपये उसमें डालिए, बिना सोचे।",
+   "cap": "Doosra: roz Rs 50 usmein daaliye, bina soche.",
+   "visual": "A hand dropping a Rs 50 note into the jar, a calendar day ticked.",
+   "beat_word": "daaliye"
+  },
+  {
+   "say": "तीसरा: हर महीने के अंत में बस गिन लीजिए।",
+   "cap": "Teesra: har mahine ke ant mein bas gin leejiye.",
+   "visual": "A hand counting notes on a table, a month page flipping to the next.",
+   "beat_word": "gin"
+  },
+  {
+   "say": "पचास गुणा तीन सौ पैंसठ, यानी साल में अठारह हज़ार दो सौ पचास।",
+   "cap": "50 x 365, yaani saal mein Rs 18,250.",
+   "visual": "A card reading 50 x 365 = 18,250 over the full jar.",
+   "beat_word": "18,250"
+  },
+  {
+   "say": "मतलब, अगर रोज़ एक जैसा बचा पाएँ।",
+   "cap": "Matlab, agar roz ek jaisa bacha paayein.",
+   "visual": "A calendar of a full year with every day ticked, a jar full beside it.",
+   "beat_word": "agar"
+  },
+  {
+   "say": "रोज़ 1 मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "Shared end card over the same coin jar on a shelf, a small lamp glow on the jar; card text 'Roz 1 minute'; narrator on the shared EndCard default.",
+   "beat_word": "behtar"
+  }
+ ],
+ "voice": {
+  "engine": "gemini_or_edge",
+  "name": "auto",
+  "fallback": "hi-IN-MadhurNeural"
+ }
+}

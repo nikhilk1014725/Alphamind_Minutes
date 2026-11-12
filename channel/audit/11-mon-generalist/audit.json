@@ -1,0 +1,68 @@
+{
+ "id": "11-mon-generalist",
+ "video": "/Users/nikhilkumar/Projects/AplhaMinds/channel/out/week03/11 - AI Generalist Kai Skills v2.mp4",
+ "audited_at": "2026-11-02 13:49:40",
+ "render_mtime": 1793378020.507432,
+ "facts": {
+  "duration": 33.22,
+  "lufs": -16.0,
+  "true_peak": -4.3,
+  "closing_chars_per_s": 15.91,
+  "median_chars_per_s": 13.92,
+  "features": {},
+  "frame0_fill": 0.513,
+  "line0_fill": 0.71,
+  "pop_scan": {
+   "events": 12,
+   "unexplained": 4,
+   "last_frame_jump": false
+  }
+ },
+ "sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/11-mon-generalist/sheet.jpg",
+ "beats_sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/11-mon-generalist/beats.jpg",
+ "nudges": 0,
+ "frame_review": "done",
+ "verdict": "PASS",
+ "issues": [
+  {
+   "severity": "warn",
+   "check": "cover",
+   "fix": "script",
+   "time": 0.0,
+   "line": 0,
+   "message": "features.frame0 is off. New videos set `\"features\": {\"frame0\": true}` so frame 0 shows the premise as the Instagram cover (PRINCIPLES 16)."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 10.966667,
+   "line": null,
+   "message": "Unexplained sudden change at 10.97-10.97s (change 3.1, 29.0x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 11-mon-generalist`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 13.233333,
+   "line": null,
+   "message": "Unexplained sudden change at 13.23-13.23s (change 2.5, 46.0x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 11-mon-generalist`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 16.866667,
+   "line": null,
+   "message": "Unexplained sudden change at 16.87-16.87s (change 2.9, 29.2x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 11-mon-generalist`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 20.933333,
+   "line": null,
+   "message": "Unexplained sudden change at 20.93-20.93s (change 2.7, 16.9x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 11-mon-generalist`."
+  }
+ ]
+}

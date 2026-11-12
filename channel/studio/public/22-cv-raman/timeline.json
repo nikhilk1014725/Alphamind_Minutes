@@ -1,0 +1,622 @@
+{
+ "id": "22-cv-raman",
+ "title": "Samundar Neela Kyun",
+ "topic": "heroes",
+ "features": {
+  "frame0": true
+ },
+ "pops": [
+  {
+   "t": 1.47,
+   "why": "caption chunk change (region diff on v2: caption 36-56, card at most 1.7)"
+  },
+  {
+   "t": 6.6,
+   "why": "caption chunk change (region diff on v2: caption 36-56, card at most 1.7)"
+  },
+  {
+   "t": 14.17,
+   "why": "caption chunk change (region diff on v2: caption 36-56, card at most 1.7)"
+  },
+  {
+   "t": 17.57,
+   "why": "caption chunk change (region diff on v2: caption 36-56, card at most 1.7)"
+  },
+  {
+   "t": 22.23,
+   "why": "caption chunk change (region diff on v2: caption 36-56, card at most 1.7)"
+  },
+  {
+   "t": 19.3,
+   "why": "caption chunk change at 19.30 merged with the line 6 card (sea_turns_blue) landing at line start 19.69; card change starts at 19.7"
+  },
+  {
+   "t": 2.23,
+   "why": "caption chunk change (region diff on v2: caption 39-53, card at most 1.0)"
+  },
+  {
+   "t": 2.53,
+   "why": "caption chunk change (region diff on v2: caption 39-53, card at most 1.0)"
+  },
+  {
+   "t": 4.33,
+   "why": "caption chunk change (region diff on v2: caption 39-53, card at most 1.0)"
+  },
+  {
+   "t": 20.5,
+   "why": "caption chunk change (region diff on v2: caption 39-53, card at most 1.0)"
+  },
+  {
+   "t": 21.7,
+   "why": "intended: line 5 'neela' beat. Radial flood of the water from the beam point (card 1.6 s) plus the big chip 'Samundar neela' pop at card 1.7 s"
+  },
+  {
+   "t": 26.13,
+   "why": "intended: line 6 'Nobel' beat (card 3.5 s). Medal flash, three sparkles, ring pulse and bottom chip 'Physics ka Nobel' pop"
+  },
+  {
+   "t": 5.7,
+   "why": "caption chunk change: '1921,' to 'London se Bombay' at 5.67 s; card unchanged (checked by tile of frames 166-173)"
+  },
+  {
+   "t": 7.13,
+   "why": "caption chunk change: 'London se Bombay' to 'jaata jahaz,' at about 7.13 s; card unchanged (checked by tile of frames 210-217)"
+  },
+  {
+   "t": 23.97,
+   "why": "caption chunk change: '1928 mein Raman' to 'Effect,' at about 23.97 s; card unchanged (checked by tile of frames 715-722)"
+  }
+ ],
+ "duration": 29.509,
+ "lines": [
+  {
+   "say": "समुंदर आसमान जैसा दिखता है, पर उसका नीला सिर्फ़ आसमान का नहीं।",
+   "cap": "Samundar aasman jaisa dikhta hai, par uska neela sirf aasman ka nahi.",
+   "visual": "Sea and sky as two blue bands on one card; the lower sea band glows a little from inside, tag 'sirf aasman ka nahi'.",
+   "beat_word": "nahi",
+   "scene": "coast",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "ram_sea_premise",
+    "castFront": true
+   },
+   "mood": "+10%",
+   "i": 0,
+   "start": 0.35,
+   "end": 4.809,
+   "next": 5.029,
+   "words": [
+    {
+     "w": "Samundar",
+     "s": 0.35,
+     "e": 0.811
+    },
+    {
+     "w": "aasman",
+     "s": 0.811,
+     "e": 1.312
+    },
+    {
+     "w": "jaisa",
+     "s": 1.312,
+     "e": 1.502
+    },
+    {
+     "w": "dikhta",
+     "s": 1.502,
+     "e": 1.803
+    },
+    {
+     "w": "hai,",
+     "s": 1.803,
+     "e": 2.023
+    },
+    {
+     "w": "par",
+     "s": 2.023,
+     "e": 2.865
+    },
+    {
+     "w": "uska",
+     "s": 2.865,
+     "e": 3.186
+    },
+    {
+     "w": "neela",
+     "s": 3.186,
+     "e": 3.446
+    },
+    {
+     "w": "sirf",
+     "s": 3.446,
+     "e": 3.807
+    },
+    {
+     "w": "aasman",
+     "s": 3.807,
+     "e": 4.228
+    },
+    {
+     "w": "ka",
+     "s": 4.228,
+     "e": 4.338
+    },
+    {
+     "w": "nahi.",
+     "s": 4.338,
+     "e": 4.809
+    }
+   ]
+  },
+  {
+   "say": "1921, लंदन से बॉम्बे जाता जहाज़, डेक पर सी. वी. रमन।",
+   "cap": "1921, London se Bombay jaata jahaz, deck par C. V. Raman.",
+   "visual": "A 1920s steamship on a calm blue sea; a small figure seen from behind at the deck rail, no face. Tag 'London se Bombay, 1921'.",
+   "beat_word": "Raman",
+   "scene": "coast",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "ram_ship_voyage",
+    "castFront": true
+   },
+   "mood": "+4%",
+   "i": 1,
+   "start": 5.029,
+   "end": 9.881,
+   "next": 10.221,
+   "words": [
+    {
+     "w": "1921,",
+     "s": 5.029,
+     "e": 5.079
+    },
+    {
+     "w": "London",
+     "s": 5.079,
+     "e": 5.729
+    },
+    {
+     "w": "se",
+     "s": 5.729,
+     "e": 6.5
+    },
+    {
+     "w": "Bombay",
+     "s": 6.5,
+     "e": 6.82
+    },
+    {
+     "w": "jaata",
+     "s": 6.82,
+     "e": 7.23
+    },
+    {
+     "w": "jahaz,",
+     "s": 7.23,
+     "e": 7.64
+    },
+    {
+     "w": "deck",
+     "s": 7.64,
+     "e": 7.74
+    },
+    {
+     "w": "par",
+     "s": 7.74,
+     "e": 8.56
+    },
+    {
+     "w": "C.",
+     "s": 8.56,
+     "e": 8.881
+    },
+    {
+     "w": "V.",
+     "s": 8.881,
+     "e": 9.511
+    },
+    {
+     "w": "Raman.",
+     "s": 9.511,
+     "e": 9.881
+    }
+   ]
+  },
+  {
+   "say": "उन्होंने यह नहीं माना कि यह सिर्फ़ आसमान की परछाईं है।",
+   "cap": "Unhone yeh nahi maana ki yeh sirf aasman ki parchhai hai.",
+   "visual": "The sky drawn above, a mirror copy of it on the sea below, then a calm cross over the mirror copy.",
+   "beat_word": "parchhai",
+   "scene": "sky",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "ram_mirror_test",
+    "castFront": true
+   },
+   "mood": "+4%",
+   "i": 2,
+   "start": 10.221,
+   "end": 13.02,
+   "next": 13.36,
+   "words": [
+    {
+     "w": "Unhone",
+     "s": 10.221,
+     "e": 10.572
+    },
+    {
+     "w": "yeh",
+     "s": 10.572,
+     "e": 10.612
+    },
+    {
+     "w": "nahi",
+     "s": 10.612,
+     "e": 10.883
+    },
+    {
+     "w": "maana",
+     "s": 10.883,
+     "e": 11.064
+    },
+    {
+     "w": "ki",
+     "s": 11.064,
+     "e": 11.264
+    },
+    {
+     "w": "yeh",
+     "s": 11.264,
+     "e": 11.375
+    },
+    {
+     "w": "sirf",
+     "s": 11.375,
+     "e": 11.615
+    },
+    {
+     "w": "aasman",
+     "s": 11.615,
+     "e": 12.137
+    },
+    {
+     "w": "ki",
+     "s": 12.137,
+     "e": 12.237
+    },
+    {
+     "w": "parchhai",
+     "s": 12.237,
+     "e": 12.779
+    },
+    {
+     "w": "hai.",
+     "s": 12.779,
+     "e": 13.02
+    }
+   ]
+  },
+  {
+   "say": "बॉम्बे पहुँचते ही उनका नोट नेचर जर्नल को गया।",
+   "cap": "Bombay pahunchte hi unka note Nature journal ko gaya.",
+   "visual": "The ship docked at Bombay harbour; a folded letter addressed 'Nature' flies off the deck.",
+   "beat_word": "Nature",
+   "scene": "city",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "ram_deck_plan",
+    "castFront": true
+   },
+   "mood": "+4%",
+   "i": 3,
+   "start": 13.36,
+   "end": 16.33,
+   "next": 16.67,
+   "words": [
+    {
+     "w": "Bombay",
+     "s": 13.36,
+     "e": 13.561
+    },
+    {
+     "w": "pahunchte",
+     "s": 13.561,
+     "e": 14.032
+    },
+    {
+     "w": "hi",
+     "s": 14.032,
+     "e": 14.233
+    },
+    {
+     "w": "unka",
+     "s": 14.233,
+     "e": 14.464
+    },
+    {
+     "w": "note",
+     "s": 14.464,
+     "e": 14.674
+    },
+    {
+     "w": "Nature",
+     "s": 14.674,
+     "e": 15.507
+    },
+    {
+     "w": "journal",
+     "s": 15.507,
+     "e": 15.718
+    },
+    {
+     "w": "ko",
+     "s": 15.718,
+     "e": 15.838
+    },
+    {
+     "w": "gaya.",
+     "s": 15.838,
+     "e": 16.33
+    }
+   ]
+  },
+  {
+   "say": "बाद में दिखाया: धूप को पानी के अणु बिखेरते हैं।",
+   "cap": "Baad mein dikhaya: dhoop ko paani ke anu bikherte hain.",
+   "visual": "A sunbeam enters the sea; tiny round dots labelled 'anu' send the light out in many directions.",
+   "beat_word": "bikherte",
+   "scene": "coast",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "ram_split_scatter",
+    "castFront": true
+   },
+   "mood": "+4%",
+   "i": 4,
+   "start": 16.67,
+   "end": 19.85,
+   "next": 20.07,
+   "words": [
+    {
+     "w": "Baad",
+     "s": 16.67,
+     "e": 16.74
+    },
+    {
+     "w": "mein",
+     "s": 16.74,
+     "e": 16.861
+    },
+    {
+     "w": "dikhaya:",
+     "s": 16.861,
+     "e": 17.362
+    },
+    {
+     "w": "dhoop",
+     "s": 17.362,
+     "e": 17.984
+    },
+    {
+     "w": "ko",
+     "s": 17.984,
+     "e": 18.195
+    },
+    {
+     "w": "paani",
+     "s": 18.195,
+     "e": 18.636
+    },
+    {
+     "w": "ke",
+     "s": 18.636,
+     "e": 18.726
+    },
+    {
+     "w": "anu",
+     "s": 18.726,
+     "e": 19.027
+    },
+    {
+     "w": "bikherte",
+     "s": 19.027,
+     "e": 19.649
+    },
+    {
+     "w": "hain.",
+     "s": 19.649,
+     "e": 19.85
+    }
+   ]
+  },
+  {
+   "say": "वही बिखरी रोशनी समुंदर को नीला बनाती है।",
+   "cap": "Wahi bikhri roshni samundar ko neela banati hai.",
+   "visual": "The scattered light spreads through the water and the whole sea turns blue from inside.",
+   "beat_word": "neela",
+   "scene": "coast",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "ram_sea_fills_blue",
+    "castFront": true
+   },
+   "mood": "+4%",
+   "i": 5,
+   "start": 20.07,
+   "end": 22.309,
+   "next": 22.649,
+   "words": [
+    {
+     "w": "Wahi",
+     "s": 20.07,
+     "e": 20.331
+    },
+    {
+     "w": "bikhri",
+     "s": 20.331,
+     "e": 20.532
+    },
+    {
+     "w": "roshni",
+     "s": 20.532,
+     "e": 20.823
+    },
+    {
+     "w": "samundar",
+     "s": 20.823,
+     "e": 21.245
+    },
+    {
+     "w": "ko",
+     "s": 21.245,
+     "e": 21.335
+    },
+    {
+     "w": "neela",
+     "s": 21.335,
+     "e": 21.666
+    },
+    {
+     "w": "banati",
+     "s": 21.666,
+     "e": 21.948
+    },
+    {
+     "w": "hai.",
+     "s": 21.948,
+     "e": 22.309
+    }
+   ]
+  },
+  {
+   "say": "1928 में रमन इफ़ेक्ट, 1930 में फ़िज़िक्स का नोबेल।",
+   "cap": "1928 mein Raman Effect, 1930 mein Physics ka Nobel.",
+   "visual": "Two date tags, '1928 Raman Effect' and '1930', then a plain gold medal card reading 'Nobel, Physics'.",
+   "beat_word": "Nobel",
+   "scene": "stage",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "ram_medal_1930",
+    "castFront": true
+   },
+   "mood": "+4%",
+   "i": 6,
+   "start": 22.649,
+   "end": 26.379,
+   "next": 26.719,
+   "words": [
+    {
+     "w": "1928",
+     "s": 22.649,
+     "e": 22.699
+    },
+    {
+     "w": "mein",
+     "s": 22.699,
+     "e": 23.049
+    },
+    {
+     "w": "Raman",
+     "s": 23.049,
+     "e": 23.539
+    },
+    {
+     "w": "Effect,",
+     "s": 23.539,
+     "e": 24.049
+    },
+    {
+     "w": "1930",
+     "s": 24.049,
+     "e": 24.799
+    },
+    {
+     "w": "mein",
+     "s": 24.799,
+     "e": 25.139
+    },
+    {
+     "w": "Physics",
+     "s": 25.139,
+     "e": 25.409
+    },
+    {
+     "w": "ka",
+     "s": 25.409,
+     "e": 25.789
+    },
+    {
+     "w": "Nobel.",
+     "s": 25.789,
+     "e": 26.379
+    }
+   ]
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "End card.",
+   "beat_word": "behtar",
+   "scene": "sunrise",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "ram_sunrise_end",
+    "castFront": true
+   },
+   "mood": "+32%",
+   "i": 7,
+   "start": 26.719,
+   "end": 28.609,
+   "next": 29.509,
+   "words": [
+    {
+     "w": "Roz",
+     "s": 26.719,
+     "e": 26.759
+    },
+    {
+     "w": "1",
+     "s": 26.759,
+     "e": 26.799
+    },
+    {
+     "w": "minute.",
+     "s": 26.799,
+     "e": 27.121
+    },
+    {
+     "w": "Kal",
+     "s": 27.121,
+     "e": 27.302
+    },
+    {
+     "w": "se",
+     "s": 27.302,
+     "e": 28.096
+    },
+    {
+     "w": "behtar.",
+     "s": 28.096,
+     "e": 28.609
+    }
+   ]
+  }
+ ],
+ "voice_engine": "gemini"
+}

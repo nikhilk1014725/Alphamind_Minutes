@@ -1,0 +1,70 @@
+{
+ "id": "43-guru-nanak-ghaal-khaye",
+ "video": "/Users/nikhilkumar/Projects/AplhaMinds/channel/out/week08/43 - Guru Nanak ki Ang 1245 wali ek line kamaao aur baanto v1.mp4",
+ "audited_at": "2026-11-10 18:40:53",
+ "render_mtime": 1794316038.6339817,
+ "facts": {
+  "duration": 27.84,
+  "lufs": -15.9,
+  "true_peak": -4.2,
+  "closing_chars_per_s": 17.54,
+  "median_chars_per_s": 15.01,
+  "features": {
+   "frame0": true
+  },
+  "frame0_fill": 0.519,
+  "line0_fill": 0.533,
+  "pop_scan": {
+   "events": 10,
+   "unexplained": 3,
+   "last_frame_jump": false
+  }
+ },
+ "sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/43-guru-nanak-ghaal-khaye/sheet.jpg",
+ "beats_sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/43-guru-nanak-ghaal-khaye/beats.jpg",
+ "nudges": 0,
+ "frame_review": "done",
+ "verdict": "PASS",
+ "issues": [
+  {
+   "severity": "warn",
+   "check": "delivery",
+   "fix": "copy",
+   "time": null,
+   "line": null,
+   "message": "Not in /Users/nikhilkumar/Movies/AlphaMind - Shorts/ready or /uploaded. Rule 5: every finished video goes to ready/, and moves to uploaded/ once it is on YouTube and Instagram."
+  },
+  {
+   "severity": "warn",
+   "check": "frame0",
+   "fix": "voice",
+   "time": 0.0,
+   "line": 0,
+   "message": "features.frame0 is on but line 0 starts at 0.35s (lead-in 0.35s). First caption and voice should start by 0.3 s."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 4.733333,
+   "line": null,
+   "message": "Unexplained sudden change at 4.73-4.73s (change 2.8, 8.0x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 43-guru-nanak-ghaal-khaye`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 9.533333,
+   "line": null,
+   "message": "Unexplained sudden change at 9.53-10.10s (change 13.5, 20.7x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 43-guru-nanak-ghaal-khaye`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 16.3,
+   "line": null,
+   "message": "Unexplained sudden change at 16.30-16.30s (change 3.2, 8.7x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 43-guru-nanak-ghaal-khaye`."
+  }
+ ]
+}

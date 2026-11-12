@@ -1,0 +1,114 @@
+{
+  "id": "39-rani-lakshmibai-jhansi",
+  "draft": 3,
+  "angle": "three small steps",
+  "hook_type": "claim",
+  "hook_alt": [
+    "Jhansi ki rani ki kahani teen kadam mein yaad ho jaati hai.",
+    "Teen kadam, teen tareekhein, aur Jhansi ki rani yaad rahengi."
+  ],
+  "title": "Jhansi ki Rani Yaad Rakhne ke 3 Kadam",
+  "topic": "history",
+  "goal": "none",
+  "cta": "",
+  "idea": "Three steps to remember her through three dates; step by step",
+  "facts": "Marriage 1842, siege of Jhansi 22 Mar 1858, she fought on and died fighting in 1858 (owner brief, read on Wikipedia 2026-11-10). No birth year, no exact death day (sources differ), no legends. Dates only. Sources on the siege start differ: main article 22 Mar (used), siege article 24 Mar (not used). See verdict.md.",
+  "features": {
+    "frame0": true
+  },
+  "music": "brand/music/calm.wav",
+  "voice": {
+    "engine": "gemini",
+    "name": "en-us-knox",
+    "style": "Warm and neutral delivery with micro-pauses"
+  },
+  "visual_tags": [
+    "jhansi"
+  ],
+  "lines": [
+    {
+      "say": "झाँसी की रानी की कहानी तीन कदम में याद हो जाती है।",
+      "cap": "Jhansi ki rani ki kahani teen kadam mein yaad ho jaati hai.",
+      "visual": "Frame 0 premise: full stone staircase of three steps rising to the fort gate at dusk; the years are carved on the step faces (1842, 22 March 1858, 1858); text band 'Teen kadam' at the top; narrator small at the foot of the stairs, open palm. Every shape is drawn at frame 0 (no scale-in, nothing unfilled). Camera pushes in slowly.",
+      "beat_word": "kadam",
+      "scene": "sky",
+      "cast": [],
+      "show": {
+        "kind": "jh_premise_steps"
+      },
+      "mood": "+4%"
+    },
+    {
+      "say": "पहला कदम: अठारह सौ बयालीस, शादी, और झाँसी की रानी का सफ़र।",
+      "cap": "Pehla kadam: 1842, shaadi, aur Jhansi ki rani ka safar.",
+      "visual": "Macro: step 1 fills the stage, '1842' carved large on the step face; a red bridal dupatta slides down onto the step on the beat '1842'. Card text: '1842' and 'Shaadi'. Narrator smiles, hands joined, slow nod. Camera punches in. The number is said in full words in the voice so it is clear.",
+      "beat_word": "1842",
+      "scene": "sky",
+      "cast": [],
+      "show": {
+        "kind": "jh_step1_dupatta"
+      },
+      "mood": "+4%"
+    },
+    {
+      "say": "दूसरा कदम: 22 मार्च 1858, झाँसी पर गोलियाँ शुरू।",
+      "cap": "Doosra kadam: 22 March 1858, Jhansi par goliyaari shuru.",
+      "visual": "Diagram: the carved step '22 March 1858' sits low in frame under the fort; faceless troop silhouettes (no faces, no blood) on both sides; cannon flashes pop on the fort walls one after another on the beat 'goliyaari'. Not a closed ring: firing starts. Card text: '22 March 1858' and 'Goliyaari shuru'. Narrator steps back, serious, eyes follow the flashes. Camera drifts.",
+      "beat_word": "goliyaari",
+      "scene": "sky",
+      "cast": [],
+      "show": {
+        "kind": "jh_step2_firing"
+      },
+      "mood": "+4%"
+    },
+    {
+      "say": "तीसरा कदम: 1858, वो आख़िर तक लड़ीं।",
+      "cap": "Teesra kadam: 1858, woh aakhir tak ladin.",
+      "visual": "Transform, low angle: step 3 fills the frame with '1858' carved; a lone sword stands upright on the top step and a flag rises on the beat 'ladin'. Card text: '1858' and 'Aakhir tak'. Narrator firm, chin up, fist at chest. Camera pushes.",
+      "beat_word": "ladin",
+      "scene": "sky",
+      "cast": [],
+      "show": {
+        "kind": "jh_step3_sword_flag"
+      },
+      "mood": "+4%"
+    },
+    {
+      "say": "तीनों साल एक लाइन में बोलकर देखिए, याद रहेंगे।",
+      "cap": "Teeno saal ek line mein bolkar dekhiye, yaad rahenge.",
+      "visual": "Macro: a finger traces the three carved years from bottom to top; each year glows as the finger touches it, on the beat 'yaad'. Card text: '1842 1858 1858' on one line. Narrator points to the stairs and speaks along, eyes on the finger. Camera drifts.",
+      "beat_word": "yaad",
+      "scene": "sky",
+      "cast": [],
+      "show": {
+        "kind": "jh_trace_years"
+      },
+      "mood": "+4%"
+    },
+    {
+      "say": "सीधी तारीखें, बिना बढ़े-चढ़े किस्सों के।",
+      "cap": "Seedhi tareekhein, bina badhe-chadhe kisson ke.",
+      "visual": "Transform: dupatta, flag, troops and flashes lift off and drop out of the frame on the beat 'seedhi' (no fade, no ghosts), leaving bare stone steps in morning light. Card text: 'Sirf tareekhein'. Narrator calm, palms down. No added decoration.",
+      "beat_word": "seedhi",
+      "scene": "sunrise",
+      "cast": [],
+      "show": {
+        "kind": "jh_strip_morning"
+      },
+      "mood": "+4%"
+    },
+    {
+      "say": "रोज़ 1 मिनट। कल से बेहतर।",
+      "cap": "Roz 1 minute. Kal se behtar.",
+      "visual": "Shared end card drawn over the top of the same staircase at sunrise; one small diya on the top step; card text: 'Roz 1 minute'. Narrator on the shared EndCard default.",
+      "beat_word": "behtar",
+      "scene": "sunrise",
+      "cast": [],
+      "show": {
+        "kind": "jh_diya_end"
+      },
+      "mood": "+22%"
+    }
+  ]
+}

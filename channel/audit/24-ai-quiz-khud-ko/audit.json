@@ -1,0 +1,47 @@
+{
+ "id": "24-ai-quiz-khud-ko",
+ "video": "/Users/nikhilkumar/Projects/AplhaMinds/channel/out/week06/24 - Padhai Se Pehle AI Se Sawaal Maangiye v5.mp4",
+ "audited_at": "2026-11-03 08:53:17",
+ "render_mtime": 1793676021.9255605,
+ "facts": {
+  "duration": 22.55,
+  "lufs": -16.6,
+  "true_peak": -4.1,
+  "closing_chars_per_s": 16.67,
+  "median_chars_per_s": 15.97,
+  "features": {
+   "frame0": true
+  },
+  "frame0_fill": 0.298,
+  "line0_fill": 0.304,
+  "pop_scan": {
+   "events": 12,
+   "unexplained": 0,
+   "last_frame_jump": false
+  }
+ },
+ "sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/24-ai-quiz-khud-ko/sheet.jpg",
+ "beats_sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/24-ai-quiz-khud-ko/beats.jpg",
+ "nudges": 2,
+ "frame_review": "done",
+ "verdict": "PASS",
+ "issues": [
+  {
+   "severity": "warn",
+   "check": "thumbnail",
+   "fix": "thumbnail",
+   "time": null,
+   "line": null,
+   "message": "No thumbnail at thumbs/24-ai-quiz-khud-ko.png. Add a headline for this id to SPEC in tools/make_thumbs.py and run it. No video goes on YouTube without a captioned thumbnail."
+  },
+  {
+   "severity": "warn",
+   "check": "frame0",
+   "fix": "voice",
+   "time": 0.0,
+   "line": 0,
+   "message": "features.frame0 is on but line 0 starts at 0.35s (lead-in 0.35s). First caption and voice should start by 0.3 s."
+  }
+ ],
+ "owner_review": "Owner reviewed this render manually in chat on 2026-11-03 and said it looks very good (no agent frame audit, owner order)."
+}

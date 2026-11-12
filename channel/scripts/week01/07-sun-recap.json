@@ -1,0 +1,132 @@
+{
+  "id": "07-sun-recap",
+  "title": "Is Hafte Ki 4 Baatein",
+  "topic": "recap",
+  "idea": "Recap of week 1: 2-minute rule, Kalam, Gita 2.47, 800 people",
+  "facts": "No new facts; repeats week 1 lessons (see 01, 03, 04, 06 scripts for sources).",
+  "music": "brand/music/upbeat.wav",
+  "voice": {
+    "engine": "edge",
+    "name": "hi-IN-MadhurNeural"
+  },
+  "lines": [
+    {
+      "say": "इस हफ़्ते की चार बड़ी बातें, एक मिनट में।",
+      "cap": "Is hafte ki 4 badi baatein, 1 minute mein.",
+      "scene": "city",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "week_posters",
+        "items": [
+          "2 minute rule",
+          "Agla darwaaza",
+          "Karm, phal nahi",
+          "Sirf 800 log"
+        ],
+        "highlight": -1
+      },
+      "mood": "+10%",
+      "visual": "Four mini posters, one for each video of the week."
+    },
+    {
+      "say": "पहली। नई आदत, बस दो मिनट से शुरू कीजिए।",
+      "cap": "Pehli. Nayi aadat, bas 2 minute se shuru kijiye.",
+      "scene": "room",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "two_minute_ring"
+      },
+      "mood": "+6%",
+      "visual": "The two-minute ring from the habit video."
+    },
+    {
+      "say": "दूसरी। एक दरवाज़ा बंद हो, तो अगला ढूँढिए। जैसे कलाम साहब ने किया।",
+      "cap": "Doosri. Ek darwaaza band ho, to agla dhoondhiye. Jaise Kalam sahab ne kiya.",
+      "scene": "launchpad",
+      "cast": [
+        "kalam"
+      ],
+      "show": {
+        "kind": "doors"
+      },
+      "mood": "+6%",
+      "visual": "A closed door and an open door, from the Kalam video."
+    },
+    {
+      "say": "तीसरी। फल की चिंता छोड़िए, अपने कर्म पर ध्यान दीजिए।",
+      "cap": "Teesri. Phal ki chinta chhodiye, apne karm par dhyaan dijiye.",
+      "scene": "kurukshetra",
+      "cast": [
+        "krishna",
+        "arjuna"
+      ],
+      "show": {
+        "kind": "karm_phal",
+        "items": [
+          "Phal",
+          "Karm"
+        ],
+        "highlight": 1
+      },
+      "mood": "+4%",
+      "visual": "Fruit floating away, a tool at work, from the Gita video."
+    },
+    {
+      "say": "चौथी। करोड़ों लोग नहीं, सही आठ सौ लोग काफ़ी हैं।",
+      "cap": "Chauthi. Crore log nahi, sahi 800 log kaafi hain.",
+      "scene": "market",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "eight_hundred_grid"
+      },
+      "mood": "+6%",
+      "visual": "The 800-people grid from the money video."
+    },
+    {
+      "say": "इनमें से कौन सी बात, आज से अपनाएँगे? Comment में लिखिए।",
+      "cap": "Inmein se kaun si baat, aaj se apnayenge? Comment mein likhiye.",
+      "scene": "city",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "week_posters",
+        "items": [
+          "2 minute rule",
+          "Agla darwaaza",
+          "Karm, phal nahi",
+          "Sirf 800 log"
+        ],
+        "highlight": -1
+      },
+      "mood": "+6%",
+      "visual": "The four posters again, asking which one to adopt."
+    },
+    {
+      "say": "रोज़ एक मिनट। कल से बेहतर।",
+      "cap": "Roz 1 minute. Kal se behtar.",
+      "scene": "sunrise",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "endcard"
+      },
+      "mood": "+22%",
+      "visual": "End card."
+    }
+  ],
+  "visual_tags": [
+    "recap",
+    "habit",
+    "kalam",
+    "gita",
+    "money"
+  ]
+}

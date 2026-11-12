@@ -1,0 +1,24 @@
+{
+ "id": "28-roz-ek-english-line",
+ "draft": 1,
+ "angle": "everyday scene",
+ "hook_type": "promise",
+ "hook_alt": ["Roz 10 second English bolna, kaise shuru karein?", "Shuruaat ke liye poori English nahi, ek line chahiye."],
+ "title": "Roz 10 second, ek English line bolein",
+ "topic": "self-growth",
+ "goal": "none",
+ "cta": "",
+ "idea": "Roz ek English line, 10 second: one line from your own day, said out loud in a moment you already have (research 2026-11-01 row 6). Our angle, not a phrase list. Scene: the kettle wait in the morning.",
+ "facts": "No statistics. '10 second' is our own suggested length (research 2026-11-01 row 6), not a measured result. No study cited; no claim of fluency, jobs or income. The kettle scene and 'I am making tea.' are made-up everyday examples, not a real person. 'Aksar' and 'mere hisaab se' mark observation and opinion.",
+ "features": {"frame0": true},
+ "lines": [
+  {"say": "रोज़ सिर्फ़ दस सेकंड में, एक इंग्लिश लाइन बोलने का तरीका।", "cap": "Roz sirf 10 second mein, ek English line bolne ka tarika.", "visual": "Dawn kitchen, fully drawn at frame 0: a steel kettle on a gas flame with steam curling up, a cup on the counter, and a speech bubble over a person in a kurta reading 'I am making tea.' A small stopwatch sits in the corner at 10 seconds.", "beat_word": "second"},
+  {"say": "सुबह चाय का पानी चढ़ता है, कुछ सेकंड का इंतज़ार।", "cap": "Subah chai ka paani chadhta hai, kuch second ka intezaar.", "visual": "The kettle on the flame, beside a small clock face with a short wait arc; the person stands still holding a cup.", "beat_word": "intezaar"},
+  {"say": "यही इंतज़ार आपका मौका है।", "cap": "Yahi intezaar aapka mauka hai.", "visual": "The wait arc on the clock turns into a green open door labelled 'Mauka'.", "beat_word": "mauka"},
+  {"say": "जो काम आप अभी कर रहे हैं, उसकी एक इंग्लिश लाइन बनाइए।", "cap": "Jo kaam aap abhi kar rahe hain, uski ek English line banaiye.", "visual": "The person pours water into a cup; an empty speech bubble opens above with a pencil starting a line inside it.", "beat_word": "line"},
+  {"say": "जैसे: आई एम मेकिंग टी।", "cap": "Jaise: I am making tea.", "visual": "The bubble fills with the sentence 'I am making tea.' in neat letters, and the kettle steams below it.", "beat_word": "tea"},
+  {"say": "अब इसे दस सेकंड तक ज़ोर से बोलिए। बस।", "cap": "Ab ise 10 second tak, zor se boliye. Bas.", "visual": "A stopwatch running from 10 to zero beside the person, sound lines coming from the mouth, the bubble glowing.", "beat_word": "zor"},
+  {"say": "मेरे हिसाब से, रोज़ एक लाइन बोलना, ढेर सारे फ़्रेज़ रटने से बेहतर है।", "cap": "Mere hisaab se, roz ek line bolna, dher saare phrases ratne se behtar hai.", "visual": "Two piles on a desk: a tall stack of phrase flashcards with a red cross over it, and one open speech bubble with a green tick beside it.", "beat_word": "behtar"},
+  {"say": "रोज़ एक मिनट। कल से बेहतर।", "cap": "Roz 1 minute. Kal se behtar.", "visual": "End card.", "beat_word": "behtar"}
+ ]
+}

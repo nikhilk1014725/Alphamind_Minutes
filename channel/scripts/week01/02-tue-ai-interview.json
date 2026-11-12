@@ -1,0 +1,174 @@
+{
+  "id": "02-tue-ai-interview",
+  "title": "Interview Rehearsal AI Se",
+  "topic": "ai",
+  "idea": "Rehearse an interview by asking AI to play a tough interviewer (FO376, Vaibhav Sisinty, about 51-54 min) - written fresh in our words",
+  "facts": "Idea from FO376: before an investor meeting the guest asks an AI in voice mode to grill him like an investor; for a job interview you give the AI the interviewer's profile, ask it to act like that person, ask the toughest questions and give the right answer when yours is wrong. No numbers used in this Short.",
+  "music": "brand/music/modern.wav",
+  "voice": {
+    "engine": "edge",
+    "name": "hi-IN-MadhurNeural"
+  },
+  "lines": [
+    {
+      "say": "इंटरव्यू कल है, और दिल घबरा रहा है?",
+      "cap": "Interview kal hai, aur dil ghabra raha hai?",
+      "scene": "interview",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "nervous_heart"
+      },
+      "mood": "+10%",
+      "visual": "Wall clock ticking, a calendar page 'KAL Interview', a racing heartbeat line."
+    },
+    {
+      "say": "तो AI से कहिए: तुम एक सख़्त interviewer हो, मुझे grill करो।",
+      "cap": "To AI se kahiye: tum ek sakht interviewer ho, mujhe grill karo.",
+      "scene": "interview",
+      "cast": [
+        "narrator",
+        "robot"
+      ],
+      "show": {
+        "kind": "bot_prompt",
+        "text": "Tum ek sakht interviewer ho. Mujhe grill karo."
+      },
+      "mood": "+6%",
+      "visual": "Chat window typing the prompt; Bolt the robot looks stern beside it."
+    },
+    {
+      "say": "पहले अपना role और company बताइए।",
+      "cap": "Pehle apna role aur company bataiye.",
+      "scene": "interview",
+      "cast": [
+        "narrator",
+        "robot"
+      ],
+      "show": {
+        "kind": "bot_briefing",
+        "items": [
+          "Mera role",
+          "Company ka naam",
+          "Meri skills"
+        ]
+      },
+      "mood": "+4%",
+      "visual": "Bolt holds a clipboard; role, company and skills get ticked."
+    },
+    {
+      "say": "फिर वो ऐसे सवाल पूछेगा, जो असली इंटरव्यू में आते हैं।",
+      "cap": "Phir wo aise sawaal poochega, jo asli interview mein aate hain.",
+      "scene": "interview",
+      "cast": [
+        "narrator",
+        "robot"
+      ],
+      "show": {
+        "kind": "bot_questions",
+        "items": [
+          "Apne baare mein bataiye?",
+          "Is role mein kyun?",
+          "Sabse badi kamzori?"
+        ]
+      },
+      "mood": "+4%",
+      "visual": "Bolt at a desk firing three interview question bubbles."
+    },
+    {
+      "say": "जवाब गलत हुआ? कहिए: सही जवाब भी बताओ।",
+      "cap": "Jawab galat hua? Kahiye: sahi jawab bhi batao.",
+      "scene": "interview",
+      "cast": [
+        "narrator",
+        "robot"
+      ],
+      "show": {
+        "kind": "bot_feedback",
+        "items": [
+          "Mera jawab",
+          "Sahi jawab"
+        ]
+      },
+      "mood": "+6%",
+      "visual": "Wrong answer bubble with a cross, right answer bubble with a tick, Bolt nodding."
+    },
+    {
+      "say": "Voice mode चालू करके बोलकर practice कीजिए।",
+      "cap": "Voice mode chalu karke bolkar practice kijiye.",
+      "scene": "interview",
+      "cast": [
+        "narrator",
+        "robot"
+      ],
+      "show": {
+        "kind": "voice_wave",
+        "label": "Bolkar practice"
+      },
+      "mood": "+4%",
+      "visual": "Microphone and live waveform, Bolt listening."
+    },
+    {
+      "say": "जब तक जवाब में भरोसा न आए, दोबारा कीजिए।",
+      "cap": "Jab tak jawab mein bharosa na aaye, dobara kijiye.",
+      "scene": "interview",
+      "cast": [
+        "narrator",
+        "robot"
+      ],
+      "show": {
+        "kind": "reps_loop"
+      },
+      "mood": "+4%",
+      "visual": "Bolt inside a looping arrow with a confidence bar filling."
+    },
+    {
+      "say": "असली इंटरव्यू से पहले, आप कई बार बोल चुके होंगे।",
+      "cap": "Asli interview se pehle, aap kai baar bol chuke honge.",
+      "scene": "interview",
+      "cast": [
+        "narrator",
+        "robot"
+      ],
+      "show": {
+        "kind": "rehearsal_ticks"
+      },
+      "mood": "+4%",
+      "visual": "Five rehearsal rounds ticked off, Bolt happy."
+    },
+    {
+      "say": "आज ही try कीजिए: AI से पहला सवाल पूछने को कहिए।",
+      "cap": "Aaj hi try kijiye: AI se pehla sawaal poochne ko kahiye.",
+      "scene": "interview",
+      "cast": [
+        "narrator",
+        "robot"
+      ],
+      "show": {
+        "kind": "bot_prompt",
+        "text": "Pehla sawaal poochho."
+      },
+      "mood": "+8%",
+      "visual": "Chat window asking Bolt for the first question."
+    },
+    {
+      "say": "रोज़ एक मिनट। कल से बेहतर।",
+      "cap": "Roz 1 minute. Kal se behtar.",
+      "scene": "sunrise",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "endcard"
+      },
+      "mood": "+22%",
+      "visual": "End card."
+    }
+  ],
+  "visual_tags": [
+    "ai",
+    "interview",
+    "career"
+  ]
+}

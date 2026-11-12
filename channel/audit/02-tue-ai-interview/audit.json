@@ -1,0 +1,100 @@
+{
+ "id": "02-tue-ai-interview",
+ "video": "/Users/nikhilkumar/Projects/AplhaMinds/channel/out/week01/02 - Interview Rehearsal AI Se v4.mp4",
+ "audited_at": "2026-11-02 13:49:23",
+ "render_mtime": 1793352103.2141578,
+ "facts": {
+  "duration": 34.07,
+  "lufs": -16.1,
+  "true_peak": -4.2,
+  "closing_chars_per_s": 15.91,
+  "median_chars_per_s": 13.36,
+  "features": {},
+  "frame0_fill": 0.287,
+  "line0_fill": 0.298,
+  "pop_scan": {
+   "events": 28,
+   "unexplained": 18,
+   "last_frame_jump": true
+  }
+ },
+ "sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/02-tue-ai-interview/sheet.jpg",
+ "beats_sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/02-tue-ai-interview/beats.jpg",
+ "nudges": 0,
+ "frame_review": "done",
+ "verdict": "PASS",
+ "issues": [
+  {
+   "severity": "warn",
+   "check": "cover",
+   "fix": "script",
+   "time": 0.0,
+   "line": 0,
+   "message": "features.frame0 is off. New videos set `\"features\": {\"frame0\": true}` so frame 0 shows the premise as the Instagram cover (PRINCIPLES 16)."
+  },
+  {
+   "severity": "warn",
+   "check": "last-frame",
+   "fix": "render",
+   "time": 34.033333,
+   "line": null,
+   "message": "Hard jump on the last frame (change 116.4, 1612.9x local median at 34.0s). The Short should end on a held frame or one that loops back to frame 0, not a cut. Check the last frame in beats.jpg."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 1.166667,
+   "line": null,
+   "message": "Unexplained sudden change at 1.17-1.40s (change 4.0, 24.6x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 02-tue-ai-interview`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 2.1,
+   "line": null,
+   "message": "Unexplained sudden change at 2.10-2.10s (change 2.6, 24.5x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 02-tue-ai-interview`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 4.0,
+   "line": null,
+   "message": "Unexplained sudden change at 4.00-4.00s (change 2.7, 10.5x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 02-tue-ai-interview`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 5.733333,
+   "line": null,
+   "message": "Unexplained sudden change at 5.73-5.73s (change 2.8, 8.6x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 02-tue-ai-interview`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 6.433333,
+   "line": null,
+   "message": "Unexplained sudden change at 6.43-7.10s (change 13.3, 5.2x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 02-tue-ai-interview`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 10.2,
+   "line": null,
+   "message": "Unexplained sudden change at 10.20-10.20s (change 3.1, 6.4x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 02-tue-ai-interview`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": null,
+   "line": null,
+   "message": "12 more unexplained changes not listed. Run tools/pop_scan.py."
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "id": "27-birsa-munda-v2",
+ "video": "/Users/nikhilkumar/Projects/AplhaMinds/channel/out/week07/27 - Bachche Ko 15 November Ka Matlab v3.mp4",
+ "audited_at": "2026-11-04 09:35:27",
+ "render_mtime": 1793765078.89866,
+ "facts": {
+  "duration": 27.58,
+  "lufs": -16.5,
+  "true_peak": -4.2,
+  "closing_chars_per_s": 14.08,
+  "median_chars_per_s": 13.64,
+  "features": {
+   "frame0": true
+  },
+  "frame0_fill": 0.476,
+  "line0_fill": 0.477,
+  "pop_scan": {
+   "events": 12,
+   "unexplained": 5,
+   "last_frame_jump": false
+  }
+ },
+ "sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/27-birsa-munda-v2/sheet.jpg",
+ "beats_sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/27-birsa-munda-v2/beats.jpg",
+ "nudges": 0,
+ "frame_review": "done",
+ "verdict": "PASS",
+ "issues": [
+  {
+   "severity": "warn",
+   "check": "delivery",
+   "fix": "copy",
+   "time": null,
+   "line": null,
+   "message": "Not in /Users/nikhilkumar/Movies/AlphaMind - Shorts/ready or /uploaded. Rule 5: every finished video goes to ready/, and moves to uploaded/ once it is on YouTube and Instagram."
+  },
+  {
+   "severity": "warn",
+   "check": "frame0",
+   "fix": "voice",
+   "time": 0.0,
+   "line": 0,
+   "message": "features.frame0 is on but line 0 starts at 0.35s (lead-in 0.35s). First caption and voice should start by 0.3 s."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 5.466667,
+   "line": null,
+   "message": "Unexplained sudden change at 5.47-5.47s (change 3.0, 2.4x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 27-birsa-munda-v2`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 6.533333,
+   "line": null,
+   "message": "Unexplained sudden change at 6.53-7.17s (change 7.9, 8.0x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 27-birsa-munda-v2`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 8.333333,
+   "line": null,
+   "message": "Unexplained sudden change at 8.33-8.33s (change 2.9, 73.0x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 27-birsa-munda-v2`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 9.9,
+   "line": null,
+   "message": "Unexplained sudden change at 9.90-9.90s (change 3.8, 2.6x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 27-birsa-munda-v2`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 23.5,
+   "line": null,
+   "message": "Unexplained sudden change at 23.50-23.50s (change 2.5, 3.8x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 27-birsa-munda-v2`."
+  },
+  {
+   "severity": "warn",
+   "check": "frame-review",
+   "fix": "card",
+   "time": "11.2-12.9",
+   "line": 4,
+   "message": "Green tick on the Doosri baat card covers the last letter of 'baat' (reads 'baa' + tick). Move the tick to the card corner, off the text."
+  },
+  {
+   "severity": "warn",
+   "check": "frame-review",
+   "fix": "card",
+   "time": "22.2-23.3",
+   "line": 7,
+   "message": "The three cards slide in behind the day block, so the viewer never sees them snap together; only a Teesri baat sliver peeks above before the Teen baat plate appears. 15 and November stay clear (round-1 blocker fixed). Optional: show the snap above or beside the block."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "none",
+   "time": "5.5, 6.5-7.2, 8.3, 9.9, 23.5",
+   "line": "3-7",
+   "message": "All 5 events judged intended: 5.5 and 6.5-7.2 are the Pehli baat card flip (edge-on frame at 6.9 looks empty for one frame), 8.3 is the name plate landing, 9.9 is the caption/chip change to 10 November 2021, 23.5 is the caption word change plus sparkle. No ghosts, no jitter."
+  }
+ ]
+}

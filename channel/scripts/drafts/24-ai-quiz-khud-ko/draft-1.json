@@ -1,0 +1,69 @@
+{
+ "id": "24-ai-quiz-khud-ko",
+ "draft": 1,
+ "angle": "everyday scene",
+ "hook_type": "question",
+ "hook_alt": [
+  "AI se jawab nahi, sawaal maangiye.",
+  "Ek chhoti trick: AI se khud ko quiz karwaiye."
+ ],
+ "title": "Padhai Se Pehle AI Se Sawaal Maangiye",
+ "topic": "ai",
+ "goal": "none",
+ "cta": "",
+ "idea": "AI se jawab maangne ki jagah AI se sawaal maangna: khud ko quiz karwana (research-2026-11-01 C, idea R8, bank #8, our words)",
+ "facts": "No numbers. Opinion, worded as 'aksar' (often). Idea from research-2026-11-01 section C, ideas/research R8, bank #8 and H49 (our words). Scenes and examples are made-up everyday ones, not real cases. Not verified against any outside study.",
+ "features": {
+  "frame0": true
+ },
+ "lines": [
+  {
+   "say": "पढ़ने बैठे, और AI से सीधा जवाब माँग लिया?",
+   "cap": "Padhne baithe, aur AI se seedha jawab maang liya?",
+   "visual": "A student at a desk with open notes, phone showing a long AI answer, Bolt the robot peeking over the shoulder.",
+   "beat_word": "jawab"
+  },
+  {
+   "say": "जवाब पढ़कर लगता है कि सब समझ आ गया।",
+   "cap": "Jawab padhkar lagta hai ki sab samajh aa gaya.",
+   "visual": "The student nodding at the phone, a green tick floating above the notes.",
+   "beat_word": "samajh"
+  },
+  {
+   "say": "अब उल्टा करके देखिए: AI से सिर्फ़ सवाल माँगिए।",
+   "cap": "Ab ulta karke dekhiye: AI se sirf sawaal maangiye.",
+   "visual": "The answer card on the phone flips over and turns into a question card with a question mark.",
+   "beat_word": "sawaal"
+  },
+  {
+   "say": "लिखिए: इस चैप्टर पर पाँच सवाल पूछो।",
+   "cap": "Likhiye: is chapter par paanch sawaal poochho.",
+   "visual": "A three-line prompt on a small board, Bolt holding five question cards fanned out.",
+   "beat_word": "paanch"
+  },
+  {
+   "say": "पहले आप जवाब लिखिए, फिर AI से चेक करवाइए।",
+   "cap": "Pehle aap jawab likhiye, phir AI se check karwaiye.",
+   "visual": "Student writing an answer in a notebook, Bolt holding a red pen ready to check.",
+   "beat_word": "likhiye"
+  },
+  {
+   "say": "जहाँ ग़लती निकले, वही आपका अगला पेज है।",
+   "cap": "Jahan galti nikle, wahi aapka agla page hai.",
+   "visual": "One circled wrong answer on a self-test sheet, an arrow pointing to the next notebook page.",
+   "beat_word": "galti"
+  },
+  {
+   "say": "अक्सर यही तरीका याद रखने में मदद करता है।",
+   "cap": "Aksar yahi tareeka yaad rakhne mein madad karta hai.",
+   "visual": "The student smiling with a tick on the self-test sheet, the notebook full of own words.",
+   "beat_word": "yaad"
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "End card.",
+   "beat_word": "Kal"
+  }
+ ]
+}

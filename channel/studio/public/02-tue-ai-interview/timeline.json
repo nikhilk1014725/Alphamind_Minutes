@@ -1,0 +1,193 @@
+{
+ "id": "02-tue-ai-interview",
+ "title": "Interview Rehearsal AI Se",
+ "topic": "ai",
+ "duration": 34.049,
+ "lines": [
+  {
+   "say": "इंटरव्यू कल है, और दिल घबरा रहा है?",
+   "cap": "Interview kal hai, aur dil ghabra raha hai?",
+   "scene": "interview",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "nervous_heart"
+   },
+   "mood": "+10%",
+   "i": 0,
+   "start": 0.35,
+   "end": 2.412,
+   "next": 2.832
+  },
+  {
+   "say": "तो AI से कहिए: तुम एक सख़्त interviewer हो, मुझे grill करो।",
+   "cap": "To AI se kahiye: tum ek sakht interviewer ho, mujhe grill karo.",
+   "scene": "interview",
+   "cast": [
+    "narrator",
+    "robot"
+   ],
+   "show": {
+    "kind": "bot_prompt",
+    "text": "Tum ek sakht interviewer ho. Mujhe grill karo."
+   },
+   "mood": "+6%",
+   "i": 1,
+   "start": 2.832,
+   "end": 6.621,
+   "next": 6.841
+  },
+  {
+   "say": "पहले अपना role और company बताइए।",
+   "cap": "Pehle apna role aur company bataiye.",
+   "scene": "interview",
+   "cast": [
+    "narrator",
+    "robot"
+   ],
+   "show": {
+    "kind": "bot_briefing",
+    "items": [
+     "Mera role",
+     "Company ka naam",
+     "Meri skills"
+    ]
+   },
+   "mood": "+4%",
+   "i": 2,
+   "start": 6.841,
+   "end": 8.946,
+   "next": 9.286
+  },
+  {
+   "say": "फिर वो ऐसे सवाल पूछेगा, जो असली इंटरव्यू में आते हैं।",
+   "cap": "Phir wo aise sawaal poochega, jo asli interview mein aate hain.",
+   "scene": "interview",
+   "cast": [
+    "narrator",
+    "robot"
+   ],
+   "show": {
+    "kind": "bot_questions",
+    "items": [
+     "Apne baare mein bataiye?",
+     "Is role mein kyun?",
+     "Sabse badi kamzori?"
+    ]
+   },
+   "mood": "+4%",
+   "i": 3,
+   "start": 9.286,
+   "end": 12.914,
+   "next": 13.254
+  },
+  {
+   "say": "जवाब गलत हुआ? कहिए: सही जवाब भी बताओ।",
+   "cap": "Jawab galat hua? Kahiye: sahi jawab bhi batao.",
+   "scene": "interview",
+   "cast": [
+    "narrator",
+    "robot"
+   ],
+   "show": {
+    "kind": "bot_feedback",
+    "items": [
+     "Mera jawab",
+     "Sahi jawab"
+    ]
+   },
+   "mood": "+6%",
+   "i": 4,
+   "start": 13.254,
+   "end": 16.756,
+   "next": 16.976
+  },
+  {
+   "say": "Voice mode चालू करके बोलकर practice कीजिए।",
+   "cap": "Voice mode chalu karke bolkar practice kijiye.",
+   "scene": "interview",
+   "cast": [
+    "narrator",
+    "robot"
+   ],
+   "show": {
+    "kind": "voice_wave",
+    "label": "Bolkar practice"
+   },
+   "mood": "+4%",
+   "i": 5,
+   "start": 16.976,
+   "end": 19.698,
+   "next": 19.918
+  },
+  {
+   "say": "जब तक जवाब में भरोसा न आए, दोबारा कीजिए।",
+   "cap": "Jab tak jawab mein bharosa na aaye, dobara kijiye.",
+   "scene": "interview",
+   "cast": [
+    "narrator",
+    "robot"
+   ],
+   "show": {
+    "kind": "reps_loop"
+   },
+   "mood": "+4%",
+   "i": 6,
+   "start": 19.918,
+   "end": 22.994,
+   "next": 23.334
+  },
+  {
+   "say": "असली इंटरव्यू से पहले, आप कई बार बोल चुके होंगे।",
+   "cap": "Asli interview se pehle, aap kai baar bol chuke honge.",
+   "scene": "interview",
+   "cast": [
+    "narrator",
+    "robot"
+   ],
+   "show": {
+    "kind": "rehearsal_ticks"
+   },
+   "mood": "+4%",
+   "i": 7,
+   "start": 23.334,
+   "end": 26.656,
+   "next": 26.996
+  },
+  {
+   "say": "आज ही try कीजिए: AI से पहला सवाल पूछने को कहिए।",
+   "cap": "Aaj hi try kijiye: AI se pehla sawaal poochne ko kahiye.",
+   "scene": "interview",
+   "cast": [
+    "narrator",
+    "robot"
+   ],
+   "show": {
+    "kind": "bot_prompt",
+    "text": "Pehla sawaal poochho."
+   },
+   "mood": "+8%",
+   "i": 8,
+   "start": 26.996,
+   "end": 30.569,
+   "next": 30.909
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "scene": "sunrise",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "endcard"
+   },
+   "mood": "+22%",
+   "i": 9,
+   "start": 30.909,
+   "end": 33.149,
+   "next": 34.049
+  }
+ ]
+}

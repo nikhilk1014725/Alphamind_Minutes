@@ -1,0 +1,167 @@
+{
+  "id": "26-interview-kamra-awaaz",
+  "draft": 5,
+  "angle": "one question, answered step by step",
+  "hook_type": "promise",
+  "hook_alt": [
+    "Interview mein samne wale ko aap kaise dikhte hain?",
+    "Interview mein pehle kamra aur awaaz bolte hain."
+  ],
+  "title": "Interview Mein Aap Kaise Dikhte Hain",
+  "topic": "career",
+  "goal": "none",
+  "cta": "",
+  "idea": "Idea R4 (ideas/bank.md, research-2026-10-31.md item C): online interview mein kamra aur awaaz, a 3 minute checklist. Search phrases 'interview tips hindi', 'online interview tips' [S] (audience-bank.md, list 3 item 10). Different angle from video 02 (AI interview rehearsal). Our own words.",
+  "facts": "No statistics. 'Teen minute' and 'teen cheezein' are the size of our own checklist, not a measured number. The tips (camera at eye level, light in front of the face, quiet room with earphones) are common video-call advice, worded as opinion ('mere hisaab se', 'shayad', 'aksar'); not verified against a named source in this run. No claim about what interviewers or companies decide. Scenes are made-up everyday examples, not real cases.",
+  "features": {
+    "frame0": true,
+    "camera": "push"
+  },
+  "lines": [
+    {
+      "say": "इंटरव्यू से पहले तीन मिनट: सामने वाले की नज़र से देखिए।",
+      "cap": "Interview se pehle teen minute: samne wale ki nazar se dekhiye.",
+      "visual": "Interviewer's view of the call: a big call window with the candidate inside (dim room, laptop low), the interviewer's eye icon top left, a ring timer top right, corner brackets snapping on the candidate. Card text: Samne wale ki nazar.",
+      "beat_word": "nazar",
+      "scene": "interview",
+      "cast": [],
+      "show": {
+        "kind": "iv_call_open"
+      },
+      "mood": "+10%"
+    },
+    {
+      "say": "एक सवाल: आप उन्हें कैसे दिखते और सुनाई देते हैं?",
+      "cap": "Ek sawaal: aap unhein kaise dikhte aur sunayi dete hain?",
+      "visual": "A giant eye on top and a giant ear below with the small call tile between them; the pupil darts to the tile, the tile squashes, sound rings pulse from the ear, a question mark pops. Card text: Dikhte? Sunayi dete?",
+      "beat_word": "sawaal",
+      "scene": "interview",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "iv_eye_ear",
+        "castFront": true
+      },
+      "mood": "+4%"
+    },
+    {
+      "say": "मेरे हिसाब से उनकी नज़र पहले आपके कमरे पर जाती है।",
+      "cap": "Mere hisaab se unki nazar pehle aapke kamre par jaati hai.",
+      "visual": "The whole messy room behind the candidate (unmade bed, cluttered shelf, bright window, poster) after pulling out of the call window; a gaze dot touches bed, shelf, lamp and only then the face, a ring on each. Card text: Pehle kamra.",
+      "beat_word": "kamre",
+      "scene": "room",
+      "cast": [],
+      "show": {
+        "kind": "iv_room_wide"
+      },
+      "mood": "+4%"
+    },
+    {
+      "say": "दिखना: लैपटॉप ऊँचा रखिए, लेंस आँखों के बराबर।",
+      "cap": "Dikhna: laptop ooncha rakhiye, lens aankhon ke barabar.",
+      "visual": "Side view: a laptop climbs on three books until its lens is level with the person's eyes, a dashed eye-level line turns green, a small docked tile shows the face moving up, a tick lands. Label chip: Dikhna.",
+      "beat_word": "dikhna",
+      "scene": "room",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "iv_laptop_books",
+        "castFront": true
+      },
+      "mood": "+4%"
+    },
+    {
+      "say": "रोशनी: लैंप या खिड़की को चेहरे के सामने रखिए।",
+      "cap": "Roshni: lamp ya khidki ko chehre ke saamne rakhiye.",
+      "visual": "Overhead desk plan: the head as a circle, the laptop at the top edge, a lamp that slides from behind the head to the front, the light cone and shadow flip, a window glow appears on the far wall, a docked tile shows the face brightening. Card text: Roshni.",
+      "beat_word": "roshni",
+      "scene": "room",
+      "cast": [],
+      "show": {
+        "kind": "iv_lamp_plan"
+      },
+      "mood": "+4%"
+    },
+    {
+      "say": "सुनाई: इयरफ़ोन लगाइए और अपनी आवाज़ एक बार सुन लीजिए।",
+      "cap": "Sunayi: earphone lagaiye aur apni awaaz ek baar sun lijiye.",
+      "visual": "A big jagged, echoing sound wave turns clean when an earphone plug snaps into its socket, a playback line sweeps across the clean wave, a tick lands. Card text: Sunayi.",
+      "beat_word": "sunayi",
+      "scene": "studio",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "iv_wave_plug",
+        "castFront": true
+      },
+      "mood": "+4%"
+    },
+    {
+      "say": "तीन जवाब मिल गए: दिखना, रोशनी, सुनाई।",
+      "cap": "Teen jawab mil gaye: dikhna, roshni, sunayi.",
+      "visual": "The line-0 call window back at full size but fixed (books under the laptop, light on the face, earphones on, candidate waving), the interviewer's eye goes from squint to happy, three big chips tick one by one: Dikhna, Roshni, Sunayi.",
+      "beat_word": "jawab",
+      "scene": "interview",
+      "cast": [],
+      "show": {
+        "kind": "iv_fixed_chips"
+      },
+      "mood": "+6%"
+    },
+    {
+      "say": "रोज़ एक मिनट। कल से बेहतर।",
+      "cap": "Roz 1 minute. Kal se behtar.",
+      "visual": "Sunrise with three call-window tiles stacked like steps, each brighter, the top one ticked, a small desk lamp at the side, the shared end card on top.",
+      "beat_word": "behtar",
+      "scene": "sunrise",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "iv_sunrise_steps",
+        "castFront": true,
+        "castWave": true, "castH": 430
+      },
+      "mood": "+32%"
+    }
+  ],
+  "music": "brand/music/calm.wav",
+  "voice": {
+    "engine": "gemini_or_edge",
+    "name": "en-us-knox",
+    "style": "Warm and neutral delivery with micro-pauses",
+    "fallback": "hi-IN-MadhurNeural"
+  },
+  "visual_tags": [
+    "interview-call"
+  ],
+  "pops": [
+    {
+      "t": 3.33,
+      "why": "caption chunk swap (only the caption box differs, y 1390-1530)"
+    },
+    {
+      "t": 4.57,
+      "why": "line 0: corner brackets snap on the candidate on 'nazar' (code BR, 4.47-4.83 s)"
+    },
+    {
+      "t": 16.7,
+      "why": "line 2: ring ping on the lamp as the gaze dot touches it (code arr[2], about 16.5 s)"
+    },
+    {
+      "t": 19.2,
+      "why": "line 3: third book lands, sight line turns green (code, 19.07-19.42 s)"
+    },
+    {
+      "t": 20.63,
+      "why": "line 3: tick pops when the laptop is level, on 'barabar' (code, about 20.53 s)"
+    },
+    {
+      "t": 27.7,
+      "why": "line 5: plug lands, wave turns clean (code SNAP, about 27.69 s); only the picture changed"
+    }
+  ]
+}

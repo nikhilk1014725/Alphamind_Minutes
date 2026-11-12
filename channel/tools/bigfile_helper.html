@@ -1,0 +1,16 @@
+<!doctype html><meta charset="utf-8"><title>file helper</title>
+<body>file helper</body>
+<script>
+window.addEventListener('message', async (e) => {
+  const name = e.data && e.data.want;
+  if (!name) return;
+  try {
+    const r = await fetch('/' + encodeURIComponent(name));
+    const b = await r.blob();
+    e.source.postMessage({file: name, blob: b, status: r.status}, e.origin);
+  } catch (err) {
+    e.source.postMessage({file: name, error: String(err)}, e.origin);
+  }
+});
+if (window.opener) window.opener.postMessage({helperReady: true}, '*');
+</script>

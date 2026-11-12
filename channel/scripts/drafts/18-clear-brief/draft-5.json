@@ -1,0 +1,64 @@
+{
+ "id": "18-clear-brief",
+ "draft": 5,
+ "angle": "one question answered step by step",
+ "hook_type": "question",
+ "hook_alt": [
+  "Aksar AI ko bhejne se pehle tin sawaal khud se poochhne chahiye.",
+  "Teen sawaal khud se poochhiye, phir AI ko bhejiye."
+ ],
+ "title": "AI Ko Kaam Dene Se Pehle 3 Sawaal",
+ "topic": "ai",
+ "idea": "AI needs a clear brief (FO376 wide-pass #5, our own words, product-manager angle dropped)",
+ "facts": "no numbers beyond the three parts (what, who, shape); worded as opinion ('aksar'); no tool names; examples on cards are made-up everyday ones",
+ "lines": [
+  {
+   "say": "काम देने से पहले ख़ुद से क्या पूछना चाहिए?",
+   "cap": "Kaam dene se pehle khud se kya poochna chahiye?",
+   "visual": "A person at a desk with a thought bubble holding three empty boxes.",
+   "beat_word": "poochna"
+  },
+  {
+   "say": "पहला सवाल, मुझे असल में क्या चाहिए?",
+   "cap": "Pehla sawaal, mujhe asal mein kya chahiye?",
+   "visual": "First box fills with a small target icon and a short line.",
+   "beat_word": "chahiye"
+  },
+  {
+   "say": "दूसरा सवाल, यह काम किसके लिए है?",
+   "cap": "Doosra sawaal, yeh kaam kiske liye hai?",
+   "visual": "Second box fills with a person avatar.",
+   "beat_word": "kiske"
+  },
+  {
+   "say": "तीसरा सवाल, जवाब कैसा दिखना चाहिए?",
+   "cap": "Teesra sawaal, jawab kaisa dikhna chahiye?",
+   "visual": "Third box fills with a neat list shape.",
+   "beat_word": "dikhna"
+  },
+  {
+   "say": "तीनों का जवाब पता हो, तो लिखना आसान हो जाता है।",
+   "cap": "Teeno ka jawab pata ho, toh likhna aasaan ho jaata hai.",
+   "visual": "The three boxes slide together into one tidy note.",
+   "beat_word": "aasaan"
+  },
+  {
+   "say": "फिर वही तीनों बातें AI को भेज दीजिए।",
+   "cap": "Phir wahi teeno baatein AI ko bhej dijiye.",
+   "visual": "The tidy note flies along an arrow to a waiting robot.",
+   "beat_word": "bhej"
+  },
+  {
+   "say": "अक्सर बेकार जवाब की वजह यही तीन कमियाँ होती हैं।",
+   "cap": "Aksar bekaar jawab ki wajah yahi teen kamiyan hoti hain.",
+   "visual": "A blurry answer card behind three small gaps, now filled in one by one.",
+   "beat_word": "kamiyan"
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "End card.",
+   "beat_word": "minute"
+  }
+ ]
+}

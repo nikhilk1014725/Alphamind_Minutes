@@ -1,0 +1,205 @@
+{
+ "id": "22-cv-raman",
+ "hook_type": "claim",
+ "title": "Samundar Neela Kyun",
+ "topic": "heroes",
+ "idea": "Raman's 1921 sea voyage and why the sea is blue (research-2026-11-01 row 2, week06 slot 22); our own words.",
+ "facts": "Born 7 Nov 1888, Tiruchirappalli (nobelprize.org biography https://www.nobelprize.org/prizes/physics/1930/raman/biographical/). 1921: return voyage London to Bombay on SS Narkunda, about 15 days, through the Mediterranean; he did not accept that the sea's blue is only the sky's reflection; sent a note to Nature when the ship reached Bombay; later showed the colour comes from sunlight scattered by water molecules (ACS landmark https://www.acs.org/education/whatischemistry/landmarks/ramaneffect.html ; ISTI gov portal https://indiascienceandtechnology.gov.in/listingpage/remembering-asias-1st-nobel-laureate-who-explained-why-sea-looks-blue). Raman Effect 1928; Nobel Prize in Physics 1930 (nobelprize.org; ISTI portal). Facts as read by the manager in the brief; the scripter did not re-open the pages. 'anu' = molecules. No face of Raman is drawn.",
+ "music": "brand/music/calm.wav",
+ "voice": {
+  "engine": "gemini_or_edge",
+  "name": "en-us-knox",
+  "style": "Warm and neutral delivery with micro-pauses",
+  "fallback": "hi-IN-MadhurNeural"
+ },
+ "visual_tags": [
+  "raman-sea"
+ ],
+ "features": {
+  "frame0": true
+ },
+ "lines": [
+  {
+   "say": "समुंदर आसमान जैसा दिखता है, पर उसका नीला सिर्फ़ आसमान का नहीं।",
+   "cap": "Samundar aasman jaisa dikhta hai, par uska neela sirf aasman ka nahi.",
+   "visual": "Sea and sky as two blue bands on one card; the lower sea band glows a little from inside, tag 'sirf aasman ka nahi'.",
+   "beat_word": "nahi",
+   "scene": "coast",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "ram_sea_premise",
+    "castFront": true
+   },
+   "mood": "+10%"
+  },
+  {
+   "say": "1921, लंदन से बॉम्बे जाता जहाज़, डेक पर सी. वी. रमन।",
+   "cap": "1921, London se Bombay jaata jahaz, deck par C. V. Raman.",
+   "visual": "A 1920s steamship on a calm blue sea; a small figure seen from behind at the deck rail, no face. Tag 'London se Bombay, 1921'.",
+   "beat_word": "Raman",
+   "scene": "coast",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "ram_ship_voyage",
+    "castFront": true
+   },
+   "mood": "+4%"
+  },
+  {
+   "say": "उन्होंने यह नहीं माना कि यह सिर्फ़ आसमान की परछाईं है।",
+   "cap": "Unhone yeh nahi maana ki yeh sirf aasman ki parchhai hai.",
+   "visual": "The sky drawn above, a mirror copy of it on the sea below, then a calm cross over the mirror copy.",
+   "beat_word": "parchhai",
+   "scene": "sky",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "ram_mirror_test",
+    "castFront": true
+   },
+   "mood": "+4%"
+  },
+  {
+   "say": "बॉम्बे पहुँचते ही उनका नोट नेचर जर्नल को गया।",
+   "cap": "Bombay pahunchte hi unka note Nature journal ko gaya.",
+   "visual": "The ship docked at Bombay harbour; a folded letter addressed 'Nature' flies off the deck.",
+   "beat_word": "Nature",
+   "scene": "city",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "ram_deck_plan",
+    "castFront": true
+   },
+   "mood": "+4%"
+  },
+  {
+   "say": "बाद में दिखाया: धूप को पानी के अणु बिखेरते हैं।",
+   "cap": "Baad mein dikhaya: dhoop ko paani ke anu bikherte hain.",
+   "visual": "A sunbeam enters the sea; tiny round dots labelled 'anu' send the light out in many directions.",
+   "beat_word": "bikherte",
+   "scene": "coast",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "ram_split_scatter",
+    "castFront": true
+   },
+   "mood": "+4%"
+  },
+  {
+   "say": "वही बिखरी रोशनी समुंदर को नीला बनाती है।",
+   "cap": "Wahi bikhri roshni samundar ko neela banati hai.",
+   "visual": "The scattered light spreads through the water and the whole sea turns blue from inside.",
+   "beat_word": "neela",
+   "scene": "coast",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "ram_sea_fills_blue",
+    "castFront": true
+   },
+   "mood": "+4%"
+  },
+  {
+   "say": "1928 में रमन इफ़ेक्ट, 1930 में फ़िज़िक्स का नोबेल।",
+   "cap": "1928 mein Raman Effect, 1930 mein Physics ka Nobel.",
+   "visual": "Two date tags, '1928 Raman Effect' and '1930', then a plain gold medal card reading 'Nobel, Physics'.",
+   "beat_word": "Nobel",
+   "scene": "stage",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "ram_medal_1930",
+    "castFront": true
+   },
+   "mood": "+4%"
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "End card.",
+   "beat_word": "behtar",
+   "scene": "sunrise",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "ram_sunrise_end",
+    "castFront": true
+   },
+   "mood": "+32%"
+  }
+ ],
+ "pops": [
+  {
+   "t": 1.47,
+   "why": "caption chunk change (region diff on v2: caption 36-56, card at most 1.7)"
+  },
+  {
+   "t": 6.6,
+   "why": "caption chunk change (region diff on v2: caption 36-56, card at most 1.7)"
+  },
+  {
+   "t": 14.17,
+   "why": "caption chunk change (region diff on v2: caption 36-56, card at most 1.7)"
+  },
+  {
+   "t": 17.57,
+   "why": "caption chunk change (region diff on v2: caption 36-56, card at most 1.7)"
+  },
+  {
+   "t": 22.23,
+   "why": "caption chunk change (region diff on v2: caption 36-56, card at most 1.7)"
+  },
+  {
+   "t": 19.3,
+   "why": "caption chunk change at 19.30 merged with the line 6 card (sea_turns_blue) landing at line start 19.69; card change starts at 19.7"
+  },
+  {
+   "t": 2.23,
+   "why": "caption chunk change (region diff on v2: caption 39-53, card at most 1.0)"
+  },
+  {
+   "t": 2.53,
+   "why": "caption chunk change (region diff on v2: caption 39-53, card at most 1.0)"
+  },
+  {
+   "t": 4.33,
+   "why": "caption chunk change (region diff on v2: caption 39-53, card at most 1.0)"
+  },
+  {
+   "t": 20.5,
+   "why": "caption chunk change (region diff on v2: caption 39-53, card at most 1.0)"
+  },
+  {
+   "t": 21.7,
+   "why": "intended: line 5 'neela' beat. Radial flood of the water from the beam point (card 1.6 s) plus the big chip 'Samundar neela' pop at card 1.7 s"
+  },
+  {
+   "t": 26.13,
+   "why": "intended: line 6 'Nobel' beat (card 3.5 s). Medal flash, three sparkles, ring pulse and bottom chip 'Physics ka Nobel' pop"
+  },
+  {
+   "t": 5.7,
+   "why": "caption chunk change: '1921,' to 'London se Bombay' at 5.67 s; card unchanged (checked by tile of frames 166-173)"
+  },
+  {
+   "t": 7.13,
+   "why": "caption chunk change: 'London se Bombay' to 'jaata jahaz,' at about 7.13 s; card unchanged (checked by tile of frames 210-217)"
+  },
+  {
+   "t": 23.97,
+   "why": "caption chunk change: '1928 mein Raman' to 'Effect,' at about 23.97 s; card unchanged (checked by tile of frames 715-722)"
+  }
+ ]
+}

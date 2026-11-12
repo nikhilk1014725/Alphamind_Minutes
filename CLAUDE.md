@@ -1,0 +1,40 @@
+# AlphaMind Minutes — rules for every session in this repo
+
+## Review inbox first (owner rule, 2026-10-31)
+The scheduled manager jobs (daily stats, creative ideas, research, Monday brief, Sunday report) write files the owner must review. **At the start of every session, before any other work (new videos, scripts, builds, publishing), check the inbox:**
+
+```
+python3 channel/tools/review_inbox.py
+```
+
+- **The first reply of every chat starts with a "Manager feedback waiting" block**, whatever the owner's first message is about. It lists each pending file with a one-line verdict and the step the owner can take (approve a topic, approve an idea, say "reviewed"). If the inbox is empty, say nothing about it.
+- If it lists files, tell the owner first. Read them, give a short summary of each (verdict first, what it recommends, what needs the owner's yes), then ask: review now, or skip for today?
+- Only after that, do the owner's request. If the owner only asks a quick question, answer it but raise the inbox in one line first.
+- Mark a file reviewed (`python3 channel/tools/review_inbox.py ack <path>`) only when the owner says so in chat. Never ack on your own.
+- A SessionStart hook in `.claude/settings.json` prints the inbox at the start of each session. If the hook did not run, run the command yourself.
+- Topics are approved and videos go public only on the owner's own words in chat (see `channel/agents/manager.md`, "Pipeline"). (Superseded for topic picking and public posting by the 2026-11-01 standing order in `channel/decision.md`.)
+
+## Project skills (owner, 2026-11-01)
+Two skills live in `.claude/skills/` (from github.com/Jakeschincariol/youtube-agent-skill, only these two kept):
+- **`yt-package`**: lints a title (and thumbnail words) with `title.py`. Used by the scripter (draft titles), the manager (3 title candidates per slot) and `growth-playbook.md` section 2. Its 3-word thumbnail limit does **not** apply here: `PRINCIPLES.md` rule 12 does.
+- **`yt-viral`**: ranks competitor videos by multiple over each channel's own median with `swipe.py`. Optional second look in the Research agent (`agents/research.md`, step 3). Needs 4 or more videos per channel; public data only.
+Both skills' word rules are English, so on Hinglish text their scores are a rough guide only. Neither publishes anything. Everything the audience reads stays Roman Hinglish.
+
+## Instagram tools (2026-11-02, from github.com/Jakeschincariol/instagram-agent-skill, MIT)
+- **`ig-caption`**: `python3 .claude/skills/ig-caption/caption.py <caption.txt>` lints an Instagram caption (125-character feed cut, hashtag cap of 5, one ask). English-tuned; tag count and cut point are reliable. Hashtag rule change is pending owner decision: see `channel/creative/ig-skill-review-2026-11-02.md`.
+- **`ig-hooks`**: `hooks.json` (26 hook formulas), `hookscore.py` (reject-only: catches weak hooks, cannot pick winners), `beats.py` (timed beat sheet). English-tuned, rough guide on Hinglish.
+- Neither posts anything. Everything the audience reads stays Roman Hinglish.
+
+## Manager files must offer options (owner rule, 2026-11-01)
+- Every manager, creative or research file ends with a **Decisions** section. Each decision has 2 to 4 pick-one options (Approve / Reject / Change / Later) and a free-text suggestion slot. A file that only informs still offers "Mark reviewed / Keep open".
+- Never write "nothing needed from you". The owner must always have something to pick, so they can mark a file reviewed.
+- When the inbox is not empty, build a review checklist page (HTML artifact with chips per decision, a notes box and a "Copy my answers" button, template: `channel/stats/review-checklist.html`). The owner pastes the answers into chat. Then ack the files they chose "Mark reviewed" on.
+
+## Talk to the owner in Hinglish (owner rule, 2026-11-04)
+- Every agent (main chat and sub-agents) speaks to the owner in Roman Hinglish: replies, summaries, questions, reports, checklist pages and manager files the owner reads.
+- Keep it simple and short, verdict first. File names, commands and model names stay as they are.
+- This is about talking to the owner. The audience-facing rule is unchanged: all on-screen and metadata text is Roman Hinglish (never Devanagari). Code and agent rule files stay in English.
+
+## Epic stories use the Epic Miniature look (owner, 2026-11-05)
+Every epic-story video (Ramayan, Mahabharat, Puranas, Veda or Upanishad stories) is built with the Epic Miniature engine in `channel/studio/src/epic/mini/` (composition `EpicMini`, README inside), with our own characters whose faces show feeling. The editor uses it for all such videos; the old card builds are not used for them. Rules: `channel/PRINCIPLES.md` rule 19 and `channel/agents/visual-director.md` section "Epic stories". Video 29 (Surpanakha) is the model. Never copy another channel's characters, poses or watermark.
+

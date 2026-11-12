@@ -1,0 +1,64 @@
+{
+ "id": "19-birsa-munda",
+ "draft": 2,
+ "angle": "myth versus what is true",
+ "hook_type": "claim",
+ "hook_alt": [
+  "Kya 15 November sirf ek jayanti hai?",
+  "Ek minute mein samajhiye, 15 November kyun khaas hai."
+ ],
+ "title": "Kya 15 November Sirf Ek Jayanti Hai?",
+ "topic": "heroes",
+ "idea": "Research row 1; hook-bank #9 and #21 shape (myth busted)",
+ "facts": "Cabinet declared 15 Nov as Janjatiya Gaurav Divas on 10 Nov 2021, Birsa Munda's birth anniversary (PM India Cabinet page; the page returned 403 to my fetch, so the content was read through search results and the 10 Nov 2021 date through a Tribune report). Purpose: remember tribal freedom fighters, part of 75 years of Independence (Drishti IAS, 11 Nov 2021). Birth 15 Nov 1875 (Drishti IAS; Jharkhand Tourism gives Ulihatu; Wikipedia notes some sources say 1872 and another village, so the script says 'maana jaata hai', not as certain). His movement against British rule: Drishti IAS calls it a tribal movement during British rule. No other life details, no quotes, no numbers beyond these.",
+ "lines": [
+  {
+   "say": "एक तारीख़ को पूरा देश जनजातीय गौरव दिवस मनाता है।",
+   "cap": "Ek tareekh ko poora desh Janjatiya Gaurav Divas manata hai.",
+   "visual": "Wall calendar with the page 15 November circled in red.",
+   "beat_word": "tareekh"
+  },
+  {
+   "say": "लोग सोचते हैं, यह बस एक पुरानी जयंती है।",
+   "cap": "Log sochte hain, yeh bas ek purani jayanti hai.",
+   "visual": "A faded poster of a birthday date with a question mark.",
+   "beat_word": "jayanti"
+  },
+  {
+   "say": "सच यह है कि यह राष्ट्रीय स्तर का दिन है।",
+   "cap": "Sach yeh hai ki yeh rashtriya star ka din hai.",
+   "visual": "The same poster replaced by a India map lit up in full.",
+   "beat_word": "rashtriya"
+  },
+  {
+   "say": "कैबिनेट ने 2021 में इसे जनजातीय गौरव दिवस घोषित किया।",
+   "cap": "Cabinet ne 2021 mein ise Janjatiya Gaurav Divas ghoshit kiya.",
+   "visual": "A cabinet table with a signed paper titled Janjatiya Gaurav Divas.",
+   "beat_word": "ghoshit"
+  },
+  {
+   "say": "तारीख़ बिरसा मुंडा का जन्मदिन है, जो 1875 का माना जाता है।",
+   "cap": "Tareekh Birsa Munda ka janmdin hai, jo 1875 ka maana jaata hai.",
+   "visual": "Birsa Munda sketch with 15 Nov 1875 written under it.",
+   "beat_word": "1875"
+  },
+  {
+   "say": "मक़सद है जनजातीय स्वतंत्रता सेनानियों को याद करना।",
+   "cap": "Maqsad hai janjatiya swatantrata senaniyon ko yaad karna.",
+   "visual": "Silhouettes of several tribal fighters standing together at dawn.",
+   "beat_word": "senaniyon"
+  },
+  {
+   "say": "तो यह एक नाम से कहीं बड़ा दिन है।",
+   "cap": "Toh yeh ek naam se kahin bada din hai.",
+   "visual": "The Birsa portrait widening into a group of faces.",
+   "beat_word": "bada"
+  },
+  {
+   "say": "रोज़ 1 मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "End card.",
+   "beat_word": "behtar"
+  }
+ ]
+}

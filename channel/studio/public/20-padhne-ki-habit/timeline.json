@@ -1,0 +1,197 @@
+{
+ "id": "20-padhne-ki-habit",
+ "title": "Pasand Ki Kitaab Hi Padhiye",
+ "topic": "self-growth",
+ "features": {
+  "frame0": true
+ },
+ "voice_engine": "gemini",
+ "pops": [
+  {
+   "t": 2.37,
+   "why": "line 0: orange-book glint f70 / medal lands f83 (peak 3.11)"
+  },
+  {
+   "t": 5.87,
+   "why": "line 1: red Galat soch stamp slams at f78 with ImpactRing and short shake (peak 7.35)"
+  },
+  {
+   "t": 9.03,
+   "why": "line 2: orange book clicks onto the magnet at f69 with squash and ImpactRing (peak 2.52)"
+  },
+  {
+   "t": 12.43,
+   "why": "line 3: book touches the cushion at f34 (thud squash, hand lets go) (peak 7.59)"
+  },
+  {
+   "t": 12.97,
+   "why": "line 3: strike line, green tick and 'nahi' land at f51 (peak 2.74)"
+  },
+  {
+   "t": 14.65,
+   "why": "line 4: comic lands at f28 with its tick (peak 3.78)"
+  },
+  {
+   "t": 15.2,
+   "why": "line 4: magazine lands f46 and the Padhna banner box appears f58 (peak 4.28)"
+  },
+  {
+   "t": 21.97,
+   "why": "line 6: grey spines dim and the orange book glows at f63 (peak 3.41)"
+  },
+  {
+   "t": 22.77,
+   "why": "line 6: hand pinches the orange book at f86 and lifts it (peak 4.77)"
+  },
+  {
+   "t": 23.3,
+   "why": "line 6: book swing toward us ends (peak 4.03)"
+  }
+ ],
+ "duration": 27.06,
+ "lines": [
+  {
+   "say": "हर अच्छी किताब आपके लिए अच्छी नहीं होती।",
+   "cap": "Har achhi kitaab aapke liye achhi nahi hoti.",
+   "visual": "Giant thick grey bestseller pulled from a dimmed shelf wall, gold medal on its cover that falls off on 'nahi'; narrator small bottom left with a sweat drop and a '?'; tiny orange book at his feet. Card text: Achhi, par aapki?",
+   "beat_word": "achhi",
+   "scene": "room",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "pd_thick_book",
+    "castFront": true
+   },
+   "mood": "+10%",
+   "i": 0,
+   "start": 0.35,
+   "end": 2.803,
+   "next": 3.143
+  },
+  {
+   "say": "लोग मानते हैं, बड़े लोग जो पढ़ते हैं, वही पढ़ना चाहिए।",
+   "cap": "Log maante hain, bade log jo padhte hain, wahi padhna chahiye.",
+   "visual": "Dark stage: a 'bade log' figure on a podium holding a heavy grey book, three readers copy it one by one, a red 'Galat soch' stamp slams on 'chahiye'. Card text: Bade log, Galat soch.",
+   "beat_word": "Myth",
+   "scene": "stage",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "pd_myth_queue",
+    "castFront": true
+   },
+   "mood": "+4%",
+   "i": 1,
+   "start": 3.143,
+   "end": 6.263,
+   "next": 6.603
+  },
+  {
+   "say": "मेरी राय: जो किताब आपको खींचे, वही आप अक्सर खत्म करते हैं।",
+   "cap": "Meri raay: jo kitaab aapko kheenche, wahi aap aksar khatam karte hain.",
+   "visual": "A horseshoe magnet on the right wall; the orange book leaps over three grey books and clicks onto it, a green 'Khatam' seal on its cover. Card text: Kheenche, Khatam.",
+   "beat_word": "kheenche",
+   "scene": "sunrise",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "pd_magnet_pick",
+    "castFront": true
+   },
+   "mood": "+4%",
+   "i": 2,
+   "start": 6.603,
+   "end": 10.968,
+   "next": 11.308
+  },
+  {
+   "say": "बोरिंग किताब छोड़ने में कोई शर्म नहीं।",
+   "cap": "Boring kitaab chhodne mein koi sharm nahi.",
+   "visual": "A card-drawn hand sets a sleepy grey book (one face) on a cushion, a red 'Sharm' tag is struck out and a green 'nahi' with a tick appears; narrator inside the card on the right. Card text: Sharm nahi.",
+   "beat_word": "sharm",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "pd_dull_down"
+   },
+   "mood": "+4%",
+   "i": 3,
+   "start": 11.308,
+   "end": 13.383,
+   "next": 13.723
+  },
+  {
+   "say": "कहानी, कॉमिक या कुछ भी, पढ़ना तो पढ़ना है।",
+   "cap": "Kahani, comic ya kuch bhi, padhna toh padhna hai.",
+   "visual": "Overhead flat lay: orange storybook, yellow comic and pink magazine drop onto a wood table, each ticked, banner Padhna = Padhna.",
+   "beat_word": "padhna",
+   "scene": "city",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "pd_flat_three",
+    "castFront": true
+   },
+   "mood": "+4%",
+   "i": 4,
+   "start": 13.723,
+   "end": 17.097,
+   "next": 17.437
+  },
+  {
+   "say": "पसंद की किताब में पन्ने जल्दी पलटते हैं।",
+   "cap": "Pasand ki kitaab mein panne jaldi palatte hain.",
+   "visual": "The orange book open face-on in a warm glow, pages flipping fast with wind lines, a burst of pages and sparkles. Card text: Jaldi palatte.",
+   "beat_word": "palatte",
+   "scene": "sunrise",
+   "cast": [],
+   "show": {
+    "kind": "pd_pages_glow"
+   },
+   "mood": "+4%",
+   "i": 5,
+   "start": 17.437,
+   "end": 19.486,
+   "next": 19.826
+  },
+  {
+   "say": "Tip: आज दुकान या लाइब्रेरी में जो किताब पसंद आए, उठा लीजिए।",
+   "cap": "Tip: aaj dukaan ya library mein jo kitaab pasand aaye, utha lijiye.",
+   "visual": "Scene is a market street so the spoken 'dukaan' is on screen: shop front 'Dukaan' flips to 'Library', the orange spine glows and a hand picks it out; narrator as customer in the card. Card text: Dukaan, Library, Utha lijiye.",
+   "beat_word": "pasand",
+   "scene": "market",
+   "cast": [],
+   "show": {
+    "kind": "pd_shop_pick"
+   },
+   "mood": "+6%",
+   "i": 6,
+   "start": 19.826,
+   "end": 23.664,
+   "next": 24.004
+  },
+  {
+   "say": "रोज़ 1 मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "Open orange book on a sunrise horizon with a gold ring that fills once, a sun rises behind it; the shared end card on top. Card text: Kal se behtar.",
+   "beat_word": "behtar",
+   "scene": "sunrise",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "pd_sunrise_book",
+    "castFront": true
+   },
+   "mood": "+32%",
+   "i": 7,
+   "start": 24.004,
+   "end": 26.16,
+   "next": 27.06
+  }
+ ]
+}

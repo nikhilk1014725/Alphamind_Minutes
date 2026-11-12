@@ -1,0 +1,24 @@
+{
+ "id": "28-roz-ek-english-line",
+ "draft": 4,
+ "angle": "before and after",
+ "hook_type": "promise",
+ "hook_alt": ["Koi poochhe to jawab atak jaata hai, kyun?", "Farq ek English line ka hai, poori English ka nahi."],
+ "title": "Pehle aur baad: 10 second ki ek English line",
+ "topic": "self-growth",
+ "goal": "none",
+ "cta": "",
+ "idea": "Before and after of one morning: a question that gets silence, then one line from your own day said in 10 seconds (research 2026-11-01 row 6; made-up example, our own words).",
+ "facts": "No statistics. '10 second' is our own suggested length (research 2026-11-01 row 6), not a measured result. The before scene (a neighbour asks 'Kahan jaa rahe ho?') is a made-up example, not a real case. 'Shayad' marks a guess about the cause. No claim of fluency, jobs or income. 'Mere hisaab se' marks opinion.",
+ "features": {"frame0": true},
+ "lines": [
+  {"say": "देखिए, एक सुबह पहले और बाद में क्या बदलता है।", "cap": "Dekhiye, ek subah pehle aur baad mein kya badalta hai.", "visual": "Split frame, both halves fully drawn at frame 0: left grey and quiet; right warm, with an orange speech bubble reading 'I am going to college.' and a small clock showing 10 seconds.", "beat_word": "badalta"},
+  {"say": "पहले: कोई पूछे, 'कहाँ जा रहे हो?' जवाब अटक गया।", "cap": "Pehle: koi poochhe, 'Kahan jaa rahe ho?' Jawab atak gaya.", "visual": "A garden gate in a lane; a neighbour's bubble asks 'Kahan jaa rahe ho?', the person's bubble is empty with a grey 'Atak' stamp.", "beat_word": "atak"},
+  {"say": "शायद इसलिए: रोज़ बोलने की आदत नहीं थी।", "cap": "Shayad isliye: roz bolne ki aadat nahi thi.", "visual": "A thought cloud over the person's head with a broken chain link; a notebook closed on the table.", "beat_word": "aadat"},
+  {"say": "अब सुबह दस सेकंड, अपने दिन की एक लाइन बोलते हैं।", "cap": "Ab subah 10 second, apne din ki ek line bolte hain.", "visual": "A morning clock at 10 seconds; the person speaks softly in the kitchen, the bubble now holds a short line.", "beat_word": "line"},
+  {"say": "इसी तरह: आई एम गोइंग टू कॉलेज। बस, इतना।", "cap": "Isi tarah: 'I am going to college.' Bas, itna.", "visual": "The bubble reads 'I am going to college.' in neat letters; the neighbour nods, a green tick on the bubble.", "beat_word": "college"},
+  {"say": "आपके दिन में भी एक ऐसा पल है।", "cap": "Aapke din mein bhi ek aisa pal hai.", "visual": "A day strip with one glowing morning slot and a bus stop icon beside it.", "beat_word": "pal"},
+  {"say": "मेरे हिसाब से, फ़र्क एक लाइन का है, दस सेकंड का।", "cap": "Mere hisaab se, farq ek line ka hai, 10 second ka.", "visual": "Two small bubbles side by side: one grey and empty, one orange and full; a thin line between them marked 'Ek line'.", "beat_word": "hai"},
+  {"say": "रोज़ एक मिनट। कल से बेहतर।", "cap": "Roz 1 minute. Kal se behtar.", "visual": "End card.", "beat_word": "behtar"}
+ ]
+}

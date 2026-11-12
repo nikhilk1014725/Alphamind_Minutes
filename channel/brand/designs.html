@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AlphaMind Minutes Designs</title>
+<style>
+  :root { --bg:#f4f2ec; --fg:#14182a; --muted:#5d6273; --card:#fff; --line:#e3e0d6; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#0d0f17; --fg:#eef0f6; --muted:#9aa0b2; --card:#161a26; --line:#262b3a; } }
+  :root[data-theme="dark"] { --bg:#0d0f17; --fg:#eef0f6; --muted:#9aa0b2; --card:#161a26; --line:#262b3a; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:15px/1.5 -apple-system, "Segoe UI", sans-serif; }
+  main { max-width:1100px; margin:0 auto; padding:32px 16px 64px; }
+  h1 { font-size:28px; margin:0 0 4px; }
+  h2 { font-size:19px; margin:40px 0 4px; }
+  p.note { color:var(--muted); margin:0 0 16px; }
+  .grid { display:grid; gap:16px; grid-template-columns:repeat(auto-fill, minmax(230px, 1fr)); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px; }
+  .card svg { width:100%; height:auto; display:block; border-radius:10px; }
+  .card h3 { font-size:15px; margin:10px 0 2px; }
+  .card p { margin:0; color:var(--muted); font-size:13px; }
+  .tag { display:inline-block; font-size:12px; font-weight:700; padding:1px 8px; border-radius:99px; background:#FFD400; color:#0B1020; margin-right:6px; }
+  .tall { grid-template-columns:repeat(auto-fill, minmax(170px, 1fr)); }
+  .wide .card svg { border-radius:8px; }
+  .wide { grid-template-columns:1fr; }
+  .small-row { display:flex; gap:12px; align-items:center; margin-top:10px; }
+  .small-row svg { width:48px; height:48px; border-radius:50%; }
+</style>
+</head>
+<body>
+<main>
+  <h1>AlphaMind Minutes — design options</h1>
+  <p class="note">Brand colors: navy #0B1020 · gold #FFD400 · white. Pick one logo (A–D), say which backgrounds you like, and pick a banner. I'll then make the final PNG files.</p>
+
+  <!-- ================= LOGOS ================= -->
+  <h2>1. Logo concepts</h2>
+  <p class="note">Shown as the round YouTube profile picture. The small row shows how it looks at phone size.</p>
+  <div class="grid">
+
+    <!-- A: Minute ring -->
+    <div class="card">
+      <svg viewBox="0 0 200 200" role="img" aria-label="Logo A">
+        <defs><radialGradient id="aBg" cx="50%" cy="40%" r="70%"><stop offset="0" stop-color="#1A2340"/><stop offset="1" stop-color="#0B1020"/></radialGradient></defs>
+        <circle cx="100" cy="100" r="100" fill="url(#aBg)"/>
+        <circle cx="100" cy="100" r="70" fill="none" stroke="#2A3354" stroke-width="10"/>
+        <path d="M100 30 A70 70 0 1 1 39.4 65" fill="none" stroke="#FFD400" stroke-width="10" stroke-linecap="round"/>
+        <circle cx="39.4" cy="65" r="9" fill="#FFD400"/>
+        <text x="100" y="117" text-anchor="middle" font-family="Avenir Next, Helvetica Neue, Arial" font-weight="800" font-size="50" fill="#fff" letter-spacing="-1">AM</text>
+      </svg>
+      <h3><span class="tag">A</span>Minute ring</h3>
+      <p>A gold ring that is almost full, like a timer about to finish. Says “one minute a day”.</p>
+      <div class="small-row">
+        <svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="100" fill="#0B1020"/><circle cx="100" cy="100" r="70" fill="none" stroke="#2A3354" stroke-width="12"/><path d="M100 30 A70 70 0 1 1 39.4 65" fill="none" stroke="#FFD400" stroke-width="12" stroke-linecap="round"/><text x="100" y="117" text-anchor="middle" font-family="Avenir Next, Helvetica Neue, Arial" font-weight="800" font-size="50" fill="#fff">AM</text></svg>
+      </div>
+    </div>
+
+    <!-- B: Rising A -->
+    <div class="card">
+      <svg viewBox="0 0 200 200" role="img" aria-label="Logo B">
+        <defs>
+          <linearGradient id="bBg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B1020"/><stop offset="1" stop-color="#1B2547"/></linearGradient>
+          <clipPath id="bClip"><rect x="0" y="0" width="200" height="128"/></clipPath>
+        </defs>
+        <circle cx="100" cy="100" r="100" fill="url(#bBg)"/>
+        <circle cx="100" cy="128" r="26" fill="#FFD400" clip-path="url(#bClip)"/>
+        <g stroke="#FFD400" stroke-width="5" stroke-linecap="round">
+          <line x1="72" y1="100" x2="64" y2="94"/><line x1="128" y1="100" x2="136" y2="94"/>
+        </g>
+        <path d="M100 38 L156 160 L132 160 L100 88 L68 160 L44 160 Z" fill="#fff"/>
+        <rect x="58" y="126" width="84" height="7" rx="3" fill="#fff"/>
+      </svg>
+      <h3><span class="tag">B</span>Rising A</h3>
+      <p>The letter “A” with a sun rising inside it. Means a new start and growth every day.</p>
+      <div class="small-row">
+        <svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="100" fill="#0B1020"/><defs><clipPath id="bClip2"><rect width="200" height="128"/></clipPath></defs><circle cx="100" cy="128" r="26" fill="#FFD400" clip-path="url(#bClip2)"/><path d="M100 38 L156 160 L132 160 L100 88 L68 160 L44 160 Z" fill="#fff"/><rect x="58" y="126" width="84" height="8" rx="3" fill="#fff"/></svg>
+      </div>
+    </div>
+
+    <!-- C: Lotus -->
+    <div class="card">
+      <svg viewBox="0 0 200 200" role="img" aria-label="Logo C">
+        <defs><radialGradient id="cBg" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#16203D"/><stop offset="1" stop-color="#0B1020"/></radialGradient></defs>
+        <circle cx="100" cy="100" r="100" fill="url(#cBg)"/>
+        <g fill="none" stroke="#FFD400" stroke-width="6" stroke-linejoin="round">
+          <path d="M100 52 C122 78 122 112 100 136 C78 112 78 78 100 52 Z" fill="#FFD400"/>
+          <path d="M96 134 C70 128 52 106 50 80 C72 84 90 100 97 120"/>
+          <path d="M104 134 C130 128 148 106 150 80 C128 84 110 100 103 120"/>
+        </g>
+        <path d="M58 150 Q100 168 142 150" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+      </svg>
+      <h3><span class="tag">C</span>Golden lotus</h3>
+      <p>A lotus flower. An Indian sign of growing calm and strong. Fits the wisdom and Gita topics.</p>
+      <div class="small-row">
+        <svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="100" fill="#0B1020"/><path d="M100 52 C122 78 122 112 100 136 C78 112 78 78 100 52 Z" fill="#FFD400"/><g fill="none" stroke="#FFD400" stroke-width="8"><path d="M96 134 C70 128 52 106 50 80 C72 84 90 100 97 120"/><path d="M104 134 C130 128 148 106 150 80 C128 84 110 100 103 120"/></g><path d="M58 150 Q100 168 142 150" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/></svg>
+      </div>
+    </div>
+
+    <!-- D: Growth steps -->
+    <div class="card">
+      <svg viewBox="0 0 200 200" role="img" aria-label="Logo D">
+        <circle cx="100" cy="100" r="100" fill="#0B1020"/>
+        <g fill="#fff">
+          <rect x="48" y="122" width="20" height="30" rx="4"/>
+          <rect x="76" y="104" width="20" height="48" rx="4"/>
+          <rect x="104" y="84" width="20" height="68" rx="4"/>
+        </g>
+        <rect x="132" y="62" width="20" height="90" rx="4" fill="#FFD400"/>
+        <circle cx="142" cy="44" r="9" fill="#FFD400"/>
+      </svg>
+      <h3><span class="tag">D</span>Growth steps</h3>
+      <p>Four steps going up, with the last one in gold. A small bit of growth every day, and it adds up.</p>
+      <div class="small-row">
+        <svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="100" fill="#0B1020"/><g fill="#fff"><rect x="48" y="122" width="22" height="30" rx="4"/><rect x="76" y="104" width="22" height="48" rx="4"/><rect x="104" y="84" width="22" height="68" rx="4"/></g><rect x="132" y="62" width="22" height="90" rx="4" fill="#FFD400"/><circle cx="143" cy="44" r="10" fill="#FFD400"/></svg>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= SHORTS BACKGROUNDS ================= -->
+  <h2>2. Shorts backgrounds (1080×1920)</h2>
+  <p class="note">One per topic, so viewers can tell the topic at a glance. The dashed box is where the captions go. The top and bottom stay quiet because YouTube puts its own buttons there.</p>
+  <div class="grid tall">
+
+    <div class="card">
+      <svg viewBox="0 0 1080 1920" role="img" aria-label="Self-growth background">
+        <defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B1020"/><stop offset="1" stop-color="#1C2546"/></linearGradient>
+        <radialGradient id="g1s" cx="50%" cy="100%" r="60%"><stop offset="0" stop-color="#FFD400" stop-opacity=".35"/><stop offset="1" stop-color="#FFD400" stop-opacity="0"/></radialGradient></defs>
+        <rect width="1080" height="1920" fill="url(#g1)"/><rect width="1080" height="1920" fill="url(#g1s)"/>
+        <g fill="#FFD400" opacity=".10"><rect x="140" y="1480" width="140" height="300"/><rect x="340" y="1360" width="140" height="420"/><rect x="540" y="1220" width="140" height="560"/><rect x="740" y="1060" width="140" height="720"/></g>
+        <rect x="90" y="700" width="900" height="520" rx="30" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="5" stroke-dasharray="24 18"/>
+        <text x="540" y="990" text-anchor="middle" font-family="Kohinoor Devanagari, Avenir Next, sans-serif" font-weight="700" font-size="80" fill="#fff">आदतें</text>
+        <text x="540" y="200" text-anchor="middle" font-family="Avenir Next, Helvetica Neue, Arial" font-weight="800" font-size="44" fill="#FFD400" letter-spacing="6">SELF-GROWTH</text>
+      </svg>
+      <h3>Self-growth & habits</h3><p>Gold glow and steps going up.</p>
+    </div>
+
+    <div class="card">
+      <svg viewBox="0 0 1080 1920" role="img" aria-label="Indian heroes background">
+        <defs><linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1A0F08"/><stop offset=".5" stop-color="#0B1020"/><stop offset="1" stop-color="#06180F"/></linearGradient>
+        <radialGradient id="g2s" cx="50%" cy="0%" r="65%"><stop offset="0" stop-color="#FF9933" stop-opacity=".45"/><stop offset="1" stop-color="#FF9933" stop-opacity="0"/></radialGradient>
+        <radialGradient id="g2g" cx="50%" cy="100%" r="60%"><stop offset="0" stop-color="#138808" stop-opacity=".40"/><stop offset="1" stop-color="#138808" stop-opacity="0"/></radialGradient></defs>
+        <rect width="1080" height="1920" fill="url(#g2)"/><rect width="1080" height="1920" fill="url(#g2s)"/><rect width="1080" height="1920" fill="url(#g2g)"/>
+        <g stroke="#FF9933" stroke-opacity=".12" stroke-width="10"><line x1="540" y1="-40" x2="40" y2="640"/><line x1="540" y1="-40" x2="290" y2="700"/><line x1="540" y1="-40" x2="540" y2="720"/><line x1="540" y1="-40" x2="790" y2="700"/><line x1="540" y1="-40" x2="1040" y2="640"/></g>
+        <rect x="90" y="700" width="900" height="520" rx="30" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="5" stroke-dasharray="24 18"/>
+        <text x="540" y="990" text-anchor="middle" font-family="Kohinoor Devanagari, Avenir Next, sans-serif" font-weight="700" font-size="80" fill="#fff">भारत के नायक</text>
+        <text x="540" y="1760" text-anchor="middle" font-family="Avenir Next, Helvetica Neue, Arial" font-weight="800" font-size="44" fill="#FF9933" letter-spacing="6">INDIAN HEROES</text>
+      </svg>
+      <h3>Indian heroes & nation</h3><p>Saffron light from the top, green from the bottom.</p>
+    </div>
+
+    <div class="card">
+      <svg viewBox="0 0 1080 1920" role="img" aria-label="Wisdom background">
+        <defs><radialGradient id="g3" cx="50%" cy="50%" r="75%"><stop offset="0" stop-color="#1D2A55"/><stop offset="1" stop-color="#090D1C"/></radialGradient></defs>
+        <rect width="1080" height="1920" fill="url(#g3)"/>
+        <g fill="none" stroke="#FFD400" stroke-opacity=".10" stroke-width="4"><circle cx="540" cy="960" r="560"/><circle cx="540" cy="960" r="460"/><circle cx="540" cy="960" r="360"/></g>
+        <g fill="#FFD400" opacity=".09"><path d="M540 300 C600 380 600 470 540 540 C480 470 480 380 540 300 Z"/><path d="M540 1380 C600 1460 600 1550 540 1620 C480 1550 480 1460 540 1380 Z"/></g>
+        <rect x="90" y="700" width="900" height="520" rx="30" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="5" stroke-dasharray="24 18"/>
+        <text x="540" y="990" text-anchor="middle" font-family="Kohinoor Devanagari, Avenir Next, sans-serif" font-weight="700" font-size="80" fill="#fff">ज्ञान</text>
+        <text x="540" y="200" text-anchor="middle" font-family="Avenir Next, Helvetica Neue, Arial" font-weight="800" font-size="44" fill="#FFD400" letter-spacing="6">WISDOM</text>
+      </svg>
+      <h3>Wisdom & philosophy</h3><p>Deep indigo, soft circles, lotus petals.</p>
+    </div>
+
+    <div class="card">
+      <svg viewBox="0 0 1080 1920" role="img" aria-label="Money background">
+        <defs><linearGradient id="g4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07170F"/><stop offset="1" stop-color="#0B1020"/></linearGradient>
+        <pattern id="g4p" width="90" height="90" patternUnits="userSpaceOnUse"><path d="M90 0 H0 V90" fill="none" stroke="#2BD97C" stroke-opacity=".07" stroke-width="2"/></pattern></defs>
+        <rect width="1080" height="1920" fill="url(#g4)"/><rect width="1080" height="1920" fill="url(#g4p)"/>
+        <polyline points="60,1700 260,1560 420,1620 600,1400 780,1460 1020,1160" fill="none" stroke="#2BD97C" stroke-opacity=".30" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+        <rect x="90" y="700" width="900" height="520" rx="30" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="5" stroke-dasharray="24 18"/>
+        <text x="540" y="990" text-anchor="middle" font-family="Kohinoor Devanagari, Avenir Next, sans-serif" font-weight="700" font-size="80" fill="#fff">पैसा और करियर</text>
+        <text x="540" y="200" text-anchor="middle" font-family="Avenir Next, Helvetica Neue, Arial" font-weight="800" font-size="44" fill="#2BD97C" letter-spacing="6">MONEY &amp; CAREER</text>
+      </svg>
+      <h3>Money & career</h3><p>Dark green, light grid, a line going up.</p>
+    </div>
+
+    <div class="card">
+      <svg viewBox="0 0 1080 1920" role="img" aria-label="Podcast clip frame">
+        <rect width="1080" height="1920" fill="#0B1020"/>
+        <rect x="40" y="260" width="1000" height="1400" rx="36" fill="#1A2033"/>
+        <rect x="40" y="260" width="1000" height="1400" rx="36" fill="none" stroke="#FFD400" stroke-width="8"/>
+        <text x="540" y="980" text-anchor="middle" font-family="Avenir Next, Helvetica Neue, Arial" font-weight="600" font-size="48" fill="#5d6273">podcast clip</text>
+        <rect x="380" y="226" width="320" height="68" rx="34" fill="#FFD400"/>
+        <text x="540" y="273" text-anchor="middle" font-family="Avenir Next, Helvetica Neue, Arial" font-weight="800" font-size="34" fill="#0B1020" letter-spacing="3">PODCAST</text>
+      </svg>
+      <h3>Podcast clips (optional)</h3><p>A gold frame and a “PODCAST” tag. Only for clips that aren't full-screen.</p>
+    </div>
+  </div>
+
+  <!-- ================= BANNER ================= -->
+  <h2>3. Channel banner (2560×1440)</h2>
+  <p class="note">The dashed box is the part every device shows (1546×423). Everything important stays inside it.</p>
+  <div class="grid wide">
+    <div class="card">
+      <svg viewBox="0 0 2560 1440" role="img" aria-label="Banner 1">
+        <defs><linearGradient id="bn1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0B1020"/><stop offset=".5" stop-color="#1A2445"/><stop offset="1" stop-color="#0B1020"/></linearGradient>
+        <radialGradient id="bn1s" cx="50%" cy="50%" r="35%"><stop offset="0" stop-color="#FFD400" stop-opacity=".18"/><stop offset="1" stop-color="#FFD400" stop-opacity="0"/></radialGradient></defs>
+        <rect width="2560" height="1440" fill="url(#bn1)"/><rect width="2560" height="1440" fill="url(#bn1s)"/>
+        <rect x="507" y="508" width="1546" height="423" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="4" stroke-dasharray="20 14"/>
+        <circle cx="720" cy="720" r="130" fill="none" stroke="#2A3354" stroke-width="22"/>
+        <path d="M720 590 A130 130 0 1 1 607.4 655" fill="none" stroke="#FFD400" stroke-width="22" stroke-linecap="round"/>
+        <text x="720" y="752" text-anchor="middle" font-family="Avenir Next, Helvetica Neue, Arial" font-weight="800" font-size="92" fill="#fff">AM</text>
+        <text x="920" y="705" font-family="Avenir Next, Helvetica Neue, Arial" font-weight="800" font-size="120" fill="#fff">AlphaMind Minutes</text>
+        <text x="924" y="800" font-family="Kohinoor Devanagari, Avenir Next, sans-serif" font-weight="600" font-size="62" fill="#FFD400">रोज़ 1 मिनट। कल से बेहतर।</text>
+      </svg>
+      <h3>Banner 1 — logo + name + tagline</h3><p>Shown with logo A. It uses whichever logo you pick.</p>
+    </div>
+    <div class="card">
+      <svg viewBox="0 0 2560 1440" role="img" aria-label="Banner 2">
+        <rect width="2560" height="1440" fill="#0B1020"/>
+        <rect x="0" y="0" width="640" height="1440" fill="#16203D"/><rect x="640" y="0" width="640" height="1440" fill="#1B1410"/><rect x="1280" y="0" width="640" height="1440" fill="#121A38"/><rect x="1920" y="0" width="640" height="1440" fill="#08190F"/>
+        <rect x="0" y="0" width="2560" height="1440" fill="#0B1020" opacity=".35"/>
+        <rect x="507" y="508" width="1546" height="423" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="4" stroke-dasharray="20 14"/>
+        <text x="1280" y="690" text-anchor="middle" font-family="Avenir Next, Helvetica Neue, Arial" font-weight="800" font-size="130" fill="#fff">AlphaMind Minutes</text>
+        <g font-family="Kohinoor Devanagari, Avenir Next, sans-serif" font-weight="600" font-size="52" text-anchor="middle">
+          <text x="700" y="830" fill="#FFD400">आदतें</text><text x="1060" y="830" fill="#FF9933">भारत के नायक</text><text x="1440" y="830" fill="#FFD400">ज्ञान</text><text x="1820" y="830" fill="#2BD97C">पैसा और करियर</text>
+        </g>
+      </svg>
+      <h3>Banner 2 — name + the 4 topics</h3><p>Each topic in its own color, matching the Shorts backgrounds.</p>
+    </div>
+  </div>
+</main>
+</body>
+</html>

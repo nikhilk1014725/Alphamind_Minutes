@@ -1,0 +1,78 @@
+{
+  "id": "36-chhath-kharna",
+  "draft": 1,
+  "angle": "everyday scene",
+  "hook_type": "question",
+  "hook_alt": [
+    "Chhath ke doosre din vrati ka din bhar ka intezaar shaam ko kheer par khatam hota hai.",
+    "Ek minute mein Kharna ki shaam ki poori baat."
+  ],
+  "title": "Kharna 14 Nov: Chhath ki shaam ki kheer",
+  "topic": "wisdom",
+  "goal": "none",
+  "cta": "",
+  "idea": "Chhath day 2 as one evening at home: the wait, the clay stove, the kheer (owner set 34-38; Sahapedia day 2).",
+  "facts": "Date: Kharna Saturday 14 Nov 2026 per hindutone.com/festivals/chhath-puja-2026 (read 2026-11-06), smartpuja.com, hindu-blog.com, navbharatlive.com; Manyavar blog says 15 Nov (outlier, off by one vs its own list; no official calendar checked). Sahapedia (https://www.sahapedia.org/chhath-puja, read 2026-11-03): day 2 women fast all day and break it after sunset. Hindutone: Kharna prasad is rasiao kheer (rice, milk, jaggery) and roti, often on a new clay stove with mango wood, usually without salt; offered to the Sun, eaten first by the vratin in quiet, then shared with family and neighbours; 36-hour waterless fast begins after Kharna and runs to Usha Arghya on 16 Nov. All worded as parampara, 'maana jaata hai', 'aksar'. Numbers: 14 Nov 2026, 36 ghante. No health claim, no verse, no quote. Family and kitchen scenes are made-up everyday pictures.",
+  "features": {
+    "frame0": true
+  },
+  "lines": [
+    {
+      "say": "छठ के दूसरे दिन, पूरे दिन बाद पहला खाना क्या होता है?",
+      "cap": "Chhath ke doosre din, poore din baad pehla khana kya hota hai?",
+      "visual": "Finished picture: dusk in a courtyard, a woman in a plain saree beside a new clay stove, steel pot of kheer, round rotis on a cloth, orange sky. Text: Kharna.",
+      "beat_word": "khana"
+    },
+    {
+      "say": "माना जाता है, व्रती दिन भर कुछ नहीं खातीं।",
+      "cap": "Maana jaata hai, vrati din bhar kuch nahi khatin.",
+      "visual": "Same woman at midday doing quiet household work, an empty plate shelf behind her; light is high and white.",
+      "beat_word": "kuch"
+    },
+    {
+      "say": "शाम को मिट्टी के चूल्हे पर खीर बनती है।",
+      "cap": "Shaam ko mitti ke chulhe par kheer banti hai.",
+      "visual": "Clay stove with small flames, milk and rice in a pot, hand stirring slowly.",
+      "beat_word": "kheer"
+    },
+    {
+      "say": "दूध, चावल और गुड़ की खीर, साथ में रोटी।",
+      "cap": "Doodh, chawal aur gur ki kheer, saath mein roti.",
+      "visual": "Three small bowls: white milk, rice grains, brown jaggery lumps; a stack of rotis beside them.",
+      "beat_word": "gur"
+    },
+    {
+      "say": "पहले सूरज को चढ़ाते हैं, फिर व्रती शांति से खाती हैं।",
+      "cap": "Pehle suraj ko chadhate hain, phir vrati shaanti se khaati hain.",
+      "visual": "Plate with kheer and roti raised toward the setting sun, then set down; the woman eats alone, quiet.",
+      "beat_word": "shaanti"
+    },
+    {
+      "say": "फिर वही प्रसाद परिवार और पड़ोसियों में बँटता है।",
+      "cap": "Phir wahi prasad parivaar aur padosiyon mein bantta hai.",
+      "visual": "Neighbours at the courtyard gate each receiving a small leaf bowl of kheer.",
+      "beat_word": "bantta"
+    },
+    {
+      "say": "यह खरना है, छठ का दूसरा दिन, चौदह नवंबर, शनिवार।",
+      "cap": "Yeh Kharna hai, Chhath ka doosra din, 14 November, Saturday.",
+      "visual": "Calendar tile Din 2 with date 14 Nov, Saturday, over the courtyard dusk.",
+      "beat_word": "Saturday"
+    },
+    {
+      "say": "रोज़ एक मिनट। कल से बेहतर।",
+      "cap": "Roz 1 minute. Kal se behtar.",
+      "visual": "Four small tiles lit in a row, Din 2 glowing, clay stove glow behind; shared end card on top, unchanged.",
+      "beat_word": "behtar"
+    }
+  ],
+  "music": "brand/music/calm.wav",
+  "voice": {
+    "engine": "gemini_or_edge",
+    "name": "auto",
+    "fallback": "hi-IN-MadhurNeural"
+  },
+  "visual_tags": [
+    "chhath"
+  ]
+}

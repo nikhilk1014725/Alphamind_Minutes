@@ -1,0 +1,181 @@
+{
+  "id": "06-sat-money",
+  "title": "800 Log = 1 Crore",
+  "topic": "money",
+  "idea": "#1 (Vaibhav Sisinty, Figuring Out FO376, 65-67m) - written fresh in our words",
+  "facts": "maths only: 800 x 1,000 = 8,00,000 per month; x 12 = 96,00,000, about 1 crore",
+  "music": "brand/music/modern.wav",
+  "voice": {
+    "engine": "edge",
+    "name": "hi-IN-MadhurNeural"
+  },
+  "lines": [
+    {
+      "say": "1 करोड़ कमाने के लिए, लाखों followers नहीं चाहिए।",
+      "cap": "1 crore kamane ke liye, lakhon followers nahi chahiye.",
+      "scene": "city",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "followers"
+      },
+      "mood": "+12%",
+      "visual": "Existing topic card."
+    },
+    {
+      "say": "सिर्फ़ आठ सौ लोग चाहिए।",
+      "cap": "Sirf 800 log chahiye.",
+      "scene": "city",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "eight_hundred_grid"
+      },
+      "mood": "+0%",
+      "visual": "A grid of people dots lighting up: 800 right people."
+    },
+    {
+      "say": "सोचिए, आठ सौ लोग, हर महीने आपको एक हज़ार रुपये दें।",
+      "cap": "Sochiye, 800 log, har mahine aapko ₹1,000 dein.",
+      "scene": "market",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "rupee_stream",
+        "label": "₹1,000 / mahina"
+      },
+      "mood": "+6%",
+      "visual": "Coins falling into a jar, label 1,000 rupees a month."
+    },
+    {
+      "say": "यानी हर महीने, आठ लाख रुपये!",
+      "cap": "Yaani har mahine, ₹8 lakh!",
+      "scene": "market",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "lakh_stack",
+        "from": 0,
+        "to": 800000,
+        "suffix": "/ mahina"
+      },
+      "mood": "+4%",
+      "visual": "Money bundles stacking up while the rupee amount counts to 8 lakh."
+    },
+    {
+      "say": "और साल भर में? लगभग एक करोड़।",
+      "cap": "Aur saal bhar mein? Lagbhag ₹1 crore.",
+      "scene": "market",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "year_crore",
+        "to": 9600000
+      },
+      "mood": "+0%",
+      "visual": "Twelve month tiles filling and the yearly amount counting up."
+    },
+    {
+      "say": "हम सोचते हैं, बड़ा बनने के लिए सबको खुश करना पड़ेगा।",
+      "cap": "Hum sochte hain, bada banne ke liye sabko khush karna padega.",
+      "scene": "stage",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "please_all"
+      },
+      "mood": "+8%",
+      "visual": "A crowd of faces each wanting something different: pleasing everyone."
+    },
+    {
+      "say": "पर असली मौका, एक छोटे से group में छुपा है।",
+      "cap": "Par asli mauka, ek chhote se group mein chhupa hai.",
+      "scene": "stage",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "small_group_ring"
+      },
+      "mood": "-4%",
+      "visual": "A small group of people circled inside a big crowd."
+    },
+    {
+      "say": "ऐसे लोग चुनिए, जिनकी problem आप सच में समझते हैं।",
+      "cap": "Aise log chuniye, jinki problem aap sach mein samajhte hain.",
+      "scene": "city",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "find_problem"
+      },
+      "mood": "+4%",
+      "visual": "A magnifier sliding over people with small problem tags."
+    },
+    {
+      "say": "जैसे दुकानदार, teacher, या gym trainer.",
+      "cap": "Jaise dukaandaar, teacher, ya gym trainer.",
+      "scene": "market",
+      "cast": [
+        "shopkeeper",
+        "teacher",
+        "trainer"
+      ],
+      "show": {
+        "kind": "none"
+      },
+      "mood": "+6%",
+      "visual": "Existing topic card."
+    },
+    {
+      "say": "उनकी एक problem इतने अच्छे से solve कीजिए, कि वो खुशी से हर महीने पैसे दें।",
+      "cap": "Unki ek problem itne achhe se solve kijiye, ki woh khushi se har mahine paise dein.",
+      "scene": "market",
+      "cast": [
+        "shopkeeper"
+      ],
+      "show": {
+        "kind": "happy_customer"
+      },
+      "mood": "+6%",
+      "visual": "A smiling customer sending coins into a jar each month."
+    },
+    {
+      "say": "आज ही एक कागज़ पर लिखिए, मैं किन आठ सौ लोगों की मदद कर सकता हूँ?",
+      "cap": "Aaj hi ek kaagaz par likhiye: main kin 800 logon ki madad kar sakta hoon?",
+      "scene": "room",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "sticky_board",
+        "text": "Main kin 800 logon ki madad kar sakta hoon?"
+      },
+      "mood": "+0%",
+      "visual": "A sticky note on a cork board with the question, a row of people dots below."
+    },
+    {
+      "say": "रोज़ एक मिनट। कल से बेहतर।",
+      "cap": "Roz 1 minute. Kal se behtar.",
+      "scene": "sunrise",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "endcard"
+      },
+      "mood": "+22%",
+      "visual": "End card."
+    }
+  ],
+  "visual_tags": [
+    "money"
+  ]
+}

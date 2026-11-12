@@ -1,0 +1,63 @@
+{
+ "id": "39-rani-lakshmibai-jhansi",
+ "draft": 2,
+ "angle": "myth versus what is true",
+ "hook_type": "claim",
+ "hook_alt": [
+  "Jhansi ki rani ke baare mein sabse seedha sach teen tareekhein hain.",
+  "Teen sachchi tareekhein, aur Jhansi ki rani ki kahani samajh aa jayegi."
+ ],
+ "title": "Jhansi ki Rani: Kissa Kam, Sach Zyada",
+ "topic": "history",
+ "goal": "none",
+ "cta": "",
+ "idea": "Myth versus record: legends are many, the dated record is short; no legend retold",
+ "facts": "Marriage 1842, siege of Jhansi 22 Mar 1858, she fought on and died fighting in 1858 (owner brief, read on Wikipedia 2026-11-10). No birth year, no exact death day (sources differ), no legends. Dates only.",
+ "features": {
+  "frame0": true
+ },
+ "lines": [
+  {
+   "say": "झाँसी की रानी के बारे में सबसे सीधा सच बस तारीखें हैं।",
+   "cap": "Jhansi ki rani ke baare mein sabse seedha sach bas tareekhein hain.",
+   "visual": "A Jhansi fort drawing split in two halves, a cloud of story bubbles left, three dated stone tablets right",
+   "beat_word": "tareekhein"
+  },
+  {
+   "say": "पहला सच: 1842 में उनकी शादी हुई और वो रानी बनीं।",
+   "cap": "Pehla sach: 1842 mein unki shaadi hui aur woh rani banin.",
+   "visual": "A tablet reading 1842 beside a Jhansi palace gate and a bride's red dupatta",
+   "beat_word": "1842"
+  },
+  {
+   "say": "दूसरा सच: 22 मार्च 1858 को झाँसी की घेराबंदी हुई।",
+   "cap": "Doosra sach: 22 March 1858 ko Jhansi ki gheraabandi hui.",
+   "visual": "A tablet reading 22 March 1858 with the fort ringed by faceless troops",
+   "beat_word": "gheraabandi"
+  },
+  {
+   "say": "तीसरा सच: 1858 में ही वो लड़ते हुए चली गईं।",
+   "cap": "Teesra sach: 1858 mein hi woh ladte hue chali gayin.",
+   "visual": "A tablet reading 1858 with a lone sword and flag, no blood",
+   "beat_word": "gayin"
+  },
+  {
+   "say": "बाकी कई किस्से सुने होंगे, मैं उन्हें यहाँ नहीं दोहरा रहा।",
+   "cap": "Baaki kai kisse sune honge, main unhe yahan nahi dohra raha.",
+   "visual": "The story bubbles drift away from the tablets, left blank",
+   "beat_word": "kisse"
+  },
+  {
+   "say": "जो सीधा है, वही याद रखिए, यही सही इज़्ज़त है।",
+   "cap": "Jo tay hai, wahi yaad rakhiye, yehi sahi izzat hai.",
+   "visual": "Hands placing a small diya at the foot of the three tablets",
+   "beat_word": "izzat"
+  },
+  {
+   "say": "रोज़ 1 मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "a calm sunrise over the Jhansi fort wall, one small diya on the stone",
+   "beat_word": "behtar"
+  }
+ ]
+}

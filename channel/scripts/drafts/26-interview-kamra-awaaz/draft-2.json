@@ -1,0 +1,69 @@
+{
+ "id": "26-interview-kamra-awaaz",
+ "draft": 2,
+ "angle": "myth versus what is true",
+ "hook_type": "promise",
+ "hook_alt": [
+  "Interview mein aap kaise dikhte aur sunayi dete hain?",
+  "Interview mein pehle kamra aur awaaz bolte hain."
+ ],
+ "title": "Online interview ke 3 bharam: kamra, roshni, awaaz 🎤",
+ "topic": "career",
+ "goal": "none",
+ "cta": "",
+ "idea": "Idea R4 (ideas/bank.md, research-2026-10-31.md item C): online interview mein kamra aur awaaz, a 3 minute checklist. Search phrases 'interview tips hindi', 'online interview tips' [S] (audience-bank.md, list 3 item 10). Different angle from video 02 (AI interview rehearsal). Our own words.",
+ "facts": "No statistics. 'Teen minute' and 'teen cheezein' are the size of our own checklist, not a measured number. The tips (camera at eye level, light in front of the face, quiet room with earphones) are common video-call advice, worded as opinion ('mere hisaab se', 'shayad', 'aksar'); not verified against a named source in this run. No claim about what interviewers or companies decide. Scenes are made-up everyday examples, not real cases.",
+ "features": {
+  "frame0": true
+ },
+ "lines": [
+  {
+   "say": "ऑनलाइन इंटरव्यू के तीन भ्रम, तीन मिनट में दूर कीजिए।",
+   "cap": "Online interview ke teen bharam, teen minute mein door kijiye.",
+   "visual": "A video-call window with three small speech bubbles marked bharam, and a three-minute timer ticking on the desk.",
+   "beat_word": "bharam"
+  },
+  {
+   "say": "भ्रम: कैमरा कहीं भी रख दो, फ़र्क़ नहीं पड़ता।",
+   "cap": "Bharam: kamra kahin bhi rakh do, farq nahi padta.",
+   "visual": "A laptop lying flat on a bare desk, the screen showing a face seen from below, a red cross over it.",
+   "beat_word": "farq"
+  },
+  {
+   "say": "सच: लेंस आँखों के बराबर लाइए, आप सीधे दिखेंगे।",
+   "cap": "Sach: lens aankhon ke barabar laayiye, aap seedhe dikhenge.",
+   "visual": "The same laptop raised on books, the face on screen now level and straight, a green tick over it.",
+   "beat_word": "dikhenge"
+  },
+  {
+   "say": "भ्रम: पीछे खिड़की हो, तो रोशनी अच्छी है।",
+   "cap": "Bharam: peeche khidki ho, toh roshni achhi hai.",
+   "visual": "A person sitting with a bright window behind, their face on the laptop screen dark, a red cross over it.",
+   "beat_word": "khidki"
+  },
+  {
+   "say": "सच: अक्सर चेहरा अँधेरा दिखता है। लैंप सामने रखिए।",
+   "cap": "Sach: aksar chehra andhera dikhta hai. Lamp saamne rakhiye.",
+   "visual": "The window now beside the lamp in front, the face on screen bright, a green tick over it.",
+   "beat_word": "lamp"
+  },
+  {
+   "say": "भ्रम: लैपटॉप का माइक ही काफ़ी है।",
+   "cap": "Bharam: laptop ka mic hi kaafi hai.",
+   "visual": "A laptop on a table in an echoing room, wavy sound lines bouncing off bare walls, a red cross over it.",
+   "beat_word": "mic"
+  },
+  {
+   "say": "सच: इयरफ़ोन लगाइए, और अपनी आवाज़ पहले सुन लीजिए।",
+   "cap": "Sach: earphone lagaiye, aur apni awaaz pehle sun lijiye.",
+   "visual": "Earphones on the desk and a small recording playback bar, the sound lines now clean, a green tick over it.",
+   "beat_word": "earphone"
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "Sunrise end card with a small laptop and a desk lamp, quiet and finished.",
+   "beat_word": "behtar"
+  }
+ ]
+}

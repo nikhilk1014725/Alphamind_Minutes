@@ -1,0 +1,85 @@
+{
+  "id": "31-sita-dharti-mein-samaa",
+  "draft": 1,
+  "angle": "everyday scene: one assembly, one oath, one throne",
+  "hook_alt": [
+    "Sita ne ek sabha mein dharti maa ko pukara.",
+    "Ek oath, ek singhasan, aur ek vidaai."
+  ],
+  "title": "Sita ne dharti maa se kya maanga? Valmiki ka bayaan",
+  "idea": "Epic stories tracker R18 (Uttara Kanda): Sita's return to the earth, told as one scene in the assembly. Owner approved 2026-11-03. Angle differs from 30 (courtyard test): here she speaks last, to the earth.",
+  "facts": "Source: Valmiki Ramayana, Uttara Kanda, sarga 97 'Sita Descends into the Earth' (Hari Prasad Shastri translation, wisdomlib.org, summary read by the scripter 2026-11-05; the page has no verse numbers; sarga numbering differs by edition, check the printed edition before any public post). Facts used: Valmiki and gods, rishis, nagas are present with Rama; Valmiki vouches for her purity; Rama agrees and says he sent her away out of fear of public criticism, and acknowledges Kusha and Lava as his sons; Sita in yellow robe, head bowed, palms joined, swears she never thought of anyone but Rama and asks the Earth goddess to receive her if true; a celestial throne rises on the heads of nagas; the Earth goddess takes her in her arms and seats her; flowers rain, gods praise, earth trembles. The page does not describe Rama's reaction; sarga 98 is titled Rama's anger and grief (page title only, not read in full). Traditions differ on this episode; the script says so. Sarga 97 not checked against valmikiramayan.net (page 404 on the guessed URL). No numbers used.",
+  "lines": [
+    {
+      "say": "सीता ने सभा में धरती माँ से क्या माँगा?",
+      "cap": "Sita ne sabha mein dharti maa se kya maanga?",
+      "visual": "Frame 0 cover: Sita in a yellow robe, head bowed, palms joined, centre of a lit assembly; faint earth-brown glow at her feet; far rows of faceless sages and gods. Plaque: Dharti maa. Card text: Sita ki sabha.",
+      "beat_word": "maanga"
+    },
+    {
+      "say": "वाल्मीकि सीता को राम की सभा में लाए, और उनकी पवित्रता की गवाही दी।",
+      "cap": "Valmiki Sita ko Ram ki sabha mein laaye, aur unki pavitrata ki gawahi di.",
+      "visual": "Sage Valmiki at left leads Sita by a respectful step to the centre; Ram seated right, cropped; gods as soft lights above. Card text: Valmiki ki gawahi.",
+      "beat_word": "gawahi"
+    },
+    {
+      "say": "राम ने माना, लोगों की बातों के डर से उन्होंने सीता को दूर किया था।",
+      "cap": "Ram ne maana, logon ki baaton ke dar se unhone Sita ko door kiya tha.",
+      "visual": "Ram half-length, head lowered, honest and quiet, hand open at his side; behind him a faint crowd of speech-bubble shapes without words. Card text: Logon ka dar.",
+      "beat_word": "dar"
+    },
+    {
+      "say": "पीले वस्त्र में, सिर झुकाए, सीता ने हाथ जोड़कर कहा, मैंने राम के सिवा किसी को नहीं सोचा।",
+      "cap": "Peele vastra mein, sir jhukaye, Sita ne haath jodkar kaha, maine Ram ke siwa kisi ko nahi socha.",
+      "visual": "Sita half-length in yellow, palms joined, chin level, calm. No glow yet. Card text: Ram ke siwa koi nahi.",
+      "beat_word": "socha"
+    },
+    {
+      "say": "अगर यह सच है, तो धरती माँ मुझे अपना लें।",
+      "cap": "Agar yeh sach hai, toh dharti maa mujhe apna lein.",
+      "visual": "Sita looks down at the ground, one hand on her chest; the stone floor shows a thin gold line. Card text: Agar yeh sach hai.",
+      "beat_word": "lein"
+    },
+    {
+      "say": "तभी ज़मीन से एक दिव्य सिंहासन उठा, नागों के सिर पर टिका हुआ।",
+      "cap": "Tabhi zameen se ek divya singhasan utha, Nagon ke sir par tika hua.",
+      "visual": "A gold throne rises from the cracked floor, carried on the raised hoods of three small naga figures; Sita to its left, still. Card text: Divya singhasan.",
+      "beat_word": "utha"
+    },
+    {
+      "say": "धरती देवी ने सीता को बाँहों में लेकर वहाँ बिठाया, और आकाश से फूल बरसे।",
+      "cap": "Dharti devi ne Sita ko baahon mein lekar wahan bithaya, aur aakash se phool barse.",
+      "visual": "Earth goddess as a calm figure in green-brown, arms open, seats Sita on the throne; petals fall; the sky lights. Card text: Dharti ki godi.",
+      "beat_word": "barse"
+    },
+    {
+      "say": "कुछ परंपराओं में बारीकियाँ अलग हैं, पर वाल्मीकि का यही बयान है। सीता ने सच के सहारे विदा ली।",
+      "cap": "Kuch paramparaon mein baariki alag hai, par Valmiki ka yahi bayaan hai. Sita ne sach ke sahare vidaai li.",
+      "visual": "Two small panels side by side: an open book and a calm lamp, a quiet line of petals between. Card text: Parampara alag, Valmiki yahi.",
+      "beat_word": "vidaai"
+    },
+    {
+      "say": "रोज़ एक मिनट। कल से बेहतर।",
+      "cap": "Roz 1 minute. Kal se behtar.",
+      "visual": "No people. A small diya on a stone ledge at dawn, below the shared EndCard block (clear y 560 to 1080). No card text.",
+      "beat_word": "behtar"
+    }
+  ],
+  "hook_type": "question",
+  "topic": "ramayan",
+  "lane": "Epic stories",
+  "goal": "none",
+  "cta": "",
+  "features": {
+    "frame0": true
+  },
+  "engine": "epic-mini",
+  "voice": {
+    "engine": "gemini_or_edge",
+    "name": "auto",
+    "fallback": "hi-IN-MadhurNeural"
+  },
+  "visual_tags": [
+    "ramayan"
+  ]
+}

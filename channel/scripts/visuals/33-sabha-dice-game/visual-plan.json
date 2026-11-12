@@ -1,0 +1,381 @@
+{
+ "id": "33-sabha-dice-game",
+ "one_idea": "Draupadi was offered anything, took only what freed others (her husband, then his four brothers), and declined a third gift because greed spoils dharma.",
+ "persistent_object": "THE THREE LAMPS: a brass tray with three diyas = three boons. Frame 0: all three dark beside an untouched gold heap, her palm lowered toward it. Dark at the offer (i6), lamp 1 lights i7, lamp 2 lights i8, third stays dark i9, gold heap crumbles beside a steady flame i10, one diya on the end card. The hall warms with each lit lamp.",
+ "frame0": "1080x1920 finished at t=0. Hastinapur sabha in lamp-lit dusk (SabhaHall, seam off), faceless elder silhouettes along the sides. Dhritarashtra on a plain gold seat at the right edge, eyes closed, palm open. Draupadi front-centre (feet about 470,1590, h about 860): emerald saree with gold border, wine bindi, coiled hair, calm to quiet, right palm raised flat in decline. Brass tray at her feet with three diyas, all three dark (lamp 1 and 2 light at i7 and i8), gold heap beside it untouched. Plaque y 256-386 'Teesra vardaan'; caption first chunk 'Draupadi ne teesra' (hot word teesra); mark y 84, border, grain 12%. Faces all above y 1600.",
+ "world": "Epic Miniature (scripts/visuals/29-surpanakha-panchavati/epic-v3/concepts.md W1-W11). Palette: copper-rose dusk for i0-i4, warm lamp-gold after each lit lamp. Own characters, no halo, faceless silhouettes for groups, no blood.",
+ "restraint": "No touching, no disrobing, no cloth pulling, no mockery. Draupadi always upright, fully clothed, nobody near her. Dice and stakes are tokens that slide off a board; she is never a token. Duryodhan and Shakuni are firm and neutral, never smiling.",
+ "may_change": {
+  "i7": "done 2026-11-06: line now says 'taaki uske bete ko dasi-putra na kaha jaye' (Ganguli reason for the first boon); picture unchanged",
+  "i11": "done 2026-11-06: 'sabka dukh dekh kar' dropped; picture unchanged",
+  "i12": "done 2026-11-06: opinion wording, 'Mere liye yeh sayam ki misaal hai, aur lalach ke aage na jhukne ka sabak bhi.'"
+ },
+ "line_count_note": "15 lines, same as the script (i0 to i14). i13 is the recap line added by the editor 2026-11-06 (script line 13, 'Usne do vardaan liye, aur teesra chhod diya.'), i14 the closing.",
+ "lines": [
+  {
+   "i": 0,
+   "composition": "wide",
+   "hero": "Draupadi front-centre with raised palm, three-lamp tray at her feet, Dhritarashtra at right edge",
+   "key_word": "teesra",
+   "card_text": [
+    "Teesra vardaan"
+   ],
+   "narrator": "Draupadi: palm raised, calm to quiet, steady breath, slow blink; one gentle glance at the gold heap then back to the king.",
+   "camera": "push",
+   "new_to_build": [
+    "Draupadi",
+    "Dhritarashtra",
+    "three-lamp tray",
+    "gold heap",
+    "Hastinapur seat"
+   ],
+   "scores": {
+    "S": 2,
+    "F": 2,
+    "R": 2,
+    "D": 2,
+    "M": 2,
+    "T": 2,
+    "B": 1
+   },
+   "score": 13
+  },
+  {
+   "i": 1,
+   "composition": "split",
+   "hero": "Dice board with stake tokens sliding off its edge (top: Yudhishthir bowed)",
+   "key_word": "haar",
+   "card_text": [],
+   "narrator": "Yudhishthir: head bowed, hands on knees, sad, tiny breath only.",
+   "camera": "push",
+   "new_to_build": [
+    "Yudhishthir",
+    "dice",
+    "stakes board",
+    "stake tokens: casket, bows, crown, lotus (slide-off param)"
+   ],
+   "scores": {
+    "S": 2,
+    "F": 2,
+    "R": 2,
+    "D": 1,
+    "M": 2,
+    "T": 2,
+    "B": 0
+   },
+   "score": 12
+  },
+  {
+   "i": 2,
+   "composition": "wide",
+   "hero": "Duryodhan, Shakuni (dice in hand), Yudhishthir in one row joined by SpeechArcs",
+   "key_word": "maan",
+   "card_text": [],
+   "narrator": "Duryodhan: stern, open palm toward Shakuni; Yudhishthir: nods once and lifts his palm on 'maan'; no smiles.",
+   "camera": "drift",
+   "new_to_build": [
+    "Duryodhan",
+    "Shakuni (recolour rigs)"
+   ],
+   "scores": {
+    "S": 2,
+    "F": 1,
+    "R": 2,
+    "D": 2,
+    "M": 2,
+    "T": 2,
+    "B": 1
+   },
+   "score": 12
+  },
+  {
+   "i": 3,
+   "composition": "macro",
+   "hero": "Draupadi half-length, gold question mark crossing rows of bowed elder silhouettes",
+   "key_word": "sawaal",
+   "card_text": [
+    "Sawaal?"
+   ],
+   "narrator": "Draupadi: lifts right hand, face level, calm to plead; then stands still while the mark fades unanswered.",
+   "camera": "push",
+   "new_to_build": [
+    "gold question-mark ornament"
+   ],
+   "scores": {
+    "S": 2,
+    "F": 2,
+    "R": 2,
+    "D": 2,
+    "M": 2,
+    "T": 2,
+    "B": 1
+   },
+   "score": 13
+  },
+  {
+   "i": 4,
+   "composition": "wide",
+   "hero": "Arch window with dark flock above, Dhritarashtra below, Vidur leaning in",
+   "key_word": "shagun",
+   "card_text": [],
+   "narrator": "Dhritarashtra: head turns to the window, hands grip the arm rests, alarm, eyes closed; Vidur whispers.",
+   "camera": "drift",
+   "new_to_build": [
+    "dark flock variant of Birds",
+    "Vidur (minister recolour)"
+   ],
+   "scores": {
+    "S": 2,
+    "F": 2,
+    "R": 2,
+    "D": 2,
+    "M": 2,
+    "T": 2,
+    "B": 1
+   },
+   "score": 13
+  },
+  {
+   "i": 5,
+   "composition": "macro",
+   "hero": "Vidur half-length, pale dream cloud with a gold heap that thins away",
+   "key_word": "sapne",
+   "card_text": [
+    "Sapne ki jeet"
+   ],
+   "narrator": "Vidur: stands, raises right palm, stern then sad.",
+   "camera": "push",
+   "new_to_build": [
+    "dream cloud with thinning heap (BlankBubble style)"
+   ],
+   "scores": {
+    "S": 2,
+    "F": 2,
+    "R": 2,
+    "D": 2,
+    "M": 2,
+    "T": 2,
+    "B": 1
+   },
+   "score": 13
+  },
+  {
+   "i": 6,
+   "composition": "wide",
+   "hero": "Dhritarashtra's open palm toward Draupadi; three dark lamps between them",
+   "key_word": "maango",
+   "card_text": [
+    "Jo chaaho maango"
+   ],
+   "narrator": "Dhritarashtra: palm opens slowly; Draupadi: palms joined, head bows a little.",
+   "camera": "push",
+   "new_to_build": [],
+   "scores": {
+    "S": 2,
+    "F": 2,
+    "R": 2,
+    "D": 2,
+    "M": 2,
+    "T": 2,
+    "B": 1
+   },
+   "score": 13
+  },
+  {
+   "i": 7,
+   "composition": "wide",
+   "hero": "Draupadi namaste front, lamp 1 lights from her palms, Yudhishthir rising behind",
+   "key_word": "azaadi",
+   "card_text": [
+    "Pehla vardaan"
+   ],
+   "narrator": "Draupadi: palms joined, calm; Yudhishthir rises slowly (calm to relief). Optional: tiny crown token glows beside lamp 1 if the text adds the son.",
+   "camera": "push",
+   "new_to_build": [],
+   "scores": {
+    "S": 2,
+    "F": 2,
+    "R": 2,
+    "D": 2,
+    "M": 2,
+    "T": 2,
+    "B": 1
+   },
+   "score": 13
+  },
+  {
+   "i": 8,
+   "composition": "wide",
+   "hero": "Four faceless silhouettes with gold-rimmed bows in a row, chariot wheel at right, lamp 2 lighting",
+   "key_word": "chaaron",
+   "card_text": [
+    "Doosra vardaan"
+   ],
+   "narrator": "Yudhishthir at the left edge looks at his brothers; silhouettes lift their bows one by one as bows fly in from the tray.",
+   "camera": "drift",
+   "new_to_build": [
+    "four bow silhouettes",
+    "chariot wheel"
+   ],
+   "scores": {
+    "S": 2,
+    "F": 2,
+    "R": 2,
+    "D": 1,
+    "M": 2,
+    "T": 2,
+    "B": 0
+   },
+   "score": 12
+  },
+  {
+   "i": 9,
+   "composition": "macro",
+   "hero": "Draupadi half-length, lowered palm over dark lamp 3, gold heap in foreground, king's open palm blurred behind",
+   "key_word": "mana",
+   "card_text": [
+    "Teesra nahi"
+   ],
+   "narrator": "Draupadi: palm lowers, small shake of the head, calm, no smile; does not look at the gold.",
+   "camera": "push",
+   "new_to_build": [],
+   "scores": {
+    "S": 2,
+    "F": 2,
+    "R": 2,
+    "D": 2,
+    "M": 2,
+    "T": 2,
+    "B": 2
+   },
+   "score": 14
+  },
+  {
+   "i": 10,
+   "composition": "transform",
+   "hero": "Gold heap collapses to grey dust while a diya burns steady; her shoulder cropped at top",
+   "key_word": "lalach",
+   "card_text": [
+    "Lalach"
+   ],
+   "narrator": "Draupadi: still, eyes soft, one blink; flame does not flicker. Heap fills about 60% of the frame.",
+   "camera": "none",
+   "new_to_build": [
+    "crumble-to-dust param on the gold heap"
+   ],
+   "scores": {
+    "S": 2,
+    "F": 2,
+    "R": 2,
+    "D": 2,
+    "M": 2,
+    "T": 2,
+    "B": 1
+   },
+   "score": 13
+  },
+  {
+   "i": 11,
+   "composition": "plan",
+   "hero": "Overhead of the i1 board; tokens glide back home in reverse order; Dhritarashtra's raised hand at the top",
+   "key_word": "lauta",
+   "card_text": [
+    "Sab lauta diya"
+   ],
+   "narrator": "Dhritarashtra: lifts his hand, long breath out, shoulders drop. No person on the board.",
+   "camera": "drift",
+   "new_to_build": [
+    "reverse slide of the same stake tokens"
+   ],
+   "scores": {
+    "S": 2,
+    "F": 2,
+    "R": 1,
+    "D": 2,
+    "M": 2,
+    "T": 2,
+    "B": 2
+   },
+   "score": 13
+  },
+  {
+   "i": 12,
+   "composition": "wide",
+   "hero": "Draupadi centre with Yudhishthir and four silhouettes walking toward an arch of light, two lit lamps glowing behind",
+   "key_word": "sayam",
+   "card_text": [
+    "Sayam"
+   ],
+   "narrator": "Draupadi walks slowly at the centre, others a half step behind. Line kept 2026-11-06 (reworded as opinion: 'Mere liye yeh sayam ki misaal hai, aur lalach ke aage na jhukne ka sabak bhi.').",
+   "camera": "push",
+   "new_to_build": [],
+   "scores": {
+    "S": 2,
+    "F": 2,
+    "R": 1,
+    "D": 2,
+    "M": 2,
+    "T": 2,
+    "B": 1
+   },
+   "score": 12
+  },
+  {
+   "i": 13,
+   "composition": "wide",
+   "hero": "Recap: Draupadi standing at the brass tray, two lamps lit, the third dark, gold heap gone to dust at the side",
+   "key_word": "chhod",
+   "card_text": [],
+   "narrator": "Draupadi: stands still at the tray, calm; her eyes rest on the dark third lamp; no movement.",
+   "camera": "drift",
+   "new_to_build": [],
+   "scores": {
+    "S": 2,
+    "F": 2,
+    "R": 2,
+    "D": 2,
+    "M": 2,
+    "T": 2,
+    "B": 1
+   },
+   "score": 13
+  },
+  {
+   "i": 14,
+   "composition": "macro",
+   "hero": "One lit diya on the sabha floor, two dice resting beside it, hall dim behind (below the shared EndCard block)",
+   "key_word": "behtar",
+   "card_text": [],
+   "narrator": "No person; diya flame breathes. Shared EndCard holds the top.",
+   "camera": "none",
+   "new_to_build": [],
+   "scores": {
+    "S": 1,
+    "F": 1,
+    "R": 2,
+    "D": 2,
+    "M": 2,
+    "T": 2,
+    "B": 2
+   },
+   "score": 12
+  }
+ ],
+ "new_to_build_list": [
+  "#1 [M] Draupadi (Who draupadi)",
+  "#2 [M] Dhritarashtra (closed eyes, hand raise)",
+  "#3 [M] Yudhishthir (bowed, rising)",
+  "#4 [M] Duryodhan and Shakuni (recolour ravan / minister rigs)",
+  "#5 [S] Vidur (minister recolour)",
+  "#6 [M] Dice, stakes board, stake tokens (casket, bow, crown, lotus) with slide-off and reverse",
+  "#7 [M] Three-lamp brass tray, gold heap with crumble param",
+  "#8 [S] Hastinapur plain seat; SabhaHall dusk palette, seam off",
+  "#9 [S] Four bow silhouettes, chariot wheel, dark flock, gold question mark",
+  "#10 [M] shots33.tsx (components, CAMS, PLAQUES) and registry entry"
+ ],
+ "open_questions": [
+  "Four brothers as silhouettes (no faces) to save designs.",
+  "i12 may be cut by the editor.",
+  "Draupadi's hair is coiled up on purpose."
+ ]
+}

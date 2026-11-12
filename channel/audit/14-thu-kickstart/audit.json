@@ -1,0 +1,68 @@
+{
+ "id": "14-thu-kickstart",
+ "video": "/Users/nikhilkumar/Projects/AplhaMinds/channel/out/week03/14 - Mood Ka Intezaar Mat Kijiye v2.mp4",
+ "audited_at": "2026-11-02 13:49:44",
+ "render_mtime": 1793378117.0846472,
+ "facts": {
+  "duration": 26.28,
+  "lufs": -16.1,
+  "true_peak": -4.2,
+  "closing_chars_per_s": 15.67,
+  "median_chars_per_s": 13.41,
+  "features": {},
+  "frame0_fill": 0.289,
+  "line0_fill": 0.481,
+  "pop_scan": {
+   "events": 11,
+   "unexplained": 2,
+   "last_frame_jump": true
+  }
+ },
+ "sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/14-thu-kickstart/sheet.jpg",
+ "beats_sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/14-thu-kickstart/beats.jpg",
+ "nudges": 0,
+ "frame_review": "done",
+ "verdict": "PASS",
+ "issues": [
+  {
+   "severity": "warn",
+   "check": "cover",
+   "fix": "card",
+   "time": 0.0,
+   "line": 0,
+   "message": "Line 0's card is described as empty or blank. Frame 0 is the Instagram cover: draw the card with real content from frame 0 (PRINCIPLES 16)."
+  },
+  {
+   "severity": "warn",
+   "check": "cover",
+   "fix": "script",
+   "time": 0.0,
+   "line": 0,
+   "message": "features.frame0 is off. New videos set `\"features\": {\"frame0\": true}` so frame 0 shows the premise as the Instagram cover (PRINCIPLES 16)."
+  },
+  {
+   "severity": "warn",
+   "check": "last-frame",
+   "fix": "render",
+   "time": 26.233333,
+   "line": null,
+   "message": "Hard jump on the last frame (change 116.1, 1733.4x local median at 26.2s). The Short should end on a held frame or one that loops back to frame 0, not a cut. Check the last frame in beats.jpg."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 14.2,
+   "line": null,
+   "message": "Unexplained sudden change at 14.20-14.20s (change 2.8, 6.2x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 14-thu-kickstart`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 15.1,
+   "line": null,
+   "message": "Unexplained sudden change at 15.10-15.10s (change 2.8, 38.9x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 14-thu-kickstart`."
+  }
+ ]
+}

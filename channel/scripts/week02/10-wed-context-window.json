@@ -1,0 +1,145 @@
+{
+  "id": "10-wed-context-window",
+  "title": "AI Ki Yaaddasht Context Window",
+  "topic": "ai",
+  "idea": "Context window explained in plain words (FO376, about 26-28 min) - written fresh in our words",
+  "facts": "Idea from FO376: the context window is how much an AI can remember at once; pasting a very long text or a large code base can exceed it; models are getting larger windows. Verify against a model provider's documentation before posting: that an AI can lose track of early parts of a text that is longer than its window. No numbers used. Plain-language definition checked against secondary sources only (not the provider's own docs): a context window is the most text (tokens, input plus output) a model can handle in one request; longer input can be cut off or make answers weaker; newer models have larger windows. Wording is hedged (sakta hai).",
+  "music": "brand/music/modern.wav",
+  "voice": {
+    "engine": "edge",
+    "name": "hi-IN-MadhurNeural"
+  },
+  "lines": [
+    {
+      "say": "ChatGPT को लंबा document दिया, और वो भूल गया?",
+      "cap": "ChatGPT ko lamba document diya, aur wo bhool gaya?",
+      "scene": "lab",
+      "cast": [
+        "narrator",
+        "robot"
+      ],
+      "show": {
+        "kind": "bot_confused"
+      },
+      "mood": "+10%",
+      "visual": "Bolt confused with a question mark beside a very long scroll."
+    },
+    {
+      "say": "इसका एक नाम है: context window।",
+      "cap": "Iska ek naam hai: context window.",
+      "scene": "lab",
+      "cast": [
+        "narrator",
+        "robot"
+      ],
+      "show": {
+        "kind": "window_frame",
+        "label": "Context window"
+      },
+      "mood": "+6%",
+      "visual": "A window frame with text lines inside, label Context window."
+    },
+    {
+      "say": "मतलब: AI एक बार में कितना याद रख सकता है।",
+      "cap": "Matlab: AI ek baar mein kitna yaad rakh sakta hai.",
+      "scene": "lab",
+      "cast": [
+        "narrator",
+        "robot"
+      ],
+      "show": {
+        "kind": "window_meter"
+      },
+      "mood": "+4%",
+      "visual": "A window frame sliding along a long document; only the lines inside light up."
+    },
+    {
+      "say": "इसे AI की छोटी सी working memory समझिए।",
+      "cap": "Ise AI ki chhoti si working memory samajhiye.",
+      "scene": "lab",
+      "cast": [
+        "narrator",
+        "robot"
+      ],
+      "show": {
+        "kind": "bot_brain_slots"
+      },
+      "mood": "+4%",
+      "visual": "Bolt thinking beside a small memory tray with a few slots filling."
+    },
+    {
+      "say": "बात limit के अंदर हो, तो AI पूरा text देख पाता है।",
+      "cap": "Baat limit ke andar ho, to AI poora text dekh paata hai.",
+      "scene": "lab",
+      "cast": [
+        "narrator",
+        "robot"
+      ],
+      "show": {
+        "kind": "doc_fits",
+        "label": "Limit ke andar"
+      },
+      "mood": "+4%",
+      "visual": "Short document fully inside the window with a tick."
+    },
+    {
+      "say": "Limit से लंबा हो, तो कुछ हिस्सा बाहर छूट सकता है, या जवाब कमज़ोर हो सकता है।",
+      "cap": "Limit se lamba ho, to kuch hissa bahar chhoot sakta hai, ya jawab kamzor ho sakta hai.",
+      "scene": "lab",
+      "cast": [
+        "narrator",
+        "robot"
+      ],
+      "show": {
+        "kind": "doc_overflow",
+        "label": "Limit se lamba"
+      },
+      "mood": "+4%",
+      "visual": "Long document spilling out of the window, the outside part greyed with a cross."
+    },
+    {
+      "say": "नए models में ये limit बढ़ रही है।",
+      "cap": "Naye models mein ye limit badh rahi hai.",
+      "scene": "lab",
+      "cast": [
+        "narrator",
+        "robot"
+      ],
+      "show": {
+        "kind": "window_grow"
+      },
+      "mood": "+4%",
+      "visual": "Three nested frames growing bigger, Bolt happy."
+    },
+    {
+      "say": "Tip: लंबा काम हो, तो उसे हिस्सों में बाँटकर पूछिए।",
+      "cap": "Tip: lamba kaam ho, to use hisson mein bantkar poochiye.",
+      "scene": "lab",
+      "cast": [
+        "narrator",
+        "robot"
+      ],
+      "show": {
+        "kind": "doc_split"
+      },
+      "mood": "+6%",
+      "visual": "A long document cut into three coloured parts fed to Bolt."
+    },
+    {
+      "say": "रोज़ एक मिनट। कल से बेहतर।",
+      "cap": "Roz 1 minute. Kal se behtar.",
+      "scene": "sunrise",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "endcard"
+      },
+      "mood": "+22%",
+      "visual": "End card."
+    }
+  ],
+  "visual_tags": [
+    "ai"
+  ]
+}

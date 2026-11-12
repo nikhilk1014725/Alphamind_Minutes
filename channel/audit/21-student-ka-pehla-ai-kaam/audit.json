@@ -1,0 +1,71 @@
+{
+ "id": "21-student-ka-pehla-ai-kaam",
+ "video": "/Users/nikhilkumar/Projects/AplhaMinds/channel/out/week05/21 - Pehla Chhota Message Aise Sambhaliye v5.mp4",
+ "audited_at": "2026-11-03 08:45:58",
+ "render_mtime": 1793675517.0801306,
+ "facts": {
+  "duration": 28.44,
+  "lufs": -16.7,
+  "true_peak": -4.3,
+  "closing_chars_per_s": 13.82,
+  "median_chars_per_s": 13.76,
+  "features": {
+   "frame0": true
+  },
+  "frame0_fill": 0.58,
+  "line0_fill": 0.58,
+  "pop_scan": {
+   "events": 14,
+   "unexplained": 2,
+   "last_frame_jump": false
+  }
+ },
+ "sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/21-student-ka-pehla-ai-kaam/sheet.jpg",
+ "beats_sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/21-student-ka-pehla-ai-kaam/beats.jpg",
+ "nudges": 2,
+ "frame_review": "done",
+ "verdict": "PASS",
+ "issues": [
+  {
+   "severity": "warn",
+   "check": "delivery",
+   "fix": "copy",
+   "time": null,
+   "line": null,
+   "message": "Not in /Users/nikhilkumar/Movies/AlphaMind - Shorts/ready or /uploaded. Rule 5: every finished video goes to ready/, and moves to uploaded/ once it is on YouTube and Instagram."
+  },
+  {
+   "severity": "warn",
+   "check": "thumbnail",
+   "fix": "thumbnail",
+   "time": null,
+   "line": null,
+   "message": "Script changed after the thumbnail was made. Check the headline still fits the video, then re-run make_thumbs.py."
+  },
+  {
+   "severity": "warn",
+   "check": "frame0",
+   "fix": "voice",
+   "time": 0.0,
+   "line": 0,
+   "message": "features.frame0 is on but line 0 starts at 0.35s (lead-in 0.35s). First caption and voice should start by 0.3 s."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 1.5,
+   "line": null,
+   "message": "Unexplained sudden change at 1.50-1.50s (change 2.7, 33.7x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 21-student-ka-pehla-ai-kaam`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 3.033333,
+   "line": null,
+   "message": "Unexplained sudden change at 3.03-3.03s (change 2.7, 36.9x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 21-student-ka-pehla-ai-kaam`."
+  }
+ ],
+ "owner_review": "Owner reviewed this render manually in chat on 2026-11-03 and said it looks very good (no agent frame audit, owner order)."
+}

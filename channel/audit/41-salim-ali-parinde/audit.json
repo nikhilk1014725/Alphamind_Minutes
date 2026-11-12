@@ -1,0 +1,149 @@
+{
+ "id": "41-salim-ali-parinde",
+ "video": "/Users/nikhilkumar/Projects/AplhaMinds/channel/out/week07/41 - Salim Ali Dekho Likho Batao 12 November v1.mp4",
+ "audited_at": "2026-11-10 16:25:13",
+ "render_mtime": 1794308001.4581325,
+ "facts": {
+  "duration": 34.54,
+  "lufs": -16.5,
+  "true_peak": -4.3,
+  "closing_chars_per_s": 15.15,
+  "median_chars_per_s": 13.63,
+  "features": {
+   "frame0": true
+  },
+  "frame0_fill": 0.535,
+  "line0_fill": 0.537,
+  "pop_scan": {
+   "events": 11,
+   "unexplained": 5,
+   "last_frame_jump": false
+  }
+ },
+ "sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/41-salim-ali-parinde/sheet.jpg",
+ "beats_sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/41-salim-ali-parinde/beats.jpg",
+ "nudges": 2,
+ "frame_review": "done",
+ "verdict": "PASS",
+ "issues": [
+  {
+   "severity": "warn",
+   "check": "delivery",
+   "fix": "copy",
+   "time": null,
+   "line": null,
+   "message": "Not in /Users/nikhilkumar/Movies/AlphaMind - Shorts/ready or /uploaded. Rule 5: every finished video goes to ready/, and moves to uploaded/ once it is on YouTube and Instagram."
+  },
+  {
+   "severity": "warn",
+   "check": "frame0",
+   "fix": "voice",
+   "time": 0.0,
+   "line": 0,
+   "message": "features.frame0 is on but line 0 starts at 0.35s (lead-in 0.35s). First caption and voice should start by 0.3 s."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 2.266667,
+   "line": null,
+   "message": "Unexplained sudden change at 2.27-2.27s (change 2.6, 7.4x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 41-salim-ali-parinde`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 5.3,
+   "line": null,
+   "message": "Unexplained sudden change at 5.30-5.30s (change 2.5, 26.9x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 41-salim-ali-parinde`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 6.866667,
+   "line": null,
+   "message": "Unexplained sudden change at 6.87-6.87s (change 2.6, 15.9x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 41-salim-ali-parinde`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 24.1,
+   "line": null,
+   "message": "Unexplained sudden change at 24.10-24.17s (change 3.3, 21.1x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 41-salim-ali-parinde`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 28.6,
+   "line": null,
+   "message": "Unexplained sudden change at 28.60-28.60s (change 2.8, 19.8x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 41-salim-ali-parinde`."
+  },
+  {
+   "severity": "warn",
+   "check": "frame-review",
+   "fix": "scene",
+   "time": 5.2,
+   "line": 1,
+   "message": "Calendar beat: the branch on the right has no kingfisher on it (plan said it perches); only a dark bird streak crosses the sky outside the card. Binoculars sit cut by the card bottom for about 2 s (5.2 to 7 s) until the calendar flips away. Right result: kingfisher perched on the branch inside the card; binoculars rise fully."
+  },
+  {
+   "severity": "warn",
+   "check": "frame-review",
+   "fix": "scene",
+   "time": 11.0,
+   "line": 2,
+   "message": "Landscape beat: \"Doosra kadam\" chip and the sun touch (sun circle overlaps the chip right end); the small \"Doosra\" stone is cut by the card left edge for most of the line; hills/river outlines look busy (black lines run through the man). Right result: sun clear of the chip, stone fully inside the card."
+  },
+  {
+   "severity": "warn",
+   "check": "frame-review",
+   "fix": "scene",
+   "time": 33.0,
+   "line": 6,
+   "message": "End card: the \"Roz 1 minute. Kal se behtar.\" plaque covers the top of the narrator hair (face and glasses clear); Subscribe chip touches nothing. Shared EndCard default, so warn only."
+  },
+  {
+   "severity": "warn",
+   "check": "fact",
+   "fix": "script",
+   "time": null,
+   "line": 1,
+   "message": "Line 1 \"unka kaam parinde dekhne se shuru hua\" is not in the facts field (facts give only the birth date and nickname for this line). Add a source or soften."
+  },
+  {
+   "severity": "warn",
+   "check": "fact",
+   "fix": "script",
+   "time": null,
+   "line": 4,
+   "message": "\"Book of Indian Birds aaj bhi hawala hai\" is flatter than facts (\"still a key reference for learners\"). Suggest \"seekhne walon ke liye aaj bhi hawala hai\" or keep as is."
+  },
+  {
+   "severity": "warn",
+   "check": "fact",
+   "fix": "script",
+   "time": null,
+   "line": 0,
+   "message": "Title, stones and line 0 present Dekho/Likho/Batao as Salim Ali's \"three steps\". Facts say it is our framing, not his method. No on-screen cue says so. Owner call whether to add \"hamari nazar se\"."
+  },
+  {
+   "severity": "warn",
+   "check": "thumbnail",
+   "fix": "render",
+   "time": null,
+   "line": null,
+   "message": "Thumbnail (paused, warning only): headline Roman Hinglish and readable, picture is the video own stones scene; no date card in the hero; large empty band mid-frame. Not blocking."
+  }
+ ],
+ "pop_scan_review": {
+  "2.27": "real, intended: date card slides off, man hops (calendar leaves)",
+  "5.30": "real but minor: background bird streak crosses the sky at the card edge, caption chunk change",
+  "6.87": "false flag: caption chunk change (12 November 1896 chip) only, picture unchanged",
+  "24.10": "false flag: book cover flip plus sparrow entering at card edge, caption chunk change",
+  "28.60": "false flag: caption chunk change, stone glow starting; picture stable"
+ }
+}

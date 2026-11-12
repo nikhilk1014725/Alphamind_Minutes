@@ -1,0 +1,24 @@
+{
+ "id": "28-roz-ek-english-line",
+ "draft": 2,
+ "angle": "myth versus what is true",
+ "hook_type": "promise",
+ "hook_alt": ["Kya English bolne se pehle poori English aani chahiye?", "Bolne se pehle sab seekhne ka intezaar, ek aam galti hai."],
+ "title": "Poori English nahi: 10 second ki ek line",
+ "topic": "self-growth",
+ "goal": "none",
+ "cta": "",
+ "idea": "Myth against what is true: 'pehle sab seekho' and 'phrases ratna' against one line from your own day (research 2026-11-01 row 6). Our opinion, worded as opinion; not a phrase list.",
+ "facts": "No statistics. '10 second' is our own suggested length (research 2026-11-01 row 6), not a measured result. The two myths are our framing ('galat soch'), voiced as things people say ('aksar log sochte hain'), not sourced facts. No study cited; no claim of fluency, jobs or income. Opinions are marked 'mere hisaab se' and 'meri raay'.",
+ "features": {"frame0": true},
+ "lines": [
+  {"say": "पूरी इंग्लिश का इंतज़ार छोड़िए, एक लाइन से शुरू कीजिए।", "cap": "Poori English ka intezaar chhodiye, ek line se shuru kariye.", "visual": "Left: a tall pile of heavy grey grammar books with a crack down the middle. Right: a small stool with a speech bubble reading 'Ek line' on it. Both drawn full at frame 0.", "beat_word": "shuru"},
+  {"say": "अक्सर लोग सोचते हैं: पहले सब सीखना पड़ेगा।", "cap": "Aksar log sochte hain: pehle sab seekhna padega.", "visual": "A locked gate with a sign 'Pehle sab seekho'; a person waits in front of it, a red 'Galat soch' stamp in the corner.", "beat_word": "padega"},
+  {"say": "मेरे हिसाब से, बोलना भी सीखने का ही हिस्सा है।", "cap": "Mere hisaab se, bolna bhi seekhne ka hissa hai.", "visual": "The gate swings open; a grammar book and a speech bubble walk side by side on one path, a green tick between them.", "beat_word": "hissa"},
+  {"say": "गलत सोच: बहुत सारे फ़्रेज़ रटना ही रास्ता है।", "cap": "Galat soch: bahut saare phrases ratna hi raasta hai.", "visual": "A stack of flashcards labelled 'Phrases' topples over, a red 'Galat soch' stamp on the top card.", "beat_word": "ratna"},
+  {"say": "मेरी राय: दस सेकंड भी शुरुआत के लिए काफ़ी हैं।", "cap": "Meri raay: 10 second bhi shuruaat ke liye kaafi hain.", "visual": "A stopwatch showing 10 seconds sits on a small table beside a big hourglass that shrinks to the same size.", "beat_word": "kaafi"},
+  {"say": "अपनी एक लाइन बोलिए, जो आपके दिन की हो।", "cap": "Apni ek line boliye, jo aapke din ki ho.", "visual": "A notebook page with one short line written in it; a speech bubble above a person holds the same line, a green circle around it.", "beat_word": "din"},
+  {"say": "शुरुआत एक लाइन से होती है, पूरी इंग्लिश से नहीं।", "cap": "Shuruaat ek line se hoti hai, poori English se nahi.", "visual": "A single open speech bubble grows bigger than the book stack, which has become a small step under the person's feet.", "beat_word": "line"},
+  {"say": "रोज़ एक मिनट। कल से बेहतर।", "cap": "Roz 1 minute. Kal se behtar.", "visual": "End card.", "beat_word": "behtar"}
+ ]
+}

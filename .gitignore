@@ -1,0 +1,10 @@
+.DS_Store
+node_modules/
+# regenerable renders and big working media (finished videos also live in ~/Movies/AlphaMind - Shorts/)
+channel/out/
+channel/creative/graphics-upgrade/
+channel/creative/voice-samples/
+channel/pipeline/fb-staging/
+spike-android/**/build/
+spike-android/local.properties
+*.log

@@ -1,0 +1,60 @@
+{
+ "id": "16-micro-niche",
+ "video": "/Users/nikhilkumar/Projects/AplhaMinds/channel/out/week04/16 - Chhoti Problem Bada Mauka v2.mp4",
+ "audited_at": "2026-11-02 13:49:47",
+ "render_mtime": 1793415417.011914,
+ "facts": {
+  "duration": 23.64,
+  "lufs": -16.1,
+  "true_peak": -4.2,
+  "closing_chars_per_s": 15.67,
+  "median_chars_per_s": 13.46,
+  "features": {},
+  "frame0_fill": 0.513,
+  "line0_fill": 0.749,
+  "pop_scan": {
+   "events": 11,
+   "unexplained": 3,
+   "last_frame_jump": false
+  }
+ },
+ "sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/16-micro-niche/sheet.jpg",
+ "beats_sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/16-micro-niche/beats.jpg",
+ "nudges": 2,
+ "frame_review": "done",
+ "verdict": "PASS",
+ "issues": [
+  {
+   "severity": "warn",
+   "check": "cover",
+   "fix": "script",
+   "time": 0.0,
+   "line": 0,
+   "message": "features.frame0 is off. New videos set `\"features\": {\"frame0\": true}` so frame 0 shows the premise as the Instagram cover (PRINCIPLES 16)."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 1.066667,
+   "line": null,
+   "message": "Unexplained sudden change at 1.07-1.07s (change 3.0, 3.5x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 16-micro-niche`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 4.466667,
+   "line": null,
+   "message": "Unexplained sudden change at 4.47-4.47s (change 3.1, 8.4x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 16-micro-niche`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 6.366667,
+   "line": null,
+   "message": "Unexplained sudden change at 6.37-6.37s (change 2.7, 12.8x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 16-micro-niche`."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "id": "25-gita-6-5-khud-ko-uthao",
+ "draft": 5,
+ "angle": "one question answered step by step",
+ "hook_type": "question",
+ "hook_alt": [
+  "Gita ki ek line aapki subah badal sakti hai.",
+  "Gita 6.5 se khud ko uthana ek line mein seekhiye."
+ ],
+ "title": "Gita 6.5 Ka Matlab: Khud Ko Khud Hi Kaise Uthayen?",
+ "topic": "wisdom",
+ "goal": "none",
+ "cta": "",
+ "idea": "Idea R10 (ideas/bank.md): Gita 6.5, khud ko khud hi uthana hai, one clear meaning. Our own words.",
+ "facts": "Verse BG 6.5 checked in one edition: Swami Mukundananda, 'Bhagavad Gita: The Song of God' (JKYog), holy-bhagavad-gita.org/chapter/6/verse/5/en, read 2026-11-02. Sanskrit (Roman): uddhared atmanatmanam natmanam avasadayet / atmaiva hy atmano bandhur atmaiva ripur atmanah. Meaning in that edition: one should lift oneself up by one's own mind and not degrade oneself; the mind alone is a person's friend and also their enemy. No numbers. Daily-life scenes are made-up everyday examples, not real cases. Applications are worded as our reading, not as a claim of the verse. Speaker (Shri Krishna to Arjun) not re-verified on the page; script does not name the speaker.",
+ "features": {
+  "frame0": true
+ },
+ "lines": [
+  {
+   "say": "गीता 6.5 में खुद को उठाने का मतलब क्या है?",
+   "cap": "Gita 6.5 mein khud ko uthane ka matlab kya hai?",
+   "visual": "A Gita page open at verse 6.5, a big question mark rising from it like steam.",
+   "beat_word": "matlab"
+  },
+  {
+   "say": "श्लोक की पहली लाइन: उद्धरेदात्मनात्मानम्, खुद को खुद उठाओ।",
+   "cap": "Shlok ki pehli line: uddhared aatmanaatmaanam, khud ko khud uthao.",
+   "visual": "The first line uddhared aatmanaatmaanam lit up in Roman letters, with a lift arrow beneath.",
+   "beat_word": "uthao"
+  },
+  {
+   "say": "यानी अपने मन की मदद से अपने आप को उठाओ।",
+   "cap": "Yaani apne mann ki madad se apne aap ko uthao.",
+   "visual": "The mind drawn as a lamp pushing a small figure gently upward.",
+   "beat_word": "mann"
+  },
+  {
+   "say": "दूसरी लाइन: खुद को गिराओ मत।",
+   "cap": "Doosri line: khud ko girao mat.",
+   "visual": "A hand stopping a figure from sliding down, word avasaadayet below.",
+   "beat_word": "girao"
+  },
+  {
+   "say": "आखिरी लाइन: मन ही दोस्त है, मन ही दुश्मन।",
+   "cap": "Aakhri line: mann hi dost hai, mann hi dushman.",
+   "visual": "A friend face and an enemy face carved on the two sides of one mind-lamp.",
+   "beat_word": "dost"
+  },
+  {
+   "say": "तो जवाब: उठना अपने मन का दोस्त बनने से शुरू होता है।",
+   "cap": "Toh jawab: uthna apne mann ka dost banne se shuru hota hai.",
+   "visual": "A staircase where each step is the same lamp, growing brighter.",
+   "beat_word": "jawab"
+  },
+  {
+   "say": "आज एक बार खुद से नरम आवाज़ में बात करो।",
+   "cap": "Aaj ek baar khud se naram awaaz mein baat karo.",
+   "visual": "A person speaking softly to their own reflection in a mirror.",
+   "beat_word": "naram"
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "Sunrise end card with a small diya.",
+   "beat_word": "behtar"
+  }
+ ]
+}

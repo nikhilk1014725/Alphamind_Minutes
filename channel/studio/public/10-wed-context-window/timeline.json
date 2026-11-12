@@ -1,0 +1,163 @@
+{
+ "id": "10-wed-context-window",
+ "title": "AI Ki Yaaddasht Context Window",
+ "topic": "ai",
+ "duration": 30.233,
+ "lines": [
+  {
+   "say": "ChatGPT को लंबा document दिया, और वो भूल गया?",
+   "cap": "ChatGPT ko lamba document diya, aur wo bhool gaya?",
+   "scene": "lab",
+   "cast": [
+    "narrator",
+    "robot"
+   ],
+   "show": {
+    "kind": "bot_confused"
+   },
+   "mood": "+10%",
+   "i": 0,
+   "start": 0.35,
+   "end": 3.345,
+   "next": 3.765
+  },
+  {
+   "say": "इसका एक नाम है: context window।",
+   "cap": "Iska ek naam hai: context window.",
+   "scene": "lab",
+   "cast": [
+    "narrator",
+    "robot"
+   ],
+   "show": {
+    "kind": "window_frame",
+    "label": "Context window"
+   },
+   "mood": "+6%",
+   "i": 1,
+   "start": 3.765,
+   "end": 5.882,
+   "next": 6.102
+  },
+  {
+   "say": "मतलब: AI एक बार में कितना याद रख सकता है।",
+   "cap": "Matlab: AI ek baar mein kitna yaad rakh sakta hai.",
+   "scene": "lab",
+   "cast": [
+    "narrator",
+    "robot"
+   ],
+   "show": {
+    "kind": "window_meter"
+   },
+   "mood": "+4%",
+   "i": 2,
+   "start": 6.102,
+   "end": 9.141,
+   "next": 9.361
+  },
+  {
+   "say": "इसे AI की छोटी सी working memory समझिए।",
+   "cap": "Ise AI ki chhoti si working memory samajhiye.",
+   "scene": "lab",
+   "cast": [
+    "narrator",
+    "robot"
+   ],
+   "show": {
+    "kind": "bot_brain_slots"
+   },
+   "mood": "+4%",
+   "i": 3,
+   "start": 9.361,
+   "end": 12.069,
+   "next": 12.289
+  },
+  {
+   "say": "बात limit के अंदर हो, तो AI पूरा text देख पाता है।",
+   "cap": "Baat limit ke andar ho, to AI poora text dekh paata hai.",
+   "scene": "lab",
+   "cast": [
+    "narrator",
+    "robot"
+   ],
+   "show": {
+    "kind": "doc_fits",
+    "label": "Limit ke andar"
+   },
+   "mood": "+4%",
+   "i": 4,
+   "start": 12.289,
+   "end": 15.718,
+   "next": 15.938
+  },
+  {
+   "say": "Limit से लंबा हो, तो कुछ हिस्सा बाहर छूट सकता है, या जवाब कमज़ोर हो सकता है।",
+   "cap": "Limit se lamba ho, to kuch hissa bahar chhoot sakta hai, ya jawab kamzor ho sakta hai.",
+   "scene": "lab",
+   "cast": [
+    "narrator",
+    "robot"
+   ],
+   "show": {
+    "kind": "doc_overflow",
+    "label": "Limit se lamba"
+   },
+   "mood": "+4%",
+   "i": 5,
+   "start": 15.938,
+   "end": 21.025,
+   "next": 21.365
+  },
+  {
+   "say": "नए models में ये limit बढ़ रही है।",
+   "cap": "Naye models mein ye limit badh rahi hai.",
+   "scene": "lab",
+   "cast": [
+    "narrator",
+    "robot"
+   ],
+   "show": {
+    "kind": "window_grow"
+   },
+   "mood": "+4%",
+   "i": 6,
+   "start": 21.365,
+   "end": 23.43,
+   "next": 23.77
+  },
+  {
+   "say": "Tip: लंबा काम हो, तो उसे हिस्सों में बाँटकर पूछिए।",
+   "cap": "Tip: lamba kaam ho, to use hisson mein bantkar poochiye.",
+   "scene": "lab",
+   "cast": [
+    "narrator",
+    "robot"
+   ],
+   "show": {
+    "kind": "doc_split"
+   },
+   "mood": "+6%",
+   "i": 7,
+   "start": 23.77,
+   "end": 26.753,
+   "next": 27.093
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "scene": "sunrise",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "endcard"
+   },
+   "mood": "+22%",
+   "i": 8,
+   "start": 27.093,
+   "end": 29.333,
+   "next": 30.233
+  }
+ ]
+}

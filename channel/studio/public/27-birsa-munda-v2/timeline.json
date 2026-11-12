@@ -1,0 +1,143 @@
+{
+ "id": "27-birsa-munda-v2",
+ "title": "Bachche Ko 15 November Ka Matlab",
+ "topic": "heroes",
+ "features": {
+  "frame0": true
+ },
+ "voice_engine": "gemini",
+ "pops": [],
+ "duration": 27.548,
+ "lines": [
+  {
+   "say": "बच्चे को 15 नवंबर का मतलब कैसे समझाएँ?",
+   "cap": "Bachche ko 15 November ka matlab kaise samjhayein?",
+   "visual": "Frame 0 cover: a big tear-off day block, November header, giant 15 ringed in red, ribbon Janjatiya Gaurav Divas. Child on a stool looks up at it; three cards stacked at the table edge; the narrator as the parent bottom-left. Card text: 15 November ka matlab.",
+   "beat_word": "samjhayein",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "bv2_premise_day"
+   },
+   "mood": "+4%",
+   "i": 0,
+   "start": 0.35,
+   "end": 2.981,
+   "next": 3.401
+  },
+  {
+   "say": "तीन बातें काफ़ी हैं।",
+   "cap": "Teen baat kaafi hain.",
+   "visual": "Plan view of a wood table: three white cards labelled Pehli baat, Doosri baat, Teesri baat drop onto it one after another; the last one lands on kaafi. Card text: Teen baat.",
+   "beat_word": "kaafi",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "bv2_three_deal"
+   },
+   "mood": "+4%",
+   "i": 1,
+   "start": 3.401,
+   "end": 4.26,
+   "next": 4.48
+  },
+  {
+   "say": "पहली बात: 15 नवंबर का नाम है जनजातीय गौरव दिवस।",
+   "cap": "Pehli baat: 15 November ka naam hai Janjatiya Gaurav Divas.",
+   "visual": "Card Pehli baat lifts off, flips in the air and lands as a slate name plate reading Janjatiya Gaurav Divas; a small 15 day block sits lower right.",
+   "beat_word": "Divas",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "bv2_name_fly"
+   },
+   "mood": "+4%",
+   "i": 2,
+   "start": 4.48,
+   "end": 8.657,
+   "next": 8.877
+  },
+  {
+   "say": "दूसरी बात: 10 नवंबर 2021 को कैबिनेट ने यह दिन तय किया।",
+   "cap": "Doosri baat: 10 November 2021 ko Cabinet ne yeh din tay kiya.",
+   "visual": "Card Doosri baat flies onto a round Cabinet table and gets a green tick on landing; a dashed arrow runs from the table to the 15 day block, which pulses once. Chips: 10 November 2021 and Cabinet ne tay kiya. The child's eyes go from squint to open.",
+   "beat_word": "tay",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "bv2_cabinet_arrow"
+   },
+   "mood": "+4%",
+   "i": 3,
+   "start": 8.877,
+   "end": 12.979,
+   "next": 13.319
+  },
+  {
+   "say": "तीसरी बात: यह बिरसा मुंडा का जन्मदिन है, आज़ादी के सिपाही।",
+   "cap": "Teesri baat: yeh Birsa Munda ka janmdin hai, aazadi ke sipahi.",
+   "visual": "Card Teesri baat flips in place, then a bow grows out of it on sipahi; the string plucks and an arrow flies right and sticks in the edge. Chips: Birsa Munda and Aazadi ke sipahi.",
+   "beat_word": "sipahi",
+   "scene": "sunrise",
+   "cast": [],
+   "show": {
+    "kind": "bv2_bow_grow"
+   },
+   "mood": "+4%",
+   "i": 4,
+   "start": 13.319,
+   "end": 17.396,
+   "next": 17.736
+  },
+  {
+   "say": "बच्चे को इतना बताइए: यह दिन आदिवासी वीरों को याद करने का है।",
+   "cap": "Bachche ko itna bataiye: yeh din aadivasi veeron ko yaad karne ka hai.",
+   "visual": "Wide shot: the parent stands at the left, the child sits at the right; a bow stands upright on the table between them with a gold ring pulsing on yaad; the three cards lie in front. Chip: Aadivasi veeron ko yaad.",
+   "beat_word": "yaad",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "bv2_table_wide"
+   },
+   "mood": "+4%",
+   "i": 5,
+   "start": 17.736,
+   "end": 21.737,
+   "next": 21.957
+  },
+  {
+   "say": "ये तीन बातें याद हैं, तो मतलब समझ आ गया।",
+   "cap": "Yeh teen baat yaad hain, toh matlab samajh aa gaya.",
+   "visual": "The three cards slide in from left, right and below and snap into one plate, Teen baat, ek matlab, on top of the 15 day block; the child's eyes turn happy with a sparkle.",
+   "beat_word": "samajh",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "bv2_merge_day"
+   },
+   "mood": "+4%",
+   "i": 6,
+   "start": 21.957,
+   "end": 24.136,
+   "next": 24.476
+  },
+  {
+   "say": "रोज़ 1 मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "Shared end card on the sunrise scene; the narrator waves.",
+   "beat_word": "behtar",
+   "scene": "sunrise",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "endcard"
+   },
+   "mood": "+32%",
+   "i": 7,
+   "start": 24.476,
+   "end": 26.648,
+   "next": 27.548
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+[
+ {
+  "file": "/Users/nikhilkumar/Projects/AplhaMinds/channel/scripts/drafts/44-ai-seekhne-ke-5-kadam/draft-1.json",
+  "draft": 1,
+  "angle": "one first step in depth: a 10-minute task",
+  "hook_type": "question",
+  "words": 68,
+  "lines": 8,
+  "blockers": 0,
+  "warns": 0,
+  "findings": [],
+  "auto_ok": true
+ },
+ {
+  "file": "/Users/nikhilkumar/Projects/AplhaMinds/channel/scripts/drafts/44-ai-seekhne-ke-5-kadam/draft-2.json",
+  "draft": 2,
+  "angle": "common beginner mistakes",
+  "hook_type": "question",
+  "words": 63,
+  "lines": 8,
+  "blockers": 0,
+  "warns": 0,
+  "findings": [],
+  "auto_ok": true
+ },
+ {
+  "file": "/Users/nikhilkumar/Projects/AplhaMinds/channel/scripts/drafts/44-ai-seekhne-ke-5-kadam/draft-3.json",
+  "draft": 3,
+  "angle": "what to skip",
+  "hook_type": "question",
+  "words": 62,
+  "lines": 8,
+  "blockers": 0,
+  "warns": 0,
+  "findings": [],
+  "auto_ok": true
+ }
+]

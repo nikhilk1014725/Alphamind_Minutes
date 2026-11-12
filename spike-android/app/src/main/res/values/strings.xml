@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AlphaMind</string>
+    <string name="widget_description">Today\'s reel total across all your apps, with your brain\'s mood.</string>
+    <string name="service_label">AlphaMind reel counter</string>
+    <string name="service_description">Counts how many Reels and Shorts you scroll past in Instagram and YouTube. Nothing you see on screen is stored or sent anywhere.</string>
+</resources>

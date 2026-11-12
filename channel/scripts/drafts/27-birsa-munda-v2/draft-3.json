@@ -1,0 +1,24 @@
+{
+ "id": "27-birsa-munda-v2",
+ "draft": 3,
+ "angle": "how to explain it to a child, in three cards",
+ "hook_type": "question",
+ "hook_alt": ["Is din ka naam hi batata hai, yeh kis ke liye hai.", "Teen chhoti baat mein 15 November ka matlab samjhaate hain."],
+ "title": "Bachche ko 15 November ka matlab kaise samjhayein?",
+ "topic": "heroes",
+ "goal": "none",
+ "cta": "",
+ "idea": "Remake of video 19 (Birsa Munda, Janjatiya Gaurav Divas) with a question hook (owner order 2026-11-02, decision.md). Angle: a parent or teacher explains the day in three short cards; not 19's three-steps or before-and-after.",
+ "facts": "Cabinet declared 15 Nov as Janjatiya Gaurav Divas. Union Cabinet decision on Wednesday 10 Nov 2021 (Organiser, article dated 11 Nov 2021, read through search and fetch; the PM India Cabinet page returned 403 and was NOT opened, so a human must confirm it there). The day is Birsa Munda's birth anniversary (Organiser). Stated purpose, Organiser's words: 'dedicated to the memory of brave tribal freedom fighters so that coming generations could know about their sacrifices'. Part of 75 years of Independence (Drishti IAS, 11 Nov 2021, from video 19's facts). Birsa Munda's movement against British rule: a tribal movement during British rule (Drishti IAS, from video 19's facts). Birth year 1875 is not used in any line (video 19's facts: Wikipedia notes some sources say 1872). Birthplace not used. No other numbers, quotes or claims.",
+ "features": {"frame0": true},
+ "lines": [
+  {"say": "बच्चे को 15 नवंबर का मतलब कैसे समझाएँ?", "cap": "Bachche ko 15 November ka matlab kaise samjhayein?", "visual": "Frame 0 cover: a parent and a child at a table, a wall calendar with 15 November circled behind them. Simple shapes, no real faces.", "beat_word": "samjhayein"},
+  {"say": "तीन बातें काफ़ी हैं।", "cap": "Teen baat kaafi hain.", "visual": "Three blank small cards in a row on the table.", "beat_word": "kaafi"},
+  {"say": "पहली बात: 15 नवंबर का नाम है जनजातीय गौरव दिवस।", "cap": "Pehli baat: 15 November ka naam hai Janjatiya Gaurav Divas.", "visual": "First card: a calendar showing 15 with a banner label reading Janjatiya Gaurav Divas.", "beat_word": "Divas"},
+  {"say": "दूसरी बात: 10 नवंबर 2021 को कैबिनेट ने यह दिन तय किया।", "cap": "Doosri baat: 10 November 2021 ko Cabinet ne yeh din tay kiya.", "visual": "Second card: a Cabinet table from above with a stamp reading 10 Nov 2021.", "beat_word": "tay"},
+  {"say": "तीसरी बात: यह बिरसा मुंडा का जन्मदिन है, आज़ादी के सिपाही।", "cap": "Teesri baat: yeh Birsa Munda ka janmdin hai, aazadi ke sipahi.", "visual": "Third card: the name Birsa Munda beside a small bow-and-arrow icon. No face.", "beat_word": "sipahi"},
+  {"say": "बच्चे को इतना बताइए: यह दिन आदिवासी वीरों को याद करने का है।", "cap": "Bachche ko itna bataiye: yeh din aadivasi veeron ko yaad karne ka hai.", "visual": "A parent and a child at the table; the child nods and a small lamp glows between them.", "beat_word": "yaad"},
+  {"say": "ये तीन बातें याद हैं, तो मतलब समझ आ गया।", "cap": "Yeh teen baat yaad hain, toh matlab samajh aa gaya.", "visual": "The three cards join into one banner over the calendar 15 box.", "beat_word": "samajh"},
+  {"say": "रोज़ 1 मिनट। कल से बेहतर।", "cap": "Roz 1 minute. Kal se behtar.", "visual": "End card.", "beat_word": "behtar"}
+ ]
+}

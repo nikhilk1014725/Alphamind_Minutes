@@ -1,0 +1,64 @@
+{
+ "id": "18-clear-brief",
+ "draft": 2,
+ "angle": "myth versus true",
+ "hook_type": "question",
+ "hook_alt": [
+  "Bekaar jawab ki wajah aksar AI nahi, aapka sawaal hota hai.",
+  "Teen baatein likhiye, AI ka jawab aksar behtar aayega."
+ ],
+ "title": "AI Ki Galti Ya Aapke Sawaal Ki",
+ "topic": "ai",
+ "idea": "AI needs a clear brief (FO376 wide-pass #5, our own words, product-manager angle dropped)",
+ "facts": "no numbers beyond the three parts (what, who, shape); worded as opinion ('aksar'); no tool names; examples on cards are made-up everyday ones",
+ "lines": [
+  {
+   "say": "क्या AI का बेकार जवाब सच में AI की गलती होता है?",
+   "cap": "Kya AI ka bekaar jawab sach mein AI ki galti hota hai?",
+   "visual": "A robot shrugging beside a blurry answer card, a big question mark above.",
+   "beat_word": "galti"
+  },
+  {
+   "say": "अक्सर लोग यही मान लेते हैं, है ना?",
+   "cap": "Aksar log yahi maan lete hain, hai na?",
+   "visual": "Myth card with a cross: AI hi galat hai.",
+   "beat_word": "na"
+  },
+  {
+   "say": "सच यह है कि अधूरा सवाल, अधूरा जवाब लाता है।",
+   "cap": "Sach yeh hai ki adhoora sawaal adhoora jawab laata hai.",
+   "visual": "Fact card with a tick: a half-written question leads to a half-drawn answer card.",
+   "beat_word": "jawab"
+  },
+  {
+   "say": "पहले बताइए, आपको क्या चाहिए।",
+   "cap": "Pehle bataiye, aapko kya chahiye.",
+   "visual": "Label what lights up on the question card, answer card sharpens a little.",
+   "beat_word": "chahiye"
+  },
+  {
+   "say": "फिर बताइए, यह किसके लिए है।",
+   "cap": "Phir bataiye, yeh kiske liye hai.",
+   "visual": "Label who lights up with a small avatar, answer card sharpens more.",
+   "beat_word": "liye"
+  },
+  {
+   "say": "फिर बताइए, जवाब कैसा दिखना चाहिए।",
+   "cap": "Phir bataiye, jawab kaisa dikhna chahiye.",
+   "visual": "Label shape lights up, the answer card becomes a neat list.",
+   "beat_word": "dikhna"
+  },
+  {
+   "say": "तीन बातें लिखिए, तो जवाब अक्सर काफ़ी बेहतर आता है।",
+   "cap": "Teen baatein likhiye, toh jawab aksar kaafi behtar aata hai.",
+   "visual": "All three labels glow together over a clean tidy answer card with a tick.",
+   "beat_word": "behtar"
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "End card.",
+   "beat_word": "minute"
+  }
+ ]
+}

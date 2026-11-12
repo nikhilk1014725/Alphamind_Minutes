@@ -1,0 +1,129 @@
+{
+  "id": "15-fri-ai-levels",
+  "title": "AI Seekhna Hai Paanch Level",
+  "topic": "ai",
+  "idea": "Five levels from zero to AI-skilled: play, understand, ask well, make media, build (FO376 wide-pass #29, our own framing)",
+  "facts": "Idea from FO376: a step-by-step path to learn AI. The five steps and their order are our own simple framing, not a standard. No tool or product names, no numbers except 'paanch level' / levels one to five.",
+  "music": "brand/music/modern.wav",
+  "voice": {
+    "engine": "edge",
+    "name": "hi-IN-MadhurNeural"
+  },
+  "lines": [
+    {
+      "say": "AI सीखना है? पाँच level में सीखिए।",
+      "cap": "AI seekhna hai? 5 level mein seekhiye.",
+      "scene": "lab",
+      "cast": [
+        "narrator",
+        "robot"
+      ],
+      "show": {
+        "kind": "stair_five"
+      },
+      "mood": "+10%",
+      "visual": "Five rising blue stairs with Bolt on the first step, labels Level 1 and Level 5."
+    },
+    {
+      "say": "Level एक: AI के साथ खेलिए, देखिए ये क्या कर सकता है।",
+      "cap": "Level ek: AI ke saath khelo, dekho ye kya kar sakta hai.",
+      "scene": "lab",
+      "cast": [
+        "narrator",
+        "robot"
+      ],
+      "show": {
+        "kind": "lvl_play"
+      },
+      "mood": "+4%",
+      "visual": "Bolt happy beside a chat box with sparkles around it."
+    },
+    {
+      "say": "Level दो: समझिए कि ये कैसे काम करता है, आसान भाषा में।",
+      "cap": "Level do: samjhiye ye kaise kaam karta hai, aasan bhasha mein.",
+      "scene": "lab",
+      "cast": [
+        "narrator",
+        "robot"
+      ],
+      "show": {
+        "kind": "lvl_understand"
+      },
+      "mood": "+4%",
+      "visual": "Bolt thinking beside an open panel with turning gears."
+    },
+    {
+      "say": "Level तीन: सही सवाल पूछना सीखिए, यानी prompting।",
+      "cap": "Level teen: sahi sawaal poochna seekhiye, yaani prompting.",
+      "scene": "lab",
+      "cast": [
+        "narrator",
+        "robot"
+      ],
+      "show": {
+        "kind": "lvl_prompt"
+      },
+      "mood": "+4%",
+      "visual": "A vague question crossed out, and a clear detailed one typed in with a tick."
+    },
+    {
+      "say": "Level चार: तस्वीर, आवाज़ और video भी बनवाइए।",
+      "cap": "Level chaar: tasveer, awaaz aur video bhi banwaiye.",
+      "scene": "lab",
+      "cast": [
+        "narrator",
+        "robot"
+      ],
+      "show": {
+        "kind": "lvl_media"
+      },
+      "mood": "+4%",
+      "visual": "Three tiles: a picture, a sound wave and a video, Bolt below."
+    },
+    {
+      "say": "Level पाँच: अपने छोटे tools और helpers बनाइए।",
+      "cap": "Level paanch: apne chhote tools aur helpers banaiye.",
+      "scene": "lab",
+      "cast": [
+        "narrator",
+        "robot"
+      ],
+      "show": {
+        "kind": "lvl_build"
+      },
+      "mood": "+4%",
+      "visual": "Coloured blocks stacking up into a small helper robot, a tool beside it."
+    },
+    {
+      "say": "आप कहाँ हैं? बस अगला level चुनिए।",
+      "cap": "Aap kahan hain? Bas agla level chuniye.",
+      "scene": "lab",
+      "cast": [
+        "narrator",
+        "robot"
+      ],
+      "show": {
+        "kind": "you_are_here"
+      },
+      "mood": "+6%",
+      "visual": "Stairs with a bouncing red pin on one step, a bar saying Aap yahan hain."
+    },
+    {
+      "say": "रोज़ एक मिनट। कल से बेहतर।",
+      "cap": "Roz 1 minute. Kal se behtar.",
+      "scene": "sunrise",
+      "cast": [
+        "narrator"
+      ],
+      "show": {
+        "kind": "endcard"
+      },
+      "mood": "+22%",
+      "visual": "End card."
+    }
+  ],
+  "visual_tags": [
+    "levels",
+    "ai"
+  ]
+}

@@ -1,0 +1,172 @@
+{
+ "id": "23-diwali-diya",
+ "title": "Diwali Diya Andhera Darwaaza Roshan",
+ "topic": "wisdom",
+ "features": {
+  "frame0": true
+ },
+ "voice_engine": "gemini",
+ "pops": [
+  {
+   "t": 5.53,
+   "why": "caption chunk change (region diff on v1: caption 35-43, card at most 1.1)"
+  },
+  {
+   "t": 6.5,
+   "why": "caption chunk change (region diff on v1: caption 35-43, card at most 1.1)"
+  },
+  {
+   "t": 8.23,
+   "why": "caption chunk change (region diff on v1: caption 35-43, card at most 1.1)"
+  },
+  {
+   "t": 11.77,
+   "why": "caption chunk change (region diff on v1: caption 35-43, card at most 1.1)"
+  },
+  {
+   "t": 14.07,
+   "why": "caption chunk change (region diff on v1: caption 35-43, card at most 1.1)"
+  },
+  {
+   "t": 15.8,
+   "why": "caption chunk change (region diff on v1: caption 35-43, card at most 1.1)"
+  }
+ ],
+ "duration": 29.505,
+ "lines": [
+  {
+   "say": "अंधेरा दरवाज़ा और जलता दिया, फ़र्क़ बस एक तीली का है।",
+   "cap": "Andhera darwaaza aur jalta diya, farq bas ek teeli ka hai.",
+   "visual": "Split frame: a dark doorway on the left, the same doorway with one diya on the right; a matchstick between.",
+   "beat_word": "teeli",
+   "scene": "city",
+   "cast": [],
+   "show": {
+    "kind": "dw_split_match"
+   },
+   "mood": "+10%",
+   "i": 0,
+   "start": 0.35,
+   "end": 4.383,
+   "next": 4.603
+  },
+  {
+   "say": "पहले: अमावस्या की रात, दरवाज़ा अंधेरे में।",
+   "cap": "Pehle: amavasya ki raat, darwaaza andhere mein.",
+   "visual": "A moonless sky, a quiet house, its doorway fully dark.",
+   "beat_word": "andhere",
+   "scene": "city",
+   "cast": [],
+   "show": {
+    "kind": "dw_night_house"
+   },
+   "mood": "+4%",
+   "i": 1,
+   "start": 4.603,
+   "end": 7.834,
+   "next": 8.174
+  },
+  {
+   "say": "एक दिया जलता है, और दरवाज़ा रोशनी से भर जाता है।",
+   "cap": "Ek diya jalta hai, aur darwaaza roshni se bhar jaata hai.",
+   "visual": "A match strikes, one diya lights, and the doorway fills with warm yellow light.",
+   "beat_word": "roshni",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "dw_match_light"
+   },
+   "mood": "+4%",
+   "i": 2,
+   "start": 8.174,
+   "end": 11.358,
+   "next": 11.698
+  },
+  {
+   "say": "माना जाता है, यही रोशनी लक्ष्मी जी को रास्ता दिखाती है।",
+   "cap": "Maana jaata hai, yahi roshni Lakshmi ji ko raasta dikhati hai.",
+   "visual": "The glow from the doorway spills onto the lane like a path leading in.",
+   "beat_word": "raasta",
+   "scene": "market",
+   "cast": [],
+   "show": {
+    "kind": "dw_lane_plan"
+   },
+   "mood": "+4%",
+   "i": 3,
+   "start": 11.698,
+   "end": 15.118,
+   "next": 15.458
+  },
+  {
+   "say": "एक दिये से दूसरा, और पूरी कतार जल उठती है।",
+   "cap": "Ek diye se doosra, aur poori kataar jal uthti hai.",
+   "visual": "Diya lights diya along the wall until a full row glows.",
+   "beat_word": "kataar",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "dw_step_row"
+   },
+   "mood": "+4%",
+   "i": 4,
+   "start": 15.458,
+   "end": 18.65,
+   "next": 18.99
+  },
+  {
+   "say": "कहा जाता है, यही अंधेरे पर रोशनी की जीत है।",
+   "cap": "Kaha jaata hai, yahi andhere par roshni ki jeet hai.",
+   "visual": "Wide shot: the whole house at night outlined in diyas.",
+   "beat_word": "jeet",
+   "scene": "city",
+   "cast": [],
+   "show": {
+    "kind": "dw_house_lit"
+   },
+   "mood": "+4%",
+   "i": 5,
+   "start": 18.99,
+   "end": 22.088,
+   "next": 22.428
+  },
+  {
+   "say": "इस दिवाली, दिया जलाते हुए बच्चों को ये वजह बताइए।",
+   "cap": "Is Diwali, diya jalate hue bachchon ko yeh vajah bataiye.",
+   "visual": "A parent and a small child lighting a diya together; a small speech bubble with a lamp in it.",
+   "beat_word": "vajah",
+   "scene": "room",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "dw_parent_child",
+    "castFront": true
+   },
+   "mood": "+4%",
+   "i": 6,
+   "start": 22.428,
+   "end": 26.053,
+   "next": 26.393
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "End card.",
+   "beat_word": "behtar",
+   "scene": "sunrise",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "dw_dawn_diya",
+    "castFront": true
+   },
+   "mood": "+32%",
+   "i": 7,
+   "start": 26.393,
+   "end": 28.605,
+   "next": 29.505
+  }
+ ]
+}

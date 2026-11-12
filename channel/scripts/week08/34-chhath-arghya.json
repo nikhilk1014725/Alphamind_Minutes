@@ -1,0 +1,127 @@
+{
+  "id": "34-chhath-arghya",
+  "draft": 1,
+  "angle": "everyday scene",
+  "hook_type": "question",
+  "hook_alt": [
+    "Chhath mein doobte suraj ko bhi arghya diya jaata hai.",
+    "Ek minute mein Chhath ke chaar din, seedhe shabdon mein."
+  ],
+  "title": "Chhath ke 4 din: kis suraj ko kab arghya?",
+  "topic": "wisdom",
+  "goal": "none",
+  "cta": "",
+  "idea": "One riverside morning as the way in, then the four days in order (research 2026-11-03 row 1; topic approved in chat 2026-11-03). Angle: a made-up family at the ghat.",
+  "facts": "Sahapedia (https://www.sahapedia.org/chhath-puja, read 2026-11-03): Surya (sun god) and Chhathi Maiya; held in Kartik, on the 6th day after Diwali; observed in Bihar, Jharkhand, UP and Nepal (the page also lists Orissa and West Bengal); rituals mainly at riverside. Day 1 'nahai khai': bathe in a river or pond, carry water home, eat one meal. Day 2: women fast all day and break it after sunset. Day 4: Usha arghya to the rising sun; the fast is broken only after this puja. The page does not describe day 3 and does not name Kharna or Sandhya Arghya in its text. The setting-sun arghya on day 3 and the dates come from calendar sites (research 2026-11-03 section 2, 'per local calendars'): Nahay Khay 13 Nov, Sandhya Arghya 15 Nov, Usha Arghya 16 Nov; one site is a day later and no official calendar was checked. Numbers used: 6 (days after Diwali), 2 (two arghya: setting and rising sun), 4 (days). Origins: the page has none, so no origin story is told. Odisha is the page's Orissa. No health claim about the fast, no body benefit, no verse, no quote, no other number. Soop and river scenes are visual only; family figures are made-up everyday examples, not real people.",
+  "features": {
+    "frame0": true
+  },
+  "lines": [
+    {
+      "say": "छठ में किस दिन किस सूरज को अर्घ्य दिया जाता है?",
+      "cap": "Chhath mein kis din kis suraj ko arghya diya jaata hai?",
+      "visual": "Frame 0 premise: split river line; sun half-sunk at dusk (left) and clearing the water at dawn (right); bamboo soop centre-bottom; four labelled day tiles Din 1-4 along the bottom; Mitra bottom-left. Text: Kis suraj ko arghya?",
+      "beat_word": "arghya",
+      "scene": "sunrise",
+      "cast": [],
+      "show": {
+        "kind": "ch_premise_split"
+      },
+      "mood": "+4%"
+    },
+    {
+      "say": "कार्तिक में, दिवाली के छह दिन बाद, घाट पर।",
+      "cap": "Kartik mein, Diwali ke chhe din baad, ghaat par.",
+      "visual": "Overhead ghat: stone steps as bands to the water; a family walks down with brass pots and the soop; small sun top right. Chip: Diwali + 6 din.",
+      "beat_word": "ghaat",
+      "scene": "coast",
+      "cast": [],
+      "show": {
+        "kind": "ch_ghat_plan"
+      },
+      "mood": "+4%"
+    },
+    {
+      "say": "पहला दिन, नहाय खाय, तेरह नवंबर: नदी में नहाना।",
+      "cap": "Pehla din, Nahay Khay, 13 November: nadi mein nahana.",
+      "visual": "Macro: one figure in plain kurta waist-deep in a pale river, cupping water; splash and ripple on the beat; sun top right; tile Din 1 with date. Text: Nahay khay.",
+      "beat_word": "nahana",
+      "scene": "coast",
+      "cast": [],
+      "show": {
+        "kind": "ch_nahay_macro"
+      },
+      "mood": "+4%"
+    },
+    {
+      "say": "दूसरा दिन: पूरे दिन का व्रत, शाम को सूरज डूबने के बाद व्रत खुलता है।",
+      "cap": "Doosra din: poora vrat, shaam ko suraj doobne ke baad khulta hai.",
+      "visual": "Ink arc across the stage; the sun rides it down to the water; on the touch a brass lamp lights and a prasad plate pops in. Text: Din 2: poora vrat.",
+      "beat_word": "vrat",
+      "scene": "coast",
+      "cast": [],
+      "show": {
+        "kind": "ch_vrat_arc"
+      },
+      "mood": "+4%"
+    },
+    {
+      "say": "तीसरी शाम, पंद्रह नवंबर: डूबते सूरज को अर्घ्य।",
+      "cap": "Teesri shaam, 15 November: doobte suraj ko arghya.",
+      "visual": "Wide dusk river; sun half-sunk on the water line (same disc as line 0); soop on the lowest step, lower-left; family small on the steps; tile Din 3 with date. Text: Shaam ka arghya.",
+      "beat_word": "doobte",
+      "scene": "coast",
+      "cast": [],
+      "show": {
+        "kind": "ch_doobte_wide"
+      },
+      "mood": "+4%"
+    },
+    {
+      "say": "चौथी सुबह, सोलह नवंबर: उषा अर्घ्य, यानी उगते सूरज को।",
+      "cap": "Chauthi subah, 16 November: Usha arghya, yaani ugte suraj ko.",
+      "visual": "The same sun rises from the river line into the sky; family in the shallows lifts the soop on the beat; ring when the disc clears the line; tile Din 4 with date. Text: Usha arghya.",
+      "beat_word": "ugte",
+      "scene": "sunrise",
+      "cast": [],
+      "show": {
+        "kind": "ch_ugte_rise"
+      },
+      "mood": "+4%"
+    },
+    {
+      "say": "उगते सूरज के अर्घ्य के बाद ही आख़िरी व्रत टूटता है।",
+      "cap": "Ugte suraj ke arghya ke baad hi aakhri vrat tootta hai.",
+      "visual": "Two lines of type: Usha arghya ke baad; full sun above a calm river; family seated on the steps, soop set down; tick chip Vrat tootta lands on baad.",
+      "beat_word": "baad",
+      "scene": "sunrise",
+      "cast": [],
+      "show": {
+        "kind": "ch_usha_big"
+      },
+      "mood": "+4%"
+    },
+    {
+      "say": "रोज़ एक मिनट। कल से बेहतर।",
+      "cap": "Roz 1 minute. Kal se behtar.",
+      "visual": "Four day tiles in a row, all lit (callback to frame 0), full sun over the river; shared end card on top, unchanged.",
+      "beat_word": "behtar",
+      "scene": "sunrise",
+      "cast": [],
+      "show": {
+        "kind": "ch_strip_end"
+      },
+      "mood": "+32%"
+    }
+  ],
+  "music": "brand/music/calm.wav",
+  "voice": {
+    "engine": "gemini_or_edge",
+    "name": "en-us-knox",
+    "style": "Warm and neutral delivery with micro-pauses",
+    "fallback": "hi-IN-MadhurNeural"
+  },
+  "visual_tags": [
+    "chhath"
+  ]
+}

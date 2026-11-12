@@ -1,0 +1,64 @@
+{
+ "id": "20-padhne-ki-habit",
+ "draft": 5,
+ "angle": "stop mid-story, step by step",
+ "hook_type": "claim",
+ "hook_alt": [
+  "Padhne ki habit kitaab dikhne se shuru hoti hai.",
+  "Ek chhota badlav, aur kitaab khud khulne lagegi."
+ ],
+ "title": "Kitaab Beech Mein Band Kijiye",
+ "topic": "self-growth",
+ "idea": "Idea: stop reading at an interesting point so you want to come back; our own opinion.",
+ "facts": "no numbers; worded as opinion (bank R2, research-2026-10-31 row 2)",
+ "lines": [
+  {
+   "say": "किताब बीच में बंद करना अक्सर सही रहता है।",
+   "cap": "Kitaab beech mein band karna aksar sahi rehta hai.",
+   "visual": "A hand closing a book halfway through a chapter, finger still in the page.",
+   "beat_word": "beech"
+  },
+  {
+   "say": "चैप्टर खत्म होने तक पढ़ने की ज़िद मत कीजिए।",
+   "cap": "Chapter khatam hone tak padhne ki zidd mat kijiye.",
+   "visual": "A thick chapter bar with a stop sign set before its end.",
+   "beat_word": "zidd"
+  },
+  {
+   "say": "जहाँ कहानी में सवाल बचा हो, वहीं रुक जाइए।",
+   "cap": "Jahan kahani mein sawaal bacha ho, wahin ruk jaiye.",
+   "visual": "A page ending on a big question mark, a pen paused above it.",
+   "beat_word": "sawaal"
+  },
+  {
+   "say": "अगले दिन दिमाग़ खुद पूछेगा, अब आगे क्या हुआ?",
+   "cap": "Agle din dimaag khud poochega, ab aage kya hua?",
+   "visual": "A thought cloud with a question mark floating over the closed book.",
+   "beat_word": "poochega"
+  },
+  {
+   "say": "किताब खोलने का मन तब बनता है जब कुछ अधूरा हो।",
+   "cap": "Kitaab kholne ka mann tab banta hai jab kuch adhura ho.",
+   "visual": "A half-finished jigsaw with one missing piece near a book.",
+   "beat_word": "adhura"
+  },
+  {
+   "say": "इससे कल की किताब एक अधूरी कहानी लगती है, बोझ नहीं।",
+   "cap": "Isse kal ki kitaab ek adhoori kahani lagti hai, bojh nahi.",
+   "visual": "A heavy weight on the book turning into a light cloud.",
+   "beat_word": "kahani"
+  },
+  {
+   "say": "Tip: आज जहाँ रुचि बनी रहे, वहीं बुकमार्क लगा दीजिए।",
+   "cap": "Tip: aaj jahan ruchi bani rahe, wahin bookmark laga dijiye.",
+   "visual": "A hand slipping a bookmark in at the exciting line.",
+   "beat_word": "bookmark"
+  },
+  {
+   "say": "रोज़ 1 मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "End card.",
+   "beat_word": "behtar"
+  }
+ ]
+}

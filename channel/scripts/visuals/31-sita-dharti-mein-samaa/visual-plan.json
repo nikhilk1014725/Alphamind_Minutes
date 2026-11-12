@@ -1,0 +1,435 @@
+{
+ "id": "31-sita-dharti-mein-samaa",
+ "one_idea": "Sita, innocent and calm, asked the earth to take her; in Valmiki's telling the earth answered, and she left with her truth (and traditions differ in the details).",
+ "persistent_object": "THE GOLD SEAM IN THE FLOOR: one thin gold line in the stone floor of the sabha under Sita's feet. It is closed and faint on frame 0 (the question), brightens when she asks (line 10), opens as the throne rises (11), closes behind her (14) with petals along it, and on the end card it is a lit diya. Same line, every shot, so the viewer learns it once. It is a crack of light, not a god; no figure of Dharti Devi appears before line 12.",
+ "frame0": "Canvas 1080x1920, finished at t=0, nothing scales in. Haze Gold morning, open sabha pavilion in Valmiki's ashram ground. Sky y 36-700: Haze Gold gradient (#F3D08F to #FCEBC6), pale sun upper right, two swirl clouds, three birds; far trees and two pavilion posts with a saffron-white canopy edge. Gods as five soft white-gold lights high on the left and right (no faces). Two rows of faceless sage silhouettes (matted-hair cones, joined hands) along the left and right at lanes back and far; Ram NOT in frame 0 (the cover is about her). Stone floor in perspective y 1330-1880 with the thin closed gold seam running from the bottom centre to Sita's feet, with a faint earth-brown and green glow along it (floor only, never on her). Sita, front lane, centre, feet (540,1590), h 860 x 0.93 (about 800 px), turmeric-yellow saree #E8B53A with gold hem, the usual braid with jasmine, bindi, maang-tikka, bangles; head bowed 10 degrees, palms joined at the chest, mood calm toward quiet 0.2. Plaque y 256-386: 'Dharti maa' (62 px). Caption tablet y 124-236: first chunk 'Sita ne sabha mein' with the hot word 'maanga' waiting. ALPHAMIND mark y 84, border on top, paper grain 12%. Sound off the viewer reads: one calm woman in yellow before many, a light line in the floor, and 'Dharti maa'.",
+ "world": "Reusable Epic Miniature world: scripts/visuals/29-surpanakha-panchavati/epic-v3/concepts.md section 'Epic miniature world' (W1 to W11). Palette: Haze Gold throughout (morning sabha) with a small earth accent (moss #7A8F4E, earth brown #8A5A34) on the seam glow and the goddess, plus a slightly warmer sky on line 7. Series continuity: Sita keeps her face, braid, jasmine, bindi, maang-tikka, bangles and height index 0.93 from video 29 and 30 but wears turmeric-yellow instead of the red saree (the script says yellow robe). Ram: raja tier (crown), sky-blue, same face. Valmiki, Dharti Devi and the nagas are new, our own designs.",
+ "grid": {
+  "mark_y": 84,
+  "caption_tablet_y": [
+   124,
+   236
+  ],
+  "plaque_slot_y": [
+   256,
+   386
+  ],
+  "stage_y": [
+   420,
+   1600
+  ],
+  "no_faces_or_text_below_y": 1600,
+  "screen_direction": "Ram and his seat at the RIGHT edge (he is the one being asked); Valmiki and Sita enter from the LEFT; the throne rises centre. Sita's world (earth) is below, the gods' lights above."
+ },
+ "timing_note": "No timeline.json yet. Beats are fractions of the shot (0 to 1); the editor snaps them to word times. The plan has 16 entries, one per script line; i is the position 0 to 15: 0 hook, 1 SY (Ashvamedh yagya), 2 SG (Ramayan ka gaan), 3 SR (Sita ke putra), 4 SM (Valmiki ko sandesh), 5 Valmiki gawahi, 6 dar, 7 Kusha-Lava (OPTIONAL, shot SKL), 8 jod liye, 9 socha, 10 lein, 11 throne, 12 goddess, 13 alag, 14 vidaai, 15 EndCard behtar. If 7 is dropped, drop it from the plan too (15 entries) and the script with it.",
+ "lines": [
+  {
+   "i": 0,
+   "composition": "wide",
+   "hero": "Sita, front lane, centre, full height, in turmeric-yellow, head bowed, palms joined",
+   "key_word": "maanga",
+   "card_text": [
+    "Dharti maa"
+   ],
+   "narrator": "Sita: head bowed 10 degrees, namaste at the chest, calm moving toward quiet (0.2); breath and a slow blink only.",
+   "camera": "push",
+   "palette": "haze-gold",
+   "new_to_build": [
+    "Sabha scene",
+    "Gold seam prop",
+    "Sita yellow costume",
+    "Sage and god-light silhouettes"
+   ],
+   "beats": "Sita complete at frame 0; seam pulses once on 'maanga' (cue 0.6 to 0.85); push 4%; petals/dust motes drift.",
+   "scores": {
+    "S": 2,
+    "F": 2,
+    "R": 2,
+    "D": 2,
+    "M": 2,
+    "T": 2,
+    "B": 1
+   },
+   "score": 13
+  },
+  {
+   "i": 1,
+   "composition": "wide",
+   "hero": "Sabha with a sacred fire; Ram seated at the right; Valmiki walks in from the left with two small diyas for his two pupils",
+   "key_word": "ashvamedh",
+   "card_text": [
+    "Ashvamedh yagya"
+   ],
+   "narrator": "Valmiki: steady and kind, walks in with the two diyas. Ram: seated, calm.",
+   "camera": "drift",
+   "palette": "haze-gold",
+   "new_to_build": [
+    "Built in shots31.tsx (SY): SabhaHall, Fire, Chhatra, Diya, Valmiki walk"
+   ],
+   "beats": "0.0 Valmiki walks in from the left; 0.55 to 0.85 (ashvamedh) the two diyas light beside him.",
+   "score": null
+  },
+  {
+   "i": 2,
+   "composition": "split",
+   "hero": "Open book turns; two diyas light in turn; petals drift like notes; Ram listens with a soft smile. No children drawn",
+   "key_word": "Ramayan",
+   "card_text": [
+    "Ramayan ka gaan"
+   ],
+   "narrator": "Ram: listens, calm, soft smile (mood to smile 40%). No child on screen.",
+   "camera": "none",
+   "palette": "haze-gold",
+   "new_to_build": [
+    "Built in shots31.tsx (SG): OpenBook, Diya, Petals"
+   ],
+   "beats": "0.15 first diya lights; 0.4 second diya lights; 0.5 to 0.8 the book page turns.",
+   "score": null
+  },
+  {
+   "i": 3,
+   "composition": "macro",
+   "hero": "Ram close in an arch, listening; two diyas beside him light together",
+   "key_word": "putra",
+   "card_text": [
+    "Sita ke putra"
+   ],
+   "narrator": "Ram: quiet, head turns to the two diyas as he learns who they are.",
+   "camera": "none",
+   "palette": "haze-gold",
+   "new_to_build": [
+    "Built in shots31.tsx (SR): ArchWindow, Ram raja tier, Diya"
+   ],
+   "beats": "0.5 to 0.75 the two diyas light together; Ram's gaze moves to them.",
+   "score": null
+  },
+  {
+   "i": 4,
+   "composition": "wide",
+   "hero": "Ram seated at the right; Valmiki on the left with a calm palm; gold dots arc from Ram to Valmiki",
+   "key_word": "sandesh",
+   "card_text": [
+    "Valmiki ko sandesh"
+   ],
+   "narrator": "Ram: calm, sends word. Valmiki: calm palm raised, receives it.",
+   "camera": "none",
+   "palette": "haze-gold",
+   "new_to_build": [
+    "Built in shots31.tsx (SM): SpeechArcs, Valmiki palm pose"
+   ],
+   "beats": "0.3 to 0.85 gold dots arc from Ram to Valmiki; 0.7 to 0.95 Valmiki's palm rises.",
+   "score": null
+  },
+  {
+   "i": 5,
+   "composition": "split",
+   "hero": "Valmiki walking Sita to the centre, raised palm of witness; Ram seated at right edge",
+   "key_word": "gawahi",
+   "card_text": [
+    "Valmiki ki gawahi"
+   ],
+   "narrator": "Valmiki: steady and kind, calm, right palm raised on 'gawahi'. Sita: calm, head bowed, follows one step behind. Ram: seated, quiet.",
+   "camera": "drift",
+   "palette": "haze-gold",
+   "new_to_build": [
+    "Valmiki character",
+    "Chhatra seat for Ram (reuse Chhatra)"
+   ],
+   "beats": "0.0 both enter from left at walking pace; 0.65 to 0.9 (gawahi) Valmiki stops and raises the palm, Sita stops half a step later (cause then effect); gods' lights brighten.",
+   "scores": {
+    "S": 2,
+    "F": 2,
+    "R": 2,
+    "D": 1,
+    "M": 2,
+    "T": 2,
+    "B": 1
+   },
+   "score": 12
+  },
+  {
+   "i": 6,
+   "composition": "macro",
+   "hero": "Ram half-length, head lowered, open palm; blank speech-bubble shapes behind",
+   "key_word": "dar",
+   "card_text": [
+    "Logon ka dar"
+   ],
+   "narrator": "Ram: honest and quiet (mood hurt 40% to quiet), eyes lowered, one open palm turns up at the side. No smirk, no anger.",
+   "camera": "push",
+   "palette": "haze-gold",
+   "new_to_build": [
+    "Blank speech-bubble shapes",
+    "Ram raja-tier close pose with open palm (check sitpalm)"
+   ],
+   "beats": "0.0 bubbles ring him at full size; 0.55 to 0.8 (dar) bubbles shrink and drift back, his head lowers 10 px; slow push 3%.",
+   "scores": {
+    "S": 2,
+    "F": 2,
+    "R": 2,
+    "D": 2,
+    "M": 2,
+    "T": 2,
+    "B": 1
+   },
+   "score": 13
+  },
+  {
+   "i": 7,
+   "composition": "transform",
+   "hero": "Ram's open palm with two diyas lighting above it",
+   "key_word": "Kusha / Lava",
+   "card_text": [
+    "Kusha aur Lava"
+   ],
+   "narrator": "Ram: calm, a soft smile (mood smile 30% to quiet), eyes to his palm. Optional line; the editor drops it if the voice is already 50 s or more.",
+   "camera": "push",
+   "palette": "haze-gold",
+   "new_to_build": [
+    "Two-diya cluster on a palm (reuse Diya)"
+   ],
+   "beats": "0.2 first diya lights; 0.45 second diya lights (cue 'Lava'); both flames settle together.",
+   "scores": {
+    "S": 2,
+    "F": 2,
+    "R": 2,
+    "D": 2,
+    "M": 2,
+    "T": 2,
+    "B": 2
+   },
+   "score": 14,
+   "optional": true
+  },
+  {
+   "i": 8,
+   "composition": "wide",
+   "hero": "Sita full height in turmeric-yellow, head bowed, hands rising to join",
+   "key_word": "jod liye",
+   "card_text": [
+    "Peele vastra mein"
+   ],
+   "narrator": "Sita: calm, head bowed, hands rise from her sides to namaste (cause), she settles after 0.3 s.",
+   "camera": "drift",
+   "palette": "haze-gold",
+   "new_to_build": [
+    "Namaste rise animation (hands from rest to namaste) with the same Person rig"
+   ],
+   "beats": "0.2 hands start to lift; 0.65 to 0.85 (jod liye) palms touch at the chest, bangles catch the light; saree end settles.",
+   "scores": {
+    "S": 2,
+    "F": 2,
+    "R": 2,
+    "D": 1,
+    "M": 2,
+    "T": 2,
+    "B": 1
+   },
+   "score": 12
+  },
+  {
+   "i": 9,
+   "composition": "macro",
+   "hero": "Sita half-length, chin level, palms joined, eyes forward",
+   "key_word": "socha",
+   "card_text": [
+    "Sirf Ram"
+   ],
+   "narrator": "Sita: head rises from bowed to level (cause), mood calm with a firm lid (proud 15%), lips move with the voice (talk), no tears.",
+   "camera": "push",
+   "palette": "haze-gold",
+   "new_to_build": [
+    "Half-length arch or close pose for Sita yellow (reuse close-up lane)"
+   ],
+   "beats": "0.0 head still bowed; 0.25 she lifts her chin; 0.6 to 0.85 (socha) a still moment, slow push 3%.",
+   "scores": {
+    "S": 2,
+    "F": 2,
+    "R": 2,
+    "D": 2,
+    "M": 1,
+    "T": 2,
+    "B": 1
+   },
+   "score": 12
+  },
+  {
+   "i": 10,
+   "composition": "split",
+   "hero": "Sita half-length above, hand on chest, looking down; gold seam in the floor below, brightening",
+   "key_word": "lein",
+   "card_text": [
+    "Agar yeh sach hai"
+   ],
+   "narrator": "Sita: eyes go down to the floor (cause), right hand to the chest (chest pose), mood plead 30% to calm: a quiet ask, not fear.",
+   "camera": "none",
+   "palette": "haze-gold",
+   "new_to_build": [
+    "Seam brightening param (0 to 1), floor in perspective close-up",
+    "Pose: chest (exists), look-down check"
+   ],
+   "beats": "0.0 seam dim; 0.3 she looks down; 0.65 to 0.9 (lein) the seam brightens from its centre outward, dust motes lift off it.",
+   "scores": {
+    "S": 2,
+    "F": 2,
+    "R": 2,
+    "D": 2,
+    "M": 2,
+    "T": 2,
+    "B": 1
+   },
+   "score": 13
+  },
+  {
+   "i": 11,
+   "composition": "transform",
+   "hero": "Gold lotus-back throne rising out of the opened seam on the hoods of three nagas",
+   "key_word": "utha",
+   "card_text": [
+    "Divya singhasan"
+   ],
+   "narrator": "Sita: still, mood calm to alarm 15% to quiet (surprise held down), eyes follow the throne up; she steps back half a step.",
+   "camera": "punch",
+   "palette": "haze-gold",
+   "new_to_build": [
+    "Naga throne: three hooded nagas + gold lotus-back throne, rise param",
+    "Floor-crack opening along the seam"
+   ],
+   "beats": "0.0 seam bright; 0.25 the floor opens a hand's width; 0.55 to 0.8 (utha) the throne rises past the floor, nagas lift their hoods; punch 3% at the top.",
+   "scores": {
+    "S": 2,
+    "F": 2,
+    "R": 2,
+    "D": 2,
+    "M": 2,
+    "T": 2,
+    "B": 0
+   },
+   "score": 12
+  },
+  {
+   "i": 12,
+   "composition": "wide",
+   "hero": "Dharti Devi beside the gold throne, arms open, seating Sita; petals falling",
+   "key_word": "barse",
+   "card_text": [
+    "Dharti ki godi"
+   ],
+   "narrator": "Dharti Devi: calm, a soft smile (smile 40%), arms open then closing round Sita. Sita: mood quiet to calm, lowers herself to sit, at peace. No halo on either.",
+   "camera": "drift",
+   "palette": "haze-gold",
+   "new_to_build": [
+    "Earth goddess character (Dharti Devi)",
+    "Petal fall emitter",
+    "Seat pose / seat-transfer on the throne"
+   ],
+   "beats": "0.0 goddess arms open, Sita steps to the throne; 0.35 the goddess's arms close round her; 0.65 to 0.9 (barse) Sita seated, petals thicken from the top.",
+   "scores": {
+    "S": 2,
+    "F": 2,
+    "R": 2,
+    "D": 2,
+    "M": 2,
+    "T": 2,
+    "B": 0
+   },
+   "score": 12
+  },
+  {
+   "i": 13,
+   "composition": "diagram",
+   "hero": "Open book panel and calm lamp panel, a petal line between",
+   "key_word": "alag",
+   "card_text": [
+    "Parampara alag"
+   ],
+   "narrator": "No people on screen (a narrator-less beat). The lamp flame and one page-turn carry the movement.",
+   "camera": "none",
+   "palette": "haze-gold",
+   "new_to_build": [
+    "Open-book prop",
+    "Two-panel frame with a petal line"
+   ],
+   "beats": "0.0 both panels in; 0.4 the book page lifts and settles; 0.65 to 0.85 (alag) the petal line drifts one petal across; lamp flickers.",
+   "scores": {
+    "S": 2,
+    "F": 2,
+    "R": 2,
+    "D": 2,
+    "M": 2,
+    "T": 2,
+    "B": 1
+   },
+   "score": 13
+  },
+  {
+   "i": 14,
+   "composition": "plan",
+   "hero": "Stone floor from above, closed seam with a line of petals and one jasmine flower",
+   "key_word": "vidaai",
+   "card_text": [
+    "Sach ke sahare"
+   ],
+   "narrator": "No person: the quiet, and the jasmine flower from her hair, is the character. A tone of respect.",
+   "camera": "push",
+   "palette": "haze-gold",
+   "new_to_build": [
+    "Overhead floor view (reuse Sabha floor with a plan camera)",
+    "Jasmine flower prop"
+   ],
+   "beats": "0.0 seam closing; 0.35 petals settle along it; 0.65 to 0.9 (vidaai) the soft light fades out from the seam and the jasmine flower is the last bright thing.",
+   "scores": {
+    "S": 2,
+    "F": 2,
+    "R": 2,
+    "D": 2,
+    "M": 2,
+    "T": 2,
+    "B": 2
+   },
+   "score": 14
+  },
+  {
+   "i": 15,
+   "composition": "macro",
+   "hero": "Small lit diya on a stone ledge at dawn (below the shared EndCard)",
+   "key_word": "behtar",
+   "card_text": [],
+   "narrator": "No people. The diya flame is the only mover.",
+   "camera": "none",
+   "palette": "haze-gold",
+   "new_to_build": [
+    "Stone ledge for the diya (reuse the one from video 30 if it is built)"
+   ],
+   "beats": "Flame flickers, a petal drifts. Shared EndCard on top, picture below y 1080.",
+   "scores": {
+    "S": 2,
+    "F": 1,
+    "R": 2,
+    "D": 2,
+    "M": 2,
+    "T": 2,
+    "B": 2
+   },
+   "score": 13
+  }
+ ],
+ "new_to_build_list": [
+  "#1 [M] Sabha scene: open pavilion in Haze Gold (posts, canopy edge, far trees), stone floor in perspective with a seam param (closed, glow 0-1, open 0-1, healed), plan camera mode for line 9.",
+  "#2 [S] Gold seam prop with glow and petals along it.",
+  "#3 [S] Sita yellow costume flag (turmeric saree, same rig).",
+  "#4 [M] Valmiki character: old sage, white beard, matted hair, saffron-white robe, raised-palm and walking poses.",
+  "#5 [M] Naga throne: three calm hooded nagas, gold lotus-back throne (not the makara one), rise param 0-1, plus the opening floor crack.",
+  "#6 [L] Dharti Devi character: moss-green and earth-brown saree, lotus-leaf crown, arms-open and seat poses, no halo.",
+  "#7 [S] Petal fall emitter (ambient mover, from the top).",
+  "#8 [S] Blank speech-bubble ring for line 2; open-book prop; two-panel frame for line 8; jasmine flower prop.",
+  "#9 [S] Sage and god-light silhouettes (cone hair, joined hands; soft white-gold light orbs).",
+  "#10 [S] Poses: namaste rise (hands from rest), head-down look; check sitpalm for Ram.",
+  "#11 [M] shots31.tsx (one component per line, CAMS, PLAQUES) and registry entry '31-sita-dharti-mein-samaa'. Reuse Chhatra, Diya, Pyre-free; the Courtyard (Lanka) is NOT reused."
+ ],
+ "open_questions": [
+  "Optional line 7 (Kusha and Lava as two diyas): editor adds only if voice is under 50 s.",
+  "Sita's yellow saree vs her red saree in videos 29/30: kept yellow on purpose (script says peele vastra).",
+  "Winner card 'Ram ke siwa koi nahi' had 5 words; plan uses 'Sirf Ram' (<=4 words)."
+ ]
+}

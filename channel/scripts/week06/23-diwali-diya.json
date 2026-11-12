@@ -1,0 +1,215 @@
+{
+ "id": "23-diwali-diya",
+ "hook_type": "claim",
+ "title": "Diwali Diya Andhera Darwaaza Roshan",
+ "topic": "wisdom",
+ "idea": "Why the diya, as tradition, shown as a before and after of one doorway, plus passing the reason to a child (research-2026-11-01 row 4, our words).",
+ "facts": "No numbers, no date on screen (Diwali 2026 is 8 Nov per most panchang sources; no government list found, so lines say 'is Diwali'). Belief 1, worded 'maana jaata hai': diyas are lit on the new-moon (amavasya) night of Diwali to invite / welcome Lakshmi and help her find the way into homes (Britannica 'Diwali' print article https://www.britannica.com/print/article/166786; Al Jazeera 2023-11-11 rituals explainer). Belief 2, worded 'kaha jaata hai': the lamp stands for light winning over darkness (Royal Ontario Museum blog 'Good Over Evil: Diwali, Festival of Lights'; Wikipedia 'Diya (lamp)'). Read from web search snippets 2026-11-01, full pages not opened (Britannica returned 403). Practice varies by region and community. No history or science claim, no Ramayana story, no religion comparison, no firecracker or pollution claim, no quote or scripture. The small action at the end is our own suggestion (opinion), not part of the tradition. Family scenes are made-up everyday examples, not real people.",
+ "music": "brand/music/calm.wav",
+ "voice": {
+  "engine": "gemini_or_edge",
+  "name": "en-us-knox",
+  "style": "Warm and neutral delivery with micro-pauses",
+  "fallback": "hi-IN-MadhurNeural"
+ },
+ "visual_tags": [
+  "diwali-diya"
+ ],
+ "features": {
+  "frame0": true
+ },
+ "lines": [
+  {
+   "say": "अंधेरा दरवाज़ा और जलता दिया, फ़र्क़ बस एक तीली का है।",
+   "cap": "Andhera darwaaza aur jalta diya, farq bas ek teeli ka hai.",
+   "visual": "Split frame: a dark doorway on the left, the same doorway with one diya on the right; a matchstick between.",
+   "beat_word": "teeli",
+   "scene": "city",
+   "cast": [],
+   "show": {
+    "kind": "dw_split_match"
+   },
+   "mood": "+10%"
+  },
+  {
+   "say": "पहले: अमावस्या की रात, दरवाज़ा अंधेरे में।",
+   "cap": "Pehle: amavasya ki raat, darwaaza andhere mein.",
+   "visual": "A moonless sky, a quiet house, its doorway fully dark.",
+   "beat_word": "andhere",
+   "scene": "city",
+   "cast": [],
+   "show": {
+    "kind": "dw_night_house"
+   },
+   "mood": "+4%"
+  },
+  {
+   "say": "एक दिया जलता है, और दरवाज़ा रोशनी से भर जाता है।",
+   "cap": "Ek diya jalta hai, aur darwaaza roshni se bhar jaata hai.",
+   "visual": "A match strikes, one diya lights, and the doorway fills with warm yellow light.",
+   "beat_word": "roshni",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "dw_match_light"
+   },
+   "mood": "+4%"
+  },
+  {
+   "say": "माना जाता है, यही रोशनी लक्ष्मी जी को रास्ता दिखाती है।",
+   "cap": "Maana jaata hai, yahi roshni Lakshmi ji ko raasta dikhati hai.",
+   "visual": "The glow from the doorway spills onto the lane like a path leading in.",
+   "beat_word": "raasta",
+   "scene": "market",
+   "cast": [],
+   "show": {
+    "kind": "dw_lane_plan"
+   },
+   "mood": "+4%"
+  },
+  {
+   "say": "एक दिये से दूसरा, और पूरी कतार जल उठती है।",
+   "cap": "Ek diye se doosra, aur poori kataar jal uthti hai.",
+   "visual": "Diya lights diya along the wall until a full row glows.",
+   "beat_word": "kataar",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "dw_step_row"
+   },
+   "mood": "+4%"
+  },
+  {
+   "say": "कहा जाता है, यही अंधेरे पर रोशनी की जीत है।",
+   "cap": "Kaha jaata hai, yahi andhere par roshni ki jeet hai.",
+   "visual": "Wide shot: the whole house at night outlined in diyas.",
+   "beat_word": "jeet",
+   "scene": "city",
+   "cast": [],
+   "show": {
+    "kind": "dw_house_lit"
+   },
+   "mood": "+4%"
+  },
+  {
+   "say": "इस दिवाली, दिया जलाते हुए बच्चों को ये वजह बताइए।",
+   "cap": "Is Diwali, diya jalate hue bachchon ko yeh vajah bataiye.",
+   "visual": "A parent and a small child lighting a diya together; a small speech bubble with a lamp in it.",
+   "beat_word": "vajah",
+   "scene": "room",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "dw_parent_child",
+    "castFront": true
+   },
+   "mood": "+4%"
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "Sunrise behind. Shared end card on top (AlphaMind Minutes, Subscribe). Big lit diya low right on a ledge, flame grows. No pill.",
+   "beat_word": "behtar",
+   "scene": "sunrise",
+   "cast": [
+    "narrator"
+   ],
+   "show": {
+    "kind": "dw_dawn_diya",
+    "castFront": true
+   },
+   "mood": "+32%"
+  }
+ ],
+ "pops": [
+  {
+   "t": 3.5,
+   "why": "planned beat line 0 (flare on 'teeli': match flame 1.7x, ring, card text)"
+  },
+  {
+   "t": 6.8,
+   "why": "planned beat line 1 (neighbour window goes out on 'andhere')"
+  },
+  {
+   "t": 6.87,
+   "why": "planned beat line 1 (night dims on 'andhere' (vignette ramps 0.70-0.90))"
+  },
+  {
+   "t": 8.56,
+   "why": "planned beat line 2 (hand with burning match enters (0.12-0.30))"
+  },
+  {
+   "t": 9.26,
+   "why": "planned beat line 2 (wick catches: ring, flame grows)"
+  },
+  {
+   "t": 9.84,
+   "why": "planned beat line 2 (gold flood fills the doorway; chip 'Ek diya' swaps to 'Roshni')"
+  },
+  {
+   "t": 12.9,
+   "why": "planned beat line 3 (lotus glow starts climbing the lane (0.35-0.95))"
+  },
+  {
+   "t": 14.96,
+   "why": "planned beat line 3 (ring at the doorstep on arrival)"
+  },
+  {
+   "t": 15.94,
+   "why": "planned beat line 4 (hop 1: spark lights diya 2)"
+  },
+  {
+   "t": 16.26,
+   "why": "planned beat line 4 (hop 2: spark lights diya 3)"
+  },
+  {
+   "t": 16.58,
+   "why": "planned beat line 4 (hop 3: spark lights diya 4)"
+  },
+  {
+   "t": 16.9,
+   "why": "planned beat line 4 (hop 4: spark lights diya 5)"
+  },
+  {
+   "t": 17.22,
+   "why": "planned beat line 4 (hop 5: spark lights diya 6)"
+  },
+  {
+   "t": 17.31,
+   "why": "planned beat line 4 (all flames flare, door lights)"
+  },
+  {
+   "t": 19.76,
+   "why": "planned beat line 5 (parapet diyas light left to right (0.25-0.70))"
+  },
+  {
+   "t": 21.44,
+   "why": "planned beat line 5 ('Jeet' pops, ring burst, warm halo)"
+  },
+  {
+   "t": 23.23,
+   "why": "planned beat line 6 (diya on the stool kindles)"
+  },
+  {
+   "t": 24.06,
+   "why": "planned beat line 6 (chip 'Bachchon ko vajah' slides in)"
+  },
+  {
+   "t": 24.54,
+   "why": "planned beat line 6 (speech bubble pops)"
+  },
+  {
+   "t": 25.15,
+   "why": "planned beat line 6 (spark from diya lights the tiny doorway in the bubble)"
+  },
+  {
+   "t": 27.38,
+   "why": "planned beat line 7 (pill 'Kal se behtar' pops)"
+  },
+  {
+   "t": 27.73,
+   "why": "planned beat line 7 (diya flame grows 1.35x with ring)"
+  }
+ ]
+}

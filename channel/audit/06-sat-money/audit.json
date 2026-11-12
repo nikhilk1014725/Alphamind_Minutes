@@ -1,0 +1,92 @@
+{
+ "id": "06-sat-money",
+ "video": "/Users/nikhilkumar/Projects/AplhaMinds/channel/out/week01/06 - 800 Log = 1 Crore v7.mp4",
+ "audited_at": "2026-11-02 13:49:31",
+ "render_mtime": 1793352997.7357464,
+ "facts": {
+  "duration": 42.01,
+  "lufs": -16.3,
+  "true_peak": -4.2,
+  "closing_chars_per_s": 15.67,
+  "median_chars_per_s": 12.78,
+  "features": {},
+  "frame0_fill": 0.513,
+  "line0_fill": 0.756,
+  "pop_scan": {
+   "events": 21,
+   "unexplained": 9,
+   "last_frame_jump": false
+  }
+ },
+ "sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/06-sat-money/sheet.jpg",
+ "beats_sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/06-sat-money/beats.jpg",
+ "nudges": 2,
+ "frame_review": "done",
+ "verdict": "PASS",
+ "issues": [
+  {
+   "severity": "warn",
+   "check": "cover",
+   "fix": "script",
+   "time": 0.0,
+   "line": 0,
+   "message": "features.frame0 is off. New videos set `\"features\": {\"frame0\": true}` so frame 0 shows the premise as the Instagram cover (PRINCIPLES 16)."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 1.333333,
+   "line": null,
+   "message": "Unexplained sudden change at 1.33-1.33s (change 2.5, 10.7x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 06-sat-money`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 1.8,
+   "line": null,
+   "message": "Unexplained sudden change at 1.80-1.80s (change 2.7, 10.8x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 06-sat-money`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 7.066667,
+   "line": null,
+   "message": "Unexplained sudden change at 7.07-7.07s (change 3.6, 11.2x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 06-sat-money`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 8.366667,
+   "line": null,
+   "message": "Unexplained sudden change at 8.37-8.37s (change 2.9, 9.9x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 06-sat-money`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 13.066667,
+   "line": null,
+   "message": "Unexplained sudden change at 13.07-13.07s (change 3.3, 3.7x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 06-sat-money`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 13.533333,
+   "line": null,
+   "message": "Unexplained sudden change at 13.53-13.53s (change 3.0, 3.5x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 06-sat-money`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": null,
+   "line": null,
+   "message": "3 more unexplained changes not listed. Run tools/pop_scan.py."
+  }
+ ]
+}

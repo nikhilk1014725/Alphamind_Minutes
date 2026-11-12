@@ -1,0 +1,112 @@
+{
+ "id": "43-guru-nanak-ghaal-khaye",
+ "draft": 1,
+ "angle": "everyday scene",
+ "hook_type": "question",
+ "hook_alt": [
+  "Din bhar ki kamai mein se shaam ko kisi ko kuch dena, yahi Guru Nanak ki line hai.",
+  "Ek line mein Guru Nanak Dev Ji ki kamai aur baantne ki seekh."
+ ],
+ "title": "Guru Nanak ki Ang 1245 wali ek line: kamaao aur baanto",
+ "topic": "wisdom",
+ "goal": "none",
+ "cta": "",
+ "idea": "Dated Wisdom video for Guru Nanak Jayanti, bank R14: one line, shown through a shopkeeper's evening.",
+ "facts": "Line 'Ghaal khaye kichh hathhu dey' is on Guru Granth Sahib Ang 1245, writer Guru Nanak Dev Ji, Raag Saarang (BaniDB api.banidb.com/v2/angs/1245/G, translation: 'One who works for what he eats, and gives some of what he has'; 'ghaal' = mehnat per Prof Sahib Singh word meaning). Jayanti date Tue 24 Nov 2026 (Drik Panchang; one site says 25 Nov, recheck before posting), not said in the script. No numbers besides Ang 1245. Meaning lines worded as plain reading of the line.",
+ "features": {"frame0": true},
+ "music": "brand/music/calm.wav",
+ "voice": {"engine": "gemini", "name": "en-us-knox", "style": "Warm and neutral delivery with micro-pauses"},
+ "visual_tags": ["guru_nanak"],
+ "lines": [
+  {
+   "say": "दिन भर कमाया। शाम को किसी को कुछ दिया?",
+   "cap": "Din bhar kamaya. Shaam ko kisi ko kuch diya?",
+   "visual": "Frame 0 premise: dusk shop, a tired kind shopkeeper behind the counter with three coin stacks and a wrapped golden roti on a thali; a small child at the door looking at the roti; orange dusk through the door; big text 'Kuch diya?'. Everything is drawn at frame 0.",
+   "beat_word": "diya",
+   "scene": "market",
+   "cast": ["narrator"],
+   "show": {"kind": "gn_shop_dusk"},
+   "mood": "+4%"
+  },
+  {
+   "say": "गुरु नानक देव जी की एक पंक्ति यही पूछती है।",
+   "cap": "Guru Nanak Dev Ji ki ek line yahi poochhti hai.",
+   "visual": "Big name 'Guru Nanak Dev Ji' in warm lamplight rising behind the text. No figure is drawn. A small '?' pops on 'poochhti'.",
+   "beat_word": "poochhti",
+   "scene": "sky",
+   "cast": ["narrator"],
+   "show": {"kind": "gn_name_light"},
+   "mood": "+4%"
+  },
+  {
+   "say": "गुरु ग्रंथ साहिब, अंग 1245: घालि खाइ किछु हथहु देइ।",
+   "cap": "Guru Granth Sahib, Ang 1245: ghaal khaye kichh hathhu dey.",
+   "visual": "Open Granth page on a cloth stand, blank ruled lines (no Gurmukhi). One Roman line lights up with the voice. 'Ang 1245' tag at the top. Camera pushes. Narrator bows his head and does not touch the book.",
+   "beat_word": "1245",
+   "scene": "room",
+   "cast": ["narrator"],
+   "show": {"kind": "gn_page"},
+   "mood": "+4%"
+  },
+  {
+   "say": "मतलब: जो मेहनत की रोटी खाता है, और हाथ से कुछ देता है।",
+   "cap": "Matlab: jo mehnat ki roti khaata hai, aur haath se kuch deta hai.",
+   "visual": "Two big hands. One roti breaks and the smaller part slides from the first hand to the other on the beat 'deta'. Card text 'Kuch'. Narrator turns his open palms toward the hands and nods.",
+   "beat_word": "deta",
+   "scene": "room",
+   "cast": ["narrator"],
+   "show": {"kind": "gn_roti_split"},
+   "mood": "+4%"
+  },
+  {
+   "say": "पहले मेहनत से कमाना।",
+   "cap": "Pehle mehnat se kamana.",
+   "visual": "Overhead view of the shop counter: working hands weigh and stack, a roti pile grows one by one. Card text 'Pehle mehnat'. Narrator leans in and gives an approving nod.",
+   "beat_word": "kamana",
+   "scene": "market",
+   "cast": ["narrator"],
+   "show": {"kind": "gn_counter_plan"},
+   "mood": "+4%"
+  },
+  {
+   "say": "फिर कमाई में से कुछ बाँटना।",
+   "cap": "Phir kamai mein se kuch baantna.",
+   "visual": "Close view at the shop door: the shopkeeper's hand passes a wrapped roti packet into the child's hands; the child's face lights up on the beat 'baantna'. No card text. Narrator smiles at the child.",
+   "beat_word": "baantna",
+   "scene": "market",
+   "cast": ["narrator"],
+   "show": {"kind": "gn_door_hands"},
+   "mood": "+4%"
+  },
+  {
+   "say": "गुरु नानक के शब्दों में, वही राह पहचानता है।",
+   "cap": "Guru Nanak ke shabdon mein, wahi raah pehchanta hai.",
+   "visual": "Dusk road. Lamps light one by one. The shopkeeper and the child walk away from the camera. Card text 'Wahi raah'. Narrator walks beside the road, content.",
+   "beat_word": "raah",
+   "scene": "sky",
+   "cast": ["narrator"],
+   "show": {"kind": "gn_lit_road"},
+   "mood": "+4%"
+  },
+  {
+   "say": "आज एक छोटी चीज़ बाँट दीजिए।",
+   "cap": "Aaj ek chhoti cheez baant dijiye.",
+   "visual": "Sunrise glow. One palm gives a small roti piece to the other palm on the beat 'baant'. Card text 'Aaj kuch baanto'. Narrator turns to the camera and offers an open palm.",
+   "beat_word": "baant",
+   "scene": "sunrise",
+   "cast": ["narrator"],
+   "show": {"kind": "gn_gift_sunrise"},
+   "mood": "+4%"
+  },
+  {
+   "say": "रोज़ 1 मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "Shared end card on the sunrise scene. Narrator is not drawn: the shared EndCard carries the line.",
+   "beat_word": "behtar",
+   "scene": "sunrise",
+   "cast": [],
+   "show": {"kind": "endcard"},
+   "mood": "+22%"
+  }
+ ]
+}

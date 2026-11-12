@@ -1,0 +1,127 @@
+{
+ "id": "40-padhai-man-nahi-lagta",
+ "draft": 1,
+ "angle": "scene",
+ "hook_type": "question",
+ "hook_alt": [
+  "Padhne baithe, aur pehle hi phone utha liya?",
+  "Kitab ke 5 minute ke baad kya karein?"
+ ],
+ "title": "Man Nahi Lagta? Pehle 5 Minute Aise Shuru Karein",
+ "topic": "study",
+ "goal": "none",
+ "cta": "",
+ "idea": "Research 2026-11-09 #5: what to do in the first 5 minutes when padhai mein man nahi lagta. About starting, not the daily habit of video 20.",
+ "facts": "no numbers; worded as opinion (our own steps, no study-result claims). Timer length of 5 minutes is our own suggestion, not a measured figure.",
+ "features": {
+  "frame0": true
+ },
+ "lines": [
+  {
+   "say": "किताब खुली है, पर मन नहीं लग रहा। अब क्या?",
+   "cap": "Kitab khuli hai, par man nahi lag raha. Ab kya?",
+   "visual": "A student at a desk with an open book, chin on hand, phone lying beside the book, clock on the wall.",
+   "beat_word": "kya",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "st5_room"
+   },
+   "mood": "+4%",
+   "pause_after": 0.6
+  },
+  {
+   "say": "मेरा तरीका: पहले पाँच मिनट का टाइमर लगाइए।",
+   "cap": "Mera tareeka: pehle paanch minute ka timer lagaiye.",
+   "visual": "A phone screen showing a timer set to five minutes, placed on the desk next to the open book.",
+   "beat_word": "timer",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "st5_timer"
+   },
+   "mood": "+4%"
+  },
+  {
+   "say": "पहला: फ़ोन दूसरे कमरे में रख आइए।",
+   "cap": "Pehla: phone doosre kamre mein rakh aaiye.",
+   "visual": "The phone on a shelf in a different room, the study desk visible through the door.",
+   "beat_word": "phone",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "st5_plan"
+   },
+   "mood": "+4%"
+  },
+  {
+   "say": "दूसरा: एक छोटा सवाल चुनिए, पूरा चैप्टर नहीं।",
+   "cap": "Doosra: ek chhota sawaal chuniye, poora chapter nahin.",
+   "visual": "A textbook page with one question circled in pencil, the rest of the chapter faded.",
+   "beat_word": "chapter",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "st5_page"
+   },
+   "mood": "+4%"
+  },
+  {
+   "say": "तीसरा: पाँच मिनट सिर्फ़ वही एक सवाल पढ़िए।",
+   "cap": "Teesra: paanch minute sirf wahi ek sawaal padhiye.",
+   "visual": "The student's finger on the circled question, the timer ticking down in the corner.",
+   "beat_word": "sawaal",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "st5_diagram"
+   },
+   "mood": "+4%"
+  },
+  {
+   "say": "टाइमर बजने पर रुक जाना भी ठीक है।",
+   "cap": "Timer bajne par ruk jaana bhi theek hai.",
+   "visual": "The timer ringing, the student closing the book calmly with a small smile.",
+   "beat_word": "ruk",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "st5_ring"
+   },
+   "mood": "+4%"
+  },
+  {
+   "say": "मेरी राय में, शुरू करना ही सबसे भारी हिस्सा है।",
+   "cap": "Meri raay mein, shuru karna hi sabse bhaari hissa hai.",
+   "visual": "A heavy door at the desk opening a little, light spilling onto the book.",
+   "beat_word": "shuru",
+   "scene": "room",
+   "cast": [],
+   "show": {
+    "kind": "st5_door"
+   },
+   "mood": "+4%"
+  },
+  {
+   "say": "रोज़ 1 मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "Shared end card over the same desk and open book, a small lamp glow on the book; card text 'Roz 1 minute'; narrator on the shared EndCard default.",
+   "beat_word": "behtar",
+   "scene": "room",
+   "cast": ["narrator"],
+   "show": {
+    "kind": "endcard"
+   },
+   "mood": "+22%"
+  }
+ ],
+ "music": "brand/music/calm.wav",
+ "voice": {
+  "engine": "gemini_or_edge",
+  "name": "auto",
+  "fallback": "hi-IN-MadhurNeural"
+ },
+ "visual_tags": [
+  "start5"
+ ]
+}

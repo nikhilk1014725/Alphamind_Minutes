@@ -1,0 +1,24 @@
+{
+ "id": "27-birsa-munda-v2",
+ "draft": 5,
+ "angle": "who, what, why: one question answered in order",
+ "hook_type": "question",
+ "hook_alt": ["15 November ka naya naam hai; tareekh Birsa Munda ki hai.", "Ek-ek kadam mein, Birsa Munda ka rishta 15 November se samjhiye."],
+ "title": "Birsa Munda ka naam 15 November se kyun judta hai?",
+ "topic": "heroes",
+ "goal": "none",
+ "cta": "",
+ "idea": "Remake of video 19 (Birsa Munda, Janjatiya Gaurav Divas) with a question hook (owner order 2026-11-02, decision.md). Angle: the viewer's question answered in order (who he was, why the date, what the Cabinet did); not 19's before-and-after.",
+ "facts": "Cabinet declared 15 Nov as Janjatiya Gaurav Divas. Union Cabinet decision on Wednesday 10 Nov 2021 (Organiser, article dated 11 Nov 2021, read through search and fetch; the PM India Cabinet page returned 403 and was NOT opened, so a human must confirm it there). The day is Birsa Munda's birth anniversary (Organiser). Stated purpose, Organiser's words: 'dedicated to the memory of brave tribal freedom fighters so that coming generations could know about their sacrifices'. Part of 75 years of Independence (Drishti IAS, 11 Nov 2021, from video 19's facts). Birsa Munda's movement against British rule: a tribal movement during British rule (Drishti IAS, from video 19's facts). Birth year 1875 is not used in any line (video 19's facts: Wikipedia notes some sources say 1872). Birthplace not used. No other numbers, quotes or claims.",
+ "features": {"frame0": true},
+ "lines": [
+  {"say": "बिरसा मुंडा का नाम 15 नवंबर से क्यों जुड़ता है?", "cap": "Birsa Munda ka naam 15 November se kyun judta hai?", "visual": "Frame 0 cover: the 15 November box on a calendar, with a thin thread running to a plain silhouette holding a bow. No face.", "beat_word": "judta"},
+  {"say": "एक-एक क़दम देखते हैं, पहले उनका काम।", "cap": "Ek ek kadam dekhte hain, pehle unka kaam.", "visual": "A simple footpath with footprints leading from left to right.", "beat_word": "kaam"},
+  {"say": "बिरसा मुंडा ने अंग्रेज़ी राज के ख़िलाफ़ आदिवासी आंदोलन चलाया।", "cap": "Birsa Munda ne British raj ke khilaf aadivasi andolan chalaya.", "visual": "A bow and a folded banner over a village outline. No face, no portrait.", "beat_word": "andolan"},
+  {"say": "यह 15 नवंबर उनका जन्मदिन है, और यह दिन उन्हीं से जुड़ता है।", "cap": "15 November unka janmdin hai, aur yeh din unse judta hai.", "visual": "The 15 November box on the calendar gets a small ribbon tag with the name Birsa Munda.", "beat_word": "janmdin"},
+  {"say": "2021 में कैबिनेट ने इसे जनजातीय गौरव दिवस का नाम दिया।", "cap": "2021 mein Cabinet ne ise Janjatiya Gaurav Divas ka naam diya.", "visual": "A stamp on the calendar page reading Janjatiya Gaurav Divas.", "beat_word": "naam"},
+  {"say": "इसलिए यह दिन उनके काम और क़ुर्बानी को याद करता है।", "cap": "Isliye yeh din unke kaam aur qurbani ko yaad karta hai.", "visual": "The three figures join into one line under the banner; the 15 November box glows.", "beat_word": "yaad"},
+  {"say": "अगली 15 नवंबर पर यह कहानी याद रहेगी।", "cap": "Agli 15 November par yeh kahani yaad rahegi.", "visual": "The calendar 15 box with a thread glowing back toward the bow figure.", "beat_word": "kahani"},
+  {"say": "रोज़ 1 मिनट। कल से बेहतर।", "cap": "Roz 1 minute. Kal se behtar.", "visual": "End card.", "beat_word": "behtar"}
+ ]
+}

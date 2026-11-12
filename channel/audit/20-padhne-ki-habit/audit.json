@@ -1,0 +1,78 @@
+{
+ "id": "20-padhne-ki-habit",
+ "video": "/Users/nikhilkumar/Projects/AplhaMinds/channel/out/week05/20 - Pasand Ki Kitaab Hi Padhiye v4.mp4",
+ "audited_at": "2026-11-02 20:08:31",
+ "render_mtime": 1793628961.738772,
+ "facts": {
+  "duration": 27.07,
+  "lufs": -16.5,
+  "true_peak": -4.2,
+  "closing_chars_per_s": 16.13,
+  "median_chars_per_s": 15.71,
+  "features": {
+   "frame0": true
+  },
+  "frame0_fill": 0.73,
+  "line0_fill": 0.728,
+  "pop_scan": {
+   "events": 17,
+   "unexplained": 0,
+   "last_frame_jump": false
+  }
+ },
+ "sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/20-padhne-ki-habit/sheet.jpg",
+ "beats_sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/20-padhne-ki-habit/beats.jpg",
+ "nudges": 2,
+ "frame_review": "done",
+ "verdict": "PASS",
+ "issues": [
+  {
+   "severity": "warn",
+   "check": "thumbnail",
+   "fix": "thumbnail",
+   "time": null,
+   "line": null,
+   "message": "Script changed after the thumbnail was made. Check the headline still fits the video, then re-run make_thumbs.py."
+  },
+  {
+   "severity": "warn",
+   "check": "frame0",
+   "fix": "voice",
+   "time": 0.0,
+   "line": 0,
+   "message": "features.frame0 is on but line 0 starts at 0.35s (lead-in 0.35s). First caption and voice should start by 0.3 s."
+  },
+  {
+   "severity": "warn",
+   "check": "frame-review",
+   "fix": "scene",
+   "time": 5.9,
+   "line": 1,
+   "message": "Mid-slam frame of the Galat soch stamp runs past the card right edge (text cut) for a moment; settled frame from 6.2 s is fine. Optional: ease stamp scale so it stays inside the card."
+  },
+  {
+   "severity": "warn",
+   "check": "frame-review",
+   "fix": "scene",
+   "time": 9.0,
+   "line": 2,
+   "message": "Narrator head overlaps the orange book at line start (9.6 s) and the leaping book crosses its own Kheenche label. Minor; not a face cover."
+  },
+  {
+   "severity": "warn",
+   "check": "frame-review",
+   "fix": "scene",
+   "time": 19.4,
+   "line": 5,
+   "message": "Line 5 is a plain dark-brown card: only a page flip. Planned wind lines, sparkles and Jaldi palatte text are not there; card reads muddy. Editor-listed deviation, accepted as warn."
+  },
+  {
+   "severity": "warn",
+   "check": "frame-review",
+   "fix": "scene",
+   "time": 26.4,
+   "line": 7,
+   "message": "End-card sparkle crosses the Subscribe pill text. Last frame holds (no hard jump) but does not loop to frame 0."
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "21-student-ka-pehla-ai-kaam",
+ "draft": 1,
+ "angle": "everyday scene",
+ "hook_type": "claim",
+ "hook_alt": [
+  "Pehle kaam ke liye bada course zaroori nahi.",
+  "Teen kadam mein apna pehla chhota AI kaam shuru kijiye."
+ ],
+ "title": "Pehla AI Kaam Chhota Hi Sahi",
+ "topic": "ai",
+ "idea": "Student ka pehla AI wala chhota kaam: ek chhoti skill, ek namuna, ek insaan. Steps, not money (research-2026-10-31 3B, our words).",
+ "facts": "No numbers, no income or earning claim. Idea from research-2026-10-31 section 3B; steps are our own opinion, worded as opinion ('aksar', 'meri raay'). Examples (notes to slides, poster text) are made-up everyday examples, not real cases. Not verified against any outside source.",
+ "lines": [
+  {
+   "say": "कमाने से पहले, एक ऐसा काम चाहिए जो आप कर सकें।",
+   "cap": "Kamane se pehle, ek aisa kaam chahiye jo aap kar sakein.",
+   "visual": "A student at a laptop at night, one small lamp, a blank notebook beside him.",
+   "beat_word": "kaam"
+  },
+  {
+   "say": "Bolt कहता है: काम छोटा रखिए, जैसे नोट्स को साफ़ स्लाइड बनाना।",
+   "cap": "Bolt kehta hai: kaam chhota rakhiye, jaise notes ko saaf slides banana.",
+   "visual": "Bolt the robot beside the student pointing at a messy notes page turning into three neat slides.",
+   "beat_word": "chhota"
+  },
+  {
+   "say": "पहला: एक छोटी चीज़ चुनिए जो AI के साथ आप कर पाएँ।",
+   "cap": "Pehla: ek chhoti cheez chuniye jo AI ke saath aap kar payein.",
+   "visual": "Student circling one task on a short list of three; Bolt gives a thumbs up.",
+   "beat_word": "chuniye"
+  },
+  {
+   "say": "दूसरा: उसका एक नमूना बनाइए, बस एक।",
+   "cap": "Doosra: uska ek namuna banaiye, bas ek.",
+   "visual": "One finished sample slide set on the laptop screen, glowing softly.",
+   "beat_word": "namuna"
+  },
+  {
+   "say": "तीसरा: किसी जानने वाले को दिखाइए और राय पूछिए।",
+   "cap": "Teesra: kisi jaanne wale ko dikhaiye aur raay poochiye.",
+   "visual": "A small phone chat: student sends the sample, a friend replies with a thumbs up and one short note.",
+   "beat_word": "poochiye"
+  },
+  {
+   "say": "पहला काम अक्सर यहीं से शुरू होता है।",
+   "cap": "Pehla kaam aksar yahin se shuru hota hai.",
+   "visual": "The phone chat grows into a small open door with light behind it.",
+   "beat_word": "shuru"
+  },
+  {
+   "say": "Tip: आज एक छोटी चीज़ का नाम लिख लीजिए।",
+   "cap": "Tip: aaj ek chhoti cheez ka naam likh lijiye.",
+   "visual": "A hand writing one task name on a sticky note at sunrise.",
+   "beat_word": "naam"
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "End card.",
+   "beat_word": "behtar"
+  }
+ ]
+}

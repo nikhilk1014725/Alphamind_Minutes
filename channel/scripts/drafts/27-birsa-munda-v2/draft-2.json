@@ -1,0 +1,24 @@
+{
+ "id": "27-birsa-munda-v2",
+ "draft": 2,
+ "angle": "myth check: is it only for one community?",
+ "hook_type": "question",
+ "hook_alt": ["Yeh din sirf ek samuday ke liye nahi, desh ke liye hai.", "Teen baat jaaniye, phir 15 November ka matlab samajh aayega."],
+ "title": "Kya 15 November sirf ek samuday ka din hai?",
+ "topic": "heroes",
+ "goal": "none",
+ "cta": "",
+ "idea": "Remake of video 19 (Birsa Munda, Janjatiya Gaurav Divas) with a question hook (owner order 2026-11-02, decision.md). Angle: a question that checks a doubt, then answers it; not 19's before-and-after.",
+ "facts": "Cabinet declared 15 Nov as Janjatiya Gaurav Divas. Union Cabinet decision on Wednesday 10 Nov 2021 (Organiser, article dated 11 Nov 2021, read through search and fetch; the PM India Cabinet page returned 403 and was NOT opened, so a human must confirm it there). The day is Birsa Munda's birth anniversary (Organiser). Stated purpose, Organiser's words: 'dedicated to the memory of brave tribal freedom fighters so that coming generations could know about their sacrifices'. Part of 75 years of Independence (Drishti IAS, 11 Nov 2021, from video 19's facts). Birsa Munda's movement against British rule: a tribal movement during British rule (Drishti IAS, from video 19's facts). Birth year 1875 is not used in any line (video 19's facts: Wikipedia notes some sources say 1872). Birthplace not used. No other numbers, quotes or claims.",
+ "features": {"frame0": true},
+ "lines": [
+  {"say": "क्या यह दिन सिर्फ़ एक समुदाय का है?", "cap": "Kya yeh din sirf ek samuday ka hai?", "visual": "Frame 0 cover: a stage banner with many small figures in different clothes standing together, and a large question mark over them.", "beat_word": "samuday"},
+  {"say": "जवाब: नहीं। यह दिन देश के लिए है।", "cap": "Jawab: nahi. Yeh din desh ke liye hai.", "visual": "A flat red NO stamp lands on the question mark.", "beat_word": "desh"},
+  {"say": "10 नवंबर 2021 को कैबिनेट ने इस दिन को नाम दिया।", "cap": "10 November 2021 ko Cabinet ne is din ko naam diya.", "visual": "A calendar page for 15 November with a Cabinet rubber stamp and the date 10 Nov 2021 printed under it.", "beat_word": "naam"},
+  {"say": "इसका मक़सद: आदिवासी वीरों की क़ुर्बानी को याद रखना।", "cap": "Iska maqsad: aadivasi veeron ki qurbani ko yaad rakhna.", "visual": "Small flag shapes in a row over a hill outline. No faces, no portrait.", "beat_word": "qurbani"},
+  {"say": "बिरसा मुंडा, जिन्होंने अंग्रेज़ी राज के ख़िलाफ़ आंदोलन चलाया, उनका जन्मदिन है।", "cap": "Birsa Munda, jinhone British raj ke khilaf andolan chalaya, unka janmdin hai.", "visual": "A name card reading Birsa Munda is pinned onto the 15 November box. No portrait.", "beat_word": "janmdin"},
+  {"say": "इसलिए यह सिर्फ़ एक समुदाय का दिन नहीं, देश की याद है।", "cap": "Isliye yeh sirf ek samuday ka din nahi, desh ki yaad hai.", "visual": "The question mark melts into one banner over many small figures standing shoulder to shoulder.", "beat_word": "yaad"},
+  {"say": "नाम, तारीख़, मक़सद: तीनों याद रखिए।", "cap": "Naam, tareekh, maqsad: teeno yaad rakhiye.", "visual": "Three small cards stacked, labelled name, date and purpose. No digits.", "beat_word": "maqsad"},
+  {"say": "रोज़ 1 मिनट। कल से बेहतर।", "cap": "Roz 1 minute. Kal se behtar.", "visual": "End card.", "beat_word": "behtar"}
+ ]
+}

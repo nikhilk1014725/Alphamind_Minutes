@@ -1,0 +1,90 @@
+{
+  "id": "30-sita-agni-pariksha",
+  "draft": 5,
+  "angle": "everyday scene: one courtyard, one woman, one answer",
+  "hook_type": "question",
+  "hook_alt": [
+    "Sita ne bheed ke saamne aag chuni, apni sachchai ke liye.",
+    "Ek aurat, ek chita, aur teen gawah."
+  ],
+  "title": "Sita ne aag mein kadam kyun rakha? Valmiki ka jawab",
+  "topic": "ramayan",
+  "lane": "Epic stories",
+  "goal": "none",
+  "cta": "",
+  "idea": "Epic stories tracker R16 (Yuddha Kanda): Sita's fire test, told as one scene in the courtyard after Lanka. Owner approved 2026-11-03.",
+  "facts": "Source: Valmiki Ramayana, Yuddha Kanda, read by the scripter on 2026-11-05 at valmikiramayan.net (K.M.K. Murthy translation; sarga.verse as on that site; check the printed edition before any public post; some editions number or order sargas differently). Facts used: after the war Sita stands before Ram with bowed head (6.115.1); Ram speaks of doubt about her character and says he cannot take her back (6.115.17-21); she weeps and answers that she was helpless and her heart stayed with him (6.116.6-9); she asks Lakshman for a pyre (6.116.17-19); Lakshman builds it, reading Ram's wish from his face (6.116.21); she calls the fire-god, sun, wind and others to witness (6.116.25-28); she enters without hesitation (6.116.29); Agni rises with her in his arms, ornaments and garlands unharmed (6.118.1-4); Agni says there is no sin in her and tells Ram to take her back (6.118.5-10); Ram says he knew her purity and the fire was so the three worlds would be convinced (6.118.13-17). Added in draft 4 (from verdict.md, verse check of sarga 116 read by the auditor on 2026-11-05): before she enters, Sita circles Ram and prays (no verse number checked; the printed edition is to be checked). Wording: told as tradition, no judgement on anyone, Sita keeps her dignity, Ram's harsh words are summarised not quoted, no body shown, flames are shown as a calm glow. No numbers used. Added in draft 5 (scripter, 2026-11-05, from valmikiramayan.net prose pages read with WebFetch summaries; verse numbers not checked; check the printed edition): sarga 115, Sita stands bowing low and Ram speaks among monkeys and demons, the assembly (say line 2, 'sabke beech'); sarga 116, she enters the blazing fire in the presence of all people (say line 5, 'sabke saamne'); sarga 118, Agni says 'Here is your Seetha' (say line 7, 'ye aapki Sita hain'); sarga 118, Ram names Seetha as the daughter of Janaka (say line 8, 'Janak-putri'). No numbers added. SECOND REVISION AUDIT (2026-11-05, script auditor, English translation pages on valmikiramayan.net, read in full by the auditor; say line numbers are 1-based as in verdict.md). Confirmed with page text: sarga 115 opening, 'Seeing that Seetha, who stood at his vicinity bowing low' (line 2); 'In the midst of monkeys and demons, Rama spoke' (line 3, 'vanaron aur rakshason ke beech'); 115.17 'You, with a suspicion arisen on your character, standing in front of me, are extremely disagreeable to me' and 115.18 'how can I accept again, you who were harassed in Ravana's lap' (line 3, Ram will not take her back); sarga 116 'Seetha shed profuse tears' and 'wiping clean her face, which was bathed in tears' (line 4, 'ro padi'); 116 'I was helpless' and 'my heart ... was abiding in you' (line 4); 116.23 'after doing circumambulation to Rama, who was standing with his head bent low, proceeded towards the blazing fire' (line 5, 'Ram ki parikrama ki'); 116.28 the sun-god, wind-god and the others know her as virtuous, called as witnesses with the fire-god (line 5); 116.29 'with her mind free from hesitation, entered the blazing fire' (line 6, 'bina ek pal ruke'); 116.31 'in the presence of all people' (line 6, 'sabke saamne'); sarga 118 opening verses 'ornaments of flowers, which had not abraded' (line 7, 'gehne aur malayein'); 118.5 'Here is your Seetha. No sin exists in her' (line 8, 'ye aapki Sita hain'); Agni's speech 'Take back Seetha, who is sinless' (line 8, 'vapas sweekar'); 118.19 'in as much as Seetha is not different from me, even as sunlight is not different from the sun' (line 9, simile). Removed from line 9: 'knew her purity'. The page gives 118.15 'I also know that Seetha ... is undivided in her affection to me' (devotion, not purity) and 118.20 'Seetha ... is completely pure in her character' (Ram, after the trial). Not checked: the printed edition, sarga 117, exact verse numbers of the lines marked 'opening verses' or 'Agni's speech'.",
+  "features": {
+    "frame0": true
+  },
+  "voice": {
+    "engine": "gemini_or_edge",
+    "name": "auto",
+    "fallback": "hi-IN-MadhurNeural"
+  },
+  "visual_tags": [
+    "ramayan"
+  ],
+  "lines": [
+    {
+      "say": "सीता ने आग में कदम क्यों रखा?",
+      "cap": "Sita ne aag mein kadam kyun rakha?",
+      "visual": "Frame 0 cover (plan, Copper Rose dusk): Sita calm, front-left, palms joined, facing the unlit pyre (centre-right) in a Lanka courtyard; far crowd of faceless silhouettes; plaque 'Aag ka imtihan'; caption tablet shows 'Sita ne aag mein'. Card text: Aag ka imtihan.",
+      "beat_word": "kyun"
+    },
+    {
+      "say": "रावण के हारने पर युद्ध समाप्त हुआ, और सीता सिर झुकाए राम के सामने खड़ी थीं।",
+      "cap": "Ravan ke haarne par yuddh samapt hua, aur Sita sir jhukaye Ram ke saamne khadi thi.",
+      "visual": "Sita half-length in the centre, head lowered in respect, chin level, after the war; Ram cropped at the left edge (sash and armlet only). Plaque: Lanka. Card text: Yuddh ke baad.",
+      "beat_word": "khadi"
+    },
+    {
+      "say": "वाल्मीकि के अनुसार, वानरों और राक्षसों के बीच राम ने कहा, चरित्र पर शक है, मैं उन्हें वापस नहीं ले सकता।",
+      "cap": "Valmiki ke anusaar, vanaron aur rakshason ke beech Ram ne kaha, charitra par shak hai, main unhe waapas nahi le sakta.",
+      "visual": "Two panels: Sita steady and calm on the left, eyes on Ram; Ram on the right turned away with doubt, quiet, hands low, no raised palm; a stone pillar between. Card text: Valmiki ke anusaar.",
+      "beat_word": "shak"
+    },
+    {
+      "say": "सीता रो पड़ीं, पर राम से बोलीं, मैं लाचार थी, मेरा मन आपके पास ही रहा।",
+      "cap": "Sita ro padi, par Ram se boli, main laachar thi, mera mann aapke paas hi raha.",
+      "visual": "Sita in one cusped arch, half-length, a tear on her cheek on 'ro padi', chin level, right hand on her chest; no glow on her. Card text: Mann aapke paas.",
+      "beat_word": "raha"
+    },
+    {
+      "say": "फिर उन्होंने लक्ष्मण से चिता बनवाने को कहा, राम की परिक्रमा की, और अग्नि, सूर्य और वायु को साक्षी बुलाया।",
+      "cap": "Phir unhone Lakshman se chita banwane ko kaha, Ram ki parikrama ki, aur Agni, Surya aur Vayu ko saakshi bulaya.",
+      "visual": "Lakshman stacks wood, looks to Ram. Sita walks once round Ram, then raises both hands to three small symbols: flame, sun, wind. Card text: Teen saakshi.",
+      "beat_word": "bulaya"
+    },
+    {
+      "say": "वे चिता की ओर बढ़ीं, बिना एक पल रुके, सबके सामने अग्नि में उतर गईं।",
+      "cap": "Woh chita ki or badhi, bina ek pal ruke, sabke saamne agni mein utar gayi.",
+      "visual": "Sita walks straight to the unlit pyre and steps to its rim; the flame rises in front of her and closes; no body in the fire. Lakshman right of the pit, Ram back-left, faceless crowd leans back on the flare. Card text: Bina ruke.",
+      "beat_word": "gayi"
+    },
+    {
+      "say": "तभी अग्नि देव उन्हें बाँहों में लेकर बाहर निकले, गहने और मालाएँ वैसी की वैसी थीं।",
+      "cap": "Tabhi Agni dev unhe baahon mein lekar baahar nikle, gehne aur malayein waisi ki waisi thi.",
+      "visual": "Sita half-length inside an arch of three flame tongues, calm, jasmine garland and gold bangles whole and bright; the arch lifts her gently. No figure of Agni. Card text: Gehne waise ke waise.",
+      "beat_word": "thi"
+    },
+    {
+      "say": "अग्नि देव ने राम से कहा, ये आपकी सीता हैं। इनमें कोई भी पाप नहीं है। इन्हें वापस स्वीकार कीजिए।",
+      "cap": "Agni dev ne Ram se kaha, ye aapki Sita hain. Inmein koi bhi paap nahi hai. Inhe waapas sweekar kijiye.",
+      "visual": "The fire speaks: a tall flame at centre sends three gold arcs to Ram, who steps forward and opens his right palm toward Sita; Sita mid-right, calm, hands folded. No figure of Agni. Card text: Inmein koi paap nahi.",
+      "beat_word": "nahi"
+    },
+    {
+      "say": "राम ने कहा, सीता मुझसे अलग नहीं, जैसे सूर्य का प्रकाश सूर्य से अलग नहीं होता। पर तीनों लोकों को विश्वास दिलाना था।",
+      "cap": "Ram ne kaha, Sita mujhse alag nahi, jaise Surya ka prakash Surya se alag nahi hota. Par teeno lokon ko vishwas dilana tha.",
+      "visual": "Ram half-length, calm and knowing, a gentle closed smile, right hand on his chest; three world tokens (sun, hill, wave) in the quiet sky; Sita cropped at the right edge. Card text: Teeno lok.",
+      "beat_word": "tha"
+    },
+    {
+      "say": "रोज़ एक मिनट। कल से बेहतर।",
+      "cap": "Roz 1 minute. Kal se behtar.",
+      "visual": "No people. The tall pyre flame sinks over the shot into one small diya on a stone ledge, below the shared EndCard block (clear y 560 to 1080). Shared EndCard on top; no host in this video. No card text.",
+      "beat_word": "behtar"
+    }
+  ]
+}

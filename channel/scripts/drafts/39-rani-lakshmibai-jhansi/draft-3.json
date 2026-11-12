@@ -1,0 +1,63 @@
+{
+ "id": "39-rani-lakshmibai-jhansi",
+ "draft": 3,
+ "angle": "three small steps",
+ "hook_type": "claim",
+ "hook_alt": [
+  "Jhansi ki rani ki kahani teen kadam mein yaad ho jaati hai.",
+  "Teen kadam, teen tareekhein, aur Jhansi ki rani yaad rahengi."
+ ],
+ "title": "Jhansi ki Rani Yaad Rakhne ke 3 Kadam",
+ "topic": "history",
+ "goal": "none",
+ "cta": "",
+ "idea": "Three steps to remember her through three dates; step by step",
+ "facts": "Marriage 1842, siege of Jhansi 22 Mar 1858, she fought on and died fighting in 1858 (owner brief, read on Wikipedia 2026-11-10). No birth year, no exact death day (sources differ), no legends. Dates only.",
+ "features": {
+  "frame0": true
+ },
+ "lines": [
+  {
+   "say": "झाँसी की रानी की कहानी तीन कदम में याद हो जाती है।",
+   "cap": "Jhansi ki rani ki kahani teen kadam mein yaad ho jaati hai.",
+   "visual": "Three stone steps up to the Jhansi fort gate, a year carved on each step",
+   "beat_word": "kadam"
+  },
+  {
+   "say": "पहला कदम: 1842, शादी, और झाँसी की रानी का सफ़र।",
+   "cap": "Pehla kadam: 1842, shaadi, aur Jhansi ki rani ka safar.",
+   "visual": "The first step carved 1842, a bride's red dupatta resting on it",
+   "beat_word": "1842"
+  },
+  {
+   "say": "दूसरा कदम: 22 मार्च 1858, झाँसी पर घेराबंदी।",
+   "cap": "Doosra kadam: 22 March 1858, Jhansi par gheraabandi.",
+   "visual": "The second step carved 22 March 1858, the fort ringed by faceless troops",
+   "beat_word": "gheraabandi"
+  },
+  {
+   "say": "तीसरा कदम: 1858, वो आख़िर तक लड़ीं।",
+   "cap": "Teesra kadam: 1858, woh aakhir tak ladin.",
+   "visual": "The third step carved 1858, a lone sword and flag on top",
+   "beat_word": "ladin"
+  },
+  {
+   "say": "तीनों साल एक लाइन में बोलकर देखिए, याद रहेंगे।",
+   "cap": "Teeno saal ek line mein bolkar dekhiye, yaad rahenge.",
+   "visual": "A person tracing the three carved years with a finger",
+   "beat_word": "yaad"
+  },
+  {
+   "say": "सीधी तारीखें, बिना किसी बढ़ा-चढ़ा कर कहे किस्से के।",
+   "cap": "Seedhi tareekhein, bina kisi badha-chadha kar kahe kisse ke.",
+   "visual": "Plain stone steps in morning light, no decoration",
+   "beat_word": "seedhi"
+  },
+  {
+   "say": "रोज़ 1 मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "a calm sunrise over the Jhansi fort wall, one small diya on the stone",
+   "beat_word": "behtar"
+  }
+ ]
+}

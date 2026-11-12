@@ -1,0 +1,17 @@
+{"id":"34-chhath-arghya","draft":3,"angle":"three numbers to remember","hook_type":"question",
+ "hook_alt":["Chhath mein do arghya hote hain: doobta suraj aur ugta suraj.","Ek minute mein Chhath ko teen number mein samjhiye."],
+ "title":"Chhath ke 6, 4, 2: teen number mein samjhiye","topic":"wisdom",
+ "goal":"none","cta":"",
+ "idea":"Three numbers to remember, one per payoff: 6 (days after Diwali), 2 (the two arghya), 4 (the four days). Our words, same source as the other drafts (research 2026-11-03 row 1; topic approved in chat 2026-11-03).",
+ "facts":"Sahapedia (https://www.sahapedia.org/chhath-puja, read 2026-11-03): Surya (sun god) and Chhathi Maiya; held in Kartik, on the 6th day after Diwali; observed in Bihar, Jharkhand, UP and Nepal (the page also lists Orissa and West Bengal); rituals mainly at riverside. Day 1 'nahai khai': bathe in a river or pond, carry water home, eat one meal. Day 2: women fast all day and break it after sunset. Day 4: Usha arghya to the rising sun; the fast is broken only after this puja. The page does not describe day 3 and does not name Kharna or Sandhya Arghya in its text. The setting-sun arghya on day 3 and the dates come from calendar sites (research 2026-11-03 section 2, 'per local calendars'): Nahay Khay 13 Nov, Sandhya Arghya 15 Nov, Usha Arghya 16 Nov; one site is a day later and no official calendar was checked. Numbers used: 6 (sixth day after Diwali), 2 (two arghya: setting and rising sun), 4 (four days). Origins: the page has none, so no origin story is told. No health claim about the fast, no body benefit, no verse, no quote, no other number. Number cards are visual only.",
+ "features":{"frame0":true},
+ "lines":[
+  {"say":"छठ समझने के लिए कौन से तीन नंबर याद रखें?","cap":"Chhath samajhne ke liye kaun se teen number yaad rakhein?","visual":"Frame 0, finished: three large number cards (6, 4, 2) float over a river at dusk, with a sun disc behind them.","beat_word":"number"},
+  {"say":"पहला नंबर छह: छठ कार्तिक में होता है।","cap":"Pehla number 6: Chhath Kartik mein hota hai.","visual":"A calendar strip with six days counted from a Diwali diya; the sixth day glows; a river ghat below.","beat_word":"Kartik"},
+  {"say":"दिवाली के छह दिन बाद, नदी किनारे का त्योहार।","cap":"Diwali ke chhe din baad, nadi kinare ka tyohaar.","visual":"A riverside ghat with small made-up figures on the steps and a bamboo soop in the foreground.","beat_word":"nadi"},
+  {"say":"दूसरा नंबर दो: डूबता सूरज और उगता सूरज, दोनों को अर्घ्य।","cap":"Doosra number 2: doobta suraj, aur ugta suraj, dono ko arghya.","visual":"Two sun discs side by side over one river: one sinking, one rising, a number 2 between them.","beat_word":"dono"},
+  {"say":"तीसरा नंबर चार: चार दिन, पहले दिन नहाना, दूसरे दिन पूरा व्रत।","cap":"Teesra number 4: chaar din, pehle nahana, doosre din vrat.","visual":"Four small day cards in a row: card 1 with a river, card 2 with a dimmed sun; cards 3 and 4 lit.","beat_word":"vrat"},
+  {"say":"डूबते का अर्घ्य पंद्रह नवंबर को, उगते का सोलह नवंबर को।","cap":"Doobte ka arghya 15 November ko, ugte ka 16 November ko.","visual":"Two arcs over the same river: the sinking sun with a 15 tag, the rising sun with a 16 tag.","beat_word":"ugte"},
+  {"say":"व्रत उगते सूरज के अर्घ्य के बाद ही खुलता है।","cap":"Vrat ugte suraj ke arghya ke baad hi khulta hai.","visual":"The family sets the soop down after sunrise; the sun fully up behind them.","beat_word":"baad"},
+  {"say":"रोज़ एक मिनट। कल से बेहतर।","cap":"Roz 1 minute. Kal se behtar.","visual":"End card.","beat_word":"behtar"}
+ ]}

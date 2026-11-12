@@ -1,0 +1,300 @@
+{
+  "id": "29-surpanakha-panchavati",
+  "one_idea": "Surpanakha's anger travelled three places, from the Panchavati hut to Janasthan and on to Lanka, and she paid for it (the script's opinion, marked as one: 'Mere hisaab se').",
+  "persistent_object": "THE EMBER ON THE GOLD ROAD: a small flame (saffron outside, gold inside, no face) for her anger. It sits at the hut on frame 0, runs one winding gold dotted road across a painted bird's-eye map to the golden fort of Lanka, lives as a lit node on a small place plaque (hut, camp, fort) on the story lines and hops to the next node when the story moves. A round portrait medallion of Surpanakha on the map shows her feeling (calm to stern on line 0, sad on line 8). Same flame and same road every time.",
+  "frame0": "Canvas 1080x1920, everything drawn at t=0. Heaven band y 36-540: smooth honey sky, sun disc (840,500) with ring and faint rays, two swirl clouds, five tiny birds. Right: sea with cream wave strokes and a small golden fort on an island at (830,650): three domes with kalash tips, two orange flags, ramparts, gate, warm glow (far and small on purpose). Land y 540-1884 in parchment wash with scalloped hills and olive-gold tree groves. Janasthan camp at (560,1080): three terracotta tents, plum pennant, small fire. One gold dotted S-curve road of 46 dots from the hut (390,1500) through the camp (560,1080) across the shore into the sea to the island. New Panchavati hut at (240,1430), scale 0.8, lamp lit, tulsi pot, five trees behind. Ember (flame, 70 px, flickering) at the road start (390,1480). Round medallion of Surpanakha (r 130, gold rim with lotus-petal ring, calm to stern, eyes on the sea) at (190,700). Cream tags with madder border, Palatino bold 54 px: Panchavati (240,1560), Janasthan (560,1190), Lanka (830,800). Title plaque y 256-386: 'Gussa kitni door?'. Caption tablet y 124-236 already showing the first chunk of the line. ALPHAMIND mark at y 84. Ornamental border on top. On 'door' the ember leaves the hut and runs the road in about 1.5 s, landing on the fort glow just before the cut.",
+  "world": "Reusable Epic Miniature world: concepts.md, section 'Epic miniature world' (W1 rules, W2 grid and lanes, W3 palettes, W4 border, W5 character sheet, W6 backdrop kit, W7 type, W8 motion, W11 story safety). Palette names used below: haze-gold (day), copper-rose (dusk), indigo-lamp (night), parchment (maps).",
+  "grid": {
+    "mark_y": 84,
+    "caption_tablet_y": [124, 236],
+    "plaque_slot_y": [256, 386],
+    "stage_y": [420, 1600],
+    "no_faces_or_text_below_y": 1600,
+    "lanes": {"front": {"feet_y": 1590, "h": 860, "surp_h": 895}, "mid": {"feet_y": 1470, "h": 700}, "back": {"feet_y": 1350, "h": 560}, "far": {"feet_y": 1260, "h": 440}, "closeup": "half-length, head centre y 800, h about 1150 to 1230"},
+    "screen_direction": "Ram's world LEFT, Lanka and antagonists RIGHT; she enters from the right and flees right; journeys run left to right (bottom-left to top-right on the map)."
+  },
+  "lines": [
+    {
+      "i": 0,
+      "composition": "plan",
+      "hero": "THE PAINTED MAP at full size: hut bottom-left, Janasthan camp mid-way, golden fort on an island top-right, one gold dotted road, the ember at the hut, Surpanakha's medallion top-left",
+      "key_word": "door",
+      "card_text": ["Gussa kitni door?", "Panchavati", "Janasthan", "Lanka"],
+      "narrator": "No host on screen. Medallion Surpanakha: calm to stern, eyes move to the fort on 'door'. Ember flickers on the hut, then runs the road.",
+      "camera": "drift",
+      "palette": "parchment with a haze-gold heaven band",
+      "window": {"start_s": 0, "end_s": 2.796, "frames": 84},
+      "layers": ["heaven band: sky, sun with rays, swirl clouds, birds", "sea with wave strokes and Lanka island fort", "land wash, scalloped hills, tree groves", "Janasthan camp", "gold dotted road (46 dots)", "Panchavati hut v2 with lamp, tulsi, five trees", "ember", "medallion", "map tags", "title plaque", "caption tablet, mark, border"],
+      "cast": [{"who": "surp", "medallion": true, "cx": 190, "cy": 700, "r": 130, "mood": "calm", "mood2": "stern", "look": 0.8}],
+      "beats": [
+        {"t_s": "0.0", "what": "frame is complete and still readable; ember flickers, birds drift, sea waves slide"},
+        {"t_s": "1.1 to 2.6", "cue": "kitni door", "what": "ember leaves the hut and runs the road, lighting dots behind it; medallion eyes follow to the fort"},
+        {"t_s": "2.6", "what": "ember lands on the fort glow just before the cut; the cut has no dip on this line"}
+      ],
+      "new_to_build": [
+        "#8 Map v2: bird's-eye painted map, Lanka skyline fort, camp, hut v2, groves, sea, road of 46 dots.",
+        "#8 Medallion portrait (round frame, lotus-petal ring) using the upgraded Surpanakha head.",
+        "#9 Ember (flame, flicker, trail, glow).",
+        "#3 Place plaque (title mode) and map tags. #4 sky kit. #2 border and caption tablet."
+      ],
+      "score": 13
+    },
+    {
+      "i": 1,
+      "composition": "wide",
+      "hero": "Surpanakha walking in from the right to Ram, seated cross-legged at the hut, palm opening on the ask",
+      "key_word": "maangi",
+      "card_text": ["Panchavati"],
+      "narrator": "Ram (Vana tier): seated, breathes, looks up and turns to her, calm and gentle. Surpanakha: walks in slowly, dupatta trailing, mood smile then hopeful plead, right palm opens up toward Ram on 'maangi'.",
+      "camera": "push",
+      "palette": "haze-gold",
+      "window": {"start_s": 2.796, "end_s": 9.15, "frames": 190},
+      "layers": ["sky, sun (840,500), swirl clouds, birds", "far hills y 960-1010", "Godavari ribbon y 1000-1040", "far tree line", "haze band", "five great trees (two left, one centre-back, two right)", "ground with path, tufts, flowers", "hut v2 at x 250 (base y 1330) with plinth, lamp, water pot, bow rack with Ram's bow and quiver", "tulsi pot at x 640", "actors", "foreground trunks and grass tufts"],
+      "cast": [
+        {"who": "ram", "x": 440, "feet_y": 1470, "h": 700, "faces": "right", "pose": "sit-cross on a deerskin mat (x 330-560)", "mood": "calm", "look": 0.8, "note": "looks at her from 3.8 s"},
+        {"who": "surp", "x_from": 1220, "x_to": 800, "feet_y": 1590, "h": 895, "faces": "left", "gait": "walk speed 0.34", "pose": "stand then palm", "mood": "smile", "mood2": "plead", "moodT": 0.45}
+      ],
+      "beats": [
+        {"t_s": "0.1", "cue": "Pehla pada", "what": "plaque 'Panchavati' drops in (8 f), ember sits on node 1 (hut)"},
+        {"t_s": "0 to 2.0", "what": "calm establishing: Ram breathes, petals fall, birds, river shimmer, lamp flicker; camera starts a slow push to (560,1100)"},
+        {"t_s": "2.2 to 4.6", "cue": "Yahan Ravan ki behen Surpanakha", "what": "she walks in from the right edge to x 800 and stops; dupatta trails then settles"},
+        {"t_s": "4.4 to 5.4", "what": "her face moves from a soft smile to hopeful plead; Ram turns his head to her"},
+        {"t_s": "5.4 to 5.9", "cue": "maangi", "what": "right hand opens palm-up toward Ram; hold to the cut"}
+      ],
+      "new_to_build": [
+        "#5 actor drawing upgrade (Ram, Surpanakha full figures). #6 poses sit-cross, palm-up. #7 props deerskin mat, bow rack, bow, quiver, tulsi, diya, water pot.",
+        "#8 Hut v2 and the clearing (five trees, river, ground, path). #3 plaque with node track. #11 ambient loops (petals, birds, shimmer, lamp)."
+      ],
+      "score": 13
+    },
+    {
+      "i": 2,
+      "composition": "macro",
+      "hero": "Ram and Lakshman in two cusped-arch windows, half-length: Ram's gentle smile and hand on chest, Lakshman's folded hands and one head shake",
+      "key_word": "diya",
+      "card_text": [],
+      "narrator": "Ram: closed-mouth gentle smile, right hand on chest, eyes on her (off-frame right). Lakshman: hands folded, firm calm face, one slow head shake on 'diya'. Neither smug nor angry.",
+      "camera": "punch",
+      "palette": "haze-gold",
+      "window": {"start_s": 9.15, "end_s": 14.069, "frames": 148},
+      "layers": ["madder wall with 25% gold lattice (the page)", "two cusp-arch windows 468 px wide (x 52-520 and 560-1028, apex y 430, sill y 1600, cream-gold sill)", "inside left arch: hazed hut roof and sky (blur 6 px)", "inside right arch: hazed five trees and river line", "figures clipped to the arches", "caption tablet over the arch tops"],
+      "cast": [
+        {"who": "ram", "x": 286, "head_centre_y": 800, "h": 1160, "feet_y": 1776, "faces": "right 3/4", "pose": "chest", "mood": "calm", "mood2": "smile", "look": 0.9},
+        {"who": "lakshman", "x": 794, "head_centre_y": 800, "h": 1130, "feet_y": 1776, "faces": "right 3/4", "pose": "fold (namaste)", "mood": "calm", "mood2": "stern", "look": 0.8, "tilt": "head shake"}
+      ],
+      "beats": [
+        {"t_s": "0 to 1.0", "what": "settle: breath, blinks, haze drift behind the arches"},
+        {"t_s": "1.0", "cue": "muskurakar", "what": "Ram's smile arrives (0.5 s ease)"},
+        {"t_s": "2.0", "cue": "main shaadishuda hoon", "what": "Ram's right hand rises onto his chest"},
+        {"t_s": "2.9", "cue": "Lakshman ne", "what": "Lakshman's hands come together (namaste)"},
+        {"t_s": "3.5 to 4.6", "cue": "saaf mana kar diya", "what": "two slow head shakes, the second smaller, then rest; hold to the cut"}
+      ],
+      "new_to_build": [
+        "#8 arch window component (clip path, sill, wall lattice).",
+        "#5 half-length figure drawing: beads, sash, armlets, hands, jata cone, round bun, tilaks. #6 poses chest and namaste.",
+        "Tone: no smirk, no halo, no glow on Ram or Lakshman."
+      ],
+      "score": 13
+    },
+    {
+      "i": 3,
+      "composition": "wide",
+      "hero": "Surpanakha rushing in from the right, Lakshman stepping between, Sita stepping back by the hut, Ram turning an open palm to Lakshman",
+      "key_word": "sikhao",
+      "card_text": [],
+      "narrator": "Surpanakha: wind-up then lunge, stern to angry, open palm (not a claw), hand stays 260 px or more from anyone. Sita: steps back to the hut wall, hands folded, calm with a little concern. Lakshman: steps between, right palm out to stop her, nods at the end. Ram: turns his open palm to Lakshman on 'sikhao', calm.",
+      "camera": "drift",
+      "palette": "haze-gold",
+      "window": {"start_s": 14.069, "end_s": 18.932, "frames": 146},
+      "layers": ["same clearing as S1, hut at x 250", "camera drifts left to right (dx about +40) so parallax shows depth", "foreground trunk at the left edge only"],
+      "cast": [
+        {"who": "sita", "x_from": 270, "x_to": 215, "feet_y": 1470, "h": 690, "faces": "right", "pose": "stand then recoil then fold", "mood": "calm", "mood2": "alarm", "moodT": 0.35},
+        {"who": "ram", "x": 520, "feet_y": 1470, "h": 700, "faces": "right", "pose": "stand then palm toward Lakshman", "mood": "calm", "look": 0.8},
+        {"who": "lakshman", "x_from": 700, "x_to": 640, "feet_y": 1470, "h": 680, "faces": "right then nods", "pose": "stand with bow in left hand, right palm out", "mood": "stern", "note": "sword hilt only, never drawn"},
+        {"who": "surp", "x_from": 1010, "x_to": 800, "feet_y": 1590, "h": 895, "faces": "left", "pose": "stand then lunge (palm open, forward-down)", "mood": "stern", "mood2": "angry"}
+      ],
+      "beats": [
+        {"t_s": "0 to 0.8", "what": "tension: she stands at the right with a stern face; others calm; leaves stir"},
+        {"t_s": "0.8 to 1.4", "cue": "Gusse mein", "what": "wind-up: leans back 8 degrees, squash 0.92, brows tilt angry"},
+        {"t_s": "1.4 to 2.1", "cue": "Sita ki taraf jhapti", "what": "lunge from x 1010 to 800; dupatta streams behind"},
+        {"t_s": "1.5 to 2.3", "what": "Sita steps back to the hut wall, hands fold"},
+        {"t_s": "1.7 to 2.4", "what": "Lakshman strides between, right palm out"},
+        {"t_s": "3.0 to 4.2", "cue": "ise sabak sikhao", "what": "Ram turns his open palm toward Lakshman and holds it"},
+        {"t_s": "4.2", "what": "Lakshman nods once"}
+      ],
+      "new_to_build": [
+        "#6 lunge with open palm and head up; stop-palm; bow-hold. #5 dupatta cloth.",
+        "No new scene: reuse the clearing from S1 with a new camera. No finger points at Sita (story rule)."
+      ],
+      "score": 13
+    },
+    {
+      "i": 4,
+      "composition": "transform",
+      "hero": "Surpanakha alarmed, a sword-arc flash at the left frame edge (nothing shown), leaves falling, then she runs right into the trees with a hand at her cheek",
+      "key_word": "bhaagi",
+      "card_text": [],
+      "narrator": "Surpanakha: alarm, then hurt on the flash; hand to cheek; runs right with hair and dupatta streaming; the forest takes her. Dignified, no wound, no blood.",
+      "camera": "push",
+      "palette": "haze-gold",
+      "window": {"start_s": 18.932, "end_s": 23.547, "frames": 138},
+      "layers": ["camera on the forest half of the clearing; hut only a sliver at the far left", "five trees thicker at the right, light gap between trunks", "two foreground trunks at x 760 and x 940 (depth 1.25) that hide her as she goes", "flash layer on the LEFT edge only (screen blend)"],
+      "cast": [
+        {"who": "surp", "x_from": 620, "x_to": 1180, "feet_y_from": 1560, "feet_y_to": 1440, "h_from": 895, "h_to": 600, "faces": "left then right", "pose": "stand then face (hand to cheek) then run", "gait": "run speed 0.5", "mood": "alarm", "mood2": "hurt"}
+      ],
+      "beats": [
+        {"t_s": "0 to 1.6", "what": "she stands at x 620 facing left toward the hut (off-frame), eyes wide, hair stirring, leaves still"},
+        {"t_s": "1.6 to 1.9", "cue": "kaat diye", "what": "gold-white arc at the left edge (x 0-260, y 900-1200) with glow, 6 f; camera shake 8 px decaying over 0.5 s; 12 leaves fall"},
+        {"t_s": "2.0", "what": "head turns, hurt face, hand rises to her cheek"},
+        {"t_s": "2.3 to 4.2", "cue": "chillati hui jungle mein bhaagi", "what": "she turns and runs right, shrinking, passing behind the two foreground trunks, gone into the trees"},
+        {"t_s": "4.2 to 4.6", "what": "empty forest, leaves still falling, then the cut"}
+      ],
+      "new_to_build": [
+        "#6 run pose with hand-to-cheek, flying dupatta and hair. #10 flash arc layer (reuse Glow). #11 falling leaves.",
+        "Direction is new: hut left, she flees right. Optional sound: swish on the flash (flag not decided here)."
+      ],
+      "score": 12
+    },
+    {
+      "i": 5,
+      "composition": "diagram",
+      "hero": "Janasthan camp at dusk: Khara seated on a boulder, fourteen plain figures in one row that rise one by one and march left",
+      "key_word": "bheje",
+      "card_text": ["Janasthan", "Khara"],
+      "narrator": "Khara (faceless silhouette): still, lifts one hand on 'bheje'. The band stands in the back. The fourteen: crouched in a row, rise with a 0.07 s stagger, then march left.",
+      "camera": "push",
+      "palette": "copper-rose",
+      "window": {"start_s": 23.547, "end_s": 30.202, "frames": 200},
+      "layers": ["dusk sky, big low sun at (260,980) r 150 with large soft glow, swirl clouds", "far hills y 930-1000", "far registers (a few silhouettes, hazed)", "three tents base y 1200 with plum pennants (rippling)", "Khara's boulder at (760,1330)", "three band silhouettes at x 560, 640, 900 (back lane, h 330)", "the fourteen in a single row, feet y 1590, h 250, spacing 68 px from x 90 to 970", "dust motes drifting left, small fire, birds"],
+      "cast": [
+        {"who": "khara", "kind": "sil sit, x1.7", "x": 760, "feet_y": 1330, "note": "spiked conical helmet, long spear across lap, faceless"},
+        {"who": "band", "kind": "sil stand with spear", "count": 3},
+        {"who": "fourteen", "kind": "sil crouch then stand then march", "count": 14}
+      ],
+      "beats": [
+        {"t_s": "0.1", "cue": "Doosra pada", "what": "plaque 'Janasthan' drops; ember hops from node 1 to node 2 (0.35 s arc)"},
+        {"t_s": "0 to 1.8", "what": "camp establishing; banners ripple, dust drifts, fire flickers"},
+        {"t_s": "2.0", "cue": "Khara", "what": "name tag 'Khara' hangs above the boulder figure; camera pushes slowly toward him"},
+        {"t_s": "4.6", "cue": "Usne", "what": "Khara lifts one hand"},
+        {"t_s": "4.9 to 5.9", "cue": "chaudah", "what": "the fourteen rise one by one, left to right, 0.07 s apart (exactly 14, visible)"},
+        {"t_s": "6.0 to 6.65", "cue": "bheje", "what": "the row starts to march left, spear tips in rhythm"}
+      ],
+      "new_to_build": [
+        "#8 Camp scene. #10 silhouette kit v2 (crouch-to-rise, march, large Khara with helmet). #7 pennant pole, spear. #3 name tag and plaque. #11 dust, banners, fire.",
+        "Silhouettes only: no faces, no grotesque shapes."
+      ],
+      "score": 13
+    },
+    {
+      "i": 6,
+      "composition": "transform",
+      "hero": "Ram's arrows cross the plain, the fourteen go down with arrows standing in the ground, a dense army rises in five registers, Khara and Dushan go down",
+      "key_word": "gaye",
+      "card_text": ["Khara", "Dushan"],
+      "narrator": "Silhouettes only, no faces. The fourteen fall as an arrow passes each. The army rises with a stagger. Khara and Dushan (large) drop and lie still. No blood.",
+      "camera": "punch",
+      "palette": "copper-rose (deeper dusk)",
+      "window": {"start_s": 30.202, "end_s": 38.773, "frames": 257},
+      "layers": ["same plain as S5 but pulled back: horizon y 1060 (higher), no tents", "five army registers at y 1100-1450, lighter toward the back by the haze rule, spears and plum pennants", "the fourteen in the front row (as S5) at y 1590", "Khara on the boulder at right (x 780) and Dushan standing at x 560 (both x1.7)", "arrow volley layer from the left edge (screen blend)", "foreground ground texture"],
+      "cast": [
+        {"who": "fourteen", "kind": "sil stand then fallen (rot 84 deg, sink 30 px, o 0.85)", "count": 14},
+        {"who": "army", "kind": "five registers of sil", "note": "one crowd shape, not counted"},
+        {"who": "khara", "kind": "sil sit x1.7", "x": 780},
+        {"who": "dushan", "kind": "sil stand x1.7 with mace", "x": 560}
+      ],
+      "beats": [
+        {"t_s": "0 to 1.4", "what": "the fourteen stand in the front row; army absent; dusk deeper"},
+        {"t_s": "1.5 to 3.2", "cue": "Ram ke teeron se", "what": "nine feathered arrows cross from the left edge (0.04 s apart, 0.5 s flight); each figure drops as an arrow passes it (stagger 0.07 s); each arrow ends planted upright beside its figure"},
+        {"t_s": "3.6 to 6.0", "cue": "phir chaudah hazaar ki sena aayi", "what": "army rises behind in five registers from the right, back rows last; camera drifts right"},
+        {"t_s": "6.3 to 6.9", "cue": "Khara aur Dushan", "what": "name tags appear above the two large silhouettes"},
+        {"t_s": "6.4 to 7.9", "cue": "bhi maare gaye", "what": "both drop with a squash-fall and lie still; tags drop with them (no fade)"},
+        {"t_s": "7.9 to 8.57", "what": "quiet field, dust, the last arrow wobble settles"}
+      ],
+      "new_to_build": [
+        "#10 fallen variant, army registers, arrow volley with feathered flights, planted arrows. #3 name tags.",
+        "Cut order if timing is tight: drop the planted-arrow detail first, then the registers from five to three. If fix 1 is not in the audio, drop the Khara and Dushan beat."
+      ],
+      "score": 12
+    },
+    {
+      "i": 7,
+      "composition": "wide",
+      "hero": "Ravan's golden night court in Lanka: Ravan on the makara throne, Surpanakha speaking at the left, ministers turning to her",
+      "key_word": "sunayi",
+      "card_text": ["Lanka"],
+      "narrator": "Surpanakha: stands tall facing right, one hand raised palm-up, mood plead then hurt, speaks. Ravan: still body, eyes follow her, brows slowly lower (stern to a little angry). Ministers: heads turn to her one after the other.",
+      "camera": "push",
+      "palette": "indigo-lamp",
+      "window": {"start_s": 38.773, "end_s": 43.205, "frames": 133},
+      "layers": ["night sky seen through windows, moon (700,640) r 52, stars", "plum back wall with gold lotus frieze y 420-470", "large cusp-arch window x 480-920, y 520-1150 showing Lanka's golden domes at night; smaller window x 70-300 with swirl clouds", "columns with lotus capitals at x 330 and 1010", "three hanging lamps x 200, 540, 880 (flicker, 2 degree swing)", "dais with three steps, makara throne x 540-860, gold chhatra with fringe (top y 480)", "chequer floor in perspective, red carpet with gold border", "actors in lanes", "foreground column pair at depth 1.25"],
+      "cast": [
+        {"who": "ravan", "x": 745, "seat_y": 1400, "h": 880, "faces": "left", "pose": "sit", "mood": "stern", "mood2": "angry", "moodT": 0.5, "note": "one head, ten-spire crown"},
+        {"who": "minister", "x": 470, "feet_y": 1470, "h": 700, "faces": "left", "mood": "calm", "note": "plum turban, turns to her"},
+        {"who": "minister", "x": 985, "feet_y": 1470, "h": 700, "faces": "left", "mood": "stern", "note": "elder with white beard"},
+        {"who": "surp", "x": 215, "feet_y": 1590, "h": 895, "faces": "right", "pose": "speak (palm up)", "mood": "plead", "mood2": "hurt", "talk": "on"}
+      ],
+      "beats": [
+        {"t_s": "0.1", "cue": "Teesra pada: Lanka", "what": "plaque 'Lanka' drops; ember hops from node 2 to node 3"},
+        {"t_s": "0 to 1.0", "what": "lamps sway and flicker, moon and stars, window skyline glows"},
+        {"t_s": "1.0 to 1.8", "cue": "jahan Ravan uska bhai tha", "what": "camera pushes slowly toward the throne; Ravan stays still, eyes on her"},
+        {"t_s": "2.0", "cue": "Wahan Surpanakha ne", "what": "she raises one hand palm-up and speaks"},
+        {"t_s": "3.0 to 3.6", "cue": "darbaar mein apni haalat", "what": "the left minister turns his head to her, then the right one"},
+        {"t_s": "3.4 to 4.4", "cue": "sunayi", "what": "Ravan's brows lower; hold to the cut"}
+      ],
+      "new_to_build": [
+        "#8 Court scene (windows, columns, lamps, dais, makara throne, chhatra, carpet) and the Lanka skyline. #7 props chhatra, makara throne, hanging lamp.",
+        "#5 Ravan (ten-spire crown, shoulder guards) and minister turban variants."
+      ],
+      "score": 13
+    },
+    {
+      "i": 8,
+      "composition": "plan",
+      "hero": "the painted map again (the road lights from hut to Lanka, medallion turns sad), then a single arched window rises and holds a half-length, dignified Surpanakha",
+      "key_word": "chukayi",
+      "card_text": ["Mere hisaab se"],
+      "narrator": "Medallion: calm to sad. Then portrait: hands folded low, eyes on the far fort, one slow blink, slow breath, head level. Sad, dignified, never mocked.",
+      "camera": "drift",
+      "palette": "parchment then copper-rose inside the arch",
+      "window": {"start_s": 43.205, "end_s": 49.075, "frames": 176},
+      "layers": ["same map as S0 (road dots start dim)", "plaque slot (empty until the window rises)", "arch window 600 px wide (x 240-840, apex y 430, sill y 1600) rising from the bottom over 12 frames, map dims 30% behind it", "inside the arch: hazed road receding to the far golden fort with a faint ember glow, copper-rose sky", "figure clipped to the arch", "hut and its lamp stay visible at the left of the arch"],
+      "cast": [
+        {"who": "surp", "medallion": true, "cx": 190, "cy": 700, "r": 130, "mood": "stern", "mood2": "sad"},
+        {"who": "surp", "x": 540, "head_centre_y": 800, "h": 1160, "feet_y": 1776, "faces": "right 3/4, eyes up toward the fort", "pose": "fold (hands low)", "mood": "sad", "note": "dupatta falls still, no tears, no hand on the face"}
+      ],
+      "beats": [
+        {"t_s": "0 to 2.4", "cue": "Kutiya se Lanka tak, gussa bahut door gaya", "what": "ember runs hut to Lanka lighting the dots; the glow stays lit afterward"},
+        {"t_s": "2.2 to 2.7", "what": "medallion mood moves from stern to sad; fort glow holds"},
+        {"t_s": "2.8 to 3.2", "cue": "Mere hisaab se", "what": "the arch window rises (12 f ease-out); plaque 'Mere hisaab se' drops (opinion marker); the hut lamp dims to 40% (the effect)"},
+        {"t_s": "3.2 to 5.87", "cue": "keemat usne khud chukayi", "what": "portrait holds; slow blink at 4.2 s; slow camera push 1.0 to 1.04; hold on 'chukayi'"}
+      ],
+      "new_to_build": [
+        "Reuse #8 Map v2 in state 'end'. #8 arch window as a single 600 px panel. #9 ember run with lit dots. #12 rising window instead of a dip.",
+        "#5 Surpanakha half-length drawing with the sad mood. The opinion is marked by the plaque text (PRINCIPLES 6)."
+      ],
+      "score": 13
+    },
+    {
+      "i": 9,
+      "composition": "big-word",
+      "hero": "the Panchavati hut at dusk, lamp lit, five tree silhouettes, low sun, birds going home, behind the shared EndCard",
+      "key_word": "behtar",
+      "card_text": [],
+      "narrator": "No people. The lamp flickers, birds cross the low sun, a flag or leaf stirs. The shared EndCard supplies Subscribe and the tag line.",
+      "camera": "none",
+      "palette": "copper-rose",
+      "window": {"start_s": 49.075, "end_s": 52.544, "frames": 104},
+      "layers": ["dusk sky with large low sun at (700,1180) r 170 and glow", "five tree silhouettes at both sides", "ground and path in the lower 800 px (y 1100-1880)", "hut v2 at x 380, base y 1620, scale 1.25 (roof top about y 1105), lamp lit, tulsi and a second diya at x 700", "birds, haze", "keep y 560-1080 clear for the shared EndCard block"],
+      "cast": [],
+      "beats": [
+        {"t_s": "0", "what": "picture is complete; shared EndCard overlay is the pipeline's, not drawn here"},
+        {"t_s": "0.5 to 3.0", "what": "five birds cross the sun; lamp flicker; haze drifts"}
+      ],
+      "new_to_build": [
+        "Reuse #8 Hut v2 and clearing parts in the dusk palette. #11 ambient birds.",
+        "Shared EndCard (studio/src/visuals.tsx, EndCard): no change and no bespoke Subscribe layout (owner rule 2026-11-02)."
+      ],
+      "score": 11
+    }
+  ]
+}

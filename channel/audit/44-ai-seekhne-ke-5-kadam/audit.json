@@ -1,0 +1,70 @@
+{
+ "id": "44-ai-seekhne-ke-5-kadam",
+ "video": "/Users/nikhilkumar/Projects/AplhaMinds/channel/out/week08/44 - 3 Cheezein v1.mp4",
+ "audited_at": "2026-11-10 18:46:59",
+ "render_mtime": 1794316487.1612349,
+ "facts": {
+  "duration": 21.33,
+  "lufs": -16.5,
+  "true_peak": -4.3,
+  "closing_chars_per_s": 16.13,
+  "median_chars_per_s": 14.56,
+  "features": {
+   "frame0": true
+  },
+  "frame0_fill": 0.298,
+  "line0_fill": 0.302,
+  "pop_scan": {
+   "events": 9,
+   "unexplained": 2,
+   "last_frame_jump": false
+  }
+ },
+ "sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/44-ai-seekhne-ke-5-kadam/sheet.jpg",
+ "beats_sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/44-ai-seekhne-ke-5-kadam/beats.jpg",
+ "nudges": 0,
+ "frame_review": "done",
+ "verdict": "PASS",
+ "issues": [
+  {
+   "severity": "warn",
+   "check": "delivery",
+   "fix": "copy",
+   "time": null,
+   "line": null,
+   "message": "Not in /Users/nikhilkumar/Movies/AlphaMind - Shorts/ready or /uploaded. Rule 5: every finished video goes to ready/, and moves to uploaded/ once it is on YouTube and Instagram."
+  },
+  {
+   "severity": "warn",
+   "check": "frame0",
+   "fix": "voice",
+   "time": 0.0,
+   "line": 0,
+   "message": "features.frame0 is on but line 0 starts at 0.35s (lead-in 0.35s). First caption and voice should start by 0.3 s."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 11.566667,
+   "line": null,
+   "message": "Unexplained sudden change at 11.57-11.57s (change 2.6, 9.2x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 44-ai-seekhne-ke-5-kadam`. Auditor: judged intended. 11.57s = \"?\" / seesaw card beat landing at caption change; 12.70s = the scripted tile swap. Frames checked by eye, no ghost, no jitter. Auditor frame check: caption page flip (\"Teesri:\" to \"tools ki tulna,\" at 11.57; \"tools ki tulna,\" to \"kaun sabse acha.\" at 12.70). Judged false flag, not a glitch."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 12.7,
+   "line": null,
+   "message": "Unexplained sudden change at 12.70-12.70s (change 2.5, 7.0x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 44-ai-seekhne-ke-5-kadam`. Auditor: judged intended. 11.57s = \"?\" / seesaw card beat landing at caption change; 12.70s = the scripted tile swap. Frames checked by eye, no ghost, no jitter. Auditor frame check: caption page flip (\"Teesri:\" to \"tools ki tulna,\" at 11.57; \"tools ki tulna,\" to \"kaun sabse acha.\" at 12.70). Judged false flag, not a glitch."
+  },
+  {
+   "severity": "warn",
+   "check": "frame-review",
+   "fix": "card",
+   "time": 12.6,
+   "line": 4,
+   "message": "Mid-swap the two blank tiles overlap each other and the red '?' for a moment. Brief and part of the gag; ideal: keep '?' clear of the tiles. Optional."
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "id": "13-wed-ten-biz",
+ "video": "/Users/nikhilkumar/Projects/AplhaMinds/channel/out/week03/13 - Ek Bada Ya Kai Chhote v3.mp4",
+ "audited_at": "2026-11-02 13:49:43",
+ "render_mtime": 1793414605.8417032,
+ "facts": {
+  "duration": 29.57,
+  "lufs": -16.0,
+  "true_peak": -4.2,
+  "closing_chars_per_s": 15.67,
+  "median_chars_per_s": 13.78,
+  "features": {},
+  "frame0_fill": 0.33,
+  "line0_fill": 0.629,
+  "pop_scan": {
+   "events": 14,
+   "unexplained": 6,
+   "last_frame_jump": false
+  }
+ },
+ "sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/13-wed-ten-biz/sheet.jpg",
+ "beats_sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/13-wed-ten-biz/beats.jpg",
+ "nudges": 2,
+ "frame_review": "done",
+ "verdict": "PASS",
+ "issues": [
+  {
+   "severity": "warn",
+   "check": "cover",
+   "fix": "script",
+   "time": 0.0,
+   "line": 0,
+   "message": "features.frame0 is off. New videos set `\"features\": {\"frame0\": true}` so frame 0 shows the premise as the Instagram cover (PRINCIPLES 16)."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 6.1,
+   "line": null,
+   "message": "Unexplained sudden change at 6.10-6.10s (change 2.9, 13.0x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 13-wed-ten-biz`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 8.166667,
+   "line": null,
+   "message": "Unexplained sudden change at 8.17-8.17s (change 3.3, 5.8x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 13-wed-ten-biz`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 9.1,
+   "line": null,
+   "message": "Unexplained sudden change at 9.10-9.10s (change 2.6, 10.3x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 13-wed-ten-biz`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 9.766667,
+   "line": null,
+   "message": "Unexplained sudden change at 9.77-9.77s (change 2.6, 9.6x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 13-wed-ten-biz`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 11.4,
+   "line": null,
+   "message": "Unexplained sudden change at 11.40-11.40s (change 3.2, 13.1x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 13-wed-ten-biz`."
+  },
+  {
+   "severity": "warn",
+   "check": "pop-scan",
+   "fix": "render",
+   "time": 16.066667,
+   "line": null,
+   "message": "Unexplained sudden change at 16.07-16.07s (change 2.5, 6.9x local median) that is not a scene change or a card pop. Look at the frames around it: re-pop, cross-fade ghost or jitter. Run `python3 channel/tools/pop_scan.py <video> --id 13-wed-ten-biz`."
+  }
+ ]
+}

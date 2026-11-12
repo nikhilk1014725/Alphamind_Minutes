@@ -1,0 +1,70 @@
+{
+  "id": "38-chhath-usha-arghya",
+  "video": "/Users/nikhilkumar/Projects/AplhaMinds/channel/out/week08/38 - Chhath din 4 arghya se pehle aur baad v2.mp4",
+  "audited_at": "2026-11-10 10:56:37",
+  "render_mtime": 1794288340.6764684,
+  "facts": {
+    "duration": 27.61,
+    "lufs": -16.6,
+    "true_peak": -4.2,
+    "closing_chars_per_s": 17.21,
+    "median_chars_per_s": 14.75,
+    "features": {
+      "frame0": true
+    },
+    "frame0_fill": 0.712,
+    "line0_fill": 0.715,
+    "pop_scan": {
+      "events": 7,
+      "unexplained": 0,
+      "last_frame_jump": false
+    }
+  },
+  "sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/38-chhath-usha-arghya/sheet.jpg",
+  "beats_sheet": "/Users/nikhilkumar/Projects/AplhaMinds/channel/audit/38-chhath-usha-arghya/beats.jpg",
+  "nudges": 0,
+  "frame_review": "done",
+  "verdict": "PASS",
+  "issues": [
+    {
+      "severity": "warn",
+      "check": "delivery",
+      "fix": "copy",
+      "time": null,
+      "line": null,
+      "message": "Not in /Users/nikhilkumar/Movies/AlphaMind - Shorts/ready or /uploaded. Rule 5: every finished video goes to ready/, and moves to uploaded/ once it is on YouTube and Instagram."
+    },
+    {
+      "severity": "warn",
+      "check": "frame0",
+      "fix": "voice",
+      "time": 0.0,
+      "line": 0,
+      "message": "features.frame0 is on but line 0 starts at 0.35s (lead-in 0.35s). First caption and voice should start by 0.3 s."
+    },
+    {
+      "severity": "warn",
+      "check": "fact",
+      "fix": "card",
+      "time": "about 17-21 s",
+      "line": 3,
+      "message": "Parana card shows a plate of fruit; facts field names no food. Visual only; consider a plain plate or add a facts note."
+    },
+    {
+      "severity": "warn",
+      "check": "fact",
+      "fix": "none",
+      "time": null,
+      "line": 5,
+      "message": "Date Monday 16 Nov 2026 comes from an owner-supplied list, not an official page. Not a blocker."
+    },
+    {
+      "severity": "warn",
+      "check": "thumbnail",
+      "fix": "thumbnail",
+      "time": null,
+      "line": null,
+      "message": "Thumbnail (paused rule): AlphaMind Minutes watermark sits over the woman and the fruit basket at the bottom, and the middle is a large empty dark gap."
+    }
+  ]
+}

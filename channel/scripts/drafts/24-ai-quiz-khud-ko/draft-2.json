@@ -1,0 +1,69 @@
+{
+ "id": "24-ai-quiz-khud-ko",
+ "draft": 2,
+ "angle": "myth vs true",
+ "hook_type": "question",
+ "hook_alt": [
+  "Jawab maangna padhai nahi hai.",
+  "Isse sach mein kya aata hai, AI se khud ko parakhwaiye."
+ ],
+ "title": "AI Se Jawab Nahi, Sawaal Maangiye",
+ "topic": "ai",
+ "goal": "none",
+ "cta": "",
+ "idea": "AI se jawab maangne ki jagah AI se sawaal maangna: khud ko quiz karwana (research-2026-11-01 C, idea R8, bank #8, our words)",
+ "facts": "No numbers. Opinion, worded as 'aksar' (often). Idea from research-2026-11-01 section C, ideas/research R8, bank #8 and H49 (our words). Scenes and examples are made-up everyday ones, not real cases. Not verified against any outside study.",
+ "features": {
+  "frame0": true
+ },
+ "lines": [
+  {
+   "say": "क्या AI से जवाब माँगना ही पढ़ाई है?",
+   "cap": "Kya AI se jawab maangna hi padhai hai?",
+   "visual": "A student holding a phone with a finished AI answer on screen, a big question mark over the notes.",
+   "beat_word": "padhai"
+  },
+  {
+   "say": "मान लेते हैं: जवाब मिल गया, मतलब सीख लिया।",
+   "cap": "Maan lete hain: jawab mil gaya, matlab seekh liya.",
+   "visual": "A card labelled Mitha (myth) with a tick on an answer sheet, drawn slightly faded.",
+   "beat_word": "jawab"
+  },
+  {
+   "say": "सच: जवाब पढ़ना और जवाब निकालना, दो अलग काम हैं।",
+   "cap": "Sach: jawab padhna aur jawab nikalna, do alag kaam hain.",
+   "visual": "Two paths side by side: one a student reading a page, the other writing from memory on a blank sheet.",
+   "beat_word": "alag"
+  },
+  {
+   "say": "अक्सर खुद जवाब निकालने से ही चीज़ याद रहती है।",
+   "cap": "Aksar khud jawab nikalne se hi cheez yaad rehti hai.",
+   "visual": "A student writing an answer from memory, a small glowing bulb above the page.",
+   "beat_word": "khud"
+  },
+  {
+   "say": "इसलिए AI को एग्ज़ामिनर बनाइए, जवाब देने वाला नहीं।",
+   "cap": "Isliye AI ko examiner banaiye, jawab dene wala nahi.",
+   "visual": "Bolt the robot wearing a small examiner badge, holding a clipboard of questions.",
+   "beat_word": "examiner"
+  },
+  {
+   "say": "बस बोलना है: मुझसे एक-एक करके सवाल पूछो।",
+   "cap": "Bas bolna hai: mujhse ek ek karke sawaal poochho.",
+   "visual": "A chat bubble from the student reading the one line prompt, Bolt answering with a single question card.",
+   "beat_word": "sawaal"
+  },
+  {
+   "say": "ग़लत जवाब पर AI से बस इतना पूछिए: कहाँ चूक हुई?",
+   "cap": "Galat jawab par AI se bas itna poochiye: kahan chook hui?",
+   "visual": "A wrong answer crossed softly on the page, Bolt pointing at the exact step with a pen.",
+   "beat_word": "chook"
+  },
+  {
+   "say": "रोज़ एक मिनट। कल से बेहतर।",
+   "cap": "Roz 1 minute. Kal se behtar.",
+   "visual": "End card.",
+   "beat_word": "Kal"
+  }
+ ]
+}

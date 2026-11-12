@@ -1,0 +1,69 @@
+{
+  "id": "37-chhath-sandhya-arghya",
+  "draft": 1,
+  "angle": "everyday scene",
+  "hook_type": "question",
+  "hook_alt": [
+    "Chhath ka teesra din shaam ka hai, doobte suraj ke saath.",
+    "Teesre din ka arghya: ek tareekh, ek ghat, ek suraj."
+  ],
+  "title": "15 November: Chhath ka teesra din, doobte suraj ko arghya",
+  "topic": "wisdom",
+  "goal": "none",
+  "cta": "",
+  "idea": "Owner topic 2026-11-03 (Chhath Day 3, Sandhya Arghya), research 2026-11-03 row 1. Angle: a dusk ghat scene first, then the facts.",
+  "facts": "Owner-supplied list (source not named; not verified from an official page): Day 3 Sandhya Arghya, Sunday 15 November 2026: the main festival day; offerings are made to the setting sun at river ghats. Sahapedia (https://www.sahapedia.org/chhath-puja, read 2026-11-03) does NOT describe day 3 and does not name Sandhya Arghya, so it is not a source for any line. Numbers used: 3 (day 3), 15 and 2026 (date from the owner list). 'Shaam' (evening) is our word for the setting-sun time. Opinion wording only ('aksar', 'manyata hai'). No origin story, no health claim about the fast, no quote, no verse, no other number. Pictures are visual only; family figures are made-up everyday examples, not real people.",
+  "features": {
+    "frame0": true
+  },
+  "lines": [
+    {
+      "say": "घाट पर सब एक ही तरफ़ क्यों देख रहे हैं?",
+      "cap": "Ghat par sab ek hi taraf kyun dekh rahe hain?",
+      "visual": "Frame 0 premise: wide dusk river; a row of small figures on stone ghat steps, all faces turned to a sun half-sunk on the water line; bamboo soop on the lowest step. Text: Sab ek taraf?",
+      "beat_word": "taraf"
+    },
+    {
+      "say": "यह छठ का तीसरा दिन है, संध्या अर्घ्य।",
+      "cap": "Yeh Chhath ka teesra din hai, Sandhya Arghya.",
+      "visual": "A tile 'Din 3' rises from the water; a family walks down the ghat steps with a brass pot. Text: Din 3, Sandhya Arghya.",
+      "beat_word": "teesra"
+    },
+    {
+      "say": "दिन है पंद्रह नवंबर, दो हज़ार छब्बीस, रविवार: छठ का मुख्य दिन।",
+      "cap": "Din hai 15 November 2026, Sunday: Chhath ka main din.",
+      "visual": "Calendar page; 15 circled in gold; Sunday tag beside it; a small sun sits on the date. Text: 15 Nov, Sunday.",
+      "beat_word": "main"
+    },
+    {
+      "say": "अर्घ्य नदी के घाट पर, डूबते सूरज को दिया जाता है।",
+      "cap": "Arghya nadi ke ghat par, doobte suraj ko diya jaata hai.",
+      "visual": "Overhead river ghat: stone steps down to the water; one figure lifts a brass pot toward the sinking sun; ripple on the beat.",
+      "beat_word": "doobte"
+    },
+    {
+      "say": "शाम का यह दृश्य: पानी, सीढ़ियाँ और एक ही सूरज।",
+      "cap": "Shaam ka yeh drishya: paani, seedhiyan, aur ek hi suraj.",
+      "visual": "Wide shot: water, steps and one sun; figures small and still; the sun slides down to the water line. Text: Ek suraj.",
+      "beat_word": "suraj"
+    },
+    {
+      "say": "कैलेंडर में अभी लिख लीजिए।",
+      "cap": "Calendar mein abhi likh lijiye.",
+      "visual": "A hand ticks 15 on a paper calendar; the tick glows; no other text.",
+      "beat_word": "likh"
+    },
+    {
+      "say": "छठ का तीसरा दिन: ढलते सूरज को, घाट पर, शाम को।",
+      "cap": "Chhath ka teesra din: dhalte suraj ko, ghat par, shaam ko.",
+      "visual": "Three stacked tiles: Din 3, 15 Nov, Shaam; sun half-sunk on the water; soop on the steps. Text: Din 3 / 15 Nov / Shaam.",
+      "beat_word": "shaam"
+    },
+    {
+      "say": "रोज़ एक मिनट। कल से बेहतर।",
+      "cap": "Roz 1 minute. Kal se behtar.",
+      "visual": "The three tiles fade; shared end card on top, unchanged.",
+      "beat_word": "behtar"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{"id":"22-cv-raman","draft":3,"angle":"three small steps Raman took (looked, doubted, wrote)","hook_type":"claim",
+ "hook_alt":["Ek chhota shak samundar ka rang kaise samjha gaya?","Teen kadam mein jaaniye, Raman ne samundar ka rang kaise pakda."],
+ "title":"Samundar Ka Rang: C. V. Raman Ke 3 Kadam, 1921","topic":"heroes",
+ "goal":"none","cta":"",
+ "idea":"Raman's 1921 voyage told as three small steps: looked, doubted, wrote (research-2026-11-01 row 2, week06 slot 22); our own words.",
+ "facts":"Born 7 Nov 1888, Tiruchirappalli (nobelprize.org biography https://www.nobelprize.org/prizes/physics/1930/raman/biographical/). 1921: return voyage London to Bombay on SS Narkunda, about 15 days, through the Mediterranean; he did not accept that the sea's blue is only the sky's reflection; sent a note to Nature when the ship reached Bombay; later showed the colour comes from sunlight scattered by water molecules (ACS landmark https://www.acs.org/education/whatischemistry/landmarks/ramaneffect.html ; ISTI gov portal https://indiascienceandtechnology.gov.in/listingpage/remembering-asias-1st-nobel-laureate-who-explained-why-sea-looks-blue). Raman Effect 1928; Nobel Prize in Physics 1930 (nobelprize.org; ISTI portal). Facts as read by the manager in the brief; the scripter did not re-open the pages. The three steps are our framing of these facts, not Raman's words. 'anu' = molecules. No face of Raman is drawn.",
+ "lines":[
+  {"say":"समुंदर का नीला रंग एक छोटे शक से समझा गया।","cap":"Samundar ka neela rang ek chhote shak se samjha gaya.","visual":"A deep blue sea with one small question mark floating above the waves.","beat_word":"shak"},
+  {"say":"1921 में लंदन से बॉम्बे का जहाज़, उस पर सी. वी. रमन।","cap":"1921 mein London se Bombay ka jahaz, uspar C. V. Raman.","visual":"A map line from London to Bombay with a small steamship on it; a figure from behind on deck, no face.","beat_word":"jahaz"},
+  {"say":"पहला: उन्होंने मेडिटरेनियन के नीले पानी को ग़ौर से देखा।","cap":"Pehla: unhone Mediterranean ke neele paani ko gaur se dekha.","visual":"Tag 'Pehla'; the figure leans at the rail looking down at deep blue water, a magnifier icon over the waves.","beat_word":"dekha"},
+  {"say":"दूसरा: सिर्फ़ आसमान की परछाईं वाली बात नहीं मानी।","cap":"Doosra: sirf aasman ki parchhai wali baat nahi maani.","visual":"Tag 'Doosra'; a drawing of the sky mirrored on the sea gets crossed out.","beat_word":"maani"},
+  {"say":"तीसरा: बॉम्बे पहुँचते ही नेचर जर्नल को नोट भेजा।","cap":"Teesra: Bombay pahunchte hi Nature journal ko note bheja.","visual":"Tag 'Teesra'; an envelope marked 'Nature' leaves the docked ship at Bombay.","beat_word":"bheja"},
+  {"say":"बाद में उन्होंने दिखाया, पानी के अणु धूप को बिखेरते हैं।","cap":"Baad mein unhone dikhaya, paani ke anu dhoop ko bikherte hain.","visual":"A sunbeam enters the water; tiny dots labelled 'anu' bounce the light out in many directions.","beat_word":"bikherte"},
+  {"say":"वही बिखरी रोशनी हमें नीली दिखती है।","cap":"Wahi bikhri roshni humein neeli dikhti hai.","visual":"A viewer on the shore, seen from behind, looks at a sea glowing blue from inside.","beat_word":"neeli"},
+  {"say":"रोज़ एक मिनट। कल से बेहतर।","cap":"Roz 1 minute. Kal se behtar.","visual":"End card.","beat_word":"behtar"}
+ ]}
