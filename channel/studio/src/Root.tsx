@@ -8,6 +8,8 @@ import {EpicCompare, EpicVideo} from './epic/Epic';
 import type {StyleId} from './epic/style';
 import {Lineup} from './epic/mini/Lineup';
 import {MiniVideo} from './epic/mini/MiniVideo';
+import {StagePilot} from './stage/Pilot';
+import {FilmVideo, FilmThumb, FilmTimeline} from './stage/Film';
 
 export const FPS = 30;
 
@@ -77,6 +79,25 @@ export const RemotionRoot: React.FC = () => (
       return {durationInFrames: Math.ceil(timeline.duration * FPS), props: {...props, timeline}};
     }}
   />
+  {/* Chhaya Mandap stage look: pilot scene in both shapes (restructure step 7a/7f). */}
+  <Composition id="StagePilot" component={StagePilot} width={1920} height={1080} fps={FPS} durationInFrames={300} defaultProps={{format: 'film' as const}} />
+  <Composition id="StagePilotShort" component={StagePilot} width={1080} height={1920} fps={FPS} durationInFrames={300} defaultProps={{format: 'short' as const}} />
+  {/* EpicFilm: long film (format film, 1920x1080) and its Shorts (format short, 1080x1920) from one timeline (restructure CP4). */}
+  <Composition id="EpicFilm" component={FilmVideo} width={1920} height={1080} fps={FPS} durationInFrames={300}
+    defaultProps={{id: '', format: 'film' as const, timeline: null as FilmTimeline | null, mute: false}}
+    calculateMetadata={async ({props}) => {
+      const res = await fetch(staticFile(`${props.id}/timeline.json`));
+      const timeline: FilmTimeline = await res.json();
+      return {durationInFrames: Math.ceil(timeline.duration * FPS), props: {...props, timeline}};
+    }} />
+  <Composition id="EpicFilmShort" component={FilmVideo} width={1080} height={1920} fps={FPS} durationInFrames={300}
+    defaultProps={{id: '', format: 'short' as const, timeline: null as FilmTimeline | null, mute: false}}
+    calculateMetadata={async ({props}) => {
+      const res = await fetch(staticFile(`${props.id}/timeline.json`));
+      const timeline: FilmTimeline = await res.json();
+      return {durationInFrames: Math.ceil(timeline.duration * FPS), props: {...props, timeline}};
+    }} />
+  <Composition id="FilmThumb" component={FilmThumb} width={1280} height={720} fps={FPS} durationInFrames={1} defaultProps={{title: 'TITLE', hindi: 'शीर्षक'}} />
   {/* Epic Miniature cast sheet (studio only). */}
   <Composition id="MiniLineup" component={Lineup} width={1080} height={1920} fps={FPS} durationInFrames={60} defaultProps={{mode: 0}} />
   {/* Preview of every toolkit piece (camera, faces, physics, effects, sound). Studio only. */}

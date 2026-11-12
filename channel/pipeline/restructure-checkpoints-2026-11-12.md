@@ -116,3 +116,20 @@ Poori detail: `creative/visual-upgrade-plan-2026-11-12.md`. Yahan sirf gates.
 5. **Pilot ka Win/Miss:** Film 48 h me hamare 10 Shorts ke 13 views se upar / Owner apna number de / Later. Suggestion: ____
 6. **Scheduled jobs abhi pause karein:** Haan / Nahi / Later. Suggestion: ____
 7. **Yeh file:** Mark reviewed / Keep open. Suggestion: ____
+
+
+---
+## Status, 2026-11-12 evening (what was done and what was not)
+| CP | Status | Evidence |
+|---|---|---|
+| CP0 backup | Done | git repo, commit d90b54c then 5cea63a, pushed to the private repo `Alphamind_Minutes` |
+| CP1 pipeline | Partly done | Agent hook removed from the context-mode plugin (backups `hooks.json.bak-2026-11-12`; takes effect in a NEW session; plugin update may bring it back). `ready_guard.py batch` fixed for a single video. **#33 NOT posted**: the Agent launch was refused again in this session (old hook still loaded) and running the upload job was denied by auto mode. Needs the owner (see Decisions below). |
+| CP2 queue | Done | 11 non-epic videos moved to `archive-non-epic/`, held in `holds.json`; only #33 in `ready/` |
+| CP3 epics only | Done | PRINCIPLES 20 to 27, `pipeline.py add` refuses other lanes, agents updated |
+| CP4 film + Shorts | Partly done | `audit.py` kinds `film` and `epicshort` (length, size, film pointer), compositions `EpicFilm`, `EpicFilmShort` exist. Not tested on a real film. |
+| CP5 Hindi + English | Partly done | audit allows Devanagari for new kinds, bilingual title, Source and Chapters checks, `make_srt.py`, `metadata/TEMPLATE-film.md`. No Hindi voice chosen yet. |
+| CP6 playlists, thumbnail, Kids | Partly done | Made for Kids = No in publisher.md, `FilmThumb` composition (1280x720, test image made). Playlists not created on YouTube. |
+| CP7 visual engine | Started | `studio/src/stage/` (stage, 3 original puppets, sabha set, lamps, clouds, dust, curtains); hero stills in both shapes; speed test 60 frames in 6.7 s. Not done: more sets, walk and bow poses, lip-sync from audio, camera library. Owner has not approved the look yet. |
+| CP8 pilot film | Not started | needs the story and voice decision (`weekly-rhythm-2026-11-12.md`) |
+| CP9 post and measure | Not started | nothing to measure yet |
+| CP10 rhythm | Plan written | `pipeline/weekly-rhythm-2026-11-12.md`; jobs still paused, prompts not rewritten |

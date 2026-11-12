@@ -1,0 +1,61 @@
+import React from 'react';
+import {AbsoluteFill, Audio, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {Timeline} from '../Short';
+import {StagePilot} from './Pilot';
+import {C} from './theme';
+
+// EpicFilm: the long film (1920x1080) and its Shorts (1080x1920) from one timeline. Chapters pick a scene from SCENES;
+// small English subtitles are drawn at the bottom from each line's `cap`. Voice = public/<id>/voice.wav (Hindi narration).
+// Scenes are registered in SCENES below; a new scene = one component taking {format}. 'pilot' is the sabha pilot.
+export type Chapter = {start: number; end: number; scene: string; title?: string};
+export type FilmTimeline = Timeline & {chapters?: Chapter[]};
+export type FilmProps = {id: string; format: 'film' | 'short'; timeline: FilmTimeline | null; mute?: boolean};
+
+export const SCENES: Record<string, React.FC<{format: 'film' | 'short'}>> = {
+  pilot: StagePilot,
+};
+
+const Subtitle: React.FC<{text: string; format: 'film' | 'short'}> = ({text, format}) => (
+  <div style={{position: 'absolute', left: '8%', right: '8%', bottom: format === 'film' ? 54 : 150, textAlign: 'center'}}>
+    <span style={{
+      font: `600 ${format === 'film' ? 38 : 46}px/1.25 Georgia, serif`, color: C.goldPale, background: 'rgba(13,7,16,0.62)',
+      padding: '6px 18px', borderRadius: 10, border: `2px solid ${C.goldDeep}`,
+    }}>{text}</span>
+  </div>
+);
+
+export const FilmVideo: React.FC<FilmProps> = ({id, format, timeline, mute}) => {
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  if (!timeline) return <AbsoluteFill style={{background: '#000'}} />;
+  const t = f / fps;
+  const chapters: Chapter[] = timeline.chapters && timeline.chapters.length ? timeline.chapters : [{start: 0, end: timeline.duration, scene: 'pilot'}];
+  const line = timeline.lines.find((l) => t >= l.start && t < l.next);
+  const fade = interpolate(f, [0, 12], [0, 1], {extrapolateRight: 'clamp'});
+  return (
+    <AbsoluteFill style={{background: '#0d0710', opacity: fade}}>
+      {chapters.map((c, i) => {
+        const Scene = SCENES[c.scene] ?? StagePilot;
+        return (
+          <Sequence key={i} from={Math.round(c.start * fps)} durationInFrames={Math.max(1, Math.round((c.end - c.start) * fps))}>
+            <Scene format={format} />
+          </Sequence>
+        );
+      })}
+      {line && <Subtitle text={line.cap} format={format} />}
+      {!mute && <Audio src={staticFile(`${id}/voice.wav`)} />}
+    </AbsoluteFill>
+  );
+};
+
+// Film thumbnail 1280x720 (CP6): the stage still with the English twist title and the Devanagari line.
+export const FilmThumb: React.FC<{title: string; hindi: string}> = ({title, hindi}) => (
+  <AbsoluteFill style={{background: '#0d0710'}}>
+    <div style={{position: 'absolute', inset: 0}}><Sequence from={-150}><StagePilot format="film" /></Sequence></div>
+    <AbsoluteFill style={{background: 'linear-gradient(90deg, rgba(13,7,16,0.92) 0%, rgba(13,7,16,0.55) 48%, rgba(13,7,16,0) 78%)'}} />
+    <div style={{position: 'absolute', left: 56, top: 120, width: 640}}>
+      <div style={{font: '800 78px/1.05 Georgia, serif', color: C.goldPale, textShadow: `0 4px 0 ${C.ink}`}}>{title}</div>
+      <div style={{font: '700 54px/1.2 sans-serif', color: C.gold, marginTop: 24, textShadow: `0 3px 0 ${C.ink}`}}>{hindi}</div>
+    </div>
+  </AbsoluteFill>
+);
