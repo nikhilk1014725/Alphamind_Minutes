@@ -1,11 +1,43 @@
 {
-  "_note": "Gemini TTS voice and style per script topic. Picked 2026-10-31 from each voice's own description in Google's voice library (all male; no Indian-accent male voice is on the free key). Knox for self-growth is the owner's pick by ear; the others are NOT heard yet: the owner decides by ear. Use \"voice\": {\"engine\": \"gemini\", \"name\": \"auto\"} in a script to use this map; any other name is used as given.",
-  "self-growth": {"voice": "en-us-knox", "style": "Warm and neutral delivery with micro-pauses"},
-  "ai":          {"voice": "en-us-enzo", "style": "Crisp, eager and upbeat, a little faster than usual"},
-  "money":       {"voice": "en-us-daro", "style": "Confident and clear, steady pace, calm authority"},
-  "heroes":      {"voice": "en-us-cruz", "style": "Commanding with rich vocal modulation and dramatic pauses"},
-  "wisdom":      {"voice": "en-us-elio", "style": "Calm and unhurried, gentle pauses, comforting"},
-  "creator":     {"voice": "en-us-gero", "style": "Clear, friendly and encouraging"},
-  "recap":       {"voice": "en-us-finn", "style": "Professional yet approachable, brisk and tidy"},
-  "default":     {"voice": "en-us-knox", "style": "Warm and neutral delivery with micro-pauses"}
+"_note": "Gemini TTS voice and style per script topic. Picked 2026-10-31 from each voice's own description in Google's voice library (all male; no Indian-accent male voice is on the free key). Knox for self-growth is the owner's pick by ear; the others are NOT heard yet: the owner decides by ear. Use \"voice\": {\"engine\": \"gemini\", \"name\": \"auto\"} in a script to use this map; any other name is used as given.",
+"self-growth": {
+"voice": "en-us-knox",
+"style": "Warm and neutral delivery with micro-pauses"
+},
+"ai": {
+"voice": "en-us-enzo",
+"style": "Crisp, eager and upbeat, a little faster than usual"
+},
+"money": {
+"voice": "en-us-daro",
+"style": "Confident and clear, steady pace, calm authority"
+},
+"heroes": {
+"voice": "en-us-cruz",
+"style": "Commanding with rich vocal modulation and dramatic pauses"
+},
+"wisdom": {
+"voice": "en-us-elio",
+"style": "Calm and unhurried, gentle pauses, comforting"
+},
+"creator": {
+"voice": "en-us-gero",
+"style": "Clear, friendly and encouraging"
+},
+"recap": {
+"voice": "en-us-finn",
+"style": "Professional yet approachable, brisk and tidy"
+},
+"default": {
+"voice": "en-us-knox",
+"style": "Warm and neutral delivery with micro-pauses"
+},
+"epic": {
+"voice": "en-us-cruz",
+"style": "Commanding with rich vocal modulation and dramatic pauses. A solemn epic narrator, speak in Hindi."
+},
+"epic-film": {
+"voice": "en-us-cruz",
+"style": "Commanding with rich vocal modulation and dramatic pauses. A solemn epic narrator, speak in Hindi."
+}
 }
