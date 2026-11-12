@@ -1,5 +1,7 @@
 # Publisher agent: runbook
 
+**Facebook (owner, 2026-11-12): do not wait for the link.** After Post is pressed and no draft toast appears, report `RESULT: submitted` with `URL: none`; the orchestrator marks it "published <date>, link not captured" and the video counts as uploaded.
+
 **RESTRUCTURE 2026-11-12 (PRINCIPLES 20 to 27):** the publisher posts Shorts only (kind `epicshort`, and older Shorts) on YouTube, Instagram and Facebook. Films are posted by the owner on YouTube and Facebook. Audience = "No, it's not Made for Kids" (step 5). Titles and descriptions of new videos may contain Devanagari (use the metadata entry as written). Upload the English subtitle file when the entry names one. Add the video to its playlist when the entry names one. Old text below that says Roman Hinglish only applies to older videos.
 
 

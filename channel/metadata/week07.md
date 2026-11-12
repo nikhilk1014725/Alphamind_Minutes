@@ -100,7 +100,7 @@ Titles and descriptions are filled as each video is built. Status lines say what
 - Hashtags (YouTube): #shorts #hindi #mahabharat #mahabharata #draupadi
 - Hashtags (Instagram, Facebook): #reels #hindi #mahabharat #mahabharata #draupadi
 - Hidden tags: mahabharat story hindi, draupadi teesra vardaan, sabha parva, dyuta parva, mahabharat hindi, hindi stories, shorts, AlphaMind Minutes, roz 1 minute
-- Status: built, audit PASS, copied to ready/ (v2).
+- Status: POSTED public 2026-11-12 (old-format Short, posted by hand-run upload job). YouTube https://www.youtube.com/shorts/9CUBQfRsEz4 (Made for Kids = No, AI = No, Hindi, no thumbnail, Studio shows date only). Instagram https://www.instagram.com/alphamindminutes/reel/DfpAtaxxIqU/ (crop Original, 5 tags; time not shown). Facebook Reel on the Page, 17:33 (no permalink readable). File in uploaded/.
 - Slot: Epic stories lane (tracker M07, Sabha Parva). Hook type: question. CTA goal: none. Alt first lines: "Draupadi ke paas teesra vardaan tha, aur usne use chhod diya." / "Jo mil sakta tha, usne wahi nahi maanga."
 - Angle: one question answered step by step: why Draupadi did not ask for a third boon. Her two boons (Yudhishthir free, then the four brothers with chariots and bows) and her refusal because greed spoils dharma. The line about her calm refusal is our opinion ("mere liye"). No Krishna cloth episode, no Bhishma line (not verified).
 - Facts: Mahabharat Sabha Parva (Dyuta Parva), Ganguli translation, wisdomlib sec. LXX (scripter read 2026-11-06). Boon count differs by edition: description says "ek sanskaran ke anusaar". Stake order and Draupadi's question wording are from secondary essays.
