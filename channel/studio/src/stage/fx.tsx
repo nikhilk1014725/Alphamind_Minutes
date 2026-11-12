@@ -14,8 +14,11 @@ export const Defs: React.FC = () => (
     <radialGradient id="sunGlow"><stop offset="0" stopColor="#fff3c4" stopOpacity="0.95" /><stop offset="1" stopColor="#ffd98a" stopOpacity="0" /></radialGradient>
     <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#3b2218" /><stop offset="1" stopColor="#1b0e0a" /></linearGradient>
     <linearGradient id="velvet" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor={C.velvetDeep} /><stop offset="0.5" stopColor={C.velvetLit} /><stop offset="1" stopColor={C.velvetDeep} /></linearGradient>
-    <pattern id="perf" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="2.2" fill="#000" opacity="0.28" /></pattern>
-    <pattern id="weave" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M0 11 L11 0 L22 11 L11 22 Z" fill="none" stroke="#000" strokeOpacity="0.22" strokeWidth="2" /></pattern>
+    <pattern id="perf" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="2" fill="#000" opacity="0.1" /></pattern>
+    <pattern id="weave" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M0 11 L11 0 L22 11 L11 22 Z" fill="none" stroke="#000" strokeOpacity="0.06" strokeWidth="1.5" /></pattern>
+    <linearGradient id="clothShade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor="#000" stopOpacity="0.3" /><stop offset="0.3" stopColor="#000" stopOpacity="0" /><stop offset="0.68" stopColor="#fff" stopOpacity="0.05" /><stop offset="1" stopColor="#000" stopOpacity="0.34" /></linearGradient>
+    <linearGradient id="limbShade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor="#000" stopOpacity="0.22" /><stop offset="0.35" stopColor="#fff" stopOpacity="0.08" /><stop offset="1" stopColor="#000" stopOpacity="0.3" /></linearGradient>
+    <radialGradient id="faceShade" cx="0.4" cy="0.35" r="0.85"><stop offset="0" stopColor="#fff" stopOpacity="0.16" /><stop offset="0.6" stopColor="#000" stopOpacity="0" /><stop offset="1" stopColor="#000" stopOpacity="0.26" /></radialGradient>
   </defs>
 );
 

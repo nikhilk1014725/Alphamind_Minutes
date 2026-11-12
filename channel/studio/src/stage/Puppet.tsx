@@ -62,75 +62,134 @@ export const POSES = {
   guard: {armL: [30, 95], armR: [20, 40]},
 } as const;
 
-const OUT = {stroke: C.ink, strokeWidth: 4, strokeLinejoin: 'round' as const};
+const INK = '#2a140c';
+const OUT = {stroke: INK, strokeWidth: 3, strokeLinejoin: 'round' as const};
+const THIN = {stroke: INK, strokeWidth: 2, strokeLinejoin: 'round' as const};
 
 const Arm: React.FC<{x: number; side: 1 | -1; a: [number, number]; skin: string; band: string; staff?: boolean; bow?: boolean}> = ({x, side, a, skin, band, staff, bow}) => (
   <g transform={`translate(${x} -428) rotate(${a[0] * side})`}>
-    <rect x={-10} y={-4} width={20} height={96} rx={10} fill={skin} {...OUT} />
-    <rect x={-10} y={-4} width={20} height={96} rx={10} fill="url(#perf)" />
+    {/* upper arm, tapered */}
+    <path d="M-13 -2 C-15 30 -12 62 -9 92 L9 92 C12 62 14 30 13 -2 Z" fill={skin} {...OUT} />
+    <path d="M-13 -2 C-15 30 -12 62 -9 92 L9 92 C12 62 14 30 13 -2 Z" fill="url(#limbShade)" />
+    <path d="M-14 38 L14 38 L13 50 L-13 50 Z" fill={band} {...THIN} />
+    <circle cx={0} cy={44} r={3.5} fill={C.velvetLit} />
     <g transform={`translate(0 90) rotate(${-a[1] * side})`}>
-      <rect x={-9} y={-4} width={18} height={86} rx={9} fill={skin} {...OUT} />
-      <rect x={-9} y={56} width={18} height={9} fill={band} {...OUT} strokeWidth={2.5} />
-      <ellipse cx={0} cy={92} rx={12} ry={16} fill={skin} {...OUT} />
-      {bow && <g><path d="M0 -118 C-60 -40 -60 40 0 118" fill="none" stroke={C.goldDeep} strokeWidth={9} strokeLinecap="round" /><path d="M0 -118 C-60 -40 -60 40 0 118" fill="none" stroke={C.ink} strokeWidth={2} /><line x1={0} y1={-118} x2={0} y2={118} stroke={C.cream} strokeWidth={2} /></g>}
-      {staff && <g><line x1={0} y1={-120} x2={0} y2={150} stroke={C.goldDeep} strokeWidth={9} strokeLinecap="round" /><line x1={0} y1={-120} x2={0} y2={150} stroke={C.ink} strokeWidth={2} /><circle cx={0} cy={-124} r={11} fill={C.gold} {...OUT} strokeWidth={3} /></g>}
+      <path d="M-10 -3 C-10 28 -9 58 -7 84 L7 84 C9 58 11 28 10 -3 Z" fill={skin} {...OUT} />
+      <path d="M-10 -3 C-10 28 -9 58 -7 84 L7 84 C9 58 11 28 10 -3 Z" fill="url(#limbShade)" />
+      <rect x={-9} y={66} width={18} height={9} rx={4} fill={band} {...THIN} />
+      {/* hand with thumb */}
+      <path d="M-7 84 C-12 98 -12 112 -6 121 C0 125 8 123 11 113 C14 102 9 92 7 84 Z" fill={skin} {...OUT} />
+      <path d="M7 90 C16 96 16 106 10 110" fill="none" {...THIN} />
+      <path d="M-4 100 L-3 116 M2 100 L3 118" stroke={INK} strokeWidth={1.5} opacity={0.5} />
+      {bow && <g transform="translate(0 96)"><path d="M0 -118 C-62 -40 -62 40 0 118" fill="none" stroke={C.goldDeep} strokeWidth={9} strokeLinecap="round" /><path d="M0 -118 C-62 -40 -62 40 0 118" fill="none" stroke={INK} strokeWidth={1.5} /><line x1={0} y1={-118} x2={0} y2={118} stroke={C.cream} strokeWidth={1.5} /></g>}
+      {staff && <g><line x1={0} y1={-120} x2={0} y2={150} stroke={C.goldDeep} strokeWidth={9} strokeLinecap="round" /><line x1={0} y1={-120} x2={0} y2={150} stroke={INK} strokeWidth={1.5} /><circle cx={0} cy={-124} r={11} fill={C.gold} {...OUT} strokeWidth={2.5} /></g>}
     </g>
+    {/* shoulder cap hides the joint */}
+    <circle cx={0} cy={0} r={15} fill={skin} {...OUT} />
+    <circle cx={0} cy={0} r={15} fill="url(#limbShade)" />
   </g>
 );
 
+const Brow: React.FC<{kind: Kind; s: number}> = ({kind, s}) => {
+  const d = kind === 'queen' ? 'M-12 -12 Q-1 -19 12 -13' : kind === 'sage' ? 'M-13 -11 Q-1 -20 12 -12' : 'M-12 -10 Q-1 -19 12 -11';
+  const w = kind === 'queen' ? 2.2 : kind === 'sage' ? 5 : 4.2;
+  return <path d={d} stroke={kind === 'sage' ? '#d8d2c2' : INK} strokeWidth={w} strokeLinecap="round" fill="none" transform={`translate(${s * 13} -4)`} />;
+};
+
 const Head: React.FC<{kind: Kind; skin: string; accent: string; mouth: number; blink: number}> = ({kind, skin, accent, mouth, blink}) => (
   <g>
-    {/* back hair / crown base */}
-    {kind === 'queen' && <path d="M-34 -10 C-52 40 -48 130 -26 190 L26 190 C48 130 52 40 34 -10 Z" fill={C.ink} transform="translate(0 -40)" />}
-    <rect x={-9} y={28} width={18} height={26} fill={skin} {...OUT} />
-    <ellipse cx={-33} cy={-2} rx={7} ry={12} fill={skin} {...OUT} strokeWidth={3} />
-    <ellipse cx={33} cy={-2} rx={7} ry={12} fill={skin} {...OUT} strokeWidth={3} />
-    <path d="M-30 -14 C-32 28 -16 48 0 52 C16 48 32 28 30 -14 C30 -42 -30 -42 -30 -14 Z" fill={skin} {...OUT} />
+    {kind === 'queen' && <path d="M-34 -10 C-54 40 -50 130 -28 196 L28 196 C50 130 54 40 34 -10 Z" fill="#1a0e0c" transform="translate(0 -40)" />}
+    {kind === 'queen' && [-24, -10, 6, 20].map((x) => <path key={x} d={`M${x} 40 C${x - 6} 80 ${x - 4} 120 ${x - 8} 150`} stroke="#4a2a24" strokeWidth={2} fill="none" opacity={0.7} />)}
+    {/* neck */}
+    <path d="M-12 26 C-11 40 -12 50 -14 58 L14 58 C12 50 11 40 12 26 Z" fill={skin} {...OUT} />
+    <path d="M-12 26 C-11 40 -12 50 -14 58 L14 58 C12 50 11 40 12 26 Z" fill="url(#limbShade)" />
+    <path d="M-10 40 Q0 50 10 40" fill="#000" opacity={0.18} />
+    {/* ears */}
+    {[-1, 1].map((s) => (
+      <g key={s}>
+        <ellipse cx={s * 32} cy={-2} rx={7} ry={12} fill={skin} {...THIN} />
+        <path d={`M${s * 31} -8 Q${s * 35} -2 ${s * 31} 6`} fill="none" stroke={INK} strokeWidth={1.5} opacity={0.6} />
+      </g>
+    ))}
+    {/* face */}
+    <path d="M-29 -14 C-32 20 -24 42 -10 51 Q0 56 10 51 C24 42 32 20 29 -14 C29 -42 -29 -42 -29 -14 Z" fill={skin} {...OUT} />
+    <path d="M-29 -14 C-32 20 -24 42 -10 51 Q0 56 10 51 C24 42 32 20 29 -14 C29 -42 -29 -42 -29 -14 Z" fill="url(#faceShade)" />
+    {[-1, 1].map((s) => <ellipse key={s} cx={s * 17} cy={18} rx={9} ry={6} fill={C.rose} opacity={0.16} />)}
     {/* eyes */}
     {[-1, 1].map((s) => (
       <g key={s} transform={`translate(${s * 13} -4) scale(1 ${1 - blink * 0.92})`}>
-        <path d="M-10 0 Q0 -9 10 0 Q0 7 -10 0 Z" fill="#f6e7c8" stroke={C.ink} strokeWidth={2.5} />
-        <circle cx={s * 1} cy={0} r={3.6} fill={C.ink} />
-        <path d={`M-12 -9 Q0 -${kind === 'sage' ? 13 : 16} 12 -9`} stroke={C.ink} strokeWidth={3} fill="none" transform={`translate(0 ${blink * 3})`} />
+        <path d="M-10 1 Q0 -9 10 1 Q0 8 -10 1 Z" fill="#f6e7c8" stroke={INK} strokeWidth={2} />
+        <circle cx={s * 1.2} cy={0.5} r={4.6} fill="#4a2a14" />
+        <circle cx={s * 1.2} cy={0.5} r={2.4} fill={INK} />
+        <circle cx={s * 1.2 - 1.4} cy={-1.2} r={1.1} fill="#fff" opacity={0.9} />
+        <path d="M-11 0 Q0 -10 11 0" stroke={INK} strokeWidth={2.8} fill="none" transform={`translate(0 ${blink * 3})`} />
       </g>
     ))}
-    <path d="M-2 8 Q-6 20 0 22 Q6 20 3 8" fill="none" stroke={C.ink} strokeWidth={2.5} />
+    {[-1, 1].map((s) => <Brow key={s} kind={kind} s={s} />)}
+    {/* nose */}
+    <path d="M-1 2 Q-4 16 -7 21 Q0 26 7 21" fill="none" stroke={INK} strokeWidth={2} opacity={0.85} />
+    <path d="M2 4 Q6 14 6 20" fill="none" stroke="#000" strokeWidth={4} opacity={0.08} />
     {/* mouth */}
-    {mouth < 0.08 ? <path d="M-9 33 Q0 38 9 33" stroke={C.ink} strokeWidth={3} fill="none" /> : <ellipse cx={0} cy={34} rx={8 + mouth * 2} ry={2 + mouth * 7} fill="#4a0f10" stroke={C.ink} strokeWidth={2.5} />}
-    <circle cx={0} cy={-22} r={3.2} fill={C.velvetLit} />
-    {kind === 'king' && <path d="M-13 28 Q0 22 13 28" stroke={C.ink} strokeWidth={4} fill="none" />}
-    {kind === 'warrior' && <g><path d="M-11 27 Q0 22 11 27" stroke={C.ink} strokeWidth={3} fill="none" /><circle cx={-33} cy={14} r={9} fill={C.gold} stroke={C.ink} strokeWidth={3} /><circle cx={33} cy={14} r={9} fill={C.gold} stroke={C.ink} strokeWidth={3} /><circle cx={-33} cy={14} r={3.5} fill={C.flameCore} /><circle cx={33} cy={14} r={3.5} fill={C.flameCore} /></g>}
-    {kind === 'sage' && <path d="M-26 20 C-30 70 -12 96 0 100 C12 96 30 70 26 20 C16 40 -16 40 -26 20 Z" fill="#efe4cc" {...OUT} />}
-    {/* headgear */}
+    {mouth < 0.08 ? (
+      <g>
+        <path d="M-9 33 Q0 29 9 33 Q0 36 -9 33 Z" fill="#8f3a32" stroke={INK} strokeWidth={1.8} />
+        <path d="M-8 33 Q0 41 8 33 Q0 36 -8 33 Z" fill="#b8584c" stroke={INK} strokeWidth={1.8} />
+      </g>
+    ) : (
+      <g>
+        <ellipse cx={0} cy={35} rx={8 + mouth * 2} ry={2 + mouth * 7} fill="#4a0f10" stroke={INK} strokeWidth={2} />
+        <path d={`M${-7 - mouth} ${34 - mouth * 2} Q0 ${30 - mouth} ${7 + mouth} ${34 - mouth * 2}`} fill="none" stroke="#8f3a32" strokeWidth={3} />
+      </g>
+    )}
+    {(kind === 'king' || kind === 'warrior') && <path d="M-14 28 Q-7 22 0 26 Q7 22 14 28 Q7 25 0 29 Q-7 25 -14 28 Z" fill={INK} />}
+    {kind === 'warrior' && <path d="M-10 46 Q0 51 10 46" stroke={INK} strokeWidth={5} opacity={0.18} fill="none" />}
+    {/* forehead mark */}
+    {kind === 'sage' ? <g stroke="#f4ead6" strokeWidth={2.5} strokeLinecap="round"><path d="M-9 -26 L9 -26" /><path d="M-9 -22 L9 -22" /><path d="M-8 -18 L8 -18" /></g> : <circle cx={0} cy={-22} r={kind === 'queen' ? 3 : 3.4} fill={C.velvetLit} />}
+    {kind === 'king' && [-1, 1].map((s) => <g key={s}><circle cx={s * 33} cy={14} r={6} fill={C.gold} {...THIN} /><circle cx={s * 33} cy={14} r={2.4} fill={C.flameCore} /></g>)}
+    {kind === 'queen' && [-1, 1].map((s) => <g key={s}><path d={`M${s * 33} 8 L${s * 33} 20`} stroke={C.gold} strokeWidth={2} /><circle cx={s * 33} cy={24} r={5} fill={C.gold} {...THIN} /></g>)}
+    {kind === 'warrior' && [-1, 1].map((s) => <g key={s}><circle cx={s * 33} cy={14} r={8} fill={C.gold} {...THIN} /><circle cx={s * 33} cy={14} r={3} fill={C.flameCore} /></g>)}
+    {kind === 'sage' && (
+      <g>
+        <path d="M-26 18 C-32 62 -14 96 0 102 C14 96 32 62 26 18 C20 34 12 38 0 36 C-12 38 -20 34 -26 18 Z" fill="#efe6d2" {...OUT} />
+        {[-14, -5, 5, 14].map((x) => <path key={x} d={`M${x} 40 Q${x * 0.8} 70 ${x * 0.4} 96`} fill="none" stroke="#a89f8a" strokeWidth={1.6} opacity={0.8} />)}
+      </g>
+    )}
+    {/* headgear and hair */}
     {kind === 'king' && (
       <g transform="translate(0 -38)">
-        <path d="M-34 4 L-30 -22 L-18 -8 L-8 -34 L0 -14 L8 -34 L18 -8 L30 -22 L34 4 Z" fill={C.gold} {...OUT} />
-        <path d="M-22 -22 L-12 -62 L0 -86 L12 -62 L22 -22 Z" fill={C.gold} {...OUT} />
-        <path d="M-22 -22 L-12 -62 L0 -86 L12 -62 L22 -22 Z" fill="url(#perf)" />
-        <circle cx={0} cy={-52} r={7} fill={accent} {...OUT} strokeWidth={2.5} />
-        <circle cx={0} cy={-2} r={5} fill={C.velvetLit} {...OUT} strokeWidth={2.5} />
+        <path d="M-33 6 C-35 -20 -28 -26 -22 -22 L-12 -62 L0 -88 L12 -62 L22 -22 C28 -26 35 -20 33 6 C22 -6 -22 -6 -33 6 Z" fill={C.gold} {...OUT} />
+        <path d="M-33 6 C-35 -20 -28 -26 -22 -22 L-12 -62 L0 -88 L12 -62 L22 -22 C28 -26 35 -20 33 6 C22 -6 -22 -6 -33 6 Z" fill="url(#clothShade)" />
+        <path d="M-22 -22 L-12 -62 L0 -88 L12 -62 L22 -22" fill="none" stroke={C.goldDeep} strokeWidth={2} />
+        <path d="M-27 -2 Q0 -14 27 -2" fill="none" stroke={C.goldDeep} strokeWidth={3} />
+        <circle cx={0} cy={-50} r={7} fill={accent} {...THIN} />
+        <circle cx={0} cy={-4} r={5} fill={C.velvetLit} {...THIN} />
+        {[-22, -12, 12, 22].map((x) => <circle key={x} cx={x} cy={-6 + Math.abs(x) * 0.1} r={2.5} fill={C.goldPale} />)}
       </g>
     )}
     {kind === 'queen' && (
       <g transform="translate(0 -38)">
-        <path d="M-32 6 C-30 -26 30 -26 32 6 C20 -6 -20 -6 -32 6 Z" fill={C.ink} />
-        <circle cx={0} cy={-30} r={20} fill={C.ink} />
-        <path d="M-6 -42 q6 -12 12 0 q-6 8 -12 0 Z" fill={accent} {...OUT} strokeWidth={2.5} />
-        <path d="M0 4 L0 22" stroke={C.gold} strokeWidth={3} /><circle cx={0} cy={26} r={5} fill={C.gold} {...OUT} strokeWidth={2.5} />
+        <path d="M-32 6 C-31 -26 31 -26 32 6 C20 -8 -20 -8 -32 6 Z" fill="#1a0e0c" />
+        <path d="M0 -6 L0 -28" stroke="#c9b8a8" strokeWidth={1.5} opacity={0.5} />
+        <circle cx={0} cy={-32} r={19} fill="#1a0e0c" />
+        {[-10, -3, 4, 11].map((x) => <path key={x} d={`M${x} -48 Q${x + 3} -32 ${x - 1} -18`} stroke="#4a2a24" strokeWidth={1.6} fill="none" />)}
+        <path d="M-9 -44 q9 -12 18 0 q-9 8 -18 0 Z" fill={accent} {...THIN} />
+        <path d="M0 4 L0 20" stroke={C.gold} strokeWidth={2.5} /><circle cx={0} cy={24} r={5} fill={C.gold} {...THIN} />
       </g>
     )}
     {kind === 'warrior' && (
       <g transform="translate(0 -38)">
-        <path d="M-31 6 C-34 -34 34 -34 31 6 C22 -10 -22 -10 -31 6 Z" fill={C.ink} />
-        <circle cx={0} cy={-38} r={17} fill={C.ink} stroke={C.ink} strokeWidth={3} />
-        <path d="M-31 2 L31 2" stroke={accent} strokeWidth={7} />
+        <path d="M-31 6 C-35 -34 35 -34 31 6 C22 -10 -22 -10 -31 6 Z" fill="#1a0e0c" />
+        <circle cx={0} cy={-38} r={17} fill="#1a0e0c" />
+        <path d="M-24 -6 Q-10 -26 4 -22 M-20 -14 Q-6 -30 10 -24" stroke="#4a2a24" strokeWidth={1.6} fill="none" />
+        <path d="M-31 2 C-10 8 10 8 31 2" stroke={accent} strokeWidth={7} fill="none" />
+        <path d="M17 -34 C42 -30 50 -6 44 22 C40 34 36 40 32 44" fill="none" stroke="#1a0e0c" strokeWidth={9} strokeLinecap="round" />
       </g>
     )}
     {kind === 'sage' && (
       <g transform="translate(0 -38)">
-        <path d="M-30 4 C-30 -26 30 -26 30 4 C20 -8 -20 -8 -30 4 Z" fill="#cfc7b4" {...OUT} />
-        <path d="M-18 -24 C-26 -62 26 -62 18 -24 C8 -34 -8 -34 -18 -24 Z" fill="#cfc7b4" {...OUT} />
-        <path d="M-12 -44 q12 -10 24 0 M-14 -34 q14 -10 28 0" fill="none" stroke={C.ink} strokeWidth={2.5} />
+        <path d="M-30 6 C-31 -24 31 -24 30 6 C20 -8 -20 -8 -30 6 Z" fill="#d9d2c0" {...OUT} />
+        <path d="M-19 -22 C-30 -66 30 -66 19 -22 C8 -34 -8 -34 -19 -22 Z" fill="#d9d2c0" {...OUT} />
+        <path d="M-14 -46 q14 -12 28 0 M-16 -35 q16 -11 32 0 M-8 -56 q8 -6 16 0" fill="none" stroke="#8d846f" strokeWidth={2} />
       </g>
     )}
   </g>
@@ -145,31 +204,85 @@ export const Puppet: React.FC<PuppetProps> = ({kind, x, y, scale = 1, flip, pose
     warrior: {skin: C.skin, cloth: cloth ?? C.tealDeep, cloth2: cloth2 ?? C.gold, accent: accent ?? C.velvetLit},
     sage: {skin: C.skinDeep, cloth: cloth ?? '#d8c8a0', cloth2: cloth2 ?? C.saffron, accent: accent ?? C.saffron},
   }[kind];
-  const half = kind === 'queen' ? 52 : 60;
+  const half = kind === 'queen' ? 50 : kind === 'sage' ? 52 : 58;
+  const hem = kind === 'queen' ? -20 : -50; // queen's saree reaches the feet, men's dhoti ends above the ankle
+  const skirt = `M${-half} -300 C${-half - 10} -270 ${-half - 12} -240 ${-half - 14} -200 C${-half - 18} -130 ${-half - 14} -80 ${-half - 12} ${hem} Q0 ${hem + 8} ${half + 12} ${hem} C${half + 14} -80 ${half + 18} -130 ${half + 14} -200 C${half + 12} -240 ${half + 10} -270 ${half} -300 Z`;
+  const torso = `M${-half + 6} -300 C${-half} -350 ${-half - 14} -396 ${-half - 16} -424 C-40 -448 40 -448 ${half + 16} -424 C${half + 14} -396 ${half} -350 ${half - 6} -300 Z`;
+  const bare = kind !== 'queen';
   return (
     <g transform={`translate(${x} ${y}) scale(${flip ? -scale : scale} ${scale})`}>
       {glow && <ellipse cx={0} cy={-260} rx={230} ry={330} fill="url(#backGlow)" />}
-      <ellipse cx={0} cy={0} rx={120} ry={16} fill="#000" opacity={0.45} />
-      {/* lower body */}
+      <ellipse cx={0} cy={0} rx={110} ry={14} fill="#000" opacity={0.4} />
+      {/* legs and feet (men: shins show under the dhoti) */}
+      {bare && [-1, 1].map((s) => (
+        <g key={s}>
+          <path d={`M${s * 30 - 12} ${hem - 4} C${s * 30 - 11} -30 ${s * 30 - 9} -16 ${s * 30 - 10} -8 L${s * 30 + 10} -8 C${s * 30 + 9} -16 ${s * 30 + 11} -30 ${s * 30 + 12} ${hem - 4} Z`} fill={k.skin} {...OUT} />
+          <path d={`M${s * 30 - 12} ${hem - 4} C${s * 30 - 11} -30 ${s * 30 - 9} -16 ${s * 30 - 10} -8 L${s * 30 + 10} -8 C${s * 30 + 9} -16 ${s * 30 + 11} -30 ${s * 30 + 12} ${hem - 4} Z`} fill="url(#limbShade)" />
+          <rect x={s * 30 - 12} y={-24} width={24} height={5} rx={2} fill={C.gold} {...THIN} />
+        </g>
+      ))}
+      <ellipse cx={-30} cy={-4} rx={22} ry={8} fill={k.skin} {...OUT} /><ellipse cx={30} cy={-4} rx={22} ry={8} fill={k.skin} {...OUT} />
+      <path d="M-40 -5 L-22 -5 M20 -5 L38 -5" stroke={INK} strokeWidth={1.5} opacity={0.5} />
+      {/* lower cloth */}
       <g transform={`skewX(${pose.sway})`}>
-        <path d={`M${-half} -300 L${half} -300 C${half + 18} -180 ${half + 22} -90 ${half + 14} -26 L${-half - 14} -26 C${-half - 22} -90 ${-half - 18} -180 ${-half} -300 Z`} fill={k.cloth} {...OUT} />
-        <path d={`M${-half} -300 L${half} -300 C${half + 18} -180 ${half + 22} -90 ${half + 14} -26 L${-half - 14} -26 C${-half - 22} -90 ${-half - 18} -180 ${-half} -300 Z`} fill="url(#weave)" />
-        <path d={`M${-half - 14} -26 L${half + 14} -26 L${half + 12} -8 L${-half - 12} -8 Z`} fill={k.cloth2} {...OUT} />
-        <path d="M-8 -300 C-14 -200 -10 -100 -12 -30" stroke={C.ink} strokeWidth={2.5} fill="none" opacity={0.6} />
-        <ellipse cx={-34} cy={-4} rx={26} ry={9} fill={k.skin} {...OUT} /><ellipse cx={34} cy={-4} rx={26} ry={9} fill={k.skin} {...OUT} />
+        <path d={skirt} fill={k.cloth} {...OUT} />
+        <path d={skirt} fill="url(#clothShade)" />
+        {/* soft fold lines */}
+        {[-34, -14, 8, 30].map((x, i) => (
+          <g key={x}>
+            <path d={`M${x * 0.6} -292 C${x} -220 ${x * 1.25} -130 ${x * 1.35} ${hem + 6}`} stroke="#000" strokeOpacity={0.2} strokeWidth={3} fill="none" strokeLinecap="round" />
+            <path d={`M${x * 0.6 + 6} -292 C${x + 6} -220 ${x * 1.25 + 6} -130 ${x * 1.35 + 6} ${hem + 6}`} stroke="#fff" strokeOpacity={0.1} strokeWidth={4 - (i % 2)} fill="none" strokeLinecap="round" />
+          </g>
+        ))}
+        {bare && <path d={`M-12 -292 C-26 -230 -34 -150 -40 ${hem + 4} L40 ${hem + 4} C34 -150 26 -230 12 -292 Z`} fill={k.cloth2} opacity={0.34} />}
+        {/* hem band with a small dotted motif, the only pattern on the cloth */}
+        <path d={`M${-half - 12} ${hem - 22} Q0 ${hem - 14} ${half + 12} ${hem - 22} L${half + 12} ${hem} Q0 ${hem + 8} ${-half - 12} ${hem} Z`} fill={k.cloth2} {...THIN} />
+        {Array.from({length: 9}).map((_, i) => <circle key={i} cx={-half - 4 + i * ((half * 2 + 8) / 8)} cy={hem - 8 + (i === 4 ? 4 : Math.abs(i - 4) * -0.6)} r={2.3} fill={C.goldPale} opacity={0.85} />)}
       </g>
       {/* upper body */}
       <g transform={`rotate(${pose.lean} 0 -300)`}>
-        <Arm x={flip ? 62 : -62} side={1} a={pose.armL} skin={k.skin} band={C.gold} staff={kind === 'sage' && false} />
+        <Arm x={flip ? 62 : -62} side={1} a={pose.armL} skin={k.skin} band={C.gold} staff={false} />
         {/* torso */}
-        <path d={`M${-half - 6} -300 L${-half - 8} -420 C-40 -442 40 -442 ${half + 8} -420 L${half + 6} -300 Z`} fill={kind === 'queen' ? k.cloth : k.skin} {...OUT} />
-        <path d={`M${-half - 6} -300 L${-half - 8} -420 C-40 -442 40 -442 ${half + 8} -420 L${half + 6} -300 Z`} fill="url(#perf)" />
-        {kind === 'king' && <path d={`M${-half - 4} -418 L${half - 10} -300 L${half + 6} -300 L${-half + 14} -430 Z`} fill={k.cloth2} {...OUT} strokeWidth={3} />}
-        {kind === 'warrior' && <g><path d={`M${-half - 6} -300 L${-half - 8} -420 C-40 -442 40 -442 ${half + 8} -420 L${half + 6} -300 Z`} fill={C.gold} {...OUT} /><path d={`M${-half - 6} -300 L${-half - 8} -420 C-40 -442 40 -442 ${half + 8} -420 L${half + 6} -300 Z`} fill="url(#weave)" /><circle cx={0} cy={-372} r={17} fill={C.velvetLit} stroke={C.ink} strokeWidth={3} /></g>}
-        {kind === 'sage' && <path d={`M${-half + 6} -428 L${half - 6} -304`} stroke="#efe4cc" strokeWidth={7} strokeLinecap="round" />}
-        {kind === 'queen' && <path d={`M${half + 6} -300 L${half + 8} -420 C20 -430 -30 -400 ${-half - 4} -300 Z`} fill={k.cloth2} {...OUT} strokeWidth={3} opacity={0.95} />}
-        <path d="M-34 -436 Q0 -392 34 -436" fill="none" stroke={C.gold} strokeWidth={7} /><path d="M-26 -436 Q0 -408 26 -436" fill="none" stroke={C.goldPale} strokeWidth={4} />
-        <rect x={-half - 6} y={-318} width={half * 2 + 12} height={16} fill={C.gold} {...OUT} strokeWidth={3} />
+        <path d={torso} fill={kind === 'queen' ? k.cloth : k.skin} {...OUT} />
+        <path d={torso} fill="url(#clothShade)" opacity={kind === 'queen' ? 1 : 0.8} />
+        {bare && kind !== 'sage' && <g fill="none" stroke={INK} strokeWidth={2.2} opacity={0.35} strokeLinecap="round"><path d="M-38 -396 Q-20 -372 -2 -388" /><path d="M38 -396 Q20 -372 2 -388" /><path d="M0 -386 L0 -322" /><path d="M-16 -352 Q0 -346 16 -352" /><path d="M-14 -332 Q0 -326 14 -332" /></g>}
+        {kind === 'sage' && <g fill="none" stroke={INK} strokeWidth={2} opacity={0.3} strokeLinecap="round"><path d="M-30 -388 Q-12 -380 -4 -392" /><path d="M30 -388 Q12 -380 4 -392" /><path d="M-26 -362 Q-8 -356 -2 -366" /><path d="M26 -362 Q8 -356 2 -366" /></g>}
+        {bare && <circle cx={0} cy={-312} r={2.6} fill={INK} opacity={0.45} />}
+        {kind === 'king' && (
+          <g>
+            <path d={`M${-half - 6} -426 C-20 -400 20 -352 ${half + 4} -300 L${half - 16} -300 C10 -350 -30 -392 ${-half + 12} -434 Z`} fill={k.cloth2} {...OUT} />
+            <path d={`M${-half - 6} -426 C-20 -400 20 -352 ${half + 4} -300 L${half - 16} -300 C10 -350 -30 -392 ${-half + 12} -434 Z`} fill="url(#clothShade)" />
+            <path d={`M${half - 14} -300 L${half - 18} -262 M${half - 6} -300 L${half - 8} -258 M${half + 2} -300 L${half + 2} -262`} stroke={C.gold} strokeWidth={3} strokeLinecap="round" />
+          </g>
+        )}
+        {kind === 'warrior' && (
+          <g>
+            <path d={`M${-half + 8} -432 C-10 -392 20 -350 ${half - 8} -306`} stroke="#f0e2c0" strokeWidth={4} fill="none" strokeLinecap="round" />
+            <path d="M-36 -392 Q0 -366 36 -392" fill="none" stroke={C.gold} strokeWidth={5} /><circle cx={0} cy={-372} r={11} fill={C.velvetLit} {...THIN} /><circle cx={0} cy={-372} r={4} fill={C.goldPale} />
+            <path d="M-34 -400 Q-24 -372 -14 -366 M34 -400 Q24 -372 14 -366" fill="none" stroke={C.goldDeep} strokeWidth={2.5} />
+          </g>
+        )}
+        {kind === 'sage' && (
+          <g>
+            <path d={`M${-half + 8} -432 C-6 -394 16 -350 ${half - 10} -306`} stroke="#f2e8d0" strokeWidth={4} fill="none" strokeLinecap="round" />
+            {Array.from({length: 11}).map((_, i) => { const t = i / 10; return <circle key={i} cx={-30 + t * 60} cy={-420 + Math.sin(t * Math.PI) * 52} r={4.2} fill="#5a3320" stroke={INK} strokeWidth={1.2} />; })}
+          </g>
+        )}
+        {kind === 'queen' && (
+          <g>
+            <path d={`M${-half + 4} -430 L${half - 4} -430 L${half - 6} -352 Q0 -344 ${-half + 6} -352 Z`} fill={k.cloth2} {...OUT} />
+            <path d={`M${-half + 4} -430 L${half - 4} -430 L${half - 6} -352 Q0 -344 ${-half + 6} -352 Z`} fill="url(#clothShade)" />
+            <path d={`M${half + 10} -300 C${half + 14} -350 ${half + 8} -400 ${half} -428 C10 -436 -20 -400 ${-half - 4} -300 Q0 -290 ${half + 10} -300 Z`} fill={k.cloth2} {...OUT} strokeWidth={3} opacity={0.96} />
+            <path d={`M${half + 10} -300 C${half + 14} -350 ${half + 8} -400 ${half} -428 C10 -436 -20 -400 ${-half - 4} -300 Q0 -290 ${half + 10} -300 Z`} fill="url(#clothShade)" />
+            <path d={`M${half - 6} -420 C${half - 4} -380 ${half - 10} -340 ${half - 14} -304 M${half - 20} -418 C${half - 16} -380 ${half - 22} -340 ${half - 26} -304`} stroke="#000" strokeOpacity={0.2} strokeWidth={2.5} fill="none" />
+            <path d="M-34 -420 Q0 -380 34 -420" fill="none" stroke={C.gold} strokeWidth={4} /><circle cx={0} cy={-392} r={5} fill={C.gold} {...THIN} />
+          </g>
+        )}
+        <path d="M-32 -438 Q0 -420 32 -438" fill="none" stroke={C.gold} strokeWidth={5} />
+        {/* waist sash */}
+        <path d={`M${-half + 4} -318 Q0 -308 ${half - 4} -318 L${half - 6} -298 Q0 -288 ${-half + 6} -298 Z`} fill={C.gold} {...OUT} />
+        <path d={`M${-half + 4} -318 Q0 -308 ${half - 4} -318 L${half - 6} -298 Q0 -288 ${-half + 6} -298 Z`} fill="url(#clothShade)" />
+        <circle cx={0} cy={-304} r={6} fill={C.velvetLit} {...THIN} />
         <Arm x={flip ? -62 : 62} side={-1} a={pose.armR} skin={k.skin} band={C.gold} staff={kind === 'sage'} bow={kind === 'warrior'} />
         <g transform={`translate(0 -496) rotate(${pose.head} 0 30)`}>
           <Head kind={kind} skin={k.skin} accent={k.accent} mouth={pose.mouth} blink={pose.blink} />
