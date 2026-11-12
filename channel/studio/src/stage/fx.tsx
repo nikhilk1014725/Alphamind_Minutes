@@ -9,6 +9,9 @@ export const Defs: React.FC = () => (
     <radialGradient id="backGlow"><stop offset="0" stopColor={C.gold} stopOpacity="0.5" /><stop offset="1" stopColor={C.gold} stopOpacity="0" /></radialGradient>
     <radialGradient id="vignette" cx="50%" cy="50%" r="75%"><stop offset="0.55" stopColor="#000" stopOpacity="0" /><stop offset="1" stopColor="#000" stopOpacity="0.72" /></radialGradient>
     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={C.night0} /><stop offset="0.6" stopColor={C.night2} /><stop offset="1" stopColor={C.night3} /></linearGradient>
+    <linearGradient id="skyDay" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#f2b560" /><stop offset="0.55" stopColor="#f7d79a" /><stop offset="1" stopColor="#fbe9c0" /></linearGradient>
+    <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#d9a867" /><stop offset="1" stopColor="#a8723b" /></linearGradient>
+    <radialGradient id="sunGlow"><stop offset="0" stopColor="#fff3c4" stopOpacity="0.95" /><stop offset="1" stopColor="#ffd98a" stopOpacity="0" /></radialGradient>
     <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#3b2218" /><stop offset="1" stopColor="#1b0e0a" /></linearGradient>
     <linearGradient id="velvet" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor={C.velvetDeep} /><stop offset="0.5" stopColor={C.velvetLit} /><stop offset="1" stopColor={C.velvetDeep} /></linearGradient>
     <pattern id="perf" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="2.2" fill="#000" opacity="0.28" /></pattern>

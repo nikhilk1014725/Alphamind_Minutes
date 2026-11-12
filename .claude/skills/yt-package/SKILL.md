@@ -47,3 +47,6 @@ framing, the three words, and what the background has to do to hold contrast at 
 
 Nothing here publishes. This skill writes and you publish. Every output ends in a block the user
 copies, and the last line of every run is the question: **ship it, or change it?**
+
+## Restructure note, 2026-11-12 (owner)
+For epic films and epic Shorts (PRINCIPLES 21, 22): the title is `English one-line twist | देवनागरी line` and may contain Devanagari; the film thumbnail is 1280x720 (composition `FilmThumb`, text from the English title, not 3 words only: PRINCIPLES 12/rule 20 to 27 decide). The English-only word rules of this skill are a rough guide on the English half only.

@@ -8,7 +8,7 @@ import {EpicCompare, EpicVideo} from './epic/Epic';
 import type {StyleId} from './epic/style';
 import {Lineup} from './epic/mini/Lineup';
 import {MiniVideo} from './epic/mini/MiniVideo';
-import {StagePilot} from './stage/Pilot';
+import {StagePilot, ArenaPilot} from './stage/Pilot';
 import {FilmVideo, FilmThumb, FilmTimeline} from './stage/Film';
 
 export const FPS = 30;
@@ -81,6 +81,7 @@ export const RemotionRoot: React.FC = () => (
   />
   {/* Chhaya Mandap stage look: pilot scene in both shapes (restructure step 7a/7f). */}
   <Composition id="StagePilot" component={StagePilot} width={1920} height={1080} fps={FPS} durationInFrames={300} defaultProps={{format: 'film' as const}} />
+  <Composition id="ArenaPilot" component={ArenaPilot} width={1920} height={1080} fps={FPS} durationInFrames={300} defaultProps={{format: 'film' as const}} />
   <Composition id="StagePilotShort" component={StagePilot} width={1080} height={1920} fps={FPS} durationInFrames={300} defaultProps={{format: 'short' as const}} />
   {/* EpicFilm: long film (format film, 1920x1080) and its Shorts (format short, 1080x1920) from one timeline (restructure CP4). */}
   <Composition id="EpicFilm" component={FilmVideo} width={1920} height={1080} fps={FPS} durationInFrames={300}

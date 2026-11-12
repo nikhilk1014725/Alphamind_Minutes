@@ -76,3 +76,42 @@ export const SabhaFront: React.FC = () => (
     </g>
   </Layer>
 );
+
+
+// Akhada (the tournament arena) by day: sun, far hills, two tiered galleries with striped canopies, pennants, sand floor.
+const Gallery: React.FC<{x: number; flip?: boolean}> = ({x, flip}) => (
+  <g transform={`translate(${x} 0) scale(${flip ? -1 : 1} 1)`}>
+    {[0, 1, 2].map((i) => <rect key={i} x={-i * 50} y={430 + i * 70} width={420 + i * 50} height={70} fill={i % 2 ? C.stone : C.wallLit} stroke={C.ink} strokeWidth={5} />)}
+    {/* canopy */}
+    <path d="M-80 400 L430 400 L470 330 L-40 330 Z" fill={C.saffron} stroke={C.ink} strokeWidth={5} />
+    {[0, 1, 2, 3, 4, 5].map((i) => <path key={i} d={`M${-40 + i * 85} 330 L${-80 + i * 85} 400 L${-40 + i * 85 + 40} 400 L${i * 85 - 0} 330 Z`} fill={i % 2 ? C.cream : C.teal} opacity={0.9} />)}
+    {[0, 1, 2, 3, 4, 5, 6, 7].map((i) => <circle key={i} cx={-20 + i * 55} cy={470 + (i % 3) * 8} r={20} fill={['#2b1a30', '#4a2b3c', '#5a3a2a'][i % 3]} stroke={C.ink} strokeWidth={3} />)}
+    {[0, 1].map((i) => <g key={i}><line x1={20 + i * 330} y1={330} x2={20 + i * 330} y2={230} stroke={C.ink} strokeWidth={5} /><path d={`M${20 + i * 330} 232 L${20 + i * 330 + 70} 252 L${20 + i * 330} 276 Z`} fill={C.velvetLit} stroke={C.ink} strokeWidth={3} /></g>)}
+  </g>
+);
+
+export const ArenaBack: React.FC = () => (
+  <g>
+    <Layer depth={0.15}>
+      <rect x={-900} y={-400} width={W + 1800} height={H + 800} fill="url(#skyDay)" />
+      <circle cx={960} cy={250} r={230} fill="url(#sunGlow)" /><circle cx={960} cy={250} r={64} fill="#fff3c4" />
+    </Layer>
+    <Layer depth={0.35}>
+      <path d="M-300 640 L100 450 L420 560 L760 400 L1100 560 L1440 430 L1800 560 L2200 640 Z" fill="#c9895a" stroke={C.ink} strokeWidth={4} opacity={0.85} />
+    </Layer>
+    <Layer depth={0.7}>
+      <Gallery x={-10} /><Gallery x={1930} flip />
+      <rect x={-300} y={620} width={W + 600} height={30} fill={C.stone} stroke={C.ink} strokeWidth={5} />
+    </Layer>
+    <Layer depth={1}>
+      <rect x={-300} y={640} width={W + 600} height={H - 560} fill="url(#sand)" />
+      <path d="M-300 650 H2200" stroke={C.goldDeep} strokeWidth={4} opacity={0.6} />
+      {/* target pole */}
+      <rect x={1590} y={420} width={14} height={260} fill={C.goldDeep} stroke={C.ink} strokeWidth={4} />
+      <circle cx={1597} cy={410} r={34} fill={C.cream} stroke={C.ink} strokeWidth={5} /><circle cx={1597} cy={410} r={20} fill={C.velvetLit} /><circle cx={1597} cy={410} r={8} fill={C.ink} />
+      {/* viewing dais */}
+      <rect x={700} y={604} width={520} height={30} fill={C.goldDeep} stroke={C.ink} strokeWidth={5} />
+      <rect x={740} y={574} width={440} height={34} fill={C.gold} stroke={C.ink} strokeWidth={5} />
+    </Layer>
+  </g>
+);

@@ -1,8 +1,10 @@
 import React from 'react';
+import {useCurrentFrame, useVideoConfig} from 'remotion';
+import {useAudioData, visualizeAudio} from '@remotion/media-utils';
 import {C} from './theme';
 
 // Jointed leather-puppet rig. Origin = centre of the feet, up is negative y. Own designs: king, queen, sage.
-export type Kind = 'king' | 'queen' | 'sage';
+export type Kind = 'king' | 'queen' | 'sage' | 'warrior';
 export type Pose = {
   armL: [number, number]; // [shoulder, elbow] degrees, 0 = hanging down, positive = swing outward
   armR: [number, number];
@@ -40,9 +42,29 @@ export const talk = (frame: number, from: number, to: number): number => {
   return Math.max(0, 0.15 + 0.85 * Math.abs(Math.sin(t * 9.5) * Math.sin(t * 3.7 + 1)));
 };
 
+// Mouth opening from the real voice: loudness of the audio at this frame (0 closed .. 1 wide). Use while this puppet is speaking.
+export const useMouth = (src: string, speaking: boolean): number => {
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const audio = useAudioData(src);
+  if (!audio || !speaking) return 0;
+  const bins = visualizeAudio({fps, frame: f, audioData: audio, numberOfSamples: 16});
+  const lvl = bins.slice(0, 8).reduce((a, b) => a + b, 0) / 8;
+  return Math.min(1, lvl * 14);
+};
+
+// Named arm poses: [shoulder, elbow] for left and right (0 = hanging down, positive = swing outward).
+export const POSES = {
+  rest: {armL: [8, 6], armR: [8, 6]},
+  namaste: {armL: [38, 118], armR: [38, 118]},
+  point: {armL: [8, 6], armR: [84, 4]},
+  plead: {armL: [52, 70], armR: [52, 70]},
+  guard: {armL: [30, 95], armR: [20, 40]},
+} as const;
+
 const OUT = {stroke: C.ink, strokeWidth: 4, strokeLinejoin: 'round' as const};
 
-const Arm: React.FC<{x: number; side: 1 | -1; a: [number, number]; skin: string; band: string; staff?: boolean}> = ({x, side, a, skin, band, staff}) => (
+const Arm: React.FC<{x: number; side: 1 | -1; a: [number, number]; skin: string; band: string; staff?: boolean; bow?: boolean}> = ({x, side, a, skin, band, staff, bow}) => (
   <g transform={`translate(${x} -428) rotate(${a[0] * side})`}>
     <rect x={-10} y={-4} width={20} height={96} rx={10} fill={skin} {...OUT} />
     <rect x={-10} y={-4} width={20} height={96} rx={10} fill="url(#perf)" />
@@ -50,6 +72,7 @@ const Arm: React.FC<{x: number; side: 1 | -1; a: [number, number]; skin: string;
       <rect x={-9} y={-4} width={18} height={86} rx={9} fill={skin} {...OUT} />
       <rect x={-9} y={56} width={18} height={9} fill={band} {...OUT} strokeWidth={2.5} />
       <ellipse cx={0} cy={92} rx={12} ry={16} fill={skin} {...OUT} />
+      {bow && <g><path d="M0 -118 C-60 -40 -60 40 0 118" fill="none" stroke={C.goldDeep} strokeWidth={9} strokeLinecap="round" /><path d="M0 -118 C-60 -40 -60 40 0 118" fill="none" stroke={C.ink} strokeWidth={2} /><line x1={0} y1={-118} x2={0} y2={118} stroke={C.cream} strokeWidth={2} /></g>}
       {staff && <g><line x1={0} y1={-120} x2={0} y2={150} stroke={C.goldDeep} strokeWidth={9} strokeLinecap="round" /><line x1={0} y1={-120} x2={0} y2={150} stroke={C.ink} strokeWidth={2} /><circle cx={0} cy={-124} r={11} fill={C.gold} {...OUT} strokeWidth={3} /></g>}
     </g>
   </g>
@@ -76,6 +99,7 @@ const Head: React.FC<{kind: Kind; skin: string; accent: string; mouth: number; b
     {mouth < 0.08 ? <path d="M-9 33 Q0 38 9 33" stroke={C.ink} strokeWidth={3} fill="none" /> : <ellipse cx={0} cy={34} rx={8 + mouth * 2} ry={2 + mouth * 7} fill="#4a0f10" stroke={C.ink} strokeWidth={2.5} />}
     <circle cx={0} cy={-22} r={3.2} fill={C.velvetLit} />
     {kind === 'king' && <path d="M-13 28 Q0 22 13 28" stroke={C.ink} strokeWidth={4} fill="none" />}
+    {kind === 'warrior' && <g><path d="M-11 27 Q0 22 11 27" stroke={C.ink} strokeWidth={3} fill="none" /><circle cx={-33} cy={14} r={9} fill={C.gold} stroke={C.ink} strokeWidth={3} /><circle cx={33} cy={14} r={9} fill={C.gold} stroke={C.ink} strokeWidth={3} /><circle cx={-33} cy={14} r={3.5} fill={C.flameCore} /><circle cx={33} cy={14} r={3.5} fill={C.flameCore} /></g>}
     {kind === 'sage' && <path d="M-26 20 C-30 70 -12 96 0 100 C12 96 30 70 26 20 C16 40 -16 40 -26 20 Z" fill="#efe4cc" {...OUT} />}
     {/* headgear */}
     {kind === 'king' && (
@@ -95,6 +119,13 @@ const Head: React.FC<{kind: Kind; skin: string; accent: string; mouth: number; b
         <path d="M0 4 L0 22" stroke={C.gold} strokeWidth={3} /><circle cx={0} cy={26} r={5} fill={C.gold} {...OUT} strokeWidth={2.5} />
       </g>
     )}
+    {kind === 'warrior' && (
+      <g transform="translate(0 -38)">
+        <path d="M-31 6 C-34 -34 34 -34 31 6 C22 -10 -22 -10 -31 6 Z" fill={C.ink} />
+        <circle cx={0} cy={-38} r={17} fill={C.ink} stroke={C.ink} strokeWidth={3} />
+        <path d="M-31 2 L31 2" stroke={accent} strokeWidth={7} />
+      </g>
+    )}
     {kind === 'sage' && (
       <g transform="translate(0 -38)">
         <path d="M-30 4 C-30 -26 30 -26 30 4 C20 -8 -20 -8 -30 4 Z" fill="#cfc7b4" {...OUT} />
@@ -111,6 +142,7 @@ export const Puppet: React.FC<PuppetProps> = ({kind, x, y, scale = 1, flip, pose
   const k = {
     king: {skin: C.skin, cloth: cloth ?? C.saffron, cloth2: cloth2 ?? C.velvetLit, accent: accent ?? C.teal},
     queen: {skin: C.skinPale, cloth: cloth ?? C.teal, cloth2: cloth2 ?? C.rose, accent: accent ?? C.rose},
+    warrior: {skin: C.skin, cloth: cloth ?? C.tealDeep, cloth2: cloth2 ?? C.gold, accent: accent ?? C.velvetLit},
     sage: {skin: C.skinDeep, cloth: cloth ?? '#d8c8a0', cloth2: cloth2 ?? C.saffron, accent: accent ?? C.saffron},
   }[kind];
   const half = kind === 'queen' ? 52 : 60;
@@ -133,11 +165,12 @@ export const Puppet: React.FC<PuppetProps> = ({kind, x, y, scale = 1, flip, pose
         <path d={`M${-half - 6} -300 L${-half - 8} -420 C-40 -442 40 -442 ${half + 8} -420 L${half + 6} -300 Z`} fill={kind === 'queen' ? k.cloth : k.skin} {...OUT} />
         <path d={`M${-half - 6} -300 L${-half - 8} -420 C-40 -442 40 -442 ${half + 8} -420 L${half + 6} -300 Z`} fill="url(#perf)" />
         {kind === 'king' && <path d={`M${-half - 4} -418 L${half - 10} -300 L${half + 6} -300 L${-half + 14} -430 Z`} fill={k.cloth2} {...OUT} strokeWidth={3} />}
+        {kind === 'warrior' && <g><path d={`M${-half - 6} -300 L${-half - 8} -420 C-40 -442 40 -442 ${half + 8} -420 L${half + 6} -300 Z`} fill={C.gold} {...OUT} /><path d={`M${-half - 6} -300 L${-half - 8} -420 C-40 -442 40 -442 ${half + 8} -420 L${half + 6} -300 Z`} fill="url(#weave)" /><circle cx={0} cy={-372} r={17} fill={C.velvetLit} stroke={C.ink} strokeWidth={3} /></g>}
         {kind === 'sage' && <path d={`M${-half + 6} -428 L${half - 6} -304`} stroke="#efe4cc" strokeWidth={7} strokeLinecap="round" />}
         {kind === 'queen' && <path d={`M${half + 6} -300 L${half + 8} -420 C20 -430 -30 -400 ${-half - 4} -300 Z`} fill={k.cloth2} {...OUT} strokeWidth={3} opacity={0.95} />}
         <path d="M-34 -436 Q0 -392 34 -436" fill="none" stroke={C.gold} strokeWidth={7} /><path d="M-26 -436 Q0 -408 26 -436" fill="none" stroke={C.goldPale} strokeWidth={4} />
         <rect x={-half - 6} y={-318} width={half * 2 + 12} height={16} fill={C.gold} {...OUT} strokeWidth={3} />
-        <Arm x={flip ? -62 : 62} side={-1} a={pose.armR} skin={k.skin} band={C.gold} staff={kind === 'sage'} />
+        <Arm x={flip ? -62 : 62} side={-1} a={pose.armR} skin={k.skin} band={C.gold} staff={kind === 'sage'} bow={kind === 'warrior'} />
         <g transform={`translate(0 -496) rotate(${pose.head} 0 30)`}>
           <Head kind={kind} skin={k.skin} accent={k.accent} mouth={pose.mouth} blink={pose.blink} />
         </g>
