@@ -1,4 +1,4 @@
-# Audit 33-sabha-dice-game: PASS (frame review done, 0 blockers)
+# Audit 33-sabha-dice-game: PASS
 Video: `/Users/nikhilkumar/Projects/AplhaMinds/channel/out/week07/33 - Draupadi Ne Teesra Vardaan Kyun Nahi Maanga Sabha Parva v2.mp4`
 
 Length 57.1s, loudness -16.6 LUFS (target -16), closing line 12.3 vs median 14.8 chars/s.

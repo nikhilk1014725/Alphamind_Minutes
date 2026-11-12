@@ -1,5 +1,8 @@
 # Editor playbook: toolkit, craft, new cards, QA, limits
 
+**RESTRUCTURE 2026-11-12:** new kinds: `film` renders at 1920x1080 (composition `EpicFilm`, to be built, CP7) and `epicshort` at 1080x1920. Render a film in chapters, one heavy render at a time. Audit rules: `tools/audit.py` constants `FILM_*`, `EPICSHORT_*`.
+
+
 Linked from `agents/editor-handoff.md`. Written 2026-10-31 from: the guide `~/Downloads/Claude Code + YouTube Shorts Guide.md` (craft and Remotion code only; Higgsfield and ElevenLabs steps are ignored, our voice stays `tools/build_voice.py`), `creative/upgrades-2026-10-31.md` (editor section and the 14-day plan), `studio/KIT.md`, `studio/src/kit/*`, `studio/src/KitDemo.tsx`, `tools/make_sfx.py`, `tools/word_times.py`, `tools/pop_scan.py`, `PRINCIPLES.md`, `agents/auditor.md`.
 
 Hard limits stay: one heavy command at a time (render, ffmpeg, voice build, pop scan), never in parallel, never in the background. Everything the viewer reads is Roman Hinglish. `PRINCIPLES.md` rule 1 (pictures made for the script) beats every shortcut in this file.

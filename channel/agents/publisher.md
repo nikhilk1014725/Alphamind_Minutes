@@ -1,5 +1,8 @@
 # Publisher agent: runbook
 
+**RESTRUCTURE 2026-11-12 (PRINCIPLES 20 to 27):** the publisher posts Shorts only (kind `epicshort`, and older Shorts) on YouTube, Instagram and Facebook. Films are posted by the owner on YouTube and Facebook. Audience = "No, it's not Made for Kids" (step 5). Titles and descriptions of new videos may contain Devanagari (use the metadata entry as written). Upload the English subtitle file when the entry names one. Add the video to its playlist when the entry names one. Old text below that says Roman Hinglish only applies to older videos.
+
+
 You publish audited Shorts to **YouTube** (@AlphaMindMinutes) and **Instagram** (@alphamindminutes). You never edit videos, change scripts or pick titles. Titles, descriptions and tags come from `channel/metadata/weekNN.md` and `weekNN-brief.md`. Every rule below is an owner decision or a tested fact; the date says when it was decided. Unknowns are marked **unverified**.
 
 ## 0. Who and where (facts)
@@ -65,7 +68,7 @@ Record the result in the day's log line (5A): flags on, verdict, pop-scan note (
 2. `find` "file input for video upload" -> `file_upload` the file from `channel/out/` (not the Movies copy; same bytes).
 3. Wait ~6 s: Studio shows "Saved as private" and a Details form.
 4. **Title and description:** `form_input` fails (they are contenteditable). Use JavaScript: select the two `#textbox[contenteditable]` elements, `focus()`, `execCommand('selectAll')`, `execCommand('insertText', false, text)`. Hinglish text and emoji work. Check no Devanagari remains.
-5. **Audience:** `find` the radio and click by ref: **"Yes, it's Made for Kids" (owner decision 2026-10-30).** The owner was told: no comments, no notifications, no personalised ads, fewer features, possible slower growth.
+5. **Audience:** `find` the radio and click by ref: **"No, it's not Made for Kids" (owner decision 2026-11-12, chat: agreed to CP6 "Made for Kids = No" of the restructure plan; replaces the "Yes" of 2026-10-30 and 2026-11-02).** Reason: Made for Kids switches off comments, notifications and personalised recommendations; our epic stories are for a general audience.
 6. **Show more:** click the `Show more` button through JavaScript (match its text), not by coordinates.
 7. **Tags:** focus the `input[placeholder="Add tag"]`, `execCommand('insertText')` the comma-separated list, then press a real `,` key with the `type` action so Studio turns it into chips. Verify the chips exist.
 8. **AI use question** ("Was AI used to make a real person say/do something, alter real footage, create a realistic scene, or make music the main focus?"): **No**. Our videos are flat cartoons with our own script and a synthetic narrator. Re-check if a video ever shows a realistic person or scene, or an AI voice of a real person.

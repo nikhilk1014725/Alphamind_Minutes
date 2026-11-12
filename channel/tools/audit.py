@@ -34,6 +34,13 @@ MIN_SECONDS = 20.0
 # Story videos (Gen-Z spirituality, Epic stories; owner rule 2026-11-03, PRINCIPLES rule 18): 50 to 72 s (1.2 min; owner update 2026-11-10: story, granth and similar topics).
 STORY_MIN_SECONDS = 50.0
 STORY_MAX_SECONDS = 72.0
+# Restructure 2026-11-12 (owner agreed CP3/CP4/CP5 in chat): epic stories only, as a long film plus Shorts cut from it.
+# Kinds (pipeline.py add --kind): "film" = 8 to 12 min, 1920x1080; "epicshort" = 85 to 140 s, 1080x1920, ends by pointing
+# to the film. Hindi narration, English subtitles, Devanagari allowed in titles/descriptions/on-screen labels.
+# Older kinds ("story", "short") keep their old rules so already-built videos still audit the same way.
+FILM_MIN_SECONDS, FILM_MAX_SECONDS = 480.0, 720.0
+EPICSHORT_MIN_SECONDS, EPICSHORT_MAX_SECONDS = 85.0, 140.0
+NEW_KINDS = ("film", "epicshort")
 PIPELINE_STATE = ROOT / "pipeline" / "state.json"
 LUFS_TARGET, LUFS_TOL = -16.0, 2.0
 CLOSING_FASTER_BY = 1.12   # closing line chars/sec must beat the median line by this factor
@@ -519,13 +526,21 @@ def audit(sid):
 
     # 1. file facts
     w, h, fps, has_audio, dur = probe(video)
-    if (w, h) != (1080, 1920):
-        add("blocker", "format", "render", f"Size is {w}x{h}, Shorts need 1080x1920.")
+    kind = video_kind(sid)
+    want = (1920, 1080) if kind == "film" else (1080, 1920)
+    if (w, h) != want:
+        add("blocker", "format", "render", f"Size is {w}x{h}, a {kind} needs {want[0]}x{want[1]}.")
     if abs(fps - FPS) > 0.5:
         add("blocker", "format", "render", f"Frame rate is {fps:.1f}, expected {FPS}.")
     if not has_audio:
         add("blocker", "audio", "render", "No audio track.")
-    if video_kind(sid) == "story":
+    if kind in NEW_KINDS:
+        lo, hi = (FILM_MIN_SECONDS, FILM_MAX_SECONDS) if kind == "film" else (EPICSHORT_MIN_SECONDS, EPICSHORT_MAX_SECONDS)
+        if dur > hi:
+            add("blocker", "length", "script", f"{kind} length {dur:.1f}s is over {hi:.0f}s. Cut or split it.")
+        if dur < lo:
+            add("blocker", "length", "script", f"{kind} length {dur:.1f}s is under {lo:.0f}s. Add beats; a {kind} needs at least {lo:.0f}s.")
+    elif kind == "story":
         if dur > STORY_MAX_SECONDS:
             add("blocker", "length", "script", f"Story length {dur:.1f}s is over {STORY_MAX_SECONDS:.0f}s. Split it: the rest goes to the next part (pipeline.py add ... --part N). Do not cut the story to pass.")
         if dur < STORY_MIN_SECONDS:
@@ -556,7 +571,9 @@ def audit(sid):
     # PAUSED 2026-11-01 (owner): thumbnail rule 12 is not a blocker until the owner verifies the YouTube phone.
     # Set THUMBNAIL_RULE_PAUSED = False to restore rule 12 as a blocker.
     THUMBNAIL_RULE_PAUSED = True
-    TSEV = "warn" if THUMBNAIL_RULE_PAUSED else "blocker"
+    # Restructure 2026-11-12 (CP6, owner agreed): the pause no longer applies to a long film: it needs a 1280x720 thumbnail.
+    TSEV = "blocker" if kind == "film" else ("warn" if THUMBNAIL_RULE_PAUSED else "blocker")
+    THUMB_SIZE = (1280, 720) if kind == "film" else (1080, 1920)
     thumb = ROOT / "thumbs" / f"{sid}.png"
     try:
         sys.path.insert(0, str(ROOT / "tools"))
@@ -567,8 +584,8 @@ def audit(sid):
         add(TSEV, "thumbnail", "thumbnail", f"No thumbnail at thumbs/{sid}.png. Add a headline for this id to SPEC in tools/make_thumbs.py and run it. No video goes on YouTube without a captioned thumbnail.")
     else:
         tw, th = (lambda r: tuple(int(x) for x in r.split("x")))(sh(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "csv=s=x:p=0", str(thumb)]).stdout.strip())
-        if (tw, th) != (1080, 1920):
-            add(TSEV, "thumbnail", "thumbnail", f"Thumbnail is {tw}x{th}, Shorts thumbnails are portrait 1080x1920.")
+        if (tw, th) != THUMB_SIZE:
+            add(TSEV, "thumbnail", "thumbnail", f"Thumbnail is {tw}x{th}, a {kind} thumbnail is {THUMB_SIZE[0]}x{THUMB_SIZE[1]}.")
         if thumb.stat().st_size > 2 * 1024 * 1024:
             add(TSEV, "thumbnail", "thumbnail", "Thumbnail is over 2 MB, YouTube refuses it.")
         spec = THUMB_SPEC.get(sid)
@@ -576,7 +593,7 @@ def audit(sid):
             add(TSEV, "thumbnail", "thumbnail", f"{sid} has no headline in SPEC (tools/make_thumbs.py), so the thumbnail text is not recorded.")
         else:
             words = [x.replace("*", "") for x in spec[0]]
-            if re.search(r"[\u0900-\u097F]", " ".join(words) + spec[1]):
+            if kind not in NEW_KINDS and re.search(r"[\u0900-\u097F]", " ".join(words) + spec[1]):
                 add(TSEV, "thumbnail", "thumbnail", "Thumbnail text has Devanagari. It must be Roman Hinglish.")
             if len(words) > 4 or max(len(x) for x in words) > 12 or sum(len(x.split()) for x in words) > 7:
                 add(TSEV, "thumbnail", "thumbnail", "Thumbnail headline is too long to read at a glance: at most 4 lines, 12 characters a line, 7 words.")
@@ -602,8 +619,10 @@ def audit(sid):
             add("blocker", "closing-line", "voice",
                 f"Closing line speed is {closing:.1f} chars per voiced second vs median {med:.1f} ({ratio:.2f}x). Needs {CLOSING_FASTER_BY}x or more. "
                 f"Raise its mood (now {lines[-1].get('mood')}).", t=lines[-1]["start"], line=len(lines) - 1)
-    if "Kal se behtar" not in lines[-1]["cap"]:
+    if kind not in NEW_KINDS and "Kal se behtar" not in lines[-1]["cap"]:
         add("blocker", "closing-line", "script", "Last line is not 'Roz 1 minute. Kal se behtar.'", line=len(lines) - 1)
+    if kind == "epicshort" and not script.get("film_pointer"):
+        add("blocker", "film-pointer", "script", "An epic Short must end by pointing to its film: set \"film_pointer\" (the film's title) in the script JSON and say it in the last line.")
     for i, l in enumerate(lines):
         gap = l["next"] - l["end"]
         if gap > MAX_GAP:
@@ -611,7 +630,7 @@ def audit(sid):
         for word in l["cap"].split():
             if len(word.strip(".,?!")) > MAX_CAP_WORD:
                 add("warn", "caption", "script", f"Caption word '{word}' is over {MAX_CAP_WORD} chars, will run off the edge.", t=l["start"], line=i)
-        if re.search(r"[\u0900-\u097F]", l["cap"]):
+        if kind not in NEW_KINDS and re.search(r"[\u0900-\u097F]", l["cap"]):
             add("blocker", "caption", "script", f"Line {i} caption has Devanagari. Captions must be Roman Hinglish.", t=l["start"], line=i)
     for i, l in enumerate(lines):
         for c in caption_chunks(l["cap"]):
@@ -621,7 +640,7 @@ def audit(sid):
     # `say` is the spoken text for the voice engine and is allowed to be Devanagari.
     for i, l in enumerate(lines):
         for text in strings_in(l.get("show", {})):
-            if DEVANAGARI.search(text):
+            if kind not in NEW_KINDS and DEVANAGARI.search(text):
                 add("blocker", "hinglish-onscreen", "card",
                     f"Card '{l['show'].get('kind')}' draws Devanagari on screen: '{text[:40]}'. Rewrite it in Roman Hinglish.",
                     t=l["start"], line=i)
@@ -629,9 +648,20 @@ def audit(sid):
     prefix = sid.split("-")[0]
     for mf in sorted((ROOT / "metadata").glob("week[0-9][0-9].md")):
         for sec in re.split(r"(?m)^## ", mf.read_text()):
-            if sec.startswith(prefix + " ") and DEVANAGARI.search(sec):
+            if not sec.startswith(prefix + " "):
+                continue
+            if kind not in NEW_KINDS and DEVANAGARI.search(sec):
                 bad = next(r for r in sec.splitlines() if DEVANAGARI.search(r))
                 add("blocker", "hinglish-metadata", "script", f"{mf.name} has Devanagari: '{bad.strip()[:60]}'. Title, description and tags must be Roman Hinglish.")
+            if kind in NEW_KINDS:
+                # Restructure 2026-11-12 (CP5): title is "English line | Devanagari line"; the description has chapters (film) and a source.
+                tline = next((r for r in sec.splitlines() if r.startswith("- Title:")), "")
+                if "|" not in tline or not DEVANAGARI.search(tline):
+                    add("blocker", "title-bilingual", "metadata", f"{mf.name}: title must be 'English line | देवनागरी line'. Found: '{tline[:70]}'.")
+                if "Source:" not in sec:
+                    add("warn", "metadata-source", "metadata", f"{mf.name}: description has no 'Source:' line (text and kaand, for example Valmiki Ramayana, Yuddha Kanda).")
+                if kind == "film" and "Chapters" not in sec:
+                    add("blocker", "metadata-chapters", "metadata", f"{mf.name}: a film description needs a 'Chapters' list with timestamps (0:00 first).")
     visual_checks(sid, script, [dict(l, **{"visual": sl.get("visual", "")}) for l, sl in zip(lines, script["lines"])], add)
     tail = tl["duration"] - lines[-1]["end"]
     if tail > 2.5:

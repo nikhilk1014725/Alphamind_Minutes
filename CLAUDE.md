@@ -38,3 +38,12 @@ Both skills' word rules are English, so on Hinglish text their scores are a roug
 ## Epic stories use the Epic Miniature look (owner, 2026-11-05)
 Every epic-story video (Ramayan, Mahabharat, Puranas, Veda or Upanishad stories) is built with the Epic Miniature engine in `channel/studio/src/epic/mini/` (composition `EpicMini`, README inside), with our own characters whose faces show feeling. The editor uses it for all such videos; the old card builds are not used for them. Rules: `channel/PRINCIPLES.md` rule 19 and `channel/agents/visual-director.md` section "Epic stories". Video 29 (Surpanakha) is the model. Never copy another channel's characters, poses or watermark.
 
+
+## Restructure to epic films + Shorts (owner, 2026-11-12) — wins over older lines in this file
+Owner agreed the plan in `channel/pipeline/restructure-checkpoints-2026-11-12.md` (CP0 to CP10). New hard rules: `channel/PRINCIPLES.md` rules 20 to 27.
+- Indian epic stories only. One story = one 8 to 12 min film (the owner posts it on YouTube and Facebook) + 2 or 3 Shorts of 85 to 140 s (the publisher posts them on YouTube, Instagram, Facebook).
+- Hindi narration, English subtitles. For NEW videos Devanagari is allowed in titles, descriptions, chapters and place labels (title: `English | देवनागरी`). The old "Roman Hinglish only, never Devanagari" rule applies to older videos only. Talking to the owner stays Roman Hinglish.
+- YouTube audience answer: No, it's not Made for Kids. Films need a 1280x720 thumbnail.
+- Non-epic videos are archived (`channel/pipeline/archive-note-2026-11-12.md`). `pipeline.py add` refuses non-epic lanes.
+- Scheduled manager and upload jobs are PAUSED by the owner (2026-11-12) until the new format is ready; resume them one by one with the owner's yes.
+- Git: this folder is a git repo (remote `Alphamind_Minutes`, private). Commit before each restructure step.

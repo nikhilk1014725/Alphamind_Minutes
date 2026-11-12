@@ -141,10 +141,11 @@ def batch_titles():
 
 
 def write_batch():
-    """Write the batch file = the NEXT two waiting videos. Return a list of problems (empty = written)."""
-    q = queue()[:2]
-    if len(q) < 2:
-        return [f"only {len(q)} video(s) waiting; a batch needs 2"]
+    """Write the batch file = the NEXT waiting video (owner 2026-11-02: one video per slot; 2026-11-12: also
+    works with a single waiting video). Return a list of problems (empty = written)."""
+    q = queue()[:1]
+    if len(q) < 1:
+        return ["no video is waiting in ready/ (stock empty)"]
     probs = []
     for k, f in q:
         probs += [f"#{k:02d} {f}: {p}" for p in check(f)]

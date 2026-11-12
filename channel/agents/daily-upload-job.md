@@ -1,5 +1,8 @@
 # Daily upload job: 2 slots a day, 1 video per slot, 3 platforms, 3 parallel subagents per slot (6 a day)
 
+**RESTRUCTURE 2026-11-12:** job paused by the owner until the new format is ready. When resumed: it posts Shorts only; films are the owner's. A batch is the NEXT single video (`ready_guard.py batch`). Hook block fixed by removing the Agent hook from the context-mode plugin (see `pipeline/restructure-checkpoints-2026-11-12.md`, CP1); verify the first run after a new session starts.
+
+
 **Model (owner, 2026-11-03):** this job runs on **Haiku 5.5, medium effort**. Its publisher subagents also run on **Haiku 5.5, medium effort** (step 6). Older lines below that say "sonnet" are replaced by this.
 
 Owner order, 2026-11-01 (chat): "upload 2 videos per platform at 12:30 PM and 7:00 PM, all days, 4 videos per day". Answers: 2 videos per slot; auto-post public (standing yes for every video that passes the checks below).

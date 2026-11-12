@@ -9,7 +9,7 @@ the state cannot drift from reality.
 The runner (agents/pipeline-runner.md) asks `next`, does exactly that action, and asks again.
 
 Usage:
-  pipeline.py add <id> --week N [--topic T] [--hook question|claim|promise] [--kind short|story] [--lane L] [--part N]   register a video (not approved yet); story videos need --lane Gen-Z spirituality or Epic stories
+  pipeline.py add <id> --week N [--topic T] [--hook question|claim|promise] [--kind film|epicshort] [--film FILM_ID] [--lane L] [--part N]   register a video (not approved yet); story videos need --lane Gen-Z spirituality or Epic stories
   pipeline.py approve <id> --confirm-owner-approved         OWNER GATE 1: topic approved (owner said so in chat)
   pipeline.py auto-approve <id> --owner-standing-order --reason "..."   builder only: topic picked from the idea bank (owner standing order 2026-11-01)
   pipeline.py yes <id> --confirm-owner-said-yes --note "..."  OWNER GATE 2: publish yes for THIS video (owner said so in chat)
@@ -186,8 +186,13 @@ def cmd_add(a):
         sys.exit("Already registered")
     if a.kind == "story" and a.lane not in STORY_LANES:
         sys.exit(f"Story videos need --lane one of: {', '.join(STORY_LANES)}")
+    # Restructure 2026-11-12 (owner agreed CP3): the channel makes Indian epic stories only, as a film plus Shorts cut from it.
+    if a.lane != "Epic stories" and not a.legacy:
+        sys.exit("Epic stories only (owner, 2026-11-12). Use --lane \"Epic stories\" and --kind film or epicshort. (--legacy is for old non-epic ids only.)")
+    if a.kind == "epicshort" and not a.film:
+        sys.exit("An epicshort needs --film <film id>: the film it is cut from and points to.")
     s["videos"][a.id] = {"week": a.week, "topic": a.topic, "hook_type": a.hook, "kind": a.kind, "lane": a.lane,
-                         "part": a.part, "added": now(), "approved": False, "rounds": 0}
+                         "part": a.part, "film": a.film, "added": now(), "approved": False, "rounds": 0}
     save(s)
     print(f"added {a.id} (not approved, kind={a.kind}, lane={a.lane or '-'}, part={a.part or '-'})")
 
@@ -326,8 +331,9 @@ def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sp = p.add_subparsers(dest="cmd", required=True)
     x = sp.add_parser("add"); x.add_argument("id"); x.add_argument("--week", type=int, required=True)
-    x.add_argument("--topic"); x.add_argument("--hook", choices=["question", "claim", "promise"])
-    x.add_argument("--kind", choices=["short", "story"], default="short"); x.add_argument("--lane", choices=LANES)
+    x.add_argument("--topic"); x.add_argument("--hook", choices=["question", "claim", "promise", "twist"])
+    x.add_argument("--kind", choices=["short", "story", "film", "epicshort"], default="epicshort"); x.add_argument("--lane", choices=LANES, default="Epic stories")
+    x.add_argument("--film", help="epicshort only: id of the film it is cut from"); x.add_argument("--legacy", action="store_true")
     x.add_argument("--part", type=int, help="part number of a story split into parts (1, 2, ...)"); x.set_defaults(f=cmd_add)
     x = sp.add_parser("approve"); x.add_argument("id"); x.add_argument("--confirm-owner-approved", action="store_true"); x.set_defaults(f=cmd_approve)
     x = sp.add_parser("auto-approve"); x.add_argument("id"); x.add_argument("--owner-standing-order", action="store_true")
