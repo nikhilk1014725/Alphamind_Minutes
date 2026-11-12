@@ -5,7 +5,7 @@ import {Defs, Dust, ScreenOverlay} from './fx';
 import {SabhaBack, SabhaFront, ArenaBack} from './sets';
 import {gradeAt} from './grade';
 import {C} from './theme';
-import {Puppet, idle, talk, POSES, Kind} from './Puppet';
+import {Puppet, idle, talk, POSES, Kind, Look} from './Puppet';
 
 // Shot runner (SR asset): a film is a list of shots; each shot is a set + grade + puppets + camera path + optional extra props.
 // Times are in seconds from the start of the whole film (from the voice timeline); local time inside a shot is `t`.
@@ -18,11 +18,13 @@ export type PSpec = {
   lean?: number; head?: number; talk?: [number, number];          // local seconds the mouth moves (voice is off screen, so rare)
   walk?: {dx: number; t0: number; t1: number};                    // glide-walk: slide with a rock and a bob
   sil?: boolean; seed?: number;
-};
+  width?: number; kavach?: boolean; bowPos?: 'hand' | 'shoulder' | 'none'; mace?: boolean;
+} & Look;
 export type ShotCtx = {t: number; f: number; T: number};
 export type ShotDef = {
   id: string; t0: number; set: 'akh' | 'sab'; g?: number | [number, number];
   puppets: PSpec[]; cam: [Cam, Cam]; ease?: 'slow' | 'whip'; shake?: number;
+  noPole?: boolean;
   extra?: (c: ShotCtx) => React.ReactNode;     // world-space props drawn above the puppets (tree, arrow, rings)
   overlay?: (c: ShotCtx) => React.ReactNode;   // world-space drawn above everything in the world (vision ring mask)
 };
@@ -33,6 +35,7 @@ const refPose = (p: PoseRef | undefined) => {
 };
 
 const PuppetAt: React.FC<{p: PSpec; t: number; f: number}> = ({p, t, f}) => {
+  const {id: _i, kind: _k, x: _x, y: _y, scale: _s, flip: _f, cloth: _c, cloth2: _c2, accent: _a, glow: _g, pose: _p, poseTo: _pt, poseWin: _pw, lean: _l, head: _h, talk: _t, walk: _w, sil: _si, seed: _sd, ...cast} = p;
   const a = refPose(p.pose);
   let armL = a.armL, armR = a.armR, lean = a.lean + (p.lean ?? 0), head = a.head + (p.head ?? 0);
   if (p.poseTo && p.poseWin) {
@@ -51,7 +54,7 @@ const PuppetAt: React.FC<{p: PSpec; t: number; f: number}> = ({p, t, f}) => {
   const mouth = p.talk ? talk(Math.round(t * 30) + 0, Math.round(p.talk[0] * 30), Math.round(p.talk[1] * 30)) : 0;
   const pose = idle(f, p.seed ?? p.id.length, {armL, armR, lean, head, mouth});
   pose.sway += sway;
-  const el = <Puppet kind={p.kind} x={x} y={y} scale={p.scale} flip={p.flip} pose={pose} cloth={p.cloth} cloth2={p.cloth2} accent={p.accent} glow={p.glow ?? true} />;
+  const el = <Puppet kind={p.kind} x={x} y={y} scale={p.scale} flip={p.flip} pose={pose} cloth={p.cloth} cloth2={p.cloth2} accent={p.accent} glow={p.glow ?? true} {...cast} />;
   return p.sil ? <g style={{filter: 'brightness(0)'}} opacity={0.94}>{el}</g> : el;
 };
 
@@ -77,7 +80,7 @@ export const ShotView: React.FC<{shot: ShotDef; dur: number}> = ({shot, dur}) =>
     <AbsoluteFill style={{background: grade.top}}>
       <World width={width} height={height} cam={cam}>
         <Defs />
-        {shot.set === 'akh' ? <ArenaBack g={g} /> : <SabhaBack />}
+        {shot.set === 'akh' ? <ArenaBack g={g} pole={!shot.noPole} /> : <SabhaBack />}
         {ordered.map((p) => <PuppetAt key={p.id} p={p} t={t} f={f} />)}
         {shot.extra?.(ctx)}
         <Dust n={30} />

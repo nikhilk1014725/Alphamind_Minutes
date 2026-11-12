@@ -91,7 +91,7 @@ const Gallery: React.FC<{x: number; flip?: boolean}> = ({x, flip}) => (
   </g>
 );
 
-export const ArenaBack: React.FC<{g?: number}> = ({g = 1}) => {
+export const ArenaBack: React.FC<{g?: number; pole?: boolean}> = ({g = 1, pole = true}) => {
   const k = gradeAt(g);
   return (
   <g>
@@ -101,6 +101,7 @@ export const ArenaBack: React.FC<{g?: number}> = ({g = 1}) => {
     <Layer depth={0.15}>
       <rect x={-900} y={-400} width={W + 1800} height={H + 800} fill="url(#skyG)" />
       <circle cx={960} cy={k.sunY} r={230} fill="url(#sunGlow)" /><circle cx={960} cy={k.sunY} r={64} fill={k.sun} />
+      <g opacity={0.16}>{[-34, -20, -8, 6, 20, 34].map((a, i) => <path key={a} d={`M960 ${k.sunY} L${960 + Math.tan((a - 2 + i) * Math.PI / 180) * 900 - 40} ${k.sunY + 900} L${960 + Math.tan((a + 4 + i) * Math.PI / 180) * 900 + 40} ${k.sunY + 900} Z`} fill={k.sun} />)}</g>
     </Layer>
     <Layer depth={0.35}>
       <path d="M-300 640 L100 450 L420 560 L760 400 L1100 560 L1440 430 L1800 560 L2200 640 Z" fill={k.hill} stroke={C.ink} strokeWidth={3} opacity={0.85} />
@@ -112,9 +113,10 @@ export const ArenaBack: React.FC<{g?: number}> = ({g = 1}) => {
     <Layer depth={1}>
       <rect x={-300} y={640} width={W + 600} height={H - 560} fill="url(#sand)" />
       <path d="M-300 650 H2200" stroke={C.goldDeep} strokeWidth={4} opacity={0.6} />
-      {/* target pole */}
+      {pole && <g>
       <rect x={1590} y={420} width={14} height={260} fill={C.goldDeep} stroke={C.ink} strokeWidth={3} />
       <circle cx={1597} cy={410} r={34} fill={C.cream} stroke={C.ink} strokeWidth={3} /><circle cx={1597} cy={410} r={20} fill={C.velvetLit} /><circle cx={1597} cy={410} r={8} fill={C.ink} />
+      </g>}
       {/* viewing dais */}
       <rect x={700} y={604} width={520} height={30} fill={C.goldDeep} stroke={C.ink} strokeWidth={3} />
       <rect x={740} y={574} width={440} height={34} fill={C.gold} stroke={C.ink} strokeWidth={3} />

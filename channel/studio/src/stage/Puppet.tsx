@@ -5,6 +5,8 @@ import {C} from './theme';
 
 // Jointed leather-puppet rig. Origin = centre of the feet, up is negative y. Own designs: king, queen, sage.
 export type Kind = 'king' | 'queen' | 'sage' | 'warrior';
+export type Mood = 'neutral' | 'angry' | 'sad' | 'wonder' | 'smile' | 'smirk' | 'fear';
+export type Look = {mood?: Mood; look?: number; tear?: boolean; sweat?: boolean; brow?: number; stache?: boolean; kundal?: boolean; hair?: 'bun' | 'long'; crown?: boolean};
 export type Pose = {
   armL: [number, number]; // [shoulder, elbow] degrees, 0 = hanging down, positive = swing outward
   armR: [number, number];
@@ -74,7 +76,7 @@ const INK = '#2a140c';
 const OUT = {stroke: INK, strokeWidth: 3, strokeLinejoin: 'round' as const};
 const THIN = {stroke: INK, strokeWidth: 2, strokeLinejoin: 'round' as const};
 
-const Arm: React.FC<{x: number; side: 1 | -1; a: [number, number]; skin: string; band: string; staff?: boolean; bow?: boolean}> = ({x, side, a, skin, band, staff, bow}) => (
+const Arm: React.FC<{x: number; side: 1 | -1; a: [number, number]; skin: string; band: string; staff?: boolean; bow?: boolean; mace?: boolean}> = ({x, side, a, skin, band, staff, bow, mace}) => (
   <g transform={`translate(${x} -428) rotate(${a[0] * side})`}>
     {/* upper arm, tapered */}
     <path d="M-13 -2 C-15 30 -12 62 -9 92 L9 92 C12 62 14 30 13 -2 Z" fill={skin} {...OUT} />
@@ -90,6 +92,7 @@ const Arm: React.FC<{x: number; side: 1 | -1; a: [number, number]; skin: string;
       <path d="M7 90 C16 96 16 106 10 110" fill="none" {...THIN} />
       <path d="M-4 100 L-3 116 M2 100 L3 118" stroke={INK} strokeWidth={1.5} opacity={0.5} />
       {bow && <g transform="translate(0 96)"><path d="M0 -118 C-62 -40 -62 40 0 118" fill="none" stroke={C.goldDeep} strokeWidth={9} strokeLinecap="round" /><path d="M0 -118 C-62 -40 -62 40 0 118" fill="none" stroke={INK} strokeWidth={1.5} /><line x1={0} y1={-118} x2={0} y2={118} stroke={C.cream} strokeWidth={1.5} /></g>}
+      {mace && <g transform="translate(0 96)"><line x1={0} y1={-20} x2={0} y2={150} stroke={C.goldDeep} strokeWidth={10} strokeLinecap="round" /><circle cx={0} cy={-52} r={34} fill={C.gold} {...OUT} /><circle cx={0} cy={-52} r={16} fill={C.goldDeep} {...THIN} /></g>}
       {staff && <g><line x1={0} y1={-120} x2={0} y2={150} stroke={C.goldDeep} strokeWidth={9} strokeLinecap="round" /><line x1={0} y1={-120} x2={0} y2={150} stroke={INK} strokeWidth={1.5} /><circle cx={0} cy={-124} r={11} fill={C.gold} {...OUT} strokeWidth={2.5} /></g>}
     </g>
     {/* shoulder cap hides the joint */}
@@ -98,13 +101,23 @@ const Arm: React.FC<{x: number; side: 1 | -1; a: [number, number]; skin: string;
   </g>
 );
 
-const Brow: React.FC<{kind: Kind; s: number}> = ({kind, s}) => {
+const BROW: Record<Mood, {a: number; lift: number}> = {
+  neutral: {a: 0, lift: 0}, angry: {a: 15, lift: 2}, sad: {a: -15, lift: -1}, wonder: {a: 0, lift: -7}, smile: {a: -3, lift: -1}, smirk: {a: 6, lift: -1}, fear: {a: -12, lift: -6},
+};
+const Brow: React.FC<{kind: Kind; s: number; mood: Mood; w: number}> = ({kind, s, mood, w}) => {
   const d = kind === 'queen' ? 'M-12 -12 Q-1 -19 12 -13' : kind === 'sage' ? 'M-13 -11 Q-1 -20 12 -12' : 'M-12 -10 Q-1 -19 12 -11';
-  const w = kind === 'queen' ? 2.2 : kind === 'sage' ? 5 : 4.2;
-  return <path d={d} stroke={kind === 'sage' ? '#d8d2c2' : INK} strokeWidth={w} strokeLinecap="round" fill="none" transform={`translate(${s * 13} -4)`} />;
+  const base = kind === 'queen' ? 2.2 : kind === 'sage' ? 5 : 4.2;
+  const m = BROW[mood];
+  return <path d={d} stroke={kind === 'sage' ? '#d8d2c2' : INK} strokeWidth={base * w} strokeLinecap="round" fill="none" transform={`translate(${s * 13} ${-4 + m.lift}) rotate(${-s * m.a})`} />;
 };
 
-const Head: React.FC<{kind: Kind; skin: string; accent: string; mouth: number; blink: number}> = ({kind, skin, accent, mouth, blink}) => (
+const Head: React.FC<{kind: Kind; skin: string; accent: string; mouth: number; blink: number; ex: Look}> = ({kind, skin, accent, mouth, blink, ex}) => {
+  const mood = ex.mood ?? 'neutral';
+  const lk = (ex.look ?? 0) * 3;
+  const eyeS = mood === 'wonder' || mood === 'fear' ? 1.18 : mood === 'sad' ? 0.92 : 1;
+  const stache = ex.stache ?? (kind === 'king' || kind === 'warrior');
+  const hair = ex.hair ?? 'long';
+  return (
   <g>
     {kind === 'queen' && <path d="M-34 -10 C-54 40 -50 130 -28 196 L28 196 C50 130 54 40 34 -10 Z" fill="#1a0e0c" transform="translate(0 -40)" />}
     {kind === 'queen' && [-24, -10, 6, 20].map((x) => <path key={x} d={`M${x} 40 C${x - 6} 80 ${x - 4} 120 ${x - 8} 150`} stroke="#4a2a24" strokeWidth={2} fill="none" opacity={0.7} />)}
@@ -125,37 +138,47 @@ const Head: React.FC<{kind: Kind; skin: string; accent: string; mouth: number; b
     {[-1, 1].map((s) => <ellipse key={s} cx={s * 17} cy={18} rx={9} ry={6} fill={C.rose} opacity={0.16} />)}
     {/* eyes */}
     {[-1, 1].map((s) => (
-      <g key={s} transform={`translate(${s * 13} -4) scale(1 ${1 - blink * 0.92})`}>
+      <g key={s} transform={`translate(${s * 13} -4) scale(${eyeS} ${(1 - blink * 0.92) * eyeS})`}>
         <path d="M-10 1 Q0 -9 10 1 Q0 8 -10 1 Z" fill="#f6e7c8" stroke={INK} strokeWidth={2} />
-        <circle cx={s * 1.2} cy={0.5} r={4.6} fill="#4a2a14" />
-        <circle cx={s * 1.2} cy={0.5} r={2.4} fill={INK} />
-        <circle cx={s * 1.2 - 1.4} cy={-1.2} r={1.1} fill="#fff" opacity={0.9} />
+        <circle cx={s * 1.2 + lk} cy={0.5} r={4.6} fill="#4a2a14" />
+        <circle cx={s * 1.2 + lk} cy={0.5} r={2.4} fill={INK} />
+        <circle cx={s * 1.2 + lk - 1.4} cy={-1.2} r={1.1} fill="#fff" opacity={0.9} />
         <path d="M-11 0 Q0 -10 11 0" stroke={INK} strokeWidth={2.8} fill="none" transform={`translate(0 ${blink * 3})`} />
       </g>
     ))}
-    {[-1, 1].map((s) => <Brow key={s} kind={kind} s={s} />)}
+    {[-1, 1].map((s) => <Brow key={s} kind={kind} s={s} mood={mood} w={ex.brow ?? 1} />)}
+    {ex.tear && <path d="M-13 6 Q-16 16 -13 20 Q-10 16 -13 6 Z" fill="#cfe8ff" stroke={INK} strokeWidth={1.2} opacity={0.9} />}
+    {ex.sweat && <path d="M27 -30 Q23 -22 27 -18 Q31 -22 27 -30 Z" fill="#cfe8ff" stroke={INK} strokeWidth={1.2} opacity={0.9} />}
     {/* nose */}
     <path d="M-1 2 Q-4 16 -7 21 Q0 26 7 21" fill="none" stroke={INK} strokeWidth={2} opacity={0.85} />
     <path d="M2 4 Q6 14 6 20" fill="none" stroke="#000" strokeWidth={4} opacity={0.08} />
     {/* mouth */}
     {mouth < 0.08 ? (
-      <g>
-        <path d="M-9 33 Q0 29 9 33 Q0 36 -9 33 Z" fill="#8f3a32" stroke={INK} strokeWidth={1.8} />
-        <path d="M-8 33 Q0 41 8 33 Q0 36 -8 33 Z" fill="#b8584c" stroke={INK} strokeWidth={1.8} />
-      </g>
+      mood === 'smile' ? <path d="M-11 31 Q0 44 11 31 Q0 36 -11 31 Z" fill="#8f3a32" stroke={INK} strokeWidth={2} />
+      : mood === 'angry' || mood === 'sad' ? <path d="M-9 38 Q0 30 9 38" fill="none" stroke={INK} strokeWidth={3} strokeLinecap="round" />
+      : mood === 'smirk' ? <path d="M-9 35 Q2 38 11 29" fill="none" stroke={INK} strokeWidth={3} strokeLinecap="round" />
+      : mood === 'wonder' || mood === 'fear' ? <ellipse cx={0} cy={36} rx={5} ry={mood === 'fear' ? 4 : 6} fill="#4a0f10" stroke={INK} strokeWidth={2} />
+      : (
+        <g>
+          <path d="M-9 33 Q0 29 9 33 Q0 36 -9 33 Z" fill="#8f3a32" stroke={INK} strokeWidth={1.8} />
+          <path d="M-8 33 Q0 41 8 33 Q0 36 -8 33 Z" fill="#b8584c" stroke={INK} strokeWidth={1.8} />
+        </g>
+      )
     ) : (
       <g>
         <ellipse cx={0} cy={35} rx={8 + mouth * 2} ry={2 + mouth * 7} fill="#4a0f10" stroke={INK} strokeWidth={2} />
         <path d={`M${-7 - mouth} ${34 - mouth * 2} Q0 ${30 - mouth} ${7 + mouth} ${34 - mouth * 2}`} fill="none" stroke="#8f3a32" strokeWidth={3} />
       </g>
     )}
-    {(kind === 'king' || kind === 'warrior') && <path d="M-14 28 Q-7 22 0 26 Q7 22 14 28 Q7 25 0 29 Q-7 25 -14 28 Z" fill={INK} />}
+    {stache && <path d="M-14 28 Q-7 22 0 26 Q7 22 14 28 Q7 25 0 29 Q-7 25 -14 28 Z" fill={INK} />}
     {kind === 'warrior' && <path d="M-10 46 Q0 51 10 46" stroke={INK} strokeWidth={5} opacity={0.18} fill="none" />}
     {/* forehead mark */}
     {kind === 'sage' ? <g stroke="#f4ead6" strokeWidth={2.5} strokeLinecap="round"><path d="M-9 -26 L9 -26" /><path d="M-9 -22 L9 -22" /><path d="M-8 -18 L8 -18" /></g> : <circle cx={0} cy={-22} r={kind === 'queen' ? 3 : 3.4} fill={C.velvetLit} />}
     {kind === 'king' && [-1, 1].map((s) => <g key={s}><circle cx={s * 33} cy={14} r={6} fill={C.gold} {...THIN} /><circle cx={s * 33} cy={14} r={2.4} fill={C.flameCore} /></g>)}
     {kind === 'queen' && [-1, 1].map((s) => <g key={s}><path d={`M${s * 33} 8 L${s * 33} 20`} stroke={C.gold} strokeWidth={2} /><circle cx={s * 33} cy={24} r={5} fill={C.gold} {...THIN} /></g>)}
-    {kind === 'warrior' && [-1, 1].map((s) => <g key={s}><circle cx={s * 33} cy={14} r={8} fill={C.gold} {...THIN} /><circle cx={s * 33} cy={14} r={3} fill={C.flameCore} /></g>)}
+    {kind === 'warrior' && [-1, 1].map((s) => ex.kundal
+      ? <g key={s}><circle cx={s * 34} cy={12} r={13} fill={C.gold} {...OUT} /><circle cx={s * 34} cy={12} r={7} fill={C.goldDeep} {...THIN} /><circle cx={s * 34} cy={12} r={3} fill={C.flameCore} /><path d={`M${s * 34 - 5} 24 Q${s * 34} 40 ${s * 34 + 5} 24 Z`} fill={C.gold} {...THIN} /></g>
+      : <g key={s}><circle cx={s * 33} cy={14} r={8} fill={C.gold} {...THIN} /><circle cx={s * 33} cy={14} r={3} fill={C.flameCore} /></g>)}
     {kind === 'sage' && (
       <g>
         <path d="M-26 18 C-32 62 -14 96 0 102 C14 96 32 62 26 18 C20 34 12 38 0 36 C-12 38 -20 34 -26 18 Z" fill="#efe6d2" {...OUT} />
@@ -190,7 +213,8 @@ const Head: React.FC<{kind: Kind; skin: string; accent: string; mouth: number; b
         <circle cx={0} cy={-38} r={17} fill="#1a0e0c" />
         <path d="M-24 -6 Q-10 -26 4 -22 M-20 -14 Q-6 -30 10 -24" stroke="#4a2a24" strokeWidth={1.6} fill="none" />
         <path d="M-31 2 C-10 8 10 8 31 2" stroke={accent} strokeWidth={7} fill="none" />
-        <path d="M17 -34 C42 -30 50 -6 44 22 C40 34 36 40 32 44" fill="none" stroke="#1a0e0c" strokeWidth={9} strokeLinecap="round" />
+        {hair === 'long' && <path d="M17 -34 C42 -30 50 -6 44 22 C40 34 36 40 32 44" fill="none" stroke="#1a0e0c" strokeWidth={9} strokeLinecap="round" />}
+        {ex.crown && <g><path d="M-28 -2 L-24 -26 L-12 -12 L0 -32 L12 -12 L24 -26 L28 -2 Z" fill={C.gold} {...OUT} /><circle cx={0} cy={-12} r={4.5} fill={C.velvetLit} {...THIN} /></g>}
       </g>
     )}
     {kind === 'sage' && (
@@ -201,11 +225,12 @@ const Head: React.FC<{kind: Kind; skin: string; accent: string; mouth: number; b
       </g>
     )}
   </g>
-);
+  );
+};
 
-export type PuppetProps = {kind: Kind; x: number; y: number; scale?: number; flip?: boolean; pose: Pose; cloth?: string; cloth2?: string; accent?: string; glow?: boolean};
+export type PuppetProps = {kind: Kind; x: number; y: number; scale?: number; flip?: boolean; pose: Pose; cloth?: string; cloth2?: string; accent?: string; glow?: boolean; width?: number; kavach?: boolean; bowPos?: 'hand' | 'shoulder' | 'none'; mace?: boolean} & Look;
 
-export const Puppet: React.FC<PuppetProps> = ({kind, x, y, scale = 1, flip, pose, cloth, cloth2, accent, glow = true}) => {
+export const Puppet: React.FC<PuppetProps> = ({kind, x, y, scale = 1, flip, pose, cloth, cloth2, accent, glow = true, width = 1, kavach, bowPos = 'hand', mace, ...ex}) => {
   const k = {
     king: {skin: C.skin, cloth: cloth ?? C.saffron, cloth2: cloth2 ?? C.velvetLit, accent: accent ?? C.teal},
     queen: {skin: C.skinPale, cloth: cloth ?? C.teal, cloth2: cloth2 ?? C.rose, accent: accent ?? C.rose},
@@ -218,7 +243,7 @@ export const Puppet: React.FC<PuppetProps> = ({kind, x, y, scale = 1, flip, pose
   const torso = `M${-half + 6} -300 C${-half} -350 ${-half - 14} -396 ${-half - 16} -424 C-40 -448 40 -448 ${half + 16} -424 C${half + 14} -396 ${half} -350 ${half - 6} -300 Z`;
   const bare = kind !== 'queen';
   return (
-    <g transform={`translate(${x} ${y}) scale(${flip ? -scale : scale} ${scale})`}>
+    <g transform={`translate(${x} ${y}) scale(${(flip ? -scale : scale) * width} ${scale})`}>
       {glow && <ellipse cx={0} cy={-260} rx={230} ry={330} fill="url(#backGlow)" />}
       <ellipse cx={0} cy={0} rx={110} ry={14} fill="#000" opacity={0.4} />
       {/* legs and feet (men: shins show under the dhoti) */}
@@ -247,6 +272,7 @@ export const Puppet: React.FC<PuppetProps> = ({kind, x, y, scale = 1, flip, pose
         <path d={`M${-half - 12} ${hem - 22} Q0 ${hem - 14} ${half + 12} ${hem - 22} L${half + 12} ${hem} Q0 ${hem + 8} ${-half - 12} ${hem} Z`} fill={k.cloth2} {...THIN} />
         {Array.from({length: 9}).map((_, i) => <circle key={i} cx={-half - 4 + i * ((half * 2 + 8) / 8)} cy={hem - 8 + (i === 4 ? 4 : Math.abs(i - 4) * -0.6)} r={2.3} fill={C.goldPale} opacity={0.85} />)}
       </g>
+      {kind === 'warrior' && bowPos === 'shoulder' && <g transform="translate(0 -300)"><path d="M72 -190 C150 -80 150 40 72 150" fill="none" stroke={C.goldDeep} strokeWidth={10} strokeLinecap="round" /><path d="M72 -190 C150 -80 150 40 72 150" fill="none" stroke={INK} strokeWidth={1.5} /><line x1={72} y1={-190} x2={72} y2={150} stroke={C.cream} strokeWidth={1.5} /></g>}
       {/* upper body */}
       <g transform={`rotate(${pose.lean} 0 -300)`}>
         <Arm x={-62} side={1} a={pose.armL} skin={k.skin} band={C.gold} staff={false} />
@@ -287,13 +313,23 @@ export const Puppet: React.FC<PuppetProps> = ({kind, x, y, scale = 1, flip, pose
           </g>
         )}
         <path d="M-32 -438 Q0 -420 32 -438" fill="none" stroke={C.gold} strokeWidth={5} />
+        {kavach && (
+          <g>
+            <path d={`M${-half + 2} -430 C-30 -418 30 -418 ${half - 2} -430 L${half - 12} -330 Q0 -306 ${-half + 12} -330 Z`} fill={C.gold} {...OUT} />
+            <path d={`M${-half + 2} -430 C-30 -418 30 -418 ${half - 2} -430 L${half - 12} -330 Q0 -306 ${-half + 12} -330 Z`} fill="url(#clothShade)" />
+            <circle cx={0} cy={-376} r={21} fill={C.goldPale} {...THIN} />
+            {Array.from({length: 12}).map((_, i) => { const a = (i / 12) * Math.PI * 2; return <line key={i} x1={Math.cos(a) * 22} y1={-376 + Math.sin(a) * 22} x2={Math.cos(a) * 31} y2={-376 + Math.sin(a) * 31} stroke={C.goldDeep} strokeWidth={3} strokeLinecap="round" />; })}
+            <circle cx={0} cy={-376} r={11} fill={C.saffron} {...THIN} />
+            {[-1, 1].map((sd) => <g key={sd}><circle cx={sd * 62} cy={-428} r={24} fill={C.gold} {...OUT} /><circle cx={sd * 62} cy={-428} r={12} fill={C.goldDeep} {...THIN} /></g>)}
+          </g>
+        )}
         {/* waist sash */}
         <path d={`M${-half + 4} -318 Q0 -308 ${half - 4} -318 L${half - 6} -298 Q0 -288 ${-half + 6} -298 Z`} fill={C.gold} {...OUT} />
         <path d={`M${-half + 4} -318 Q0 -308 ${half - 4} -318 L${half - 6} -298 Q0 -288 ${-half + 6} -298 Z`} fill="url(#clothShade)" />
         <circle cx={0} cy={-304} r={6} fill={C.velvetLit} {...THIN} />
-        <Arm x={62} side={-1} a={pose.armR} skin={k.skin} band={C.gold} staff={kind === 'sage'} bow={kind === 'warrior'} />
+        <Arm x={62} side={-1} a={pose.armR} skin={k.skin} band={C.gold} staff={kind === 'sage'} bow={kind === 'warrior' && bowPos === 'hand'} mace={mace} />
         <g transform={`translate(0 -496) rotate(${pose.head} 0 30)`}>
-          <Head kind={kind} skin={k.skin} accent={k.accent} mouth={pose.mouth} blink={pose.blink} />
+          <Head kind={kind} skin={k.skin} accent={k.accent} mouth={pose.mouth} blink={pose.blink} ex={ex} />
         </g>
       </g>
     </g>
