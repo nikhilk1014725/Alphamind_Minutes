@@ -159,19 +159,20 @@ export const SoftPuppet: React.FC<{kind: Kind; x: number; y: number; s?: number;
             <path d="M30 -330 C70 -250 80 -140 92 -46 L40 -46 C30 -140 20 -240 10 -330 Z" fill={clD} opacity={0.7} />
             <rect x={-96} y={-70} width={192} height={18} rx={9} fill={sil ? '#241420' : c.hem} opacity={0.85} />
             {!sil && <g fill="none" stroke={clD} strokeWidth={5} strokeLinecap="round" opacity={0.7}><path d="M-50 -320 C-62 -240 -64 -150 -56 -56" /><path d="M-8 -320 C-14 -240 -10 -150 -6 -70" /><path d="M40 -320 C52 -240 58 -150 70 -56" /></g>}
-            <ellipse cx={-48} cy={-20} rx={40} ry={18} fill={sk} /><ellipse cx={50} cy={-20} rx={40} ry={18} fill={sk} />
+            <ellipse cx={-48} cy={-20} rx={40} ry={18} fill={sk} /><ellipse cx={50} cy={-20} rx={40} ry={18} fill={sk} />{!sil && [-68, -52, -36, 34, 50, 66].map((tx) => <circle key={tx} cx={tx} cy={-10} r={4} fill={skD} opacity={0.55} />)}<rect x={-82} y={-30} width={68} height={7} rx={3.5} fill={SP.gold} opacity={0.8} /><rect x={16} y={-30} width={68} height={7} rx={3.5} fill={SP.gold} opacity={0.8} />
           </g>
         )}
         {/* upper body (leans about the waist; the hip piece keeps it joined) */}
         <g transform={`translate(0 ${-bob}) rotate(${lean} 0 -300)`}>
           <path d="M-84 -300 C-96 -330 -80 -352 -70 -356 L70 -356 C80 -352 96 -330 84 -300 Z" fill={cl} />
-          <path d={c.woman ? 'M-62 -330 L-70 -520 C-40 -548 40 -548 70 -520 L62 -330 Z' : 'M-70 -330 L-86 -540 C-50 -574 50 -574 86 -540 L70 -330 Z'} fill={sk} />
+          <path d={c.woman ? 'M-56 -330 C-62 -420 -74 -490 -70 -520 C-40 -548 40 -548 70 -520 C74 -490 62 -420 56 -330 Z' : 'M-62 -330 C-72 -420 -92 -500 -86 -540 C-50 -574 50 -574 86 -540 C92 -500 72 -420 62 -330 Z'} fill={sk} />
           <path d={c.woman ? 'M20 -330 L30 -540 C50 -536 62 -526 70 -520 L62 -330 Z' : 'M26 -330 L40 -570 C64 -566 78 -556 86 -540 L70 -330 Z'} fill={skD} opacity={0.5} />
           {c.chestCloth && !sil && <><path d="M-84 -535 L-30 -560 L96 -330 L40 -330 Z" fill={c.chestCloth} /><path d="M-84 -535 L-70 -548 L-14 -552 L-40 -540 Z" fill="#f4b04a" /></>}
           {c.woman && !sil && <><path d="M-70 -520 C-30 -540 40 -540 70 -520 L70 -420 C20 -440 -30 -440 -70 -420 Z" fill={cl} /><path d="M-66 -522 L40 -330 L100 -330 L8 -540 Z" fill={clD} /></>}
           {kind === 'ram' && !sil && <path d="M-60 -540 C-30 -420 30 -420 60 -540" fill="none" stroke="#fff" strokeWidth={9} strokeLinecap="round" />}
           {c.kavach && !sil && <g><path d="M-76 -548 C-40 -572 40 -572 76 -548 L64 -380 C20 -360 -20 -360 -64 -380 Z" fill={SP.gold} /><circle cx={0} cy={-470} r={30} fill="#fff4c0" /><circle cx={0} cy={-470} r={16} fill={SP.saffron} />{[0, 1, 2, 3, 4, 5, 6, 7].map((i) => <line key={i} x1={Math.cos(i * 0.785) * 34} y1={-470 + Math.sin(i * 0.785) * 34} x2={Math.cos(i * 0.785) * 46} y2={-470 + Math.sin(i * 0.785) * 46} stroke={SP.goldDk} strokeWidth={5} strokeLinecap="round" />)}</g>}
           {!sil && !c.woman && <path d="M-52 -540 C-36 -470 36 -470 52 -540" fill="none" stroke={SP.gold} strokeWidth={6} strokeLinecap="round" strokeDasharray="2 10" />}
+          {!sil && !c.woman && <g fill="none" stroke={skD} strokeWidth={4} strokeLinecap="round" opacity={0.55}><path d="M-4 -520 q-30 -6 -44 24 M4 -520 q30 -6 44 24" /><path d="M0 -470 V-380" /><path d="M-22 -430 q22 8 44 0 M-20 -396 q20 8 40 0" /></g>}
           {!sil && <path d="M-34 -496 q34 22 68 0" fill="none" stroke={skD} strokeWidth={4} strokeLinecap="round" opacity={0.5} />}
           {!c.woman && <g><rect x={-86} y={-346} width={172} height={34} rx={15} fill={sil ? '#241420' : c.sash} /><circle cx={0} cy={-329} r={16} fill={sil ? '#241420' : SP.gold} /></g>}
           {c.woman && <rect x={-64} y={-345} width={128} height={20} rx={8} fill={sil ? '#241420' : c.sash} />}
@@ -188,9 +189,9 @@ export const SoftPuppet: React.FC<{kind: Kind; x: number; y: number; s?: number;
           {/* neck + head */}
           <g transform={`translate(0 ${-bob * 0.3}) rotate(${head} 0 ${hy + 70})`}>
             <rect x={-20} y={hy + 40} width={40} height={c.woman ? 84 : 66} rx={14} fill={skD} />
-            {c.hair !== 'none' && !c.vanar && <path d={`M-70 ${hy - 20} C-90 ${hy + 90} -70 ${hy + 160} -30 ${hy + 150} L40 ${hy + 90} Z`} fill={sil ? '#241420' : SP.hair} />}
-            <ellipse cx={0} cy={hy} rx={60} ry={72} fill={sk} />
-            <ellipse cx={34} cy={hy + 8} rx={26} ry={58} fill={skD} opacity={0.35} />
+            {c.hair !== 'none' && !c.vanar && <g><path d={`M-52 ${hy - 40} C-98 ${hy + 20} -96 ${hy + 120} -74 ${hy + 168} C-60 ${hy + 150} -50 ${hy + 100} -40 ${hy + 60} Z`} fill={sil ? '#241420' : SP.hair} />{!sil && <path d={`M-84 ${hy + 20} C-90 ${hy + 80} -80 ${hy + 130} -72 ${hy + 156}`} fill="none" stroke="#3a3250" strokeWidth={5} strokeLinecap="round" opacity={0.7} />}</g>}
+            <path d={`M-58 ${hy - 6} C-62 ${hy - 76} 62 ${hy - 76} 58 ${hy - 6} C58 ${hy + 40} 30 ${hy + 76} 0 ${hy + 76} C-30 ${hy + 76} -58 ${hy + 40} -58 ${hy - 6} Z`} fill={sk} />
+            <path d={`M30 ${hy - 56} C62 ${hy - 40} 62 ${hy + 20} 40 ${hy + 56} C30 ${hy + 70} 18 ${hy + 74} 8 ${hy + 76} C34 ${hy + 40} 40 ${hy - 10} 30 ${hy - 56} Z`} fill={skD} opacity={0.32} />
             {c.vanar && !sil && <><ellipse cx={fx * 0.6} cy={hy + 34} rx={34} ry={28} fill="#f0c898" />{[-1, 1].map((q) => <path key={q} d={`M${q * 54} ${hy - 4} L${q * 86} ${hy - 50} L${q * 66} ${hy + 20} Z`} fill={sk} />)}</>}
             {!c.vanar && <ellipse cx={-56} cy={hy + 6} rx={11} ry={17} fill={sk} />}
             {c.kundal && !sil ? <circle cx={-60} cy={hy + 34} r={16} fill={SP.gold} /> : !sil && !c.vanar && <circle cx={-58} cy={hy + 30} r={7} fill={SP.gold} />}
