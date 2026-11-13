@@ -75,3 +75,13 @@ When the winning script is turned into JSON, set `"voice": {"engine": "gemini_or
 
 ## Viral style guide (owner, 2026-11-12) wins over older style lines
 Read `channel/agents/viral-style-guide.md` first. Films and Shorts follow its script rules (frame question in 25 s, a beat every 40 s, seeds that pay off, refrain, numbers, short lines, dread beats with voice `style`, breath gaps, closed loop). The script-auditor scores its section 6 checklist before anything else.
+
+## Speed rules (owner, 2026-11-13: "itna time nahi lagna chahiye"). These win over any older "verify everything" line.
+Measured before this rule: Karna scripter 24 min (73 tool calls), Indrajit scripter 45 min (110 tool calls); the auditor on the same script took 1 min at medium effort. The time goes to fetching and checking sources, not to writing. Target now: **film draft in 12 minutes or less, 35 tool calls or fewer.**
+1. **Effort `medium`** for the scripter (not xhigh). The viral style guide is the thinking; follow its checklist.
+2. **One job per agent.** The scripter writes ONLY `draft.md` (film). `shorts.md` and `metadata-draft.md` are a second scripter run started at the same time (different files, so parallel is safe; it is text only).
+3. **Source budget: 12 fetch/search calls in total.** Read one translation page per chapter group (not one per line). Quote a shlok only if it is already on a page you read. Do not cross-check numbering between editions; write "numbering as at <site>" and move on.
+4. **Verify only what can hurt:** (a) a number, (b) a quote or shlok, (c) a claim that is only in a later telling. Everything else comes from the source summary you already read. Put anything unverified in section 8 in one line each; the auditor decides.
+5. **Stage notes are one line per chapter** (set, who is on stage, camera). The visual-director expands them.
+6. **Stop when the checklist passes.** No second draft, no extra hooks beyond the 3 required.
+7. If you reach 30 tool calls, write the draft with what you have and list the gaps. A finished draft with 3 marked gaps beats a perfect draft in 45 minutes.
