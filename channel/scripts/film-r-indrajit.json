@@ -856,14 +856,6 @@
    "pause_after": 0.5
   },
   {
-   "say": "वानरों ने राम पर जल छिड़का, तब वे होश में आए।",
-   "cap": "The monkeys sprinkled water on Rama, and he came to.",
-   "scene": "ch09",
-   "id": "09.02a",
-   "mood": "+0%",
-   "pause_after": 0.5
-  },
-  {
    "say": "राम जड़ से कटे पेड़ की तरह गिर पड़े।",
    "cap": "Rama fell like a tree cut at the root.",
    "scene": "ch09",
@@ -871,6 +863,14 @@
    "mood": "+0%",
    "style": "hush",
    "pause_after": 0.9
+  },
+  {
+   "say": "वानरों ने राम पर जल छिड़का, तब वे होश में आए।",
+   "cap": "The monkeys sprinkled water on Rama, and he came to.",
+   "scene": "ch09",
+   "id": "09.02a",
+   "mood": "+0%",
+   "pause_after": 0.5
   },
   {
    "say": "लक्ष्मण ने उन्हें सीने से लगा लिया।",
