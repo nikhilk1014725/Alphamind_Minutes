@@ -83,14 +83,14 @@ export const SabhaFront: React.FC = () => (
 // Akhada (the tournament arena) by day: sun, far hills, two tiered galleries full of people, striped canopies, bunting, waving pennants, sand floor.
 const TONES = ['#c98a4b', '#b87a3c', '#d9a068', '#8f5a2c', '#e0a868'];
 const DRESS = ['#a8344f', '#2b6f6c', '#d9772b', '#7d1418', '#e7b24c', '#4a3a7a', '#f0dcae', '#3f6a38'];
-const Crowd: React.FC<{seed: number; cheer: number}> = ({seed, cheer}) => {
+const Crowd: React.FC<{seed: number; cheer: number; empty?: boolean}> = ({seed, cheer, empty}) => {
   const f = useCurrentFrame();
   return (
     <g>
       {[0, 1, 2].map((i) => (
         <g key={i}>
           <rect x={-i * 50} y={430 + i * 70} width={420 + i * 50} height={70} fill={i % 2 ? C.stone : C.wallLit} stroke={C.ink} strokeWidth={3} />
-          {Array.from({length: 10 + i}).map((_, j) => {
+          {!empty && Array.from({length: 10 + i}).map((_, j) => {
             const r = rand(seed + i * 31 + j * 7);
             const x = -i * 50 + 26 + j * (400 / (9 + i)) + (rand(seed + j + i * 3) - 0.5) * 8;
             const by = 498 + i * 70;
@@ -113,12 +113,12 @@ const Crowd: React.FC<{seed: number; cheer: number}> = ({seed, cheer}) => {
   );
 };
 
-const Gallery: React.FC<{x: number; flip?: boolean; seed?: number; cheer?: number}> = ({x, flip, seed = 1, cheer = 0}) => {
+const Gallery: React.FC<{x: number; flip?: boolean; seed?: number; cheer?: number; empty?: boolean}> = ({x, flip, seed = 1, cheer = 0, empty}) => {
   const f = useCurrentFrame();
   const wave = (i: number) => Math.sin((f + i * 17) / 9) * 7;
   return (
     <g transform={`translate(${x} 0) scale(${flip ? -1 : 1} 1)`}>
-      <Crowd seed={seed} cheer={cheer} />
+      <Crowd seed={seed} cheer={cheer} empty={empty} />
       {/* canopy */}
       <path d="M-80 400 L430 400 L470 330 L-40 330 Z" fill={C.saffron} stroke={C.ink} strokeWidth={3} />
       {[0, 1, 2, 3, 4, 5].map((i) => <path key={i} d={`M${-40 + i * 85} 330 L${-80 + i * 85} 400 L${-40 + i * 85 + 40} 400 L${i * 85 - 0} 330 Z`} fill={i % 2 ? C.cream : C.teal} opacity={0.9} />)}
@@ -133,7 +133,7 @@ const Gallery: React.FC<{x: number; flip?: boolean; seed?: number; cheer?: numbe
   );
 };
 
-export const ArenaBack: React.FC<{g?: number; pole?: boolean; cheer?: number}> = ({g = 1, pole = true, cheer = 0}) => {
+export const ArenaBack: React.FC<{g?: number; pole?: boolean; cheer?: number; empty?: boolean}> = ({g = 1, pole = true, cheer = 0, empty}) => {
   const k = gradeAt(g);
   return (
   <g>
@@ -150,7 +150,7 @@ export const ArenaBack: React.FC<{g?: number; pole?: boolean; cheer?: number}> =
       <path d="M-300 640 L100 450 L420 560 L760 400 L1100 560 L1440 430 L1800 560 L2200 640 Z" fill={k.hill} stroke={C.ink} strokeWidth={3} opacity={0.85} />
     </Layer>
     <Layer depth={0.7}>
-      <Gallery x={-10} seed={3} cheer={cheer} /><Gallery x={1930} flip seed={11} cheer={cheer} />
+      <Gallery x={-10} seed={3} cheer={cheer} empty={empty} /><Gallery x={1930} flip seed={11} cheer={cheer} empty={empty} />
       <rect x={-300} y={620} width={W + 600} height={30} fill={C.stone} stroke={C.ink} strokeWidth={3} />
     </Layer>
     <Layer depth={1}>

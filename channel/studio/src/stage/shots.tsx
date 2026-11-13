@@ -6,6 +6,7 @@ import {SabhaBack, SabhaFront, ArenaBack, ArenaFront} from './sets';
 import {gradeAt} from './grade';
 import {C} from './theme';
 import {RiverBack, Void} from './props';
+import {GroveBack, Smoke} from './props2';
 import {Puppet, idle, talk, POSES, Kind, Look} from './Puppet';
 
 // Shot runner (SR asset): a film is a list of shots; each shot is a set + grade + puppets + camera path + optional extra props.
@@ -25,7 +26,7 @@ export type PSpec = {
 } & Look;
 export type ShotCtx = {t: number; f: number; T: number};
 export type ShotDef = {
-  id: string; t0: number; set: 'akh' | 'sab' | 'riv' | 'void'; dawn?: number; g?: number | [number, number];
+  id: string; t0: number; at?: string; empty?: boolean; set: 'akh' | 'sab' | 'riv' | 'void' | 'grv'; dawn?: number; altar?: number; nite?: number; g?: number | [number, number];
   puppets: PSpec[]; cam: [Cam, Cam]; ease?: 'slow' | 'whip'; shake?: number;
   noPole?: boolean; cheer?: number;
   back?: (c: ShotCtx) => React.ReactNode;      // world-space drawn right after the set, behind the puppets (gate, altar)
@@ -100,16 +101,18 @@ export const ShotView: React.FC<{shot: ShotDef; dur: number}> = ({shot, dur}) =>
     <AbsoluteFill style={{background: grade.top}}>
       <World width={width} height={height} cam={cam}>
         <Defs />
-        {shot.set === 'akh' ? <ArenaBack g={g} pole={!shot.noPole} cheer={shot.cheer ?? 0} /> : shot.set === 'sab' ? <SabhaBack /> : shot.set === 'riv' ? <RiverBack dawn={shot.dawn ?? 0} f={f} /> : <Void f={f} />}
+        {shot.set === 'akh' ? <ArenaBack g={g} pole={!shot.noPole} cheer={shot.cheer ?? 0} empty={shot.empty ?? !!shot.nite} /> : shot.set === 'sab' ? <SabhaBack /> : shot.set === 'riv' ? <RiverBack dawn={shot.dawn ?? 0} f={f} /> : shot.set === 'grv' ? <GroveBack f={f} light={shot.altar ?? 0.5} /> : <Void f={f} />}
         {shot.back?.(ctx)}
         {ordered.map((p) => <PuppetAt key={p.id} p={p} t={t} f={f} xs={xs} />)}
         {shot.extra?.(ctx)}
         <Dust n={30} />
         {shot.set === 'sab' && <SabhaFront />}
-        {shot.set === 'akh' && <ArenaFront g={g} />}
+        {shot.set === 'akh' && !shot.nite && <ArenaFront g={g} />}
+        {shot.nite ? <Smoke f={f} a={0.18 * shot.nite} /> : null}
         {shot.overlay?.(ctx)}
       </World>
       {shot.set === 'akh' && <AbsoluteFill style={{background: grade.tint}} />}
+      {shot.nite ? <AbsoluteFill style={{background: `radial-gradient(ellipse at 50% 55%, rgba(8,26,20,${0.12 * shot.nite}) 0%, rgba(4,12,10,${0.55 * shot.nite}) 100%)`}} /> : null}
       {shot.screen?.(ctx)}
     </AbsoluteFill>
   );

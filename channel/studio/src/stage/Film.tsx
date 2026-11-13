@@ -5,6 +5,7 @@ import {StagePilot} from './Pilot';
 import {C} from './theme';
 import {ShotTrack, Plaque, chaptersFrom, curtainOpen, ScreenOverlay} from './shots';
 import {KARNA_SHOTS, TITLES} from './karna';
+import {INDRA_SHOTS, INDRA_TITLES} from './indrajit';
 
 // EpicFilm: the long film (1920x1080) and its Shorts (1080x1920) from one timeline. Chapters pick a scene from SCENES;
 // small English subtitles are drawn at the bottom from each line's `cap`. Voice = public/<id>/voice.wav (Hindi narration).
@@ -26,7 +27,10 @@ const Subtitle: React.FC<{text: string; format: 'film' | 'short'}> = ({text, for
   </div>
 );
 
-const SHOTS: Record<string, typeof KARNA_SHOTS> = {'film-m04-karna': KARNA_SHOTS};
+const FILMS: Record<string, {shots: typeof KARNA_SHOTS; titles: {hi: string; en: string}[]}> = {
+  'film-m04-karna': {shots: KARNA_SHOTS, titles: TITLES},
+  'film-r-indrajit': {shots: INDRA_SHOTS, titles: INDRA_TITLES},
+};
 
 export const FilmVideo: React.FC<FilmProps> = ({id, format, timeline, mute}) => {
   const f = useCurrentFrame();
@@ -34,16 +38,19 @@ export const FilmVideo: React.FC<FilmProps> = ({id, format, timeline, mute}) => 
   if (!timeline) return <AbsoluteFill style={{background: '#000'}} />;
   const t = f / fps;
   const line = timeline.lines.find((l) => t >= l.start && t < l.next);
-  const shots = SHOTS[id];
-  if (shots) {
+  const film = FILMS[id];
+  if (film) {
+    const startOf: Record<string, number> = {};
+    timeline.lines.forEach((l) => { startOf[(l as unknown as {id: string}).id] = l.start; });
+    const shots = film.shots.map((s) => (s.at && startOf[s.at] !== undefined ? {...s, t0: s.at === (timeline.lines[0] as unknown as {id: string}).id ? 0 : startOf[s.at]} : s));
     const lines = timeline.lines as unknown as {scene: string; start: number; end: number}[];
-    const chapters = chaptersFrom(lines, timeline.duration, TITLES);
+    const chapters = chaptersFrom(lines, timeline.duration, film.titles);
     const ch = chapters.find((c) => t >= c.start && t < c.end);
     return (
       <AbsoluteFill style={{background: '#0d0710'}}>
         <ShotTrack shots={shots} duration={timeline.duration} fallback={<StagePilot format={format} />} />
         <ScreenOverlay width={width} height={height} curtains={format === 'film'} open={curtainOpen(t, chapters, timeline.duration)} />
-        {ch && <Plaque hi={ch.hi} en={ch.en} t={t - ch.start - 0.5} />}
+        {ch && !(id === 'film-r-indrajit' && ch.n === 1) && <Plaque hi={ch.hi} en={ch.en} t={t - ch.start - 0.5} />}
         {line && <Subtitle text={line.cap} format={format} />}
         {!mute && <Audio src={staticFile(`${id}/voice.wav`)} />}
       </AbsoluteFill>

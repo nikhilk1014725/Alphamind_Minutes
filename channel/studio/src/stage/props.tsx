@@ -50,10 +50,20 @@ export const Rings: React.FC<{x: number; y: number; t: number; t0?: number; n?: 
 );
 
 // ---- ICON: hanging paper-cut devices on strings. a = 0..1 appear; lit 0..1 glow.
-export type Icon = 'question' | 'whip' | 'crown' | 'hands' | 'fire' | 'water' | 'wind' | 'cloud' | 'mountain' | 'lotus' | 'sword' | 'flag' | 'pot' | 'reed' | 'river' | 'numeral';
+export type Icon = 'moon' | 'elephant' | 'banyan' | 'feather' | 'scroll' | 'swan' | 'chariot' | 'god' | 'flame' | 'arrow' | 'question' | 'whip' | 'crown' | 'hands' | 'fire' | 'water' | 'wind' | 'cloud' | 'mountain' | 'lotus' | 'sword' | 'flag' | 'pot' | 'reed' | 'river' | 'numeral';
 const Glyph: React.FC<{icon: Icon; label?: string}> = ({icon, label}) => {
   const dark = '#3a1f12';
   switch (icon) {
+    case 'moon': return <g><circle r={34} fill={C.goldPale} stroke={dark} strokeWidth={4} /><circle cx={16} cy={-8} r={30} fill={C.cream} /></g>;
+    case 'elephant': return <g><ellipse cx={0} cy={6} rx={36} ry={24} fill="#f4f0e6" stroke={dark} strokeWidth={4} /><path d="M26 -6 Q50 -2 44 30 Q38 34 36 20 Q36 6 24 10" fill="#f4f0e6" stroke={dark} strokeWidth={4} /><circle cx={30} cy={-4} r={3.5} fill={dark} /><path d="M-30 -14 q-14 -14 -2 -24 q18 -4 22 14" fill="#e8e2d4" stroke={dark} strokeWidth={3} /></g>;
+    case 'banyan': return <g><path d="M-6 36 L-4 -4 L6 -4 L8 36 Z" fill="#6a4630" stroke={dark} strokeWidth={3} /><circle cx={-18} cy={-16} r={20} fill="#3f6a38" stroke={dark} strokeWidth={3} /><circle cx={12} cy={-24} r={24} fill="#4a7a40" stroke={dark} strokeWidth={3} /><circle cx={30} cy={-8} r={16} fill="#3f6a38" stroke={dark} strokeWidth={3} />{[-26, -8, 14, 32].map((x) => <line key={x} x1={x} y1={-2} x2={x + 2} y2={30} stroke="#6a4630" strokeWidth={3} />)}</g>;
+    case 'feather': return <g><path d="M-30 30 C-20 -10 10 -30 34 -36 C28 -4 8 22 -30 30 Z" fill="#d9b04e" stroke={dark} strokeWidth={4} /><path d="M-30 30 L28 -30" stroke={dark} strokeWidth={3} /></g>;
+    case 'scroll': return <g><rect x={-28} y={-30} width={56} height={60} rx={8} fill="#f0e2c0" stroke={dark} strokeWidth={4} /><path d="M-16 -12 H16 M-16 0 H16 M-16 12 H8" stroke={dark} strokeWidth={4} /></g>;
+    case 'swan': return <g><path d="M-30 12 C-20 24 20 24 30 8 C22 6 16 0 14 -12 C12 -26 24 -32 30 -26 L22 -22 C18 -18 20 -4 8 -2 C-4 0 -22 0 -30 12 Z" fill="#fdfaf0" stroke={dark} strokeWidth={4} /><path d="M30 -26 L40 -22 L30 -20 Z" fill={C.saffron} /></g>;
+    case 'chariot': return <g><path d="M-34 6 H30 L22 -22 H-26 Z" fill={C.gold} stroke={dark} strokeWidth={4} /><circle cx={-14} cy={16} r={16} fill="none" stroke={dark} strokeWidth={5} /><circle cx={16} cy={16} r={16} fill="none" stroke={dark} strokeWidth={5} /></g>;
+    case 'god': return <g><circle cy={-18} r={14} fill="#241420" /><path d="M-26 34 C-28 4 -14 -2 0 -2 C14 -2 28 4 26 34 Z" fill="#241420" /><circle cy={-18} r={22} fill="none" stroke={C.gold} strokeWidth={3} opacity={0.7} /></g>;
+    case 'flame': return <g><path d="M0 34 C-30 28 -30 -6 -4 -36 C-4 -16 14 -14 14 -2 C24 -12 30 8 22 24 C16 34 8 36 0 34 Z" fill={C.flame} stroke={dark} strokeWidth={4} /></g>;
+    case 'arrow': return <g><line x1={-32} y1={30} x2={30} y2={-30} stroke="#5a3a24" strokeWidth={6} /><path d="M30 -30 L12 -26 L26 -12 Z" fill="#cfd6dc" stroke={dark} strokeWidth={3} /></g>;
     case 'question': return <g><path d="M-22 -20 C-22 -50 22 -50 22 -20 C22 -4 0 -6 0 14" fill="none" stroke={dark} strokeWidth={13} strokeLinecap="round" /><circle cx={0} cy={36} r={8} fill={dark} /></g>;
     case 'whip': return <g><path d="M-30 34 C-34 -10 20 -6 8 -34 C4 -44 20 -50 30 -38" fill="none" stroke={dark} strokeWidth={8} strokeLinecap="round" /><rect x={-40} y={30} width={22} height={14} rx={5} fill={C.velvetLit} stroke={dark} strokeWidth={3} /></g>;
     case 'crown': return <g><path d="M-34 24 L-38 -18 L-18 0 L0 -30 L18 0 L38 -18 L34 24 Z" fill={C.gold} stroke={dark} strokeWidth={5} /><circle cx={0} cy={4} r={6} fill={C.velvetLit} /></g>;
