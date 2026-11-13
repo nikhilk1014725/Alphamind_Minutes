@@ -51,7 +51,7 @@ const Person: React.FC<{kind: 'laks' | 'sita' | 'ram'; x: number; y: number; s: 
   const bob = Math.sin(f / 24 + seed) * 4, sway = Math.sin(f / 38 + seed) * 1.2;
   const skin = kind === 'ram' ? P.blue : kind === 'sita' ? P.fair : P.tan;
   const skinDk = kind === 'ram' ? P.blueDk : kind === 'sita' ? P.fairDk : P.tanDk;
-  const hy = kind === 'sita' ? -560 : -650;                 // head centre
+  const hy = kind === 'sita' ? -628 : -650;                 // head centre
   const fx = dir * 12;                                      // features shifted toward the facing side
   return (
     <g transform={`translate(${x} ${y}) scale(${s * dir} ${s})`}>
@@ -93,7 +93,7 @@ const Person: React.FC<{kind: 'laks' | 'sita' | 'ram'; x: number; y: number; s: 
         </g>
         {/* neck + head */}
         <g transform={`translate(0 ${-bob * 1.3})`}>
-          <rect x={-22} y={hy + 48} width={44} height={60} rx={14} fill={skinDk} />
+          <rect x={-20} y={hy + 40} width={40} height={kind === 'sita' ? 84 : 64} rx={14} fill={skinDk} />
           {/* hair behind */}
           {kind !== 'ram' ? <path d={`M${-70} ${hy - 20} C-90 ${hy + 90} -70 ${hy + 160} -30 ${hy + 150} L40 ${hy + 90} Z`} fill={P.hair} /> : <path d={`M${-66} ${hy - 10} C-96 ${hy + 100} -70 ${hy + 180} -20 ${hy + 150} Z`} fill={P.hair} />}
           <ellipse cx={0} cy={hy} rx={60} ry={72} fill={skin} />
@@ -151,7 +151,7 @@ export const SoftScene: React.FC = () => {
           <path d="M-40 1330 C200 1290 500 1320 760 1300 C900 1290 1000 1310 1120 1330 L1120 1360 C800 1340 300 1340 -40 1370 Z" fill="#f4e0b0" opacity={0.7} />
           <path d="M-40 1640 C300 1610 800 1590 1120 1630 L1120 H-40 Z" fill={P.grass2} />
           <Person kind="laks" x={270} y={1610} s={0.8} dir={1} f={f} seed={1} />
-          <Person kind="sita" x={575} y={1590} s={0.74} dir={-1} f={f} seed={2} />
+          <Person kind="sita" x={575} y={1590} s={0.7} dir={-1} f={f} seed={2} />
           <Person kind="ram" x={850} y={1610} s={0.8} dir={-1} f={f} seed={3} />
           {/* foreground flowers */}
           <Flower x={80} y={1900} s={1.3} f={f} c="#f4c0d8" seed={1} /><Flower x={300} y={1930} s={1.1} f={f} c="#fff" seed={2} /><Flower x={540} y={1910} s={1.4} f={f} c="#f8d048" seed={3} />
@@ -161,7 +161,7 @@ export const SoftScene: React.FC = () => {
         </g>
       </svg>
       <div style={{position: 'absolute', left: 60, right: 60, bottom: 80, textAlign: 'center'}}>
-        <span style={{font: '700 46px/1.3 Georgia, serif', color: '#fff', textShadow: '0 3px 0 rgba(40,20,50,0.6)', background: 'rgba(40,20,60,0.35)', padding: '8px 22px', borderRadius: 18}}>{f < 140 ? 'Deep into the forest, the three walked on.' : 'Rama ahead, Sita between, Lakshman behind.'}</span>
+        <span style={{font: '700 40px/1.3 Georgia, serif', color: '#fff', textShadow: '0 3px 0 rgba(40,20,50,0.6)', background: 'rgba(40,20,60,0.35)', padding: '8px 22px', borderRadius: 18}}>{f < 140 ? 'Deep in the forest, the three walked on.' : 'Rama ahead, Sita between, Lakshman behind.'}</span>
       </div>
     </AbsoluteFill>
   );
