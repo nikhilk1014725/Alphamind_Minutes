@@ -10,6 +10,7 @@ import {Lineup} from './epic/mini/Lineup';
 import {MiniVideo} from './epic/mini/MiniVideo';
 import {StagePilot, ArenaPilot} from './stage/Pilot';
 import {FilmVideo, FilmThumb, FilmTimeline} from './stage/Film';
+import {SoftScene} from './soft/SoftScene';
 
 export const FPS = 30;
 
@@ -98,6 +99,7 @@ export const RemotionRoot: React.FC = () => (
       const timeline: FilmTimeline = await res.json();
       return {durationInFrames: Math.ceil(timeline.duration * FPS), props: {...props, timeline}};
     }} />
+  <Composition id="SoftSample" component={SoftScene} width={1080} height={1920} fps={FPS} durationInFrames={300} />
   <Composition id="FilmThumb" component={FilmThumb} width={1280} height={720} fps={FPS} durationInFrames={1} defaultProps={{title: 'TITLE', hindi: 'शीर्षक'}} />
   {/* Epic Miniature cast sheet (studio only). */}
   <Composition id="MiniLineup" component={Lineup} width={1080} height={1920} fps={FPS} durationInFrames={60} defaultProps={{mode: 0}} />
