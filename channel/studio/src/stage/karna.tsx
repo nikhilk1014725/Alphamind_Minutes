@@ -1,5 +1,5 @@
 import React from 'react';
-import {C} from './theme';
+import {C, STK} from './theme';
 import {ShotDef} from './shots';
 
 // Karna film (M04): shot data from channel/scripts/drafts/film-m04-karna/visual-plan.md. Times = voice seconds (timeline.json).
@@ -24,23 +24,23 @@ const DRO = {kind: 'sage' as const};
 const Tree: React.FC<{x: number; y: number; birdGone?: number}> = ({x, y, birdGone = 0}) => (
   <g>
     <ellipse cx={x + 6} cy={y + 6} rx={150} ry={16} fill="#000" opacity={0.25} />
-    <path d={`M${x - 58} ${y + 4} C${x - 30} ${y - 40} ${x - 30} ${y - 130} ${x - 26} ${y - 250} C${x - 24} ${y - 360} ${x - 16} ${y - 470} ${x - 10} ${y - 540} L${x + 18} ${y - 540} C${x + 24} ${y - 470} ${x + 34} ${y - 360} ${x + 38} ${y - 250} C${x + 40} ${y - 130} ${x + 44} ${y - 40} ${x + 70} ${y + 4} Z`} fill="#6a4630" stroke={C.ink} strokeWidth={3} />
+    <path d={`M${x - 58} ${y + 4} C${x - 30} ${y - 40} ${x - 30} ${y - 130} ${x - 26} ${y - 250} C${x - 24} ${y - 360} ${x - 16} ${y - 470} ${x - 10} ${y - 540} L${x + 18} ${y - 540} C${x + 24} ${y - 470} ${x + 34} ${y - 360} ${x + 38} ${y - 250} C${x + 40} ${y - 130} ${x + 44} ${y - 40} ${x + 70} ${y + 4} Z`} fill="#6a4630" stroke={STK} strokeWidth={3} />
     <path d={`M${x - 26} ${y - 60} C${x - 20} ${y - 200} ${x - 20} ${y - 330} ${x - 8} ${y - 520} M${x + 8} ${y - 40} C${x + 14} ${y - 200} ${x + 20} ${y - 330} ${x + 12} ${y - 520}`} fill="none" stroke="#3a2416" strokeWidth={2.5} opacity={0.55} />
     <path d={`M${x + 4} ${y - 430} C${x + 120} ${y - 460} ${x + 200} ${y - 500} ${x + 270} ${y - 556}`} fill="none" stroke="#6a4630" strokeWidth={18} strokeLinecap="round" />
-    <path d={`M${x + 4} ${y - 430} C${x + 120} ${y - 460} ${x + 200} ${y - 500} ${x + 270} ${y - 556}`} fill="none" stroke={C.ink} strokeWidth={2} />
+    <path d={`M${x + 4} ${y - 430} C${x + 120} ${y - 460} ${x + 200} ${y - 500} ${x + 270} ${y - 556}`} fill="none" stroke={STK} strokeWidth={2} />
     <path d={`M${x - 6} ${y - 470} C${x - 90} ${y - 500} ${x - 150} ${y - 520} ${x - 200} ${y - 500}`} fill="none" stroke="#6a4630" strokeWidth={12} strokeLinecap="round" />
     {[[-70, -580, 120, '#3f6a38'], [30, -640, 140, '#4a7a40'], [150, -590, 108, '#3f6a38'], [-150, -520, 96, '#4a7a40'], [250, -540, 86, '#3a5e32'], [-10, -560, 100, '#52863f']].map(([dx, dy, r, col], i) => (
-      <g key={i}><circle cx={x + (dx as number)} cy={y + (dy as number)} r={r as number} fill={col as string} stroke={C.ink} strokeWidth={3} /><circle cx={x + (dx as number) - 22} cy={y + (dy as number) - 26} r={(r as number) * 0.5} fill="#7aa850" opacity={0.35} /></g>
+      <g key={i}><circle cx={x + (dx as number)} cy={y + (dy as number)} r={r as number} fill={col as string} stroke={STK} strokeWidth={3} /><circle cx={x + (dx as number) - 22} cy={y + (dy as number) - 26} r={(r as number) * 0.5} fill="#7aa850" opacity={0.35} /></g>
     ))}
     {[[-40, -500], [60, -520], [160, -480], [-110, -470], [210, -500]].map(([dx, dy], i) => <path key={i} d={`M${x + dx} ${y + dy} q8 -14 16 0 q-8 10 -16 0 Z`} fill="#8ab860" opacity={0.7} />)}
     {birdGone < 1 && (
       <g transform={`translate(${x + 270} ${y - 592})`}>
-        <path d="M-30 6 L-52 22 L-34 18 L-46 34 L-22 20 Z" fill="#a8781f" stroke={C.ink} strokeWidth={2.5} />
-        <ellipse cx={0} cy={0} rx={30} ry={19} fill="#d9b04e" stroke={C.ink} strokeWidth={3} />
-        <path d="M-12 -2 Q-2 -22 18 -8 Q6 6 -12 -2 Z" fill="#b8892f" stroke={C.ink} strokeWidth={2.5} />
-        <circle cx={26} cy={-20} r={13} fill="#d9b04e" stroke={C.ink} strokeWidth={3} />
-        <path d="M36 -20 L52 -15 L36 -11 Z" fill={C.velvetLit} stroke={C.ink} strokeWidth={2} /><circle cx={29} cy={-23} r={3} fill={C.ink} />
-        <path d="M-6 16 L-6 30 M8 16 L8 30" stroke={C.ink} strokeWidth={3} />
+        <path d="M-30 6 L-52 22 L-34 18 L-46 34 L-22 20 Z" fill="#a8781f" stroke={STK} strokeWidth={2.5} />
+        <ellipse cx={0} cy={0} rx={30} ry={19} fill="#d9b04e" stroke={STK} strokeWidth={3} />
+        <path d="M-12 -2 Q-2 -22 18 -8 Q6 6 -12 -2 Z" fill="#b8892f" stroke={STK} strokeWidth={2.5} />
+        <circle cx={26} cy={-20} r={13} fill="#d9b04e" stroke={STK} strokeWidth={3} />
+        <path d="M36 -20 L52 -15 L36 -11 Z" fill={C.velvetLit} stroke={STK} strokeWidth={2} /><circle cx={29} cy={-23} r={3} fill={C.ink} />
+        <path d="M-6 16 L-6 30 M8 16 L8 30" stroke={STK} strokeWidth={3} />
       </g>
     )}
   </g>
@@ -79,10 +79,10 @@ export const KARNA_SHOTS: ShotDef[] = [
             <g transform="translate(900 470)">
               <circle r={r} fill="#f7e8c0" stroke={C.goldDeep} strokeWidth={8} opacity={0.96} />
               <g opacity={ease(10.4, 11.2, t)}>
-                <circle cx={-50} cy={-30} r={22} fill="#3a5a30" stroke={C.ink} strokeWidth={3} /><rect x={-56} y={-10} width={12} height={36} fill="#5a3a24" />
-                <rect x={8} y={-46} width={26} height={60} rx={10} fill="#d8c8a0" stroke={C.ink} strokeWidth={3} />
-                {[-10, 4].map((dx) => <circle key={dx} cx={dx + 44} cy={30} r={11} fill={C.skin} stroke={C.ink} strokeWidth={3} />)}
-                <ellipse cx={-4} cy={46} rx={16} ry={10} fill="#c9a24a" stroke={C.ink} strokeWidth={3} />
+                <circle cx={-50} cy={-30} r={22} fill="#3a5a30" stroke={STK} strokeWidth={3} /><rect x={-56} y={-10} width={12} height={36} fill="#5a3a24" />
+                <rect x={8} y={-46} width={26} height={60} rx={10} fill="#d8c8a0" stroke={STK} strokeWidth={3} />
+                {[-10, 4].map((dx) => <circle key={dx} cx={dx + 44} cy={30} r={11} fill={C.skin} stroke={STK} strokeWidth={3} />)}
+                <ellipse cx={-4} cy={46} rx={16} ry={10} fill="#c9a24a" stroke={STK} strokeWidth={3} />
               </g>
             </g>
           )}

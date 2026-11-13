@@ -1,6 +1,6 @@
 import React from 'react';
 import {useCurrentFrame} from 'remotion';
-import {C, W, H, rand} from './theme';
+import {C, W, H, rand, STK} from './theme';
 
 // Shared gradients and the leather perforation pattern. Put <Defs/> once inside the svg.
 export const Defs: React.FC = () => (
@@ -56,8 +56,8 @@ export const HangingLamp: React.FC<{x: number; top: number; drop: number; seed?:
   return (
     <g transform={`rotate(${sway} ${x} ${top})`}>
       <line x1={x} y1={top} x2={x} y2={top + drop} stroke={C.goldDeep} strokeWidth={3} />
-      <path d={`M${x - 26} ${top + drop} Q${x} ${top + drop + 30} ${x + 26} ${top + drop} Z`} fill={C.goldDeep} stroke={C.ink} strokeWidth={3} />
-      <rect x={x - 6} y={top + drop - 10} width={12} height={10} fill={C.gold} stroke={C.ink} strokeWidth={2} />
+      <path d={`M${x - 26} ${top + drop} Q${x} ${top + drop + 30} ${x + 26} ${top + drop} Z`} fill={C.goldDeep} stroke={STK} strokeWidth={3} />
+      <rect x={x - 6} y={top + drop - 10} width={12} height={10} fill={C.gold} stroke={STK} strokeWidth={2} />
       <Flame x={x} y={top + drop - 8} s={0.8} seed={seed} />
     </g>
   );
@@ -71,7 +71,7 @@ export const HangingCloud: React.FC<{x: number; y: number; s?: number; seed?: nu
     <g transform={`translate(${x} ${y + bob}) scale(${s})`}>
       <line x1={-50} y1={-400} x2={-40} y2={0} stroke={C.goldDeep} strokeWidth={2} opacity={0.7} />
       <line x1={50} y1={-400} x2={40} y2={0} stroke={C.goldDeep} strokeWidth={2} opacity={0.7} />
-      <path d="M-110 40 C-150 40 -150 -20 -105 -20 C-100 -70 -30 -80 -10 -40 C20 -80 90 -60 90 -10 C140 -10 150 40 100 40 Z" fill={C.tealDeep} stroke={C.ink} strokeWidth={4} />
+      <path d="M-110 40 C-150 40 -150 -20 -105 -20 C-100 -70 -30 -80 -10 -40 C20 -80 90 -60 90 -10 C140 -10 150 40 100 40 Z" fill={C.tealDeep} stroke={STK} strokeWidth={4} />
       <path d="M-110 40 C-150 40 -150 -20 -105 -20 C-100 -70 -30 -80 -10 -40 C20 -80 90 -60 90 -10 C140 -10 150 40 100 40 Z" fill="url(#weave)" />
       {[-70, -30, 10, 50].map((cx) => <circle key={cx} cx={cx} cy={22} r={3} fill={C.goldPale} opacity={0.8} />)}
     </g>
@@ -117,13 +117,13 @@ export const ScreenOverlay: React.FC<{width: number; height: number; curtains: b
       <rect width={width} height={height} fill="url(#vignette)" />
       {curtains && (
         <g>
-          <path d={left} fill="url(#velvet)" stroke={C.ink} strokeWidth={4} />
+          <path d={left} fill="url(#velvet)" stroke={STK} strokeWidth={4} />
           {folds(0, 1)}
-          <path d={right} fill="url(#velvet)" stroke={C.ink} strokeWidth={4} />
+          <path d={right} fill="url(#velvet)" stroke={STK} strokeWidth={4} />
           {folds(width, -1)}
           {e < 0.02 && <rect x={width / 2 - 3} y={0} width={6} height={height} fill={C.velvetDeep} />}
           {/* valance */}
-          <path d={`M0 0 H${width} V${height * 0.07} ${Array.from({length: 14}).map((_, i) => `Q${width * (14 - i - 0.5) / 14} ${height * 0.13} ${width * (14 - i - 1) / 14} ${height * 0.07}`).join(' ')} Z`} fill="url(#velvet)" stroke={C.ink} strokeWidth={4} />
+          <path d={`M0 0 H${width} V${height * 0.07} ${Array.from({length: 14}).map((_, i) => `Q${width * (14 - i - 0.5) / 14} ${height * 0.13} ${width * (14 - i - 1) / 14} ${height * 0.07}`).join(' ')} Z`} fill="url(#velvet)" stroke={STK} strokeWidth={4} />
           <rect x={0} y={height * 0.075} width={width} height={6} fill={C.gold} opacity={0.9} />
         </g>
       )}

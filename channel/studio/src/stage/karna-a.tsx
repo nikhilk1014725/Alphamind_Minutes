@@ -1,5 +1,5 @@
 import React from 'react';
-import {C} from './theme';
+import {C, STK} from './theme';
 import {ShotDef} from './shots';
 import {ARJ, KAR, DRO, DUV, KUN, DHR, GAN, DUR} from './cast';
 import {Gate, Rings, People, HangIcon, Particles, Glint, Tear, Rope, Altar, ramp} from './props';
@@ -89,9 +89,9 @@ export const SHOTS_A: ShotDef[] = [
         <g>
           <g transform={`translate(${bx} ${by})`}>
             <ellipse cx={0} cy={10} rx={70} ry={12} fill="#000" opacity={0.3} />
-            <path d="M-60 -10 C-60 30 60 30 60 -10 Z" fill="#a8803a" stroke={C.ink} strokeWidth={4} /><path d="M-52 4 H52 M-44 16 H44" stroke="#6a4a20" strokeWidth={3} />
-            <ellipse cx={0} cy={-12} rx={54} ry={14} fill="#c9a050" stroke={C.ink} strokeWidth={3} /><ellipse cx={0} cy={-16} rx={38} ry={14} fill="#f0dcae" stroke={C.ink} strokeWidth={3} />
-            <circle cx={0} cy={-28} r={16} fill={C.skinPale} stroke={C.ink} strokeWidth={3} /><path d="M-28 -24 q4 -6 8 0 M20 -24 q4 -6 8 0" stroke={C.gold} strokeWidth={5} fill="none" />
+            <path d="M-60 -10 C-60 30 60 30 60 -10 Z" fill="#a8803a" stroke={STK} strokeWidth={4} /><path d="M-52 4 H52 M-44 16 H44" stroke="#6a4a20" strokeWidth={3} />
+            <ellipse cx={0} cy={-12} rx={54} ry={14} fill="#c9a050" stroke={STK} strokeWidth={3} /><ellipse cx={0} cy={-16} rx={38} ry={14} fill="#f0dcae" stroke={STK} strokeWidth={3} />
+            <circle cx={0} cy={-28} r={16} fill={C.skinPale} stroke={STK} strokeWidth={3} /><path d="M-28 -24 q4 -6 8 0 M20 -24 q4 -6 8 0" stroke={C.gold} strokeWidth={5} fill="none" />
           </g>
           <Glint x={bx + 10} y={by - 30} k={ramp(0.8, 1.8, t)} s={1.2} />
           <Tear x={402} y={520} t={t} t0={5.2} />
@@ -106,7 +106,7 @@ export const SHOTS_A: ShotDef[] = [
       {id: 'rad', kind: 'queen', x: 1100, y: 970, scale: 0.85, sil: true, pose: {armL: [10, 10], armR: [150, 10]}, glow: false},
     ],
     cam: [{x: 980, y: 760, zoom: 1.0}, {x: 980, y: 700, zoom: 1.15}],
-    extra: ({f}) => <g><circle cx={980} cy={470 + Math.sin(f / 20) * 3} r={34} fill={C.skinPale} stroke={C.ink} strokeWidth={4} /><circle cx={980} cy={470} r={80} fill="url(#sunGlow)" opacity={0.7} /></g>,
+    extra: ({f}) => <g><circle cx={980} cy={470 + Math.sin(f / 20) * 3} r={34} fill={C.skinPale} stroke={STK} strokeWidth={4} /><circle cx={980} cy={470} r={80} fill="url(#sunGlow)" opacity={0.7} /></g>,
   },
 
   // ---- chapter 3: Building the Arena ----

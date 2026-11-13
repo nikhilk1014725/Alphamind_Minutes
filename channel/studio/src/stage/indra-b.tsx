@@ -1,5 +1,5 @@
 import React from 'react';
-import {C} from './theme';
+import {C, STK} from './theme';
 import {ShotDef} from './shots';
 import {IND, LAK, RAM, VIB, HAN, JAM, RAV, SIT} from './ramcast';
 import {Rings, HangIcon, Particles, Glint, Arrow, Altar, LyingBow, ramp} from './props';
@@ -21,7 +21,7 @@ export const SHOTS_IB: ShotDef[] = [
       {id: 'ind', ...IND, x: 480, y: 960, scale: 0.95, pose: 'namaste', walk: {dx: 300, t0: 4, t1: 8}, mood: 'sad', watch: 960, kavach: false},
     ],
     cam: [{x: 960, y: 560, zoom: 1.0}, {x: 960, y: 470, zoom: 1.5}],
-    extra: () => <>{[620, 780, 1140].map((x) => <g key={x}><path d={`M${x - 60} 960 L${x - 50} 850 H${x + 50} L${x + 60} 960 Z`} fill="#150e1a" stroke={C.ink} strokeWidth={4} /></g>)}</>,
+    extra: () => <>{[620, 780, 1140].map((x) => <g key={x}><path d={`M${x - 60} 960 L${x - 50} 850 H${x + 50} L${x + 60} 960 Z`} fill="#150e1a" stroke={STK} strokeWidth={4} /></g>)}</>,
   },
   {
     id: 'S24', at: '06.05', t0: 0, set: 'sab', nite: 1.2, shake: 5,

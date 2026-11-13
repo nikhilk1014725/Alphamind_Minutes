@@ -1,5 +1,5 @@
 import React from 'react';
-import {C, rand, W} from './theme';
+import {C, rand, W, STK} from './theme';
 import {Flame, Stars} from './fx';
 
 // Shared prop kit for the Karna film shots (CROWD, ICON, RING, PROPS, FX, WX, RIVER). All world-space SVG. `t` = local seconds, `f` = local frame.
@@ -29,7 +29,7 @@ export const People: React.FC<{x0: number; x1: number; y: number; n: number; see
           <path d="M-30 0 C-34 -60 -20 -110 0 -112 C20 -110 34 -60 30 0 Z" fill={dress} stroke={rim} strokeWidth={sil ? 1.5 : 3} strokeOpacity={sil ? 0.7 : 1} />
           {up && <><path d="M-24 -80 L-40 -138" stroke={tone} strokeWidth={10} strokeLinecap="round" /><path d="M24 -80 L40 -138" stroke={tone} strokeWidth={10} strokeLinecap="round" /></>}
           <circle cx={look} cy={-132} r={19} fill={tone} stroke={rim} strokeWidth={sil ? 1.5 : 3} strokeOpacity={sil ? 0.7 : 1} />
-          {!sil && <path d="M-20 -138 C-20 -160 20 -160 20 -138 C10 -148 -10 -148 -20 -138 Z" fill={r > 0.5 ? '#1a0e0c' : r > 0.25 ? C.cream : C.saffron} stroke={C.ink} strokeWidth={2.5} />}
+          {!sil && <path d="M-20 -138 C-20 -160 20 -160 20 -138 C10 -148 -10 -148 -20 -138 Z" fill={r > 0.5 ? '#1a0e0c' : r > 0.25 ? C.cream : C.saffron} stroke={STK} strokeWidth={2.5} />}
           {!sil && <><circle cx={look - 6} cy={-130} r={2.4} fill={C.ink} /><circle cx={look + 6} cy={-130} r={2.4} fill={C.ink} /></>}
         </g>
       );
@@ -91,7 +91,7 @@ export const HangIcon: React.FC<{x: number; y: number; icon: Icon; a?: number; l
       <line x1={x} y1={topY} x2={x} y2={yy - 60 * s} stroke={C.goldDeep} strokeWidth={3} />
       <g transform={`translate(${x} ${yy}) rotate(${rot} 0 -60) scale(${s})`}>
         {lit > 0 && <circle r={90 + lit * 20} fill="url(#lampGlow)" opacity={lit} />}
-        <circle r={56} fill={lit > 0.3 ? C.goldPale : C.cream} stroke={C.ink} strokeWidth={4} />
+        <circle r={56} fill={lit > 0.3 ? C.goldPale : C.cream} stroke={STK} strokeWidth={4} />
         <circle r={56} fill="none" stroke={C.gold} strokeWidth={3} transform="scale(0.88)" />
         <Glyph icon={icon} label={label} />
       </g>
@@ -111,7 +111,7 @@ export const Particles: React.FC<{kind: 'petals' | 'grain' | 'coins' | 'sparks' 
       const o = Math.min(1, a * 6) * Math.min(1, (1 - a) * 4);
       if (kind === 'petals') return <ellipse key={i} cx={px} cy={py} rx={9} ry={5} fill={['#e8a0b8', '#f4d06a', '#e87848'][i % 3]} opacity={o} transform={`rotate(${a * 360 + i * 40} ${px} ${py})`} />;
       if (kind === 'grain') return <circle key={i} cx={px} cy={py} r={3.5} fill="#f0dcae" opacity={o} />;
-      if (kind === 'coins') return <ellipse key={i} cx={px} cy={py} rx={Math.abs(Math.cos(a * 14 + i)) * 9 + 2} ry={9} fill={C.gold} stroke={C.ink} strokeWidth={1.5} opacity={o} />;
+      if (kind === 'coins') return <ellipse key={i} cx={px} cy={py} rx={Math.abs(Math.cos(a * 14 + i)) * 9 + 2} ry={9} fill={C.gold} stroke={STK} strokeWidth={1.5} opacity={o} />;
       if (kind === 'rain') return <line key={i} x1={px} y1={py} x2={px - 6} y2={py + 24} stroke="#bcd8ee" strokeWidth={2.5} opacity={o * 0.8} />;
       return <circle key={i} cx={px + Math.sin(i) * a * 80} cy={py * 0.25 + y * 0.75 - a * 60} r={3 + r * 3} fill={C.flame} opacity={o} />;
     })}
@@ -126,51 +126,51 @@ export const Glint: React.FC<{x: number; y: number; k: number; s?: number}> = ({
 export const Tear: React.FC<{x: number; y: number; t: number; t0: number; len?: number}> = ({x, y, t, t0, len = 70}) => {
   const k = ramp(t0, t0 + 1.4, t);
   if (k <= 0 || k >= 1) return null;
-  return <path d={`M${x} ${y + k * len} q-5 10 0 14 q5 -4 0 -14 Z`} fill="#cfe8ff" stroke={C.ink} strokeWidth={1.5} opacity={1 - k * 0.5} />;
+  return <path d={`M${x} ${y + k * len} q-5 10 0 14 q5 -4 0 -14 Z`} fill="#cfe8ff" stroke={STK} strokeWidth={1.5} opacity={1 - k * 0.5} />;
 };
 
 // ---- PROPS
 export const Umbrella: React.FC<{x: number; y: number; k: number; s?: number}> = ({x, y, k, s = 1}) => (
   <g transform={`translate(${x} ${y - (1 - k) * 80}) scale(${s})`} opacity={Math.min(1, k * 2)}>
     <line x1={0} y1={0} x2={0} y2={-120} stroke={C.goldDeep} strokeWidth={8} />
-    <path d="M-150 -120 Q0 -260 150 -120 Q100 -140 50 -120 Q0 -140 -50 -120 Q-100 -140 -150 -120 Z" fill={C.velvetLit} stroke={C.ink} strokeWidth={4} />
+    <path d="M-150 -120 Q0 -260 150 -120 Q100 -140 50 -120 Q0 -140 -50 -120 Q-100 -140 -150 -120 Z" fill={C.velvetLit} stroke={STK} strokeWidth={4} />
     <path d="M-150 -120 Q0 -260 150 -120" fill="none" stroke={C.gold} strokeWidth={6} />
     {[-100, -50, 0, 50, 100].map((dx) => <path key={dx} d={`M${dx} -118 L${dx * 0.3} -228`} stroke={C.gold} strokeWidth={3} opacity={0.8} />)}
-    <circle cx={0} cy={-246} r={12} fill={C.gold} stroke={C.ink} strokeWidth={3} />
+    <circle cx={0} cy={-246} r={12} fill={C.gold} stroke={STK} strokeWidth={3} />
   </g>
 );
 export const Fan: React.FC<{x: number; y: number; f: number; flip?: boolean}> = ({x, y, f, flip}) => (
   <g transform={`translate(${x} ${y}) rotate(${Math.sin(f / 6) * 14 * (flip ? -1 : 1)}) scale(${flip ? -1 : 1} 1)`}>
     <line x1={0} y1={0} x2={0} y2={-110} stroke={C.goldDeep} strokeWidth={6} />
-    <path d="M0 -100 C-50 -120 -60 -200 0 -230 C60 -200 50 -120 0 -100 Z" fill={C.cream} stroke={C.ink} strokeWidth={3} />
+    <path d="M0 -100 C-50 -120 -60 -200 0 -230 C60 -200 50 -120 0 -100 Z" fill={C.cream} stroke={STK} strokeWidth={3} />
     {[-30, -12, 6, 24].map((dx) => <path key={dx} d={`M0 -104 L${dx} -218`} stroke={C.goldDeep} strokeWidth={2} />)}
   </g>
 );
 export const GoldSeat: React.FC<{x: number; y: number; w?: number}> = ({x, y, w = 200}) => (
   <g>
-    <rect x={x - w / 2} y={y - 56} width={w} height={56} rx={6} fill={C.gold} stroke={C.ink} strokeWidth={4} />
-    <rect x={x - w / 2 - 8} y={y - 64} width={w + 16} height={14} rx={5} fill={C.goldPale} stroke={C.ink} strokeWidth={3} />
-    {[-0.3, 0, 0.3].map((k) => <circle key={k} cx={x + k * w} cy={y - 28} r={9} fill={C.velvetLit} stroke={C.ink} strokeWidth={2.5} />)}
+    <rect x={x - w / 2} y={y - 56} width={w} height={56} rx={6} fill={C.gold} stroke={STK} strokeWidth={4} />
+    <rect x={x - w / 2 - 8} y={y - 64} width={w + 16} height={14} rx={5} fill={C.goldPale} stroke={STK} strokeWidth={3} />
+    {[-0.3, 0, 0.3].map((k) => <circle key={k} cx={x + k * w} cy={y - 28} r={9} fill={C.velvetLit} stroke={STK} strokeWidth={2.5} />)}
   </g>
 );
 export const Pot: React.FC<{x: number; y: number; tilt?: number; pour?: number; s?: number}> = ({x, y, tilt = 0, pour = 0, s = 1}) => (
   <g transform={`translate(${x} ${y}) rotate(${tilt}) scale(${s})`}>
-    <path d="M-22 -40 H22 L34 6 C36 40 -36 40 -34 6 Z" fill={C.goldDeep} stroke={C.ink} strokeWidth={4} />
-    <rect x={-18} y={-50} width={36} height={12} fill={C.gold} stroke={C.ink} strokeWidth={3} />
+    <path d="M-22 -40 H22 L34 6 C36 40 -36 40 -34 6 Z" fill={C.goldDeep} stroke={STK} strokeWidth={4} />
+    <rect x={-18} y={-50} width={36} height={12} fill={C.gold} stroke={STK} strokeWidth={3} />
     {pour > 0 && <path d={`M-22 -40 q-26 ${20 + pour * 30} -22 ${120}`} fill="none" stroke="#9bd0ee" strokeWidth={6} strokeLinecap="round" opacity={Math.min(1, pour * 3)} />}
   </g>
 );
 export const GoldPalm: React.FC<{x: number; y: number; s?: number}> = ({x, y, s = 1}) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
-    <path d="M-12 0 C-8 -200 -8 -380 -4 -520 L10 -520 C12 -380 14 -200 18 0 Z" fill={C.gold} stroke={C.ink} strokeWidth={4} />
-    {[-70, -30, 0, 30, 70].map((a) => <path key={a} d="M3 -520 C30 -560 60 -540 90 -500 C50 -520 30 -520 3 -510 Z" fill="#c9a24a" stroke={C.ink} strokeWidth={3} transform={`rotate(${a} 3 -520)`} />)}
+    <path d="M-12 0 C-8 -200 -8 -380 -4 -520 L10 -520 C12 -380 14 -200 18 0 Z" fill={C.gold} stroke={STK} strokeWidth={4} />
+    {[-70, -30, 0, 30, 70].map((a) => <path key={a} d="M3 -520 C30 -560 60 -540 90 -500 C50 -520 30 -520 3 -510 Z" fill="#c9a24a" stroke={STK} strokeWidth={3} transform={`rotate(${a} 3 -520)`} />)}
   </g>
 );
 export const Altar: React.FC<{x: number; y: number; f: number; s?: number}> = ({x, y, f, s = 1}) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     <ellipse cx={0} cy={4} rx={80} ry={14} fill="#000" opacity={0.3} />
-    <path d="M-60 0 L-48 -50 H48 L60 0 Z" fill={C.stone} stroke={C.ink} strokeWidth={4} />
-    <path d="M-40 -50 Q0 -30 40 -50 Z" fill={C.goldDeep} stroke={C.ink} strokeWidth={4} />
+    <path d="M-60 0 L-48 -50 H48 L60 0 Z" fill={C.stone} stroke={STK} strokeWidth={4} />
+    <path d="M-40 -50 Q0 -30 40 -50 Z" fill={C.goldDeep} stroke={STK} strokeWidth={4} />
     <Flame x={0} y={-48} s={1.4} seed={f % 7} />
   </g>
 );
@@ -192,36 +192,36 @@ export const Arrow: React.FC<{x0: number; y0: number; x1: number; y1: number; k:
   return (
     <g>
       {trail && k > 0 && k < 1 && <line x1={x0 + (x1 - x0) * Math.max(0, k - 0.3)} y1={y0 + (y1 - y0) * Math.max(0, k - 0.3)} x2={x} y2={y} stroke="#fff" strokeWidth={5} opacity={0.5} />}
-      {k > 0 && <g transform={`translate(${x} ${y}) rotate(${a})`}><line x1={-70} y1={0} x2={0} y2={0} stroke="#5a3a24" strokeWidth={5} /><path d="M0 0 L-14 -7 L-14 7 Z" fill="#cfd6dc" stroke={C.ink} strokeWidth={2} /><path d="M-70 0 L-84 -9 M-70 0 L-84 9 M-60 0 L-72 -8 M-60 0 L-72 8" stroke={C.velvetLit} strokeWidth={4} /></g>}
+      {k > 0 && <g transform={`translate(${x} ${y}) rotate(${a})`}><line x1={-70} y1={0} x2={0} y2={0} stroke="#5a3a24" strokeWidth={5} /><path d="M0 0 L-14 -7 L-14 7 Z" fill="#cfd6dc" stroke={STK} strokeWidth={2} /><path d="M-70 0 L-84 -9 M-70 0 L-84 9 M-60 0 L-72 -8 M-60 0 L-72 8" stroke={C.velvetLit} strokeWidth={4} /></g>}
     </g>
   );
 };
 export const Boar: React.FC<{x: number; y: number}> = ({x, y}) => (
   <g transform={`translate(${x} ${y})`}>
-    <path d="M-60 0 C-80 -30 -50 -60 -10 -62 C30 -64 70 -52 78 -20 C82 -4 76 0 70 0 Z" fill="#6a7078" stroke={C.ink} strokeWidth={4} />
-    <path d="M70 -34 L104 -24 L100 -8 L72 -10 Z" fill="#7a8088" stroke={C.ink} strokeWidth={4} /><path d="M92 -8 L98 -22" stroke="#f0e8d0" strokeWidth={5} />
-    <circle cx={64} cy={-40} r={4} fill={C.velvetLit} />{[-40, 40].map((dx) => <rect key={dx} x={dx} y={-2} width={12} height={24} fill="#5a6068" stroke={C.ink} strokeWidth={3} />)}
-    <rect x={-120} y={24} width={260} height={8} fill={C.goldDeep} stroke={C.ink} strokeWidth={3} />
+    <path d="M-60 0 C-80 -30 -50 -60 -10 -62 C30 -64 70 -52 78 -20 C82 -4 76 0 70 0 Z" fill="#6a7078" stroke={STK} strokeWidth={4} />
+    <path d="M70 -34 L104 -24 L100 -8 L72 -10 Z" fill="#7a8088" stroke={STK} strokeWidth={4} /><path d="M92 -8 L98 -22" stroke="#f0e8d0" strokeWidth={5} />
+    <circle cx={64} cy={-40} r={4} fill={C.velvetLit} />{[-40, 40].map((dx) => <rect key={dx} x={dx} y={-2} width={12} height={24} fill="#5a6068" stroke={STK} strokeWidth={3} />)}
+    <rect x={-120} y={24} width={260} height={8} fill={C.goldDeep} stroke={STK} strokeWidth={3} />
   </g>
 );
 export const Horn: React.FC<{x: number; y: number; ang: number}> = ({x, y, ang}) => (
   <g>
     <line x1={x} y1={y - 500} x2={x + Math.sin(ang * Math.PI / 180) * 120} y2={y} stroke="#8a6a40" strokeWidth={5} />
-    <g transform={`translate(${x + Math.sin(ang * Math.PI / 180) * 120} ${y}) rotate(${-ang})`}><path d="M-6 -10 C30 -40 60 -10 70 40 C40 10 10 20 -6 30 Z" fill="#f0e8d0" stroke={C.ink} strokeWidth={4} /></g>
+    <g transform={`translate(${x + Math.sin(ang * Math.PI / 180) * 120} ${y}) rotate(${-ang})`}><path d="M-6 -10 C30 -40 60 -10 70 40 C40 10 10 20 -6 30 Z" fill="#f0e8d0" stroke={STK} strokeWidth={4} /></g>
   </g>
 );
 export const LyingBow: React.FC<{x: number; y: number; r: number}> = ({x, y, r}) => (
-  <g transform={`translate(${x} ${y}) rotate(${r})`}><path d="M-110 0 C-60 -50 60 -50 110 0" fill="none" stroke={C.goldDeep} strokeWidth={10} strokeLinecap="round" /><path d="M-110 0 C-60 -50 60 -50 110 0" fill="none" stroke={C.ink} strokeWidth={1.5} /><line x1={-110} y1={0} x2={110} y2={0} stroke={C.cream} strokeWidth={1.5} /></g>
+  <g transform={`translate(${x} ${y}) rotate(${r})`}><path d="M-110 0 C-60 -50 60 -50 110 0" fill="none" stroke={C.goldDeep} strokeWidth={10} strokeLinecap="round" /><path d="M-110 0 C-60 -50 60 -50 110 0" fill="none" stroke={STK} strokeWidth={1.5} /><line x1={-110} y1={0} x2={110} y2={0} stroke={C.cream} strokeWidth={1.5} /></g>
 );
 
 // ---- GATE: the dark arch of the akhada seen from inside; light = backlight 0..1.
 export const Gate: React.FC<{x: number; y: number; light?: number; open?: number}> = ({x, y, light = 0.6, open = 1}) => (
   <g>
-    <rect x={x - 340} y={y - 460} width={680} height={460} fill="#2a1a14" stroke={C.ink} strokeWidth={5} />
+    <rect x={x - 340} y={y - 460} width={680} height={460} fill="#2a1a14" stroke={STK} strokeWidth={5} />
     <path d={`M${x - 220} ${y} L${x - 220} ${y - 280} Q${x - 220} ${y - 420} ${x} ${y - 430} Q${x + 220} ${y - 420} ${x + 220} ${y - 280} L${x + 220} ${y} Z`} fill="#0d0710" stroke={C.gold} strokeWidth={6} />
     <path d={`M${x - 220} ${y} L${x - 220} ${y - 280} Q${x - 220} ${y - 420} ${x} ${y - 430} Q${x + 220} ${y - 420} ${x + 220} ${y - 280} L${x + 220} ${y} Z`} fill="url(#lampGlow)" opacity={light * open} />
     <circle cx={x} cy={y - 190} r={240} fill="url(#lampGlow)" opacity={light * open * 0.8} />
-    <rect x={x - 360} y={y - 480} width={720} height={36} fill={C.goldDeep} stroke={C.ink} strokeWidth={5} />
+    <rect x={x - 360} y={y - 480} width={720} height={36} fill={C.goldDeep} stroke={STK} strokeWidth={5} />
   </g>
 );
 
@@ -244,7 +244,7 @@ export const RiverBack: React.FC<{dawn?: number; f: number}> = ({dawn = 0, f}) =
       <rect x={-900} y={-400} width={W + 1800} height={1700} fill="url(#skyR)" />
       {dawn < 0.5 && <><Stars n={70} /><circle cx={1500} cy={170} r={50} fill={C.goldPale} /><circle cx={1522} cy={156} r={46} fill="#10162e" /></>}
       {dawn >= 0.5 && <><circle cx={960} cy={470 - (dawn - 0.5) * 120} r={90} fill="url(#sunGlow)" /><circle cx={960} cy={470 - (dawn - 0.5) * 120} r={48} fill="#fff3c4" /></>}
-      <path d="M-300 560 C0 520 300 560 600 540 C900 520 1200 560 1500 530 C1800 520 2100 560 2300 560 V640 H-300 Z" fill={dawn > 0.5 ? '#6a5040' : '#101a28'} stroke={C.ink} strokeWidth={3} />
+      <path d="M-300 560 C0 520 300 560 600 540 C900 520 1200 560 1500 530 C1800 520 2100 560 2300 560 V640 H-300 Z" fill={dawn > 0.5 ? '#6a5040' : '#101a28'} stroke={STK} strokeWidth={3} />
       <rect x={-300} y={620} width={W + 600} height={600} fill="url(#waterR)" />
       {Array.from({length: 26}).map((_, i) => { const y = 650 + rand(i) * 380, x = -200 + rand(i + 9) * 2300, w = 80 + rand(i + 3) * 200; return <path key={i} d={`M${x} ${y} q${w / 4} -8 ${w / 2} 0 t${w / 2} 0`} fill="none" stroke={dawn > 0.5 ? '#ffe2b0' : '#8ab0d8'} strokeWidth={3} opacity={0.25 + 0.2 * Math.sin((f + i * 13) / 18)} />; })}
       {[80, 190, 330, 1540, 1680, 1820].map((x, i) => <g key={x} fill="none" stroke={dawn > 0.5 ? '#4a5a30' : '#1a2a1a'} strokeWidth={8} strokeLinecap="round">{[-24, -8, 10, 26].map((d, j) => <path key={d} d={`M${x + d} 1060 Q${x + d + Math.sin(f / 24 + i + j) * 8} ${940 - j * 20} ${x + d * 2} ${860 - j * 26}`} />)}</g>)}
@@ -254,9 +254,9 @@ export const RiverBack: React.FC<{dawn?: number; f: number}> = ({dawn = 0, f}) =
 export const Basket: React.FC<{x: number; y: number; r?: number}> = ({x, y, r = 0}) => (
   <g transform={`translate(${x} ${y}) rotate(${r})`}>
     <ellipse cx={0} cy={10} rx={70} ry={12} fill="#000" opacity={0.3} />
-    <path d="M-60 -10 C-60 30 60 30 60 -10 Z" fill="#a8803a" stroke={C.ink} strokeWidth={4} /><path d="M-52 4 H52 M-44 16 H44" stroke="#6a4a20" strokeWidth={3} />
-    <ellipse cx={0} cy={-12} rx={54} ry={14} fill="#c9a050" stroke={C.ink} strokeWidth={3} /><ellipse cx={0} cy={-16} rx={38} ry={14} fill="#f0dcae" stroke={C.ink} strokeWidth={3} />
-    <circle cx={0} cy={-28} r={16} fill={C.skinPale} stroke={C.ink} strokeWidth={3} /><path d="M-28 -24 q4 -6 8 0 M20 -24 q4 -6 8 0" stroke={C.gold} strokeWidth={5} fill="none" />
+    <path d="M-60 -10 C-60 30 60 30 60 -10 Z" fill="#a8803a" stroke={STK} strokeWidth={4} /><path d="M-52 4 H52 M-44 16 H44" stroke="#6a4a20" strokeWidth={3} />
+    <ellipse cx={0} cy={-12} rx={54} ry={14} fill="#c9a050" stroke={STK} strokeWidth={3} /><ellipse cx={0} cy={-16} rx={38} ry={14} fill="#f0dcae" stroke={STK} strokeWidth={3} />
+    <circle cx={0} cy={-28} r={16} fill={C.skinPale} stroke={STK} strokeWidth={3} /><path d="M-28 -24 q4 -6 8 0 M20 -24 q4 -6 8 0" stroke={C.gold} strokeWidth={5} fill="none" />
   </g>
 );
 export const Void: React.FC<{f: number}> = ({f}) => (

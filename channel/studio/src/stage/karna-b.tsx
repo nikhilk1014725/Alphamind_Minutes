@@ -1,5 +1,5 @@
 import React from 'react';
-import {C} from './theme';
+import {C, STK} from './theme';
 import {ShotDef} from './shots';
 import {HangingCloud} from './fx';
 import {ARJ, KAR, DRO, DUR, BHI, KRI, VID, BHS, DHR, GAN, KUN, YUD, ASH} from './cast';
@@ -55,7 +55,7 @@ export const SHOTS_B: ShotDef[] = [
       <g>
         {[0, 1, 2].map((i) => {
           const x = 560 + i * 430, k = ramp(0.4 + i * 1.0, 0.9 + i * 1.0, t);
-          return <g key={i}><rect x={x} y={560} width={12} height={300} fill={C.goldDeep} stroke={C.ink} strokeWidth={3} /><circle cx={x + 6} cy={560} r={46} fill={C.cream} stroke={C.ink} strokeWidth={4} /><circle cx={x + 6} cy={560} r={26} fill={C.velvetLit} /><Arrow x0={x - 600} y0={620} x1={x - 30} y1={562} k={k} /></g>;
+          return <g key={i}><rect x={x} y={560} width={12} height={300} fill={C.goldDeep} stroke={STK} strokeWidth={3} /><circle cx={x + 6} cy={560} r={46} fill={C.cream} stroke={STK} strokeWidth={4} /><circle cx={x + 6} cy={560} r={26} fill={C.velvetLit} /><Arrow x0={x - 600} y0={620} x1={x - 30} y1={562} k={k} /></g>;
         })}
         {[0, 1, 2, 3, 4].map((i) => <rect key={i} x={((f * 40 + i * 600) % 2200) - 150} y={900 + (i % 3) * 40} width={220} height={5} fill="#7a4a22" opacity={0.3} />)}
       </g>

@@ -22,3 +22,4 @@ export const rand = (seed: number) => {
 
 // Flat vector look (owner, 2026-11-13): no outlines, hard-step shade (one flat shadow tone), dot eyes, hips joined to the torso.
 export const FLAT = true;
+export const STK = FLAT ? 'none' : C.ink;   // outline colour for sets and props

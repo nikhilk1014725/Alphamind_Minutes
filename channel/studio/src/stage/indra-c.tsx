@@ -1,5 +1,5 @@
 import React from 'react';
-import {C} from './theme';
+import {C, STK} from './theme';
 import {ShotDef} from './shots';
 import {IND, LAK, RAM, VIB, HAN, RAV} from './ramcast';
 import {Rings, HangIcon, Particles, Glint, Arrow, LyingBow, Burst, ramp} from './props';
@@ -173,7 +173,7 @@ export const SHOTS_IC: ShotDef[] = [
     id: 'S68', at: '14.08', t0: 0, set: 'sab', g: 6, nite: 1.3,
     puppets: [{id: 'rav', ...RAV, x: 760, y: 960, scale: 0.95, pose: 'plead', lean: 30, head: 18, mood: 'sad', tear: true}],
     cam: [{x: 960, y: 640, zoom: 1.0}, {x: 900, y: 700, zoom: 1.35}],
-    extra: () => <path d="M1000 1010 C1040 940 1200 930 1320 1000 L1330 1030 H980 Z" fill="#2a2236" stroke={C.ink} strokeWidth={5} />,
+    extra: () => <path d="M1000 1010 C1040 940 1200 930 1320 1000 L1330 1030 H980 Z" fill="#2a2236" stroke={STK} strokeWidth={5} />,
   },
   {
     id: 'S69a', at: '14.11', t0: 0, set: 'grv', altar: 0, nite: 1,
