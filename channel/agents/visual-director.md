@@ -78,3 +78,6 @@ Every epic-story video (Ramayan, Mahabharat, Puranas, Veda or Upanishad stories)
 - A reference picture from the owner is a quality bar and mood board only. Never copy another channel's characters, poses or watermark.
 - Anything the engine cannot draw yet goes in "New to build", ordered, so the editor can follow it.
 
+
+## Flat vector look (owner, 2026-11-13) wins over every older look line
+All pictures use the flat vector stage look: `studio/src/stage/` with `FLAT = true` in `theme.ts`. No outlines (use `STK`), one hard-edged shadow tone, dot eyes, joints overlap so the body never splits when a puppet leans. This applies to every new film and Short.
