@@ -21,7 +21,7 @@ export type PSpec = {
   sil?: boolean; seed?: number; rot?: [number, number, number]; tremor?: number;
   watch?: string | number; vis?: [number, number]; shut?: boolean;                 // id of another puppet this one looks at
   beats?: number[];               // local seconds: a nod + hand pulse (a reaction)
-  width?: number; kavach?: boolean; bowPos?: 'hand' | 'shoulder' | 'none'; mace?: boolean; staff?: boolean;
+  width?: number; kavach?: boolean; bowPos?: 'hand' | 'shoulder' | 'none'; mace?: boolean; staff?: boolean; skin?: string; tail?: boolean;
 } & Look;
 export type ShotCtx = {t: number; f: number; T: number};
 export type ShotDef = {

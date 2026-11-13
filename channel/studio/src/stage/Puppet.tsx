@@ -6,7 +6,7 @@ import {C} from './theme';
 // Jointed leather-puppet rig. Origin = centre of the feet, up is negative y. Own designs: king, queen, sage.
 export type Kind = 'king' | 'queen' | 'sage' | 'warrior';
 export type Mood = 'neutral' | 'angry' | 'sad' | 'wonder' | 'smile' | 'smirk' | 'fear';
-export type Look = {blind?: boolean; mood?: Mood; look?: number; tear?: boolean; sweat?: boolean; brow?: number; stache?: boolean; kundal?: boolean; hair?: 'bun' | 'long'; crown?: boolean};
+export type Look = {vanar?: boolean; crest?: boolean; blind?: boolean; mood?: Mood; look?: number; tear?: boolean; sweat?: boolean; brow?: number; stache?: boolean; kundal?: boolean; hair?: 'bun' | 'long'; crown?: boolean};
 export type Pose = {
   armL: [number, number]; // [shoulder, elbow] degrees, 0 = hanging down, positive = swing outward
   armR: [number, number];
@@ -143,6 +143,7 @@ const Head: React.FC<{kind: Kind; skin: string; accent: string; mouth: number; b
     <path d="M-29 -14 C-32 20 -24 42 -10 51 Q0 56 10 51 C24 42 32 20 29 -14 C29 -42 -29 -42 -29 -14 Z" fill={skin} {...OUT} />
     <path d="M-29 -14 C-32 20 -24 42 -10 51 Q0 56 10 51 C24 42 32 20 29 -14 C29 -42 -29 -42 -29 -14 Z" fill="url(#faceShade)" />
     {[-1, 1].map((s) => <ellipse key={s} cx={s * 17} cy={18} rx={9} ry={6} fill={C.rose} opacity={0.16} />)}
+    {ex.vanar && <g><ellipse cx={0} cy={28} rx={18} ry={14} fill="#e6b886" stroke={INK} strokeWidth={2.5} />{[-1, 1].map((s) => <path key={s} d={`M${s * 30} -6 L${s * 52} -34 L${s * 36} 10 Z`} fill={skin ?? '#c8864a'} stroke={INK} strokeWidth={2.5} />)}<path d="M-8 18 Q0 22 8 18" stroke={INK} strokeWidth={2} fill="none" /></g>}
     {/* eyes */}
     {[-1, 1].map((s) => (
       <g key={s} transform={`translate(${s * 13} -4) scale(${eyeS} ${(1 - blink * 0.92) * eyeS})`}>
@@ -194,6 +195,7 @@ const Head: React.FC<{kind: Kind; skin: string; accent: string; mouth: number; b
       </g>
     )}
     {/* headgear and hair */}
+    {kind === 'king' && ex.crest && <g transform="translate(0 -38)">{[-40, -24, 24, 40].map((x) => <path key={x} d={`M${x - 7} -14 L${x * 1.25} -92 L${x + 7} -14 Z`} fill={C.gold} stroke={INK} strokeWidth={2.5} />)}</g>}
     {kind === 'king' && (
       <g transform="translate(0 -38)">
         <path d="M-33 6 C-35 -20 -28 -26 -22 -22 L-12 -62 L0 -88 L12 -62 L22 -22 C28 -26 35 -20 33 6 C22 -6 -22 -6 -33 6 Z" fill={C.gold} {...OUT} />
@@ -236,15 +238,16 @@ const Head: React.FC<{kind: Kind; skin: string; accent: string; mouth: number; b
   );
 };
 
-export type PuppetProps = {kind: Kind; x: number; y: number; scale?: number; flip?: boolean; pose: Pose; cloth?: string; cloth2?: string; accent?: string; glow?: boolean; width?: number; kavach?: boolean; bowPos?: 'hand' | 'shoulder' | 'none'; mace?: boolean; staff?: boolean} & Look;
+export type PuppetProps = {kind: Kind; x: number; y: number; scale?: number; flip?: boolean; pose: Pose; cloth?: string; cloth2?: string; accent?: string; glow?: boolean; width?: number; kavach?: boolean; bowPos?: 'hand' | 'shoulder' | 'none'; mace?: boolean; staff?: boolean; skin?: string; tail?: boolean} & Look;
 
-export const Puppet: React.FC<PuppetProps> = ({kind, x, y, scale = 1, flip, pose, cloth, cloth2, accent, glow = true, width = 1, kavach, bowPos = 'hand', mace, staff = true, ...ex}) => {
+export const Puppet: React.FC<PuppetProps> = ({kind, x, y, scale = 1, flip, pose, cloth, cloth2, accent, glow = true, width = 1, kavach, bowPos = 'hand', mace, staff = true, skin, tail, ...ex}) => {
   const k = {
     king: {skin: C.skin, cloth: cloth ?? C.saffron, cloth2: cloth2 ?? C.velvetLit, accent: accent ?? C.teal},
     queen: {skin: C.skinPale, cloth: cloth ?? C.teal, cloth2: cloth2 ?? C.rose, accent: accent ?? C.rose},
     warrior: {skin: C.skin, cloth: cloth ?? C.tealDeep, cloth2: cloth2 ?? C.gold, accent: accent ?? C.velvetLit},
     sage: {skin: C.skinDeep, cloth: cloth ?? '#d8c8a0', cloth2: cloth2 ?? C.saffron, accent: accent ?? C.saffron},
   }[kind];
+  if (skin) k.skin = skin;
   const half = kind === 'queen' ? 50 : kind === 'sage' ? 52 : 58;
   const hem = kind === 'queen' ? -20 : -50; // queen's saree reaches the feet, men's dhoti ends above the ankle
   const skirt = `M${-half} -300 C${-half - 10} -270 ${-half - 12} -240 ${-half - 14} -200 C${-half - 18} -130 ${-half - 14} -80 ${-half - 12} ${hem} Q0 ${hem + 8} ${half + 12} ${hem} C${half + 14} -80 ${half + 18} -130 ${half + 14} -200 C${half + 12} -240 ${half + 10} -270 ${half} -300 Z`;
@@ -254,6 +257,7 @@ export const Puppet: React.FC<PuppetProps> = ({kind, x, y, scale = 1, flip, pose
     <g transform={`translate(${x} ${y}) scale(${(flip ? -scale : scale) * width} ${scale})`}>
       {glow && <ellipse cx={0} cy={-260} rx={230} ry={330} fill="url(#backGlow)" />}
       <ellipse cx={0} cy={0} rx={110} ry={14} fill="#000" opacity={0.4} />
+      {tail && <g fill="none" strokeLinecap="round"><path d="M18 -300 C130 -270 170 -380 120 -470 C108 -500 140 -512 160 -486" stroke={INK} strokeWidth={24} /><path d="M18 -300 C130 -270 170 -380 120 -470 C108 -500 140 -512 160 -486" stroke={k.skin} strokeWidth={17} /></g>}
       {/* legs and feet (men: shins show under the dhoti) */}
       {bare && [-1, 1].map((s) => (
         <g key={s}>
