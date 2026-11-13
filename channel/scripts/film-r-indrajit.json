@@ -476,6 +476,14 @@
    "pause_after": 0.5
   },
   {
+   "say": "उनकी समझ और याददाश्त भी दुगुनी हो गई।",
+   "cap": "Their wits and memory were doubled too.",
+   "scene": "ch05",
+   "id": "05.05a",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
    "say": "वे बोले, मैं तुम्हारा मित्र हूँ।",
    "cap": "He said: I am your friend.",
    "scene": "ch05",
@@ -633,6 +641,14 @@
    "cap": "Ten arrows on Jambavan, thirty on Nila.",
    "scene": "ch07",
    "id": "07.05",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "गंधमादन पर अठारह, नल पर नौ, मैंद पर सात।",
+   "cap": "Eighteen on Gandhamadana, nine on Nala, seven on Mainda.",
+   "scene": "ch07",
+   "id": "07.05a",
    "mood": "+0%",
    "pause_after": 0.5
   },
@@ -840,6 +856,14 @@
    "pause_after": 0.5
   },
   {
+   "say": "वानरों ने राम पर जल छिड़का, तब वे होश में आए।",
+   "cap": "The monkeys sprinkled water on Rama, and he came to.",
+   "scene": "ch09",
+   "id": "09.02a",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
    "say": "राम जड़ से कटे पेड़ की तरह गिर पड़े।",
    "cap": "Rama fell like a tree cut at the root.",
    "scene": "ch09",
@@ -1013,6 +1037,14 @@
    "cap": "Lakshman touched his brother's feet and walked around him.",
    "scene": "ch11",
    "id": "11.03",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "आशीर्वाद लेकर लक्ष्मण तेज़ी से चल पड़े।",
+   "cap": "With his brother's blessing, Lakshman set out quickly.",
+   "scene": "ch11",
+   "id": "11.03a",
    "mood": "+0%",
    "pause_after": 0.5
   },
@@ -1225,6 +1257,14 @@
    "cap": "Seven arrows on Lakshman. Ten on Hanuman. A hundred on Vibhishana.",
    "scene": "ch13",
    "id": "13.07",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "पाँच बाण सीधे उसकी छाती में।",
+   "cap": "Five arrows straight into his chest.",
+   "scene": "ch13",
+   "id": "13.07a",
    "mood": "+0%",
    "pause_after": 0.5
   },
