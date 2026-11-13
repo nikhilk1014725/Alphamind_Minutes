@@ -9,57 +9,45 @@ export const Smoke: React.FC<{f: number; a?: number}> = ({f, a = 0.3}) => (
 );
 
 // REFRAIN picture: the small altar flame, close. Always drawn at the same place so every return is the same framing. size 0..1.4, lean degrees, steady = no flicker.
-export const AltarClose: React.FC<{f: number; size?: number; lean?: number; steady?: boolean; petal?: boolean; hold?: number}> = ({f, size = 1, lean = 0, steady, petal, hold = 0}) => (
+export const AltarClose: React.FC<{f: number; size?: number; lean?: number; steady?: boolean; petal?: boolean; hold?: number}> = ({f, size = 1, lean = 0, steady, petal}) => (
   <g transform="translate(960 760)">
-    <ellipse cx={0} cy={150} rx={420} ry={44} fill="#000" opacity={0.5} />
-    <path d="M-250 150 L-210 20 H210 L250 150 Z" fill="#5a3a2a" stroke={STK} strokeWidth={5} />
-    <path d="M-210 20 Q0 70 210 20 L170 -12 H-170 Z" fill={C.goldDeep} stroke={STK} strokeWidth={5} />
-    <path d="M-150 -12 Q0 40 150 -12 Z" fill="#2a1a14" stroke={STK} strokeWidth={4} />
-    {size > 0.02 && <g transform={`rotate(${lean} 0 -10)`}><g transform={`scale(${size * 3.2})`}><Flame x={0} y={-4} s={1} seed={steady ? 0 : f % 11} /></g></g>}
-    {size > 0.02 && <circle cx={0} cy={-120 * size} r={300 * size} fill="url(#lampGlow)" opacity={0.55} />}
-    {petal && <ellipse cx={30} cy={-10} rx={22} ry={10} fill="#e8a0b8" stroke={STK} strokeWidth={3} />}
-    {hold >= 0 && null}
+    <ellipse cx={0} cy={150} rx={420} ry={44} fill="#000" opacity={0.28} />
+    <path d="M-250 150 C-250 90 -230 30 -200 20 L200 20 C230 30 250 90 250 150 Z" fill="#7a5a4a" />
+    <path d="M60 20 L200 20 C230 30 250 90 250 150 L170 150 C180 90 160 40 120 20 Z" fill="#5a3e32" opacity={0.7} />
+    <ellipse cx={0} cy={14} rx={190} ry={34} fill="#d9a020" /><ellipse cx={0} cy={6} rx={150} ry={24} fill="#3a2a30" />
+    {size > 0.02 && <circle cx={0} cy={-130 * size} r={320 * size} fill="#ffcf70" opacity={0.28} />}
+    {size > 0.02 && <g transform={`rotate(${lean} 0 0) scale(${size * 3.4}) translate(0 ${steady ? 0 : Math.sin(f / 3) * 0.6})`}><path d="M0 0 C-22 -10 -18 -46 0 -76 C18 -46 22 -10 0 0 Z" fill="#ffb84a" transform={`scale(1 ${1 + Math.sin(f / 3.1) * (steady ? 0.02 : 0.1)})`} /><path d="M0 -2 C-9 -10 -8 -28 0 -46 C8 -28 9 -10 0 -2 Z" fill="#fff2c4" /></g>}
+    {petal && <ellipse cx={40} cy={4} rx={26} ry={12} fill="#f4a8c8" />}
   </g>
 );
-
 export const Chariot: React.FC<{x: number; y: number; s?: number; fire?: number; f: number; yoked?: boolean}> = ({x, y, s = 1, fire = 0, f, yoked = true}) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
-    {yoked && [0, 1].map((i) => <g key={i} transform={`translate(${-190 - i * 80} ${-70 + i * 6})`}><path d="M0 40 C-6 0 10 -40 50 -52 L74 -36 C60 -20 58 10 62 40 Z" fill="#241420" stroke={C.gold} strokeWidth={3} /><path d="M50 -52 L60 -76 L68 -50 Z" fill="#241420" /></g>)}
-    <path d="M-170 -50 L150 -50 L120 -170 L-140 -170 Z" fill={C.gold} stroke={STK} strokeWidth={5} />
-    <path d="M-150 -62 H130" stroke={C.goldDeep} strokeWidth={6} />
-    <circle cx={-70} cy={-10} r={46} fill="none" stroke={STK} strokeWidth={10} /><circle cx={-70} cy={-10} r={46} fill="none" stroke={C.gold} strokeWidth={5} />
-    {Array.from({length: 8}).map((_, i) => <line key={i} x1={-70} y1={-10} x2={-70 + Math.cos(i * 0.785 + f * 0.05) * 44} y2={-10 + Math.sin(i * 0.785 + f * 0.05) * 44} stroke={STK} strokeWidth={3} />)}
-    {fire > 0 && <g opacity={fire}>{[-90, -30, 30, 90].map((dx, i) => <Flame key={dx} x={dx} y={-50} s={1.6} seed={i + f % 5} />)}</g>}
-    <line x1={20} y1={-170} x2={20} y2={-270} stroke={STK} strokeWidth={6} /><path d="M22 -266 L90 -250 L22 -226 Z" fill={C.velvetLit} stroke={STK} strokeWidth={3} />
+    {yoked && [0, 1].map((i) => <g key={i} transform={`translate(${-190 - i * 90} ${-70 + i * 6})`}><path d="M0 44 C-10 0 12 -44 56 -56 C74 -52 84 -38 70 -24 C60 -14 58 14 64 44 Z" fill="#2a2240" /><circle cx={58} cy={-50} r={14} fill="#2a2240" /></g>)}
+    <path d="M-170 -40 C-176 -120 -150 -170 -110 -172 L110 -172 C150 -170 176 -120 160 -40 Z" fill="#f2c23a" />
+    <path d="M40 -172 L110 -172 C150 -170 176 -120 160 -40 L90 -40 C100 -100 80 -150 40 -172 Z" fill="#d9a020" opacity={0.7} />
+    <circle cx={-60} cy={-6} r={50} fill="#7a4a2a" /><circle cx={-60} cy={-6} r={36} fill="#e8c070" />
+    {Array.from({length: 8}).map((_, i) => <line key={i} x1={-60} y1={-6} x2={-60 + Math.cos(i * 0.785 + f * 0.05) * 36} y2={-6 + Math.sin(i * 0.785 + f * 0.05) * 36} stroke="#7a4a2a" strokeWidth={6} strokeLinecap="round" />)}
+    {fire > 0 && <g opacity={fire}>{[-90, -30, 30, 90].map((dx, i) => <g key={dx} transform={`translate(${dx} -50) scale(1.5)`}><path d="M0 0 C-22 -10 -18 -46 0 -76 C18 -46 22 -10 0 0 Z" fill="#ffb84a" transform={`scale(1 ${1 + Math.sin(f / 3 + i) * 0.1})`} /></g>)}</g>}
+    <line x1={30} y1={-172} x2={30} y2={-270} stroke="#7a4a2a" strokeWidth={8} strokeLinecap="round" /><path d="M32 -266 C70 -270 96 -256 104 -246 C80 -236 56 -230 32 -228 Z" fill="#d8323a" />
   </g>
 );
-
 export const Garuda: React.FC<{x: number; y: number; s?: number; f: number}> = ({x, y, s = 1, f}) => {
   const fl = Math.sin(f / 5) * 0.28;
-  const feather = (d: number, i: number) => {
-    const L = 170 + i * 52, a = (-18 + i * 17 - fl * 38) * Math.PI / 180 * 1;
-    const ex = d * (120 + Math.cos(a) * L), ey = -20 + Math.sin(a) * L * 0.9 - 60 + i * 30;
-    return <path key={`${d}${i}`} d={`M${d * 90} ${-30 + i * 22} Q${d * (140 + i * 20)} ${(-90 + i * 16) - fl * 80} ${ex} ${ey} Q${d * (150 + i * 24)} ${30 + i * 16 - fl * 40} ${d * 90} ${20 + i * 24} Z`} fill={i % 2 ? '#a82a1a' : '#8a1c14'} stroke={STK} strokeWidth={5} />;
-  };
   return (
     <g transform={`translate(${x} ${y}) scale(${s})`}>
-      <circle cx={0} cy={0} r={330} fill="url(#backGlow)" opacity={0.55} />
-      {[4, 3, 2, 1, 0].map((i) => feather(-1, i))}{[4, 3, 2, 1, 0].map((i) => feather(1, i))}
-      <path d="M-60 120 L-30 300 L0 340 L30 300 L60 120 Z" fill="#c8a040" stroke={STK} strokeWidth={6} />
-      {[-30, 0, 30].map((dx) => <path key={dx} d={`M${dx} 200 L${dx * 1.6} 330`} stroke={STK} strokeWidth={4} />)}
-      <path d="M-78 -40 C-96 60 -70 150 0 170 C70 150 96 60 78 -40 C40 -66 -40 -66 -78 -40 Z" fill="#d8b04a" stroke={STK} strokeWidth={6} />
-      {[0, 1, 2, 3].map((r) => [-1, 0, 1].map((c) => <path key={`${r}${c}`} d={`M${c * 34 - 14} ${r * 36 - 6} q14 20 28 0`} fill="none" stroke="#8a6a20" strokeWidth={4} />))}
-      <circle cx={0} cy={-100} r={56} fill="#f2ead2" stroke={STK} strokeWidth={6} />
-      <path d="M-14 -90 C-10 -50 10 -50 14 -90 C26 -72 12 -34 0 -22 C-12 -34 -26 -72 -14 -90 Z" fill={C.saffron} stroke={STK} strokeWidth={5} />
-      <path d="M-44 -108 L-14 -96 M44 -108 L14 -96" stroke={STK} strokeWidth={9} strokeLinecap="round" />
-      <ellipse cx={-26} cy={-100} rx={11} ry={8} fill="#ffd060" stroke={STK} strokeWidth={3} /><ellipse cx={26} cy={-100} rx={11} ry={8} fill="#ffd060" stroke={STK} strokeWidth={3} />
-      <circle cx={-26} cy={-100} r={4} fill={C.ink} /><circle cx={26} cy={-100} r={4} fill={C.ink} />
-      <path d="M-50 -142 L-34 -190 L-14 -150 L0 -200 L14 -150 L34 -190 L50 -142 Z" fill={C.gold} stroke={STK} strokeWidth={5} />
-      <circle cx={0} cy={-160} r={8} fill={C.velvetLit} stroke={STK} strokeWidth={3} />
+      <circle cx={0} cy={0} r={340} fill="#ffcf70" opacity={0.22} />
+      {[-1, 1].map((d) => [0, 1, 2, 3, 4].map((i) => <ellipse key={`${d}${i}`} cx={d * (150 + i * 56)} cy={-40 + i * 34 - fl * (50 + i * 40)} rx={140 - i * 8} ry={34} fill={i % 2 ? '#d8523a' : '#c8342a'} transform={`rotate(${d * (-24 + i * 14) + fl * d * 30} ${d * 70} 0)`} />))}
+      <path d="M-50 120 C-60 250 -30 330 0 350 C30 330 60 250 50 120 Z" fill="#e8b84a" />
+      <ellipse cx={0} cy={50} rx={86} ry={118} fill="#f2c85a" />
+      {[0, 1, 2].map((r) => [-1, 0, 1].map((c) => <path key={`${r}${c}`} d={`M${c * 36 - 14} ${r * 40 + 10} q14 18 28 0`} fill="none" stroke="#d9a020" strokeWidth={6} strokeLinecap="round" />))}
+      <circle cx={0} cy={-100} r={62} fill="#fff4de" />
+      <path d="M-14 -92 C-12 -50 12 -50 14 -92 C26 -72 12 -32 0 -20 C-12 -32 -26 -72 -14 -92 Z" fill="#f08a1e" />
+      <circle cx={-26} cy={-104} r={9} fill="#2a1a24" /><circle cx={26} cy={-104} r={9} fill="#2a1a24" />
+      <path d="M-46 -124 l32 12 M46 -124 l-32 12" stroke="#2a1a24" strokeWidth={9} strokeLinecap="round" />
+      <path d="M-56 -150 C-44 -214 44 -214 56 -150 C20 -176 -20 -176 -56 -150 Z" fill="#f2c23a" /><circle cx={0} cy={-176} r={10} fill="#d8323a" />
     </g>
   );
 };
-
 export const SnakeNet: React.FC<{k: number; f: number; x0?: number; x1?: number; y0?: number; y1?: number}> = ({k, f, x0 = 560, x1 = 1360, y0 = 80, y1 = 860}) => (
   <g fill="none" strokeLinecap="round">
     {Array.from({length: 18}).map((_, i) => {
@@ -124,15 +112,14 @@ export const ArrowRain: React.FC<{k: number; f: number; n?: number; seed?: numbe
 
 export const Helmet: React.FC<{x: number; y: number; glint: number}> = ({x, y, glint}) => (
   <g transform={`translate(${x} ${y})`}>
-    <ellipse cx={0} cy={30} rx={150} ry={20} fill="#000" opacity={0.5} />
-    <path d="M-80 20 C-90 -60 -40 -100 0 -100 C40 -100 90 -60 80 20 Z" fill="#6a5020" stroke={STK} strokeWidth={5} />
-    <path d="M-80 20 C-90 -60 -40 -100 0 -100 C40 -100 90 -60 80 20 Z" fill="url(#clothShade)" />
-    <path d="M-30 -100 L0 -150 L30 -100" fill={C.gold} stroke={STK} strokeWidth={4} />
-    <circle cx={120} cy={26} r={26} fill={C.gold} stroke={STK} strokeWidth={4} /><circle cx={120} cy={26} r={11} fill={C.goldDeep} />
-    <g opacity={glint} transform="translate(120 26)"><path d="M0 -60 L8 -8 L60 0 L8 8 L0 60 L-8 8 L-60 0 L-8 -8 Z" fill="#fff" /></g>
+    <ellipse cx={0} cy={30} rx={150} ry={20} fill="#000" opacity={0.3} />
+    <path d="M-86 22 C-100 -70 -44 -110 0 -110 C44 -110 100 -70 86 22 Z" fill="#c8a040" />
+    <path d="M10 -108 C60 -100 100 -60 86 22 L40 22 C60 -40 40 -90 10 -108 Z" fill="#a88228" opacity={0.7} />
+    <path d="M-30 -104 L0 -158 L30 -104 Z" fill="#f2c23a" />
+    <circle cx={124} cy={28} r={28} fill="#f2c23a" /><circle cx={124} cy={28} r={12} fill="#d9a020" />
+    <g opacity={glint} transform="translate(124 28)"><path d="M0 -60 L8 -8 L60 0 L8 8 L0 60 L-8 8 L-60 0 L-8 -8 Z" fill="#fff" /></g>
   </g>
 );
-
 export const Swans: React.FC<{t: number; x0: number; x1: number; y: number; f: number}> = ({t, x0, x1, y, f}) => (
   <g>{[0, 1, 2, 3, 4].map((i) => { const k = ramp(0 + i * 0.12, 1.4 + i * 0.12, t); return k > 0 && k < 1 ? <g key={i} transform={`translate(${x0 + (x1 - x0) * k} ${y - Math.sin(k * 3.14) * 80 + i * 22 + Math.sin(f / 5 + i) * 6}) scale(1.4)`}><path d="M-30 12 C-20 24 20 24 30 8 C22 6 16 0 14 -12 C12 -26 24 -32 30 -26 L22 -22 C18 -18 20 -4 8 -2 C-4 0 -22 0 -30 12 Z" fill="#fdfaf0" stroke={STK} strokeWidth={3} /></g> : null; })}</g>
 );

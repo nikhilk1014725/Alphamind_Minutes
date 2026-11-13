@@ -1,0 +1,89 @@
+import React from 'react';
+import {AbsoluteFill, Easing, Sequence, interpolate, useCurrentFrame, useVideoConfig} from 'remotion';
+import {World, Cam} from '../stage/Stage';
+import {Dust} from '../stage/fx';
+import {Smoke} from '../stage/props2';
+import {ShotDef, PSpec} from '../stage/shots';
+import {talk} from '../stage/Puppet';
+import {SoftPuppet, Kind, PoseName, Mood} from './SoftPuppet';
+import {SoftArena, SoftHall, SoftGrove, SoftRiver, SoftVoid} from './SoftSets';
+
+// Soft-style shot view: same ShotDef data as the stage runner, drawn with the soft puppets and sets.
+const POSEMAP: Record<string, PoseName> = {stiff: 'rest', slap: 'fists', folded: 'fists', rest: 'rest', namaste: 'namaste', point: 'point', plead: 'plead', guard: 'guard', fists: 'fists', up: 'up', cheer: 'cheer', open: 'open', hug: 'hug', draw: 'draw', heart: 'heart'};
+const MOODMAP: Record<string, Mood> = {neutral: 'calm', calm: 'calm', smile: 'smile', smirk: 'smirk', angry: 'angry', sad: 'sad', fear: 'fear', wonder: 'wonder'};
+const DEFKIND: Record<string, Kind> = {warrior: 'laks', king: 'ram', sage: 'vib', queen: 'sita'};
+
+const SoftPuppetAt: React.FC<{p: PSpec; t: number; f: number; xs: Record<string, number>; roar?: boolean}> = ({p, t, f, xs, roar}) => {
+  if (p.vis && (t < p.vis[0] || t > p.vis[1])) return null;
+  const pose = POSEMAP[typeof p.pose === 'string' ? p.pose : 'rest'] ?? 'rest';
+  const poseTo = p.poseTo && typeof p.poseTo === 'string' ? POSEMAP[p.poseTo] : undefined;
+  const k = p.poseTo && p.poseWin ? Easing.inOut(Easing.cubic)(interpolate(t, p.poseWin, [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})) : 0;
+  let x = p.x, y = p.y;
+  if (p.walk) {
+    const w = p.walk, kk = Easing.inOut(Easing.quad)(interpolate(t, [w.t0, w.t1], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}));
+    x += w.dx * kk; y += (w.dy ?? 0) * kk;
+    if (t > w.t0 && t < w.t1) y -= Math.abs(Math.sin(f / 4.2)) * 7;
+  }
+  const wx = typeof p.watch === 'number' ? p.watch : p.watch ? xs[p.watch] : undefined;
+  const turn = wx !== undefined ? Math.max(-1, Math.min(1, (wx - p.x) / 450)) : 0;
+  let head = p.head ?? 0, lean = p.lean ?? 0;
+  for (const b of p.beats ?? []) if (t > b) { const e = Math.exp(-(t - b) * 3.2); head += 9 * e * Math.sin((t - b) * 9); lean += 3 * e; }
+  if (p.tremor) head += Math.sin(f * 1.9) * p.tremor;
+  const tk = p.talk && t > p.talk[0] && t < p.talk[1] ? talk(Math.round(t * 30), Math.round(p.talk[0] * 30), Math.round(p.talk[1] * 30)) : 0;
+  const rot = p.rot ? Easing.inOut(Easing.cubic)(interpolate(t, [p.rot[0], p.rot[1]], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})) * p.rot[2] : 0;
+  let kind = ((p.sk as Kind) ?? DEFKIND[p.kind]) as Kind;
+  if (kind === 'indra' && p.kavach === false) kind = 'indy';
+  let mood = MOODMAP[p.mood ?? 'neutral'] ?? 'calm';
+  if (roar && mood === 'angry') mood = 'shout';
+  if (mood === 'angry' && (p.brow ?? 1) >= 1.8 && !tk) mood = 'grit';
+  const open = true;
+  const dir: 1 | -1 = p.flip ? -1 : 1;
+  const sil = p.sil;
+  return <SoftPuppet kind={kind} x={x} y={y} s={(p.scale ?? 1) * 0.72} dir={dir} pose={pose} poseTo={poseTo} k={k} lean={lean} head={head} turn={turn * (dir === -1 ? -1 : 1)} mood={mood} open={open} talk={tk} f={f} rot={rot} sil={sil} seed={p.id.length + 1} tear={p.tear} sweat={p.sweat} look={(p.look ?? 0) + turn * 0.6} cloth={p.cloth && p.kind !== 'warrior' ? p.cloth : undefined} />;
+};
+
+export const SoftShotView: React.FC<{shot: ShotDef; dur: number}> = ({shot, dur}) => {
+  const f = useCurrentFrame();
+  const {width, height, fps} = useVideoConfig();
+  const t = f / fps, T = dur / fps;
+  const u = Math.max(0, Math.min(1, t / T));
+  const k = (shot.ease === 'whip' ? Easing.bezier(0.7, 0, 0.2, 1) : Easing.bezier(0.45, 0, 0.25, 1))(u);
+  const [c0, c1] = shot.cam;
+  const sh = shot.shake ?? 0;
+  const cam: Cam = {x: c0.x + (c1.x - c0.x) * k + (sh ? Math.sin(f * 2.3) * sh : 0), y: c0.y + (c1.y - c0.y) * k + (sh ? Math.cos(f * 3.1) * sh : 0), zoom: c0.zoom + (c1.zoom - c0.zoom) * k};
+  const gArr = Array.isArray(shot.g) ? shot.g : [shot.g ?? 1, shot.g ?? 1];
+  const g = gArr[0] + (gArr[1] - gArr[0]) * u;
+  const ctx = {t, f, T};
+  const xs: Record<string, number> = {};
+  shot.puppets.forEach((q) => { xs[q.id] = q.x + (q.walk ? q.walk.dx * Math.max(0, Math.min(1, (t - q.walk.t0) / (q.walk.t1 - q.walk.t0))) : 0); });
+  const ordered = [...shot.puppets].sort((a, b) => a.y - b.y);
+  const nite = shot.nite ?? 0;
+  return (
+    <AbsoluteFill style={{background: '#14102a'}}>
+      <World width={width} height={height} cam={cam}>
+        {shot.set === 'akh' ? <SoftArena g={g} f={f} nite={nite} /> : shot.set === 'sab' ? <SoftHall f={f} dim={Math.min(1, 0.25 + nite * 0.55)} /> : shot.set === 'riv' ? <SoftRiver f={f} dawn={shot.dawn ?? 0} /> : shot.set === 'grv' ? <SoftGrove f={f} light={shot.altar ?? 0.5} /> : <SoftVoid f={f} />}
+        {shot.back?.(ctx)}
+        {ordered.map((p) => <SoftPuppetAt key={p.id} p={p} t={t} f={f} xs={xs} roar={(shot.shake ?? 0) >= 4} />)}
+        {shot.extra?.(ctx)}
+        {nite ? <Smoke f={f} a={0.1 * Math.min(1.2, nite)} /> : null}
+        {shot.overlay?.(ctx)}
+      </World>
+      {nite ? <AbsoluteFill style={{background: `radial-gradient(ellipse at 50% 55%, rgba(20,16,50,${0.05 * Math.min(1.5, nite)}) 0%, rgba(10,8,30,${0.38 * Math.min(1.5, nite)}) 100%)`}} /> : null}
+      {shot.screen?.(ctx)}
+    </AbsoluteFill>
+  );
+};
+
+export const SoftShotTrack: React.FC<{shots: ShotDef[]; duration: number}> = ({shots, duration}) => {
+  const {fps} = useVideoConfig();
+  const sorted = [...shots].sort((a, b) => a.t0 - b.t0);
+  return (
+    <>
+      {sorted.map((s, i) => {
+        const end = i + 1 < sorted.length ? sorted[i + 1].t0 : duration;
+        const from = Math.round(s.t0 * fps), len = Math.max(1, Math.round(end * fps) - from);
+        return <Sequence key={s.id} from={from} durationInFrames={len}><SoftShotView shot={s} dur={len} /></Sequence>;
+      })}
+    </>
+  );
+};
