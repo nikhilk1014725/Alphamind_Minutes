@@ -19,3 +19,6 @@ export const rand = (seed: number) => {
   const x = Math.sin(seed * 127.1 + 311.7) * 43758.5453;
   return x - Math.floor(x);
 };
+
+// Flat vector look (owner, 2026-11-13): no outlines, hard-step shade (one flat shadow tone), dot eyes, hips joined to the torso.
+export const FLAT = true;
