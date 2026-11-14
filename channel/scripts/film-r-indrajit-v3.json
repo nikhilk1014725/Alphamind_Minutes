@@ -817,6 +817,14 @@
    "pause_after": 2.0
   },
   {
+   "say": "वह सीता असली नहीं थी। एक माया थी।",
+   "cap": "That Sita was not real. She was an illusion.",
+   "scene": "ch08",
+   "id": "08.12",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
    "say": "गरुड़ ने कहा था, छल।",
    "cap": "Garuda had said it: trickery.",
    "scene": "ch08",
