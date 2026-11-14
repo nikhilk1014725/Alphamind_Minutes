@@ -175,7 +175,7 @@ def speak_gemini(text, voice, style, out_wav):
     data = None
     for attempt in range(8):
         try:
-            with urllib.request.urlopen(req, timeout=180) as r:
+            with urllib.request.urlopen(req, timeout=int(os.environ.get('GEMINI_TIMEOUT', '900'))) as r:
                 data = json.load(r)
             break
         except urllib.error.HTTPError as e:
@@ -199,12 +199,12 @@ def speak_gemini(text, voice, style, out_wav):
     out_wav.write_bytes(base64.b64decode(blocks[-1]["data"]))
 
 
-def gemini_full(spec, lines, voice, style, out):
+def gemini_full(spec, lines, voice, style, out, tag=""):
     """ONE request for the whole script (free tier: 10 requests a day). Cached by a hash of text+voice+style,
     so re-running the build never spends another request unless the words, voice or style changed."""
     text = f" {GEMINI_BOUNDARY}\n".join(l["say"].strip() for l in lines) if GEMINI_BOUNDARY else "\n".join(l["say"].strip() for l in lines)
     h = hashlib.sha256(json.dumps([text, voice, style], ensure_ascii=False).encode()).hexdigest()[:16]
-    full, meta = out / "gemini_full.wav", out / "gemini_full.json"
+    full, meta = out / f"gemini_full{tag}.wav", out / f"gemini_full{tag}.json"
     if full.exists() and meta.exists() and json.loads(meta.read_text()).get("hash") == h:
         print("Gemini: reusing cached audio (no request spent)", flush=True)
         return full
@@ -214,15 +214,15 @@ def gemini_full(spec, lines, voice, style, out):
     return full
 
 
-GEMINI_TRIES = 3     # owner 2026-11-02: Knox up to 3 tries, then Edge Madhur
+GEMINI_TRIES = int(os.environ.get('GEMINI_TRIES', '3'))     # owner 2026-11-02: Knox up to 3 tries, then Edge Madhur (set GEMINI_TRIES=1 to spend one request only)
 
 
-def gemini_tries(spec, lines, voice, style, out, tmp):
+def gemini_tries(spec, lines, voice, style, out, tmp, tag=""):
     """Knox up to GEMINI_TRIES times (a failed or unsplittable try is retried with a fresh request).
     No retry when Gemini is unreachable (network), there is no key, or the daily cap is hit: those raise at once."""
     for n in range(1, GEMINI_TRIES + 1):
         try:
-            full = gemini_full(spec, lines, voice, style, out)
+            full = gemini_full(spec, lines, voice, style, out, tag)
             return split_full(full, lines, tmp)
         except (urllib.error.URLError, TimeoutError, ConnectionError):
             raise                                    # not reachable: fall back now
@@ -235,7 +235,27 @@ def gemini_tries(spec, lines, voice, style, out, tmp):
         if n == GEMINI_TRIES:
             raise err
         print(f"  Knox try {n}/{GEMINI_TRIES} failed ({str(err.code if isinstance(err, SystemExit) else repr(err))[:100]}); trying again", flush=True)
-        (out / "gemini_full.json").unlink(missing_ok=True)   # drop the cache so the next try is a new request
+        (out / f"gemini_full{tag}.json").unlink(missing_ok=True)   # drop the cache so the next try is a new request
+
+
+def gemini_groups(spec, lines, out, tmp, default_voice, default_style):
+    """Several Gemini voices in one film (owner 2026-11-14: Cruz narrates, Knox speaks the lines to the viewer).
+    A line may carry "gv": the voice id. ONE request per voice (spec["gstyles"][voice] = its style). Smallest group first,
+    so a bad key or a daily cap shows up on the cheap call. Returns (wav list in line order, {voice: report})."""
+    groups = {}
+    for i, l in enumerate(lines):
+        groups.setdefault(l.get("gv") or default_voice, []).append(i)
+    styles = spec.get("gstyles", {})
+    segs, rep_all = [None] * len(lines), {}
+    for gi, (v, idxs) in enumerate(sorted(groups.items(), key=lambda kv: len(kv[1]))):
+        sub = [lines[i] for i in idxs]
+        d = tmp / f"grp{gi}"
+        d.mkdir()
+        s, r = gemini_tries(spec, sub, v, styles.get(v, default_style), out, d, tag=f"_{v}")
+        for i, p in zip(idxs, s):
+            segs[i] = p
+        rep_all[v] = r
+    return segs, rep_all
 
 
 def find_silences(wav):
@@ -347,7 +367,11 @@ def main():
         gem_segs = None
         if engine in ("gemini", "gemini_or_edge"):
             try:
-                gem_segs, rep = gemini_tries(spec, lines, gvoice, gstyle, out, tmp)
+                if any(l.get('gv') for l in lines):
+                    gem_segs, repd = gemini_groups(spec, lines, out, tmp, gvoice, gstyle)
+                    rep = [r for v in repd.values() for r in v]
+                else:
+                    gem_segs, rep = gemini_tries(spec, lines, gvoice, gstyle, out, tmp)
             except (SystemExit, Exception) as e:      # unreachable, no key, daily cap, or 3 failed tries
                 if engine != "gemini_or_edge":
                     raise
