@@ -1,0 +1,1560 @@
+{
+ "id": "film-r-indrajit-v3",
+ "kind": "film",
+ "title": "He Knew His Father Was Wrong | उसे पता था, बाप ग़लत है",
+ "topic": "epic",
+ "music": "brand/music/cinematic.wav",
+ "voice": {
+  "engine": "edge",
+  "name": "hi-IN-MadhurNeural"
+ },
+ "chapters": [
+  {
+   "t": "0:00",
+   "en": "The Silence at Nikumbhila",
+   "hi": "निकुंभिला का सन्नाटा"
+  },
+  {
+   "t": "0:30",
+   "en": "The Cry Like Thunder",
+   "hi": "बादल की गरज"
+  },
+  {
+   "t": "1:05",
+   "en": "The Catch in the Boon",
+   "hi": "वरदान की शर्त"
+  },
+  {
+   "t": "1:46",
+   "en": "The Serpent Net",
+   "hi": "नाग-पाश"
+  },
+  {
+   "t": "2:33",
+   "en": "Garuda's Warning",
+   "hi": "गरुड़ की चेतावनी"
+  },
+  {
+   "t": "3:06",
+   "en": "A Son's Promise",
+   "hi": "बेटे का वचन"
+  },
+  {
+   "t": "3:48",
+   "en": "The Night of the Brahma Weapon",
+   "hi": "ब्रह्मास्त्र की रात"
+  },
+  {
+   "t": "4:32",
+   "en": "The Killing That Never Happened",
+   "hi": "सीता का झूठा वध"
+  },
+  {
+   "t": "5:14",
+   "en": "Rama Falls",
+   "hi": "राम गिर पड़े"
+  },
+  {
+   "t": "5:46",
+   "en": "Vibhishana's Secret",
+   "hi": "विभीषण का भेद"
+  },
+  {
+   "t": "6:34",
+   "en": "Lakshman's Promise",
+   "hi": "लक्ष्मण का वचन"
+  },
+  {
+   "t": "7:10",
+   "en": "The Unfinished Fire",
+   "hi": "अधूरी आग"
+  },
+  {
+   "t": "8:09",
+   "en": "The Last Arrow",
+   "hi": "आख़िरी बाण"
+  },
+  {
+   "t": "9:36",
+   "en": "A Son, a Brother, a Father",
+   "hi": "बेटा, भाई और पिता"
+  }
+ ],
+ "lines": [
+  {
+   "say": "उसे पता था, बाप ग़लत है।",
+   "cap": "He knew his father was wrong.",
+   "scene": "ch01",
+   "id": "01.00a",
+   "mood": "+0%",
+   "style": "punch",
+   "pause_after": 0.5
+  },
+  {
+   "say": "फिर भी वह साथ खड़ा रहा।",
+   "cap": "Still, he stood by him.",
+   "scene": "ch01",
+   "id": "01.00b",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "तुम होते, तो किसके साथ?",
+   "cap": "If you were him, whose side would you take?",
+   "scene": "ch01",
+   "id": "01.00c",
+   "mood": "+0%",
+   "pause_after": 0.7
+  },
+  {
+   "say": "अजेय योद्धा, बाप के लिए कैसे मरा?",
+   "cap": "How did a man no one could beat die for his father?",
+   "scene": "ch01",
+   "id": "01.00d",
+   "mood": "+0%",
+   "pause_after": 0.7
+  },
+  {
+   "say": "रुको। कहानी के बाद, तुम्हारा घर अलग दिखेगा।",
+   "cap": "Stay. After this story, your home will look different.",
+   "scene": "ch01",
+   "id": "01.00e",
+   "mood": "+0%",
+   "pause_after": 0.8
+  },
+  {
+   "say": "एक सुनसान मैदान।",
+   "cap": "A silent field.",
+   "scene": "ch01",
+   "id": "01.01",
+   "mood": "+0%",
+   "style": "dread",
+   "pause_after": 0.5
+  },
+  {
+   "say": "कवच पहने एक योद्धा धरती पर पड़ा है।",
+   "cap": "A warrior in armour lies on the earth.",
+   "scene": "ch01",
+   "id": "01.02",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "धनुष टूटा हुआ।",
+   "cap": "His bow is broken.",
+   "scene": "ch01",
+   "id": "01.03",
+   "mood": "+0%",
+   "style": "punch",
+   "pause_after": 0.5
+  },
+  {
+   "say": "सिर धड़ से अलग है। कुंडल अब भी चमक रहे हैं।",
+   "cap": "His head lies apart. The earrings still shine.",
+   "scene": "ch01",
+   "id": "01.04",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "यह इंद्रजीत था। इंद्र को भी इसने हराया था।",
+   "cap": "This was Indrajit. He had defeated even Indra.",
+   "scene": "ch01",
+   "id": "01.05",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "जिसे कोई देवता नहीं मार सका।",
+   "cap": "The one no god could kill.",
+   "scene": "ch01",
+   "id": "01.06",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "जवाब एक अधूरी आग में छिपा है।",
+   "cap": "The answer lies in an unfinished fire.",
+   "scene": "ch01",
+   "id": "01.08",
+   "mood": "+0%",
+   "style": "whisper",
+   "pause_after": 1.5
+  },
+  {
+   "say": "देवताओं का राजा रस्सियों में बँधा था।",
+   "cap": "The king of the gods stood tied in ropes.",
+   "scene": "ch02",
+   "id": "02.00a",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "बाँधने वाला रावण का बेटा था।",
+   "cap": "The man who tied him was Ravana's son.",
+   "scene": "ch02",
+   "id": "02.00b",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "पैदा होते ही वह बादल सा गरजा।",
+   "cap": "The moment he was born, he roared like thunder.",
+   "scene": "ch02",
+   "id": "02.02",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "लंका ने नाम रखा, मेघनाद।",
+   "cap": "Lanka named him Meghanada.",
+   "scene": "ch02",
+   "id": "02.04",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "फिर उसने आसमान काला किया, और ग़ायब हो गया।",
+   "cap": "Then he darkened the sky, and vanished.",
+   "scene": "ch02",
+   "id": "02.07",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "बाण बरसे। इंद्र बँध गया।",
+   "cap": "Arrows fell. Indra was bound.",
+   "scene": "ch02",
+   "id": "02.08",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "ब्रह्मा ने उसे नया नाम दिया।",
+   "cap": "Brahma gave him a new name.",
+   "scene": "ch02",
+   "id": "02.09",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "इंद्रजीत।",
+   "cap": "Indrajit, the conqueror of Indra.",
+   "scene": "ch02",
+   "id": "02.11",
+   "mood": "+0%",
+   "style": "punch",
+   "pause_after": 0.5
+  },
+  {
+   "say": "पर इंद्र को छोड़ने की क़ीमत क्या थी?",
+   "cap": "But what was the price of freeing Indra?",
+   "scene": "ch02",
+   "id": "02.12",
+   "mood": "+0%",
+   "pause_after": 1.0
+  },
+  {
+   "say": "उसने अमरता माँगी।",
+   "cap": "He asked for immortality.",
+   "scene": "ch03",
+   "id": "03.01",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "ब्रह्मा ने मना किया।",
+   "cap": "Brahma refused.",
+   "scene": "ch03",
+   "id": "03.02",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "फिर आग से निकलने वाला रथ दिया, जिस पर कोई उसे न मार सके।",
+   "cap": "Then he gave a chariot born of fire, on which no one could kill him.",
+   "scene": "ch03",
+   "id": "03.03",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "पर एक शर्त थी।",
+   "cap": "But there was one condition.",
+   "scene": "ch03",
+   "id": "03.06",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "आहुति पूरी किए बिना लड़ने उतरा, तो वहीं मारा जाएगा।",
+   "cap": "If he went to fight before the offering was done, he would die on the spot.",
+   "scene": "ch03",
+   "id": "03.07",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "उसने हँसकर मान ली। इसे कौन जानेगा?",
+   "cap": "He accepted, laughing. Who would ever learn it?",
+   "scene": "ch03",
+   "id": "03.08",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "तुम भी अपनी एक कमज़ोरी, सबसे छुपाते हो ना?",
+   "cap": "You, too, hide one weakness from everyone, don't you?",
+   "scene": "ch03",
+   "id": "03.08a",
+   "mood": "+0%",
+   "pause_after": 0.85
+  },
+  {
+   "say": "आहुति पूरी होने तक।",
+   "cap": "Until the offering was complete.",
+   "scene": "ch03",
+   "id": "03.10",
+   "mood": "+0%",
+   "style": "whisper",
+   "pause_after": 0.5
+  },
+  {
+   "say": "तथास्तु।",
+   "cap": "So be it, said Brahma.",
+   "scene": "ch03",
+   "id": "03.11",
+   "mood": "+0%",
+   "style": "punch",
+   "pause_after": 0.5
+  },
+  {
+   "say": "बस एक डर था। अगर यह शर्त किसी को पता चल जाए?",
+   "cap": "One fear remained: what if someone learned the condition?",
+   "scene": "ch03",
+   "id": "03.12",
+   "mood": "+0%",
+   "pause_after": 1.0
+  },
+  {
+   "say": "रात उतर आई। मशालें, धूल, चीख़ें।",
+   "cap": "Night had fallen: torches, dust, screams.",
+   "scene": "ch04",
+   "id": "04.01",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "अँधेरे में दोस्त और दुश्मन एक जैसे दिखे।",
+   "cap": "In the dark, friend and foe looked the same.",
+   "scene": "ch04",
+   "id": "04.03",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "तभी एक वानर ने इंद्रजीत पर वार किया।",
+   "cap": "Then a monkey warrior struck at Indrajit.",
+   "scene": "ch04",
+   "id": "04.04",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "वह रथ छोड़कर ग़ायब हो गया।",
+   "cap": "He left his chariot and vanished.",
+   "scene": "ch04",
+   "id": "04.05",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "पर वह लौटा।",
+   "cap": "But he came back.",
+   "scene": "ch04",
+   "id": "04.06",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "इस बार अदृश्य।",
+   "cap": "Unseen, this time.",
+   "scene": "ch04",
+   "id": "04.07",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "मुझे इंद्र भी नहीं देख पाता। तुम दोनों की क्या बिसात?",
+   "cap": "He cried: not even Indra can see me. What chance have you two?",
+   "scene": "ch04",
+   "id": "04.08",
+   "mood": "+0%",
+   "style": "roar",
+   "pause_after": 0.85
+  },
+  {
+   "say": "फिर उसने बाणों का जाल बिछाया।",
+   "cap": "Then he spread a net of arrows.",
+   "scene": "ch04",
+   "id": "04.09",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "वे बाण नहीं थे। साँप थे।",
+   "cap": "They were not arrows. They were snakes.",
+   "scene": "ch04",
+   "id": "04.10",
+   "mood": "+0%",
+   "style": "dread",
+   "pause_after": 0.5
+  },
+  {
+   "say": "उँगली भर जगह भी बिना घाव नहीं बची।",
+   "cap": "Not a finger's breadth was left unwounded.",
+   "scene": "ch04",
+   "id": "04.11",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "राम पहले गिरे।",
+   "cap": "Rama fell first.",
+   "scene": "ch04",
+   "id": "04.12",
+   "mood": "+0%",
+   "style": "punch",
+   "pause_after": 0.5
+  },
+  {
+   "say": "भाई को गिरते देख, लक्ष्मण की आस टूट गई।",
+   "cap": "Seeing his brother fall, Lakshman lost hope.",
+   "scene": "ch04",
+   "id": "04.13",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "और तभी, ऊपर से कुछ उतरा।",
+   "cap": "And then something came down from above.",
+   "scene": "ch04",
+   "id": "04.14",
+   "mood": "+0%",
+   "pause_after": 1.0
+  },
+  {
+   "say": "दोनों भाई ज़मीन पर थे, और वानर रो रहे थे।",
+   "cap": "The two brothers lay on the ground, and the monkeys wept.",
+   "scene": "ch05",
+   "id": "05.01",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "आँधी उठी, और आसमान से एक विशाल पक्षी उतरा।",
+   "cap": "A storm rose, and a huge bird came down from the sky.",
+   "scene": "ch05",
+   "id": "05.02",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "गरुड़।",
+   "cap": "Garuda.",
+   "scene": "ch05",
+   "id": "05.03",
+   "mood": "+0%",
+   "style": "punch",
+   "pause_after": 0.5
+  },
+  {
+   "say": "बाण बने साँप उसे देखते ही भाग निकले।",
+   "cap": "The snakes that were arrows fled at the sight of him.",
+   "scene": "ch05",
+   "id": "05.04",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "गरुड़ ने उनके चेहरे छुए, और घाव भर गए।",
+   "cap": "Garuda touched their faces, and the wounds closed.",
+   "scene": "ch05",
+   "id": "05.05",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "गरुड़ बोले, राक्षसों पर भरोसा मत करना।",
+   "cap": "Garuda said: never trust the rakshasas.",
+   "scene": "ch05",
+   "id": "05.07",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "वे सामने से नहीं, छल से लड़ते हैं।",
+   "cap": "They do not fight in the open. They fight by trickery.",
+   "scene": "ch05",
+   "id": "05.08",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "इस चेतावनी की क़ीमत, जल्दी ही किसी को चुकानी थी।",
+   "cap": "Someone would soon pay the price of this warning.",
+   "scene": "ch05",
+   "id": "05.10",
+   "mood": "+0%",
+   "pause_after": 1.0
+  },
+  {
+   "say": "लंका के दरबार में रावण टूटा बैठा था।",
+   "cap": "In Lanka's court, Ravana sat broken.",
+   "scene": "ch06",
+   "id": "06.01",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "उसके बेटे एक-एक कर मारे जा चुके थे।",
+   "cap": "His sons had been killed, one by one.",
+   "scene": "ch06",
+   "id": "06.02",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "वे इंद्रजीत के भाई थे।",
+   "cap": "They were Indrajit's brothers.",
+   "scene": "ch06",
+   "id": "06.02b",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "तब इंद्रजीत उसके सामने आ खड़ा हुआ।",
+   "cap": "Then Indrajit stood before him.",
+   "scene": "ch06",
+   "id": "06.03",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "बोला, मेरे रहते आप शोक न करें।",
+   "cap": "He said: while I live, do not grieve.",
+   "scene": "ch06",
+   "id": "06.04",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "आज आप राम-लक्ष्मण को धरती पर पड़ा देखेंगे।",
+   "cap": "Today you will see Rama and Lakshman lying on the ground.",
+   "scene": "ch06",
+   "id": "06.05",
+   "mood": "+0%",
+   "style": "roar",
+   "pause_after": 0.5
+  },
+  {
+   "say": "तुमने भी कभी, घर की लड़ाई अपनी बना ली है?",
+   "cap": "Have you ever made your family's fight your own?",
+   "scene": "ch06",
+   "id": "06.05a",
+   "mood": "+0%",
+   "pause_after": 0.85
+  },
+  {
+   "say": "आशीर्वाद लेकर उसने रणभूमि में आग जलाई।",
+   "cap": "With his father's blessing, he lit a fire on the field.",
+   "scene": "ch06",
+   "id": "06.06",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "हथियारों से आग सजाई, और बकरा चढ़ाया।",
+   "cap": "He laid the fire with weapons, and offered a goat.",
+   "scene": "ch06",
+   "id": "06.07",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "वह आहुति पूरी होने तक वहीं डटा रहा।",
+   "cap": "He stayed until the offering was complete.",
+   "scene": "ch06",
+   "id": "06.08",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "फिर उसने ब्रह्मा का अस्त्र उठाया।",
+   "cap": "Then he took up Brahma's weapon.",
+   "scene": "ch06",
+   "id": "06.09",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "सूरज, चाँद, तारे काँप उठे।",
+   "cap": "The sun, moon and stars trembled.",
+   "scene": "ch06",
+   "id": "06.10",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "और वह आसमान में ग़ायब हो गया।",
+   "cap": "And he vanished into the sky.",
+   "scene": "ch06",
+   "id": "06.11",
+   "mood": "+0%",
+   "pause_after": 1.0
+  },
+  {
+   "say": "आसमान से बाण बरसने लगे।",
+   "cap": "Arrows began to pour from the sky.",
+   "scene": "ch07",
+   "id": "07.01",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "हनुमान गिरे।",
+   "cap": "Hanuman fell.",
+   "scene": "ch07",
+   "id": "07.02",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "राम और लक्ष्मण भी बेहोश हो गए।",
+   "cap": "Rama and Lakshman fell unconscious too.",
+   "scene": "ch07",
+   "id": "07.06",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "इंद्रजीत गरजा, और लौट गया।",
+   "cap": "Indrajit roared and went back.",
+   "scene": "ch07",
+   "id": "07.07",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "उस रात, इंद्रजीत जीत गया था।",
+   "cap": "That night, Indrajit had won.",
+   "scene": "ch07",
+   "id": "07.07b",
+   "mood": "+0%",
+   "pause_after": 0.6
+  },
+  {
+   "say": "वाल्मीकि गिनते हैं।",
+   "cap": "Valmiki counts them.",
+   "scene": "ch07",
+   "id": "07.08",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "सत्तासठ करोड़ वानर।",
+   "cap": "Sixty-seven crore monkeys, struck down.",
+   "scene": "ch07",
+   "id": "07.09",
+   "mood": "+0%",
+   "style": "dread",
+   "pause_after": 0.5
+  },
+  {
+   "say": "हनुमान और विभीषण मशालें लेकर निकले।",
+   "cap": "Hanuman and Vibhishana went out with torches.",
+   "scene": "ch07",
+   "id": "07.10",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "एक बूढ़े भालू ने बस इतना पूछा, हनुमान ज़िंदा हैं?",
+   "cap": "An old bear asked only this: is Hanuman alive?",
+   "scene": "ch07",
+   "id": "07.11",
+   "mood": "+0%",
+   "pause_after": 0.85
+  },
+  {
+   "say": "वे हैं, तो हम सब हैं।",
+   "cap": "If he lives, we all live.",
+   "scene": "ch07",
+   "id": "07.12",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "तुम्हारे घर में वह कौन है, जिससे सब टिका है?",
+   "cap": "Who is the one in your home that everyone stands on?",
+   "scene": "ch07",
+   "id": "07.12a",
+   "mood": "+0%",
+   "pause_after": 0.85
+  },
+  {
+   "say": "हनुमान हिमालय गए, जड़ी लेने।",
+   "cap": "Hanuman flew to the Himalayas for herbs.",
+   "scene": "ch07",
+   "id": "07.13",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "जड़ी नहीं मिली, तो पूरा पर्वत उखाड़ लाए।",
+   "cap": "No herb found, so he tore up the whole peak.",
+   "scene": "ch07",
+   "id": "07.14",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "उसकी गंध से दोनों भाई जाग उठे।",
+   "cap": "At its scent, both brothers woke.",
+   "scene": "ch07",
+   "id": "07.15",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "पर इंद्रजीत की एक चाल अभी बाक़ी थी।",
+   "cap": "But Indrajit had one more trick left.",
+   "scene": "ch07",
+   "id": "07.16",
+   "mood": "+0%",
+   "pause_after": 1.0
+  },
+  {
+   "say": "इंद्रजीत फिर उतरा। रथ में सीता थीं।",
+   "cap": "Indrajit came out again. Sita sat in his chariot.",
+   "scene": "ch08",
+   "id": "08.01",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "दुबली, थकी, एक मैली साड़ी में।",
+   "cap": "Thin, worn, in a single soiled cloth.",
+   "scene": "ch08",
+   "id": "08.03",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "हनुमान ने उन्हें पहचान लिया।",
+   "cap": "Hanuman knew her at once.",
+   "scene": "ch08",
+   "id": "08.04",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "इंद्रजीत ने सीता को बालों से पकड़ लिया।",
+   "cap": "Indrajit seized Sita by the hair.",
+   "scene": "ch08",
+   "id": "08.05",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "सीता चीख़ीं, राम, राम।",
+   "cap": "Sita cried out: Rama, Rama.",
+   "scene": "ch08",
+   "id": "08.06",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "वानरों के सामने तलवार चल गई।",
+   "cap": "Before the monkeys' eyes, the sword came down.",
+   "scene": "ch08",
+   "id": "08.07",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "सीता गिर पड़ीं।",
+   "cap": "Sita fell.",
+   "scene": "ch08",
+   "id": "08.08",
+   "mood": "+0%",
+   "style": "hush",
+   "pause_after": 0.5
+  },
+  {
+   "say": "हनुमान गरजे, तू अब ज़्यादा नहीं जिएगा।",
+   "cap": "Hanuman roared: you will not live long now.",
+   "scene": "ch08",
+   "id": "08.09",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "इंद्रजीत हँसा। वानर भाग खड़े हुए।",
+   "cap": "Indrajit laughed. The monkeys fled.",
+   "scene": "ch08",
+   "id": "08.10",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "हनुमान नहीं जानते थे।",
+   "cap": "Hanuman did not know.",
+   "scene": "ch08",
+   "id": "08.11",
+   "mood": "+0%",
+   "style": "dread",
+   "pause_after": 2.0
+  },
+  {
+   "say": "गरुड़ ने कहा था, छल।",
+   "cap": "Garuda had said it: trickery.",
+   "scene": "ch08",
+   "id": "08.13",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "तो वह झूठ किसलिए था? और इंद्रजीत गया कहाँ?",
+   "cap": "Then why the lie? And where had Indrajit gone?",
+   "scene": "ch08",
+   "id": "08.13b",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "और यह ख़बर अब राम तक पहुँचनी थी।",
+   "cap": "And this news had to reach Rama.",
+   "scene": "ch08",
+   "id": "08.14",
+   "mood": "+0%",
+   "pause_after": 1.0
+  },
+  {
+   "say": "टूटे मन से हनुमान राम के पास पहुँचे।",
+   "cap": "Hanuman came to Rama with a broken heart.",
+   "scene": "ch09",
+   "id": "09.01",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "बोले, इंद्रजीत ने सीता को मार दिया।",
+   "cap": "He said: Indrajit has killed Sita.",
+   "scene": "ch09",
+   "id": "09.02",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "राम जड़ से कटे पेड़ की तरह गिर पड़े।",
+   "cap": "Rama fell like a tree cut at the root.",
+   "scene": "ch09",
+   "id": "09.03",
+   "mood": "+0%",
+   "style": "hush",
+   "pause_after": 0.9
+  },
+  {
+   "say": "जो साँपों से नहीं टूटे, एक ख़बर से टूट गए।",
+   "cap": "He had not broken under the snakes. One piece of news broke him.",
+   "scene": "ch09",
+   "id": "09.03b",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "लक्ष्मण ने उन्हें थाम लिया।",
+   "cap": "Lakshman caught him.",
+   "scene": "ch09",
+   "id": "09.04",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "ग़ुस्से और दुख में लक्ष्मण बोले,",
+   "cap": "In anger and grief, Lakshman said:",
+   "scene": "ch09",
+   "id": "09.05",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "धर्म कहीं नहीं दिखता।",
+   "cap": "Dharma is nowhere to be seen.",
+   "scene": "ch09",
+   "id": "09.06",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "फिर उन्होंने वचन दिया।",
+   "cap": "Then he gave his word.",
+   "scene": "ch09",
+   "id": "09.07",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "आज अपने कर्म से,",
+   "cap": "Today, with my own deeds,",
+   "scene": "ch09",
+   "id": "09.08",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "इस दर्द को मिटा दूँगा।",
+   "cap": "I will end this pain.",
+   "scene": "ch09",
+   "id": "09.09",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "अपनों पर बात आए, तो तुम कितनी दूर जाओगे?",
+   "cap": "When it is your own people, how far would you go?",
+   "scene": "ch09",
+   "id": "09.09a",
+   "mood": "+0%",
+   "pause_after": 0.85
+  },
+  {
+   "say": "तभी विभीषण वहाँ पहुँचे।",
+   "cap": "Just then Vibhishana arrived.",
+   "scene": "ch09",
+   "id": "09.10",
+   "mood": "+0%",
+   "pause_after": 1.0
+  },
+  {
+   "say": "विभीषण ने हाथ उठाया, और बोले, रुकिए।",
+   "cap": "Vibhishana raised a hand and said: wait.",
+   "scene": "ch10",
+   "id": "10.01",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "सीता ज़िंदा हैं। वह एक माया थी।",
+   "cap": "Sita is alive. That was an illusion.",
+   "scene": "ch10",
+   "id": "10.02",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "झूठ इसलिए, कि कोई उसकी आहुति न रोके।",
+   "cap": "The lie was so that no one would stop his offering.",
+   "scene": "ch10",
+   "id": "10.03",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "इंद्रजीत निकुंभिला गया है, आहुति देने।",
+   "cap": "Indrajit has gone to Nikumbhila to make his offering.",
+   "scene": "ch10",
+   "id": "10.04",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "आहुति पूरी हुई, तो वह अजेय है।",
+   "cap": "If it is finished, he cannot be beaten.",
+   "scene": "ch10",
+   "id": "10.05",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "यह भेद वाल्मीकि ने लिखा है।",
+   "cap": "Valmiki wrote this secret down.",
+   "scene": "ch10",
+   "id": "10.05b",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "हमारे पास समय है, आहुति पूरी होने तक।",
+   "cap": "We have time only until the offering is complete.",
+   "scene": "ch10",
+   "id": "10.06",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "लक्ष्मण उसे बीच में रोकें, तभी वह मरेगा।",
+   "cap": "If Lakshman stops him midway, only then can he die.",
+   "scene": "ch10",
+   "id": "10.07",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "विभीषण ने कभी रावण को भी समझाया था।",
+   "cap": "Vibhishana had once tried to reason with Ravana too.",
+   "scene": "ch10",
+   "id": "10.08a",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "रावण ने नहीं सुना, तो उन्होंने उसका साथ छोड़ दिया।",
+   "cap": "Ravana did not listen, so he left his side.",
+   "scene": "ch10",
+   "id": "10.08b",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "तुम्हारे घर में सच कौन बोलता है? और कौन चुप रहता है?",
+   "cap": "In your home, who speaks the truth? And who stays quiet?",
+   "scene": "ch10",
+   "id": "10.08c",
+   "mood": "+0%",
+   "pause_after": 0.85
+  },
+  {
+   "say": "आग बुझने से पहले, क्या लक्ष्मण पहुँच पाएँगे?",
+   "cap": "Before the fire goes out, can Lakshman get there?",
+   "scene": "ch10",
+   "id": "10.09a",
+   "mood": "+0%",
+   "pause_after": 1.0
+  },
+  {
+   "say": "राम ने लक्ष्मण को सेना के साथ भेजा।",
+   "cap": "Rama sent Lakshman out with an army.",
+   "scene": "ch11",
+   "id": "11.01",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "लक्ष्मण ने पाँव छुए, और कहा, मैं लौटूँगा तो जीतकर।",
+   "cap": "Lakshman touched his feet and said, \"I will return only as the victor.\"",
+   "scene": "ch11",
+   "id": "11.03",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "आज मेरे बाण इंद्रजीत को चीरकर, लंका में हंसों की तरह उतरेंगे।",
+   "cap": "Today my arrows will pierce Indrajit and drop into Lanka like swans into a pond.",
+   "scene": "ch11",
+   "id": "11.04",
+   "mood": "+0%",
+   "style": "roar",
+   "pause_after": 0.5
+  },
+  {
+   "say": "हनुमान ने उन्हें पीठ पर बिठा लिया।",
+   "cap": "Hanuman lifted him onto his back.",
+   "scene": "ch11",
+   "id": "11.05",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "सामने राक्षसों की दीवार थी। और उसके पीछे, एक जलती आग।",
+   "cap": "Ahead stood a wall of demons. And behind it, a burning fire.",
+   "scene": "ch11",
+   "id": "11.06",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "विभीषण बोले, इसे तोड़ो, तभी वह सामने आएगा।",
+   "cap": "Vibhishana said: break it, and only then will he show himself.",
+   "scene": "ch11",
+   "id": "11.07",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "हर वार पर, आग का एक पल कम होता गया।",
+   "cap": "With every blow, one moment of the fire burned away.",
+   "scene": "ch11",
+   "id": "11.08b",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "और जंगल में, एक आग अभी जल रही थी।",
+   "cap": "And in the grove, a fire was still burning.",
+   "scene": "ch11",
+   "id": "11.09",
+   "mood": "+0%",
+   "pause_after": 1.0
+  },
+  {
+   "say": "इंद्रजीत तक ख़बर आई, उसकी सेना कट रही है।",
+   "cap": "Word reached Indrajit: his army was being cut down.",
+   "scene": "ch12",
+   "id": "12.01",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "आहुति अभी अधूरी थी।",
+   "cap": "The offering was still unfinished.",
+   "scene": "ch12",
+   "id": "12.02",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "एक तरफ़ आग, उसकी अमरता।",
+   "cap": "On one side, the fire: his deathlessness.",
+   "scene": "ch12",
+   "id": "12.03",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "दूसरी तरफ़ उसके सिपाही, जो मर रहे थे।",
+   "cap": "On the other, his soldiers, dying.",
+   "scene": "ch12",
+   "id": "12.04",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "उसने एक बार, आग की तरफ़ देखा।",
+   "cap": "Once, he looked back at the fire.",
+   "scene": "ch12",
+   "id": "12.04b",
+   "mood": "+0%",
+   "pause_after": 0.6
+  },
+  {
+   "say": "वह उठ खड़ा हुआ।",
+   "cap": "He stood up.",
+   "scene": "ch12",
+   "id": "12.05",
+   "mood": "+0%",
+   "style": "punch",
+   "pause_after": 0.5
+  },
+  {
+   "say": "आहुति पूरी होने तक भी वह रुक न सका।",
+   "cap": "He could not wait even until the offering was complete.",
+   "scene": "ch12",
+   "id": "12.06",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "तुमने भी कभी अपनों के लिए, अपना ज़रूरी काम अधूरा छोड़ा है?",
+   "cap": "Have you ever left your own important work unfinished for your people?",
+   "scene": "ch12",
+   "id": "12.06a",
+   "mood": "+0%",
+   "pause_after": 0.85
+  },
+  {
+   "say": "यह कमज़ोरी थी, या सेनापति का दिल?",
+   "cap": "Was this weakness, or a commander's heart?",
+   "scene": "ch12",
+   "id": "12.07",
+   "mood": "+0%",
+   "pause_after": 0.85
+  },
+  {
+   "say": "वह पहले से जुते रथ पर चढ़ा। आग वाला रथ नहीं था।",
+   "cap": "He climbed into a chariot already yoked. Not the fire's chariot.",
+   "scene": "ch12",
+   "id": "12.08",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "सामने विभीषण थे।",
+   "cap": "Before him stood Vibhishana.",
+   "scene": "ch12",
+   "id": "12.09",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "वह भड़का, आप मेरे पिता के भाई, और दुश्मन के साथ?",
+   "cap": "He flared: you are my father's brother, and you stand with the enemy?",
+   "scene": "ch12",
+   "id": "12.10",
+   "mood": "+0%",
+   "pause_after": 0.85
+  },
+  {
+   "say": "विभीषण बोले, मैंने रावण को छोड़ा है, अपने भाई को।",
+   "cap": "Vibhishana said: I left Ravana, my own brother.",
+   "scene": "ch12",
+   "id": "12.11",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "तुम्हारा बाप पराई स्त्री ले आया। यही लंका को डुबोएगा।",
+   "cap": "Your father brought home another man's wife. That is what will drown Lanka.",
+   "scene": "ch12",
+   "id": "12.12",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "तुमने कभी सच बोलने वाले अपने को, पराया कह दिया है?",
+   "cap": "Have you ever called a relative who spoke the truth an outsider?",
+   "scene": "ch12",
+   "id": "12.12a",
+   "mood": "+0%",
+   "pause_after": 0.85
+  },
+  {
+   "say": "तू मौत के फंदे में है।",
+   "cap": "You are already in Death's noose.",
+   "scene": "ch12",
+   "id": "12.13",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "तू उस बरगद तक कभी नहीं पहुँचेगा।",
+   "cap": "You will never reach that banyan tree.",
+   "scene": "ch12",
+   "id": "12.14",
+   "mood": "+0%",
+   "style": "dread",
+   "pause_after": 1.0
+  },
+  {
+   "say": "इंद्रजीत गरजा, मेरे सामने कौन खड़ा होगा?",
+   "cap": "Indrajit roared: who can stand before me?",
+   "scene": "ch13",
+   "id": "13.01",
+   "mood": "+0%",
+   "style": "roar",
+   "pause_after": 0.85
+  },
+  {
+   "say": "याद है? रात में मैंने तुम्हें गिराया था।",
+   "cap": "Remember? I brought you down that night.",
+   "scene": "ch13",
+   "id": "13.02",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "लक्ष्मण ने निडर होकर कहा,",
+   "cap": "Lakshman answered without fear:",
+   "scene": "ch13",
+   "id": "13.03",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "चतुर वही, जो कहे को करके दिखाए।",
+   "cap": "Wise is he who does what he says.",
+   "scene": "ch13",
+   "id": "13.04",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "तू छिपकर लड़ा। यह चोरों का रास्ता है।",
+   "cap": "You fought unseen. That is a thief's road.",
+   "scene": "ch13",
+   "id": "13.05",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "अब मैं सामने हूँ। दिखा अपना बल।",
+   "cap": "Now I stand before you. Show your strength.",
+   "scene": "ch13",
+   "id": "13.06",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "बाणों की बौछार। लक्ष्मण पर, हनुमान पर, विभीषण पर।",
+   "cap": "A storm of arrows, on Lakshman, Hanuman, Vibhishana.",
+   "scene": "ch13",
+   "id": "13.07",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "एक हज़ार बाण।",
+   "cap": "A thousand arrows.",
+   "scene": "ch13",
+   "id": "13.08",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "लक्ष्मण का कवच टूट गया।",
+   "cap": "Lakshman's armour broke.",
+   "scene": "ch13",
+   "id": "13.09",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "हवा थम गई। आग जलना भूल गई।",
+   "cap": "The wind stopped. The fire forgot to burn.",
+   "scene": "ch13",
+   "id": "13.10",
+   "mood": "+0%",
+   "style": "dread",
+   "pause_after": 0.5
+  },
+  {
+   "say": "घोड़े गिरे। सारथी गिरा।",
+   "cap": "The horses fell. The charioteer fell.",
+   "scene": "ch13",
+   "id": "13.11",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "वानरों ने रथ चूर-चूर कर दिया।",
+   "cap": "The monkeys smashed the chariot to pieces.",
+   "scene": "ch13",
+   "id": "13.12",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "इंद्रजीत अब पैदल था।",
+   "cap": "Indrajit was now on foot.",
+   "scene": "ch13",
+   "id": "13.12a",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "लक्ष्मण ने इंद्र का बाण धनुष पर चढ़ाया।",
+   "cap": "Lakshman fitted Indra's arrow to his bow.",
+   "scene": "ch13",
+   "id": "13.13",
+   "mood": "+0%",
+   "pause_after": 2.5
+  },
+  {
+   "say": "वही लक्ष्मण, जिसने कहा था, धर्म कहीं नहीं दिखता।",
+   "cap": "The same Lakshman who had said: dharma is nowhere to be seen.",
+   "scene": "ch13",
+   "id": "13.14",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "आज बाण पर उसने बल नहीं, धर्म रखा।",
+   "cap": "Today he laid on the arrow not strength, but dharma.",
+   "scene": "ch13",
+   "id": "13.15",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "अगर राम सच में धर्म पर चलते हैं,",
+   "cap": "If Rama truly walks in dharma,",
+   "scene": "ch13",
+   "id": "13.16",
+   "mood": "+0%",
+   "style": "hush",
+   "pause_after": 0.5
+  },
+  {
+   "say": "अगर वे सत्य पर अटल हैं,",
+   "cap": "if he is firm in truth,",
+   "scene": "ch13",
+   "id": "13.17",
+   "mood": "+0%",
+   "style": "hush",
+   "pause_after": 0.5
+  },
+  {
+   "say": "तो इस रावण-पुत्र को मार गिराओ।",
+   "cap": "then strike down this son of Ravana.",
+   "scene": "ch13",
+   "id": "13.18",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "बाण कान तक खिंचा, और छूट गया।",
+   "cap": "The string drew to his ear. The arrow was loosed.",
+   "scene": "ch13",
+   "id": "13.19",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "कुंडल समेत उसका सिर धरती पर आ गिरा।",
+   "cap": "His head, earrings shining, fell to the earth.",
+   "scene": "ch13",
+   "id": "13.20",
+   "mood": "+0%",
+   "pause_after": 3.0
+  },
+  {
+   "say": "वह बरगद तक कभी नहीं पहुँचा।",
+   "cap": "He never reached the banyan tree.",
+   "scene": "ch14",
+   "id": "14.01",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "हनुमान की बात सच हुई। लक्ष्मण का वचन पूरा हुआ।",
+   "cap": "Hanuman's warning came true. Lakshman's vow was kept.",
+   "scene": "ch14",
+   "id": "14.02",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "राम ने उन्हें गले लगा लिया।",
+   "cap": "Rama held him close.",
+   "scene": "ch14",
+   "id": "14.04",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "उधर लंका में रावण को ख़बर मिली। वह बेहोश हो गया।",
+   "cap": "In Lanka, Ravana heard the news and fainted.",
+   "scene": "ch14",
+   "id": "14.05",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "बेटे ने कहा था, आप राम-लक्ष्मण को पड़ा देखेंगे।",
+   "cap": "His son had said: you will see Rama and Lakshman fallen.",
+   "scene": "ch14",
+   "id": "14.06",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "पड़ा मिला रावण का अपना बेटा।",
+   "cap": "It was Ravana's own son who lay fallen.",
+   "scene": "ch14",
+   "id": "14.07",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "होश आया, तो रावण बोला,",
+   "cap": "When he woke, Ravana said:",
+   "scene": "ch14",
+   "id": "14.08",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "तेरे बिना तीनों लोक सूने हैं।",
+   "cap": "Without you, the three worlds are empty.",
+   "scene": "ch14",
+   "id": "14.09",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "तुझे मेरी चिता जलानी थी। तू उल्टा चला गया।",
+   "cap": "You were to light my pyre. You have gone the reverse way.",
+   "scene": "ch14",
+   "id": "14.10",
+   "mood": "+0%",
+   "style": "hush",
+   "pause_after": 0.5
+  },
+  {
+   "say": "निकुंभिला में आहुति अधूरी रह गई थी।",
+   "cap": "At Nikumbhila the offering had been left unfinished.",
+   "scene": "ch14",
+   "id": "14.11",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "वह आहुति पूरी होने तक रुकता, तो शायद आज जीता।",
+   "cap": "Had he waited until the offering was complete, perhaps he would live still.",
+   "scene": "ch14",
+   "id": "14.12",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "पर उसके सिपाही मर रहे थे। और वह बाप की लंका को अकेला छोड़ नहीं सका।",
+   "cap": "But his soldiers were dying. And he could not leave his father's Lanka alone.",
+   "scene": "ch14",
+   "id": "14.13",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "अगली बार खाने की मेज़ पर, घर का कोई बड़ा ग़लत बात कहे,",
+   "cap": "Next time at the dinner table, when an elder says something wrong,",
+   "scene": "ch14",
+   "id": "14.13a",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "और सब चुप रहें,",
+   "cap": "and everyone stays quiet,",
+   "scene": "ch14",
+   "id": "14.13b",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "तब याद करना, साथ देना भी एक चुनाव है। और चुप रहना भी।",
+   "cap": "remember: standing by them is a choice. So is staying quiet.",
+   "scene": "ch14",
+   "id": "14.13c",
+   "mood": "+0%",
+   "style": "whisper",
+   "pause_after": 0.8
+  },
+  {
+   "say": "और निकुंभिला की वह आग, कभी पूरी नहीं हुई।",
+   "cap": "And the fire at Nikumbhila was never finished.",
+   "scene": "ch14",
+   "id": "14.14",
+   "mood": "+0%",
+   "style": "hush",
+   "pause_after": 3.0
+  },
+  {
+   "say": "विभीषण ने अपने ही भाई को क्यों छोड़ा?",
+   "cap": "Why did Vibhishana leave his own brother?",
+   "scene": "ch14",
+   "id": "14.15",
+   "mood": "+0%",
+   "pause_after": 0.6
+  },
+  {
+   "say": "अगली कहानी में।",
+   "cap": "In the next story.",
+   "scene": "ch14",
+   "id": "14.16",
+   "mood": "+0%",
+   "pause_after": 0.5
+  }
+ ],
+ "features": {}
+}
