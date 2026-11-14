@@ -251,6 +251,15 @@ def gemini_groups(spec, lines, out, tmp, default_voice, default_style):
         sub = [lines[i] for i in idxs]
         d = tmp / f"grp{gi}"
         d.mkdir()
+        os.environ.pop("SPLIT_CUTS", None)
+        wavf = out / f"gemini_full_{v}.wav"
+        if os.environ.get("ALIGN") and wavf.exists():       # align the cached reading to the script text with Whisper (no API request)
+            cutsf = out / f"cuts_{v}.json"
+            if not cutsf.exists():
+                lj = tmp / f"lines_{gi}.json"
+                lj.write_text(json.dumps([l["say"] for l in sub], ensure_ascii=False))
+                subprocess.run([sys.executable, str(ROOT / "tools" / "align_cuts.py"), str(wavf), str(lj), str(cutsf)], check=True)
+            os.environ["SPLIT_CUTS"] = str(cutsf)
         s, r = gemini_tries(spec, sub, v, styles.get(v, default_style), out, d, tag=f"_{v}")
         for i, p in zip(idxs, s):
             segs[i] = p
@@ -288,13 +297,23 @@ def split_full(full, lines, tmp):
     silence (the build puts a <long pause> there) close to its expected time (expected = share of the syllables so
     far). A boundary with no usable silence is a FORCED cut at the expected time, reported loudly.
     Returns (list of wav paths, report list)."""
-    LAMBDA, MIN_GAP = 0.2, 0.5
+    LAMBDA, MIN_GAP = float(os.environ.get('SPLIT_LAMBDA', '0.2')), 0.5
     total = wav_seconds(full)
+    sc = os.environ.get("SPLIT_CUTS")
+    if sc and pathlib.Path(sc).exists() and len(lines) > 1:         # cuts from tools/align_cuts.py (Whisper aligned to the script text)
+        cuts = json.load(open(sc))["cuts"]
+        bounds = [0.0] + cuts + [total]
+        segs = []
+        for i in range(len(lines)):
+            p = tmp / f"gseg_{i:02d}.wav"
+            ffmpeg("-i", str(full), "-ss", f"{bounds[i]:.3f}", "-to", f"{bounds[i + 1]:.3f}", "-ar", "24000", "-ac", "1", str(p))
+            segs.append(p)
+        return segs, [{"boundary": k, "cut": c, "silence_s": 0, "forced": False, "weak": False, "aligned": True} for k, c in enumerate(cuts)]
     sil = find_silences(full)
     v0 = sil[0][1] if sil and sil[0][0] < 0.05 else 0.0
     v1 = sil[-1][0] if sil and sil[-1][1] >= total - 0.05 else total
     interior = [((a + b) / 2, b - a) for a, b in sil if a > v0 + 0.05 and b < v1 - 0.05]
-    weights = [max(1, syllables(l.get("cap", ""))) for l in lines]
+    weights = [max(1, len(l["say"].replace(" ", ""))) if os.environ.get("SPLIT_BY_SAY") else max(1, syllables(l.get("cap", ""))) for l in lines]
     n = len(lines)
     cum, exp = 0, []
     for k in range(n - 1):
