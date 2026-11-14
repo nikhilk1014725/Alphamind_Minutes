@@ -33,6 +33,7 @@ const FILMS: Record<string, {shots: typeof KARNA_SHOTS; titles: {hi: string; en:
   'film-m04-karna': {shots: KARNA_SHOTS, titles: TITLES},
   'film-r-indrajit': {shots: INDRA_SHOTS, titles: INDRA_TITLES, soft: true},
   'film-r-indrajit-v3': {shots: INDRA3_SHOTS, titles: INDRA3_TITLES, soft: true},
+  'film-r-indrajit-v3g': {shots: INDRA3_SHOTS, titles: INDRA3_TITLES, soft: true},
 };
 
 export const FilmVideo: React.FC<FilmProps> = ({id, format, timeline, mute}) => {
