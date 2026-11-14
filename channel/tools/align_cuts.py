@@ -19,7 +19,7 @@ def run(full, outprefix):
     subprocess.run(["whisper-cli", "-m", MODEL, "-f", wav16, "-l", "hi", "-t", "4", "-ml", "1", "-sow", "-oj", "-of", outprefix], check=True,
                    stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     os.remove(wav16)
-    return json.load(open(outprefix + ".json", encoding="utf-8"))
+    return json.load(open(outprefix + ".json", encoding="utf-8", errors="replace"))
 
 
 def norm(s):

@@ -422,7 +422,8 @@ def main():
             # Trim edge silence so our own pauses control the rhythm.
             ffmpeg("-i", str(src), "-af",
                    "silenceremove=start_periods=1:start_threshold=-45dB,"
-                   "areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse",
+                   "areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse"
+                   + (f",atempo={os.environ['VOICE_TEMPO']}" if os.environ.get("VOICE_TEMPO") else ""),
                    "-ar", str(RATE), "-ac", "1", str(wav))
             dur = wav_seconds(wav)
             nxt = lines[i + 1] if i + 1 < len(lines) else None

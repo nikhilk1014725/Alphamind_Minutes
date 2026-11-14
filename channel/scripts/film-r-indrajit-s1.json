@@ -1,0 +1,201 @@
+{
+ "id": "film-r-indrajit-s1",
+ "kind": "epicshort",
+ "title": "Whose Side Would You Take? | बाप ग़लत हो, तो किसके साथ?",
+ "topic": "epic",
+ "music": "brand/music/cinematic.wav",
+ "voice": {
+  "engine": "gemini",
+  "name": "en-us-cruz",
+  "style": "Commanding with rich vocal modulation and dramatic pauses. A solemn epic narrator, speak in Hindi.",
+  "fallback": "hi-IN-MadhurNeural"
+ },
+ "chapters": 1,
+ "lines": [
+  {
+   "say": "उसे पता था, बाप ग़लत है।",
+   "cap": "He knew his father was wrong.",
+   "scene": "ch01",
+   "id": "01",
+   "mood": "+0%",
+   "pause_after": 0.25
+  },
+  {
+   "say": "तुम होते, तो किसके साथ?",
+   "cap": "If you were him, whose side would you take?",
+   "scene": "ch01",
+   "id": "03",
+   "mood": "+0%",
+   "pause_after": 0.6,
+   "gv": "en-us-knox"
+  },
+  {
+   "say": "देखना, किसने क्या चुना।",
+   "cap": "Watch what each of them chose.",
+   "scene": "ch01",
+   "id": "05",
+   "mood": "+0%",
+   "pause_after": 0.25
+  },
+  {
+   "say": "बोला, मेरे रहते आप शोक न करें।",
+   "cap": "He said: while I live, do not grieve.",
+   "scene": "ch01",
+   "id": "09",
+   "mood": "+0%",
+   "pause_after": 0.25
+  },
+  {
+   "say": "आज आप राम और लक्ष्मण को धरती पर पड़ा देखेंगे।",
+   "cap": "Today you will see Rama and Lakshman lying on the ground.",
+   "scene": "ch01",
+   "id": "10",
+   "mood": "+0%",
+   "pause_after": 0.25
+  },
+  {
+   "say": "तुमने भी कभी, घर की लड़ाई अपनी बना ली है?",
+   "cap": "Have you ever made your family's fight your own?",
+   "scene": "ch01",
+   "id": "11",
+   "mood": "+0%",
+   "pause_after": 0.25,
+   "gv": "en-us-knox"
+  },
+  {
+   "say": "पर इंद्रजीत के घर में, सच बोलने वाला भी एक था।",
+   "cap": "But in Indrajit's home, one person spoke the truth.",
+   "scene": "ch01",
+   "id": "12",
+   "mood": "+0%",
+   "pause_after": 0.25
+  },
+  {
+   "say": "विभीषण। उसके अपने चाचा।",
+   "cap": "Vibhishana. His own uncle.",
+   "scene": "ch01",
+   "id": "13",
+   "mood": "+0%",
+   "pause_after": 0.25
+  },
+  {
+   "say": "रावण नहीं माना, तो उन्होंने उसका साथ छोड़ दिया।",
+   "cap": "Ravana would not listen, so he left his side.",
+   "scene": "ch01",
+   "id": "16",
+   "mood": "+0%",
+   "pause_after": 0.25
+  },
+  {
+   "say": "अब रणभूमि में एक आग जल रही थी।",
+   "cap": "Now a fire was burning on the battlefield.",
+   "scene": "ch01",
+   "id": "17",
+   "mood": "+0%",
+   "pause_after": 0.25
+  },
+  {
+   "say": "बाद की कथा: आग पूरी होने से पहले इंद्रजीत उठा, तो मारा जाएगा।",
+   "cap": "A later telling: if Indrajit rose before the fire was done, he would die.",
+   "scene": "ch01",
+   "id": "19",
+   "mood": "+0%",
+   "pause_after": 0.25
+  },
+  {
+   "say": "तभी ख़बर आई, उसके सिपाही कट रहे हैं।",
+   "cap": "Then word came: his soldiers were being cut down.",
+   "scene": "ch01",
+   "id": "20",
+   "mood": "+0%",
+   "pause_after": 0.6
+  },
+  {
+   "say": "फिर वह उठ खड़ा हुआ।",
+   "cap": "Then he stood up.",
+   "scene": "ch01",
+   "id": "23",
+   "mood": "+0%",
+   "pause_after": 0.25
+  },
+  {
+   "say": "सामने विभीषण थे।",
+   "cap": "Before him stood Vibhishana.",
+   "scene": "ch01",
+   "id": "24",
+   "mood": "+0%",
+   "pause_after": 0.25
+  },
+  {
+   "say": "वह भड़का, आप मेरे पिता के भाई, और दुश्मन के साथ?",
+   "cap": "He flared: you are my father's brother, and you stand with the enemy?",
+   "scene": "ch01",
+   "id": "25",
+   "mood": "+0%",
+   "pause_after": 0.25
+  },
+  {
+   "say": "विभीषण बोले, मैंने रावण को छोड़ा, अपने भाई को।",
+   "cap": "Vibhishana said: I left Ravana, my own brother.",
+   "scene": "ch01",
+   "id": "26",
+   "mood": "+0%",
+   "pause_after": 0.25
+  },
+  {
+   "say": "पर बेटे ने फिर भी बाप को नहीं छोड़ा।",
+   "cap": "But the son still did not leave his father.",
+   "scene": "ch01",
+   "id": "28",
+   "mood": "+0%",
+   "pause_after": 0.25
+  },
+  {
+   "say": "तुम्हारे घर में सच कौन बोलता है? और कौन चुप रहता है?",
+   "cap": "In your home, who speaks the truth? And who stays quiet?",
+   "scene": "ch01",
+   "id": "29",
+   "mood": "+0%",
+   "pause_after": 0.25,
+   "gv": "en-us-knox"
+  },
+  {
+   "say": "साथ देना भी एक चुनाव है। और चुप रहना भी।",
+   "cap": "Standing by them is a choice. So is staying quiet.",
+   "scene": "ch01",
+   "id": "30",
+   "mood": "+0%",
+   "pause_after": 0.25,
+   "gv": "en-us-knox"
+  },
+  {
+   "say": "उसने अपने लोग चुने। और आग अधूरी रह गई।",
+   "cap": "He chose his people. And the fire was left unfinished.",
+   "scene": "ch01",
+   "id": "31",
+   "mood": "+0%",
+   "pause_after": 0.25
+  },
+  {
+   "say": "उस अधूरी आग की क़ीमत, उसे कैसे चुकानी पड़ी?",
+   "cap": "How did he pay for that unfinished fire?",
+   "scene": "ch01",
+   "id": "32",
+   "mood": "+0%",
+   "pause_after": 0.25
+  },
+  {
+   "say": "पूरी कहानी फ़िल्म में है, लिंक नीचे।",
+   "cap": "The whole story is in the film, link below.",
+   "scene": "ch01",
+   "id": "33",
+   "mood": "+0%",
+   "pause_after": 0.0
+  }
+ ],
+ "features": {},
+ "gstyles": {
+  "en-us-cruz": "Commanding with rich vocal modulation and dramatic pauses. A solemn epic narrator telling a story at night, speak in Hindi. Slow, grave, with a hush on the dark moments and force on the roars.",
+  "en-us-knox": "Warm and neutral delivery with micro-pauses. Speak directly and softly to the listener, in Hindi, like a friend asking a quiet question."
+ }
+}
