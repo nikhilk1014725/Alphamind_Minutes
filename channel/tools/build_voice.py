@@ -88,8 +88,13 @@ def speak_edge(text, voice, mood, out_mp3, style=None):
         dr, dp, vol = EDGE_STYLES[style]
         rate += dr
         pitch += dp
-    subprocess.run(["edge-tts", "--voice", voice, f"--rate={rate:+d}%", f"--pitch={pitch:+d}Hz", f"--volume={vol}",
-                    "--text", text, "--write-media", str(out_mp3)], check=True)
+    for attempt in range(4):    # edge-tts is a network service; retry a flaky line
+        r = subprocess.run(["edge-tts", "--voice", voice, f"--rate={rate:+d}%", f"--pitch={pitch:+d}Hz", f"--volume={vol}",
+                            "--text", text, "--write-media", str(out_mp3)])
+        if r.returncode == 0:
+            return
+        time.sleep(2 + attempt * 2)
+    raise subprocess.CalledProcessError(r.returncode, "edge-tts")
 
 
 def speak_sarvam(text, voice, mood, out_wav):
