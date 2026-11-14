@@ -46,3 +46,6 @@ The owner can say "use draft N" at any time before the voice build. Then copy th
 
 ## Viral style guide (owner, 2026-11-12)
 Score `channel/agents/viral-style-guide.md` section 6 first (10 checks). A film that fails check 1 (question in 25 s), 3 (seeds paid) or 9 (loop closed) goes back to the scripter with the failing line numbers.
+
+## Story playbook (owner, 2026-11-14)
+Score the story-playbook checklist (section 11 of `channel/agents/story-playbook.md`) and viral-guide sections 6 and 7 first. Also run the open-loop tracker (no unpaid loop, no gap over 90 s without a re-hook), check the sag re-hook at 40 to 60 percent and the emotion curve (no 3 chapters in a row of the same emotion). After publish, use `.claude/skills/retention-audit` (needs the retention graph) and `.claude/skills/channel-formula` to feed what worked back into the next script.

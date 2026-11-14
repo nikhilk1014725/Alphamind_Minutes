@@ -84,3 +84,6 @@ All pictures use the flat vector stage look: `studio/src/stage/` with `FLAT = tr
 
 ## SOFT style is final (owner, 2026-11-13: "Soft style pakka") and replaces the flat stage look above for new work
 Build every new film and Short in the soft look of `studio/src/soft/` (round shapes, no outlines, one flat shadow side, pastel sky, layered round trees, flowers, drifting petals, closed-eye faces). The stage engine in `studio/src/stage/` (Indrajit film v2) is the old look. Keep necks visible, women a little smaller than men, never copy the reference characters.
+
+## Visual direction playbook (owner, 2026-11-14: "visual director ki direction achi nahi")
+Read `channel/agents/visual-direction-playbook.md` first and follow its shot-list format and checklist. Required extras in every plan: emotion per chapter (from the script's emotion curve) mapped to camera, grade and puppets; colour script; motif table (one recurring picture per seed, payoffs repeat the plant's framing); mirror-shot list (5 to 8); the sag-point shot (4:00 to 6:00); an interrupt check for every 40 s window; first frame that works muted plus the text overlay in the first 10 s; faces and reaction shots on key lines; silhouettes for dread and armies; culture-correct sets; and the audio plan. Thumbnail and frame 0 are designed together with the title (from `.claude/skills/titles-and-thumbnails`).

@@ -85,3 +85,6 @@ Measured before this rule: Karna scripter 24 min (73 tool calls), Indrajit scrip
 5. **Stage notes are one line per chapter** (set, who is on stage, camera). The visual-director expands them.
 6. **Stop when the checklist passes.** No second draft, no extra hooks beyond the 3 required.
 7. If you reach 30 tool calls, write the draft with what you have and list the gaps. A finished draft with 3 marked gaps beats a perfect draft in 45 minutes.
+
+## Story playbook (owner, 2026-11-14: "best of the best") wins over every older script line
+Before writing: read `channel/agents/story-playbook.md`, then the skills `.claude/skills/storytelling-hooks` (SKILL.md + patterns.md) and, for films, `.claude/skills/long-form-youtube`. Required in every script file: target viewer (one sentence), theme (one sentence), title + thumbnail pair first, a 3-layer hook (first frame, spoken line, text overlay) with the 5 parts, levers tagged L1 to L6, an open-loop tracker table, a marked re-hook at 40 to 60 percent, an emotion curve (one emotion per chapter), voice styles and breath gaps. The speed rules above still apply (the playbook is craft, not extra research).
