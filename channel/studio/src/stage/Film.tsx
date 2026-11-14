@@ -8,6 +8,7 @@ import {KARNA_SHOTS, TITLES} from './karna';
 import {INDRA_SHOTS, INDRA_TITLES} from './indrajit';
 import {SoftShotTrack} from '../soft/SoftShot';
 import {INDRA3_SHOTS, INDRA3_TITLES} from './indrajit3';
+import {SHORT1_SHOTS, SHORT2_SHOTS, SHORT3_SHOTS} from './indra3-shorts';
 
 // EpicFilm: the long film (1920x1080) and its Shorts (1080x1920) from one timeline. Chapters pick a scene from SCENES;
 // small English subtitles are drawn at the bottom from each line's `cap`. Voice = public/<id>/voice.wav (Hindi narration).
@@ -21,7 +22,7 @@ export const SCENES: Record<string, React.FC<{format: 'film' | 'short'}>> = {
 };
 
 const Subtitle: React.FC<{text: string; format: 'film' | 'short'; soft?: boolean}> = ({text, format, soft}) => (
-  <div style={{position: 'absolute', left: '8%', right: '8%', bottom: format === 'film' ? 54 : 150, textAlign: 'center'}}>
+  <div style={{position: 'absolute', left: '8%', right: '8%', bottom: format === 'film' ? 54 : 260, textAlign: 'center'}}>
     <span style={{
       font: `600 ${format === 'film' ? 38 : 46}px/1.25 Georgia, serif`, color: soft ? '#fff' : C.goldPale, background: soft ? 'rgba(40,20,60,0.42)' : 'rgba(13,7,16,0.62)',
       padding: soft ? '8px 24px' : '6px 18px', borderRadius: soft ? 20 : 10, border: soft ? 'none' : `2px solid ${C.goldDeep}`,
@@ -29,11 +30,16 @@ const Subtitle: React.FC<{text: string; format: 'film' | 'short'; soft?: boolean
   </div>
 );
 
-const FILMS: Record<string, {shots: typeof KARNA_SHOTS; titles: {hi: string; en: string}[]; soft?: boolean}> = {
+// `short: true` = a vertical Short with its own timeline: the frame-0 curtain is skipped (the hook frame shows from frame 0); only the closing fade stays.
+const SHORT_TITLES = [{hi: '', en: ''}];
+const FILMS: Record<string, {shots: typeof KARNA_SHOTS; titles: {hi: string; en: string}[]; soft?: boolean; short?: boolean}> = {
   'film-m04-karna': {shots: KARNA_SHOTS, titles: TITLES},
   'film-r-indrajit': {shots: INDRA_SHOTS, titles: INDRA_TITLES, soft: true},
   'film-r-indrajit-v3': {shots: INDRA3_SHOTS, titles: INDRA3_TITLES, soft: true},
   'film-r-indrajit-v3g': {shots: INDRA3_SHOTS, titles: INDRA3_TITLES, soft: true},
+  'film-r-indrajit-s1': {shots: SHORT1_SHOTS, titles: SHORT_TITLES, soft: true, short: true},
+  'film-r-indrajit-s2': {shots: SHORT2_SHOTS, titles: SHORT_TITLES, soft: true, short: true},
+  'film-r-indrajit-s3': {shots: SHORT3_SHOTS, titles: SHORT_TITLES, soft: true, short: true},
 };
 
 export const FilmVideo: React.FC<FilmProps> = ({id, format, timeline, mute}) => {
@@ -53,7 +59,7 @@ export const FilmVideo: React.FC<FilmProps> = ({id, format, timeline, mute}) => 
     return (
       <AbsoluteFill style={{background: '#0d0710'}}>
         {film.soft ? <SoftShotTrack shots={shots} duration={timeline.duration} /> : <ShotTrack shots={shots} duration={timeline.duration} fallback={<StagePilot format={format} />} />}
-        {film.soft ? <AbsoluteFill style={{background: '#14102a', opacity: 1 - curtainOpen(t, chapters, timeline.duration)}} /> : <ScreenOverlay width={width} height={height} curtains={format === 'film'} open={curtainOpen(t, chapters, timeline.duration)} />}
+        {film.soft ? <AbsoluteFill style={{background: '#14102a', opacity: 1 - (film.short ? Math.max(0, Math.min(1, (timeline.duration - t) / 0.5)) : curtainOpen(t, chapters, timeline.duration))}} /> : <ScreenOverlay width={width} height={height} curtains={format === 'film'} open={curtainOpen(t, chapters, timeline.duration)} />}
         {ch && !(id.startsWith('film-r-indrajit') && ch.n === 1) && <Plaque hi={ch.hi} en={ch.en} t={t - ch.start - 0.5} />}
         {line && <Subtitle text={line.cap} format={format} soft={!!film.soft} />}
         {!mute && <Audio src={staticFile(`${id}/voice.wav`)} />}

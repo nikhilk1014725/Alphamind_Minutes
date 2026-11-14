@@ -10,6 +10,7 @@ import {Lineup} from './epic/mini/Lineup';
 import {MiniVideo} from './epic/mini/MiniVideo';
 import {StagePilot, ArenaPilot} from './stage/Pilot';
 import {FilmVideo, FilmThumb, FilmTimeline} from './stage/Film';
+import {ShortsSheet} from './stage/ShortsSheet';
 import {SoftScene} from './soft/SoftScene';
 import {RigTest} from './soft/RigTest';
 import {SoftThumb} from './soft/Thumb';
@@ -100,6 +101,14 @@ export const RemotionRoot: React.FC = () => (
       const res = await fetch(staticFile(`${props.id}/timeline.json`));
       const timeline: FilmTimeline = await res.json();
       return {durationInFrames: Math.ceil(timeline.duration * FPS), props: {...props, timeline}};
+    }} />
+  {/* Debug contact sheet of the Indrajit Shorts shots (stills only; frame = page). */}
+  <Composition id="ShortsSheet" component={ShortsSheet} width={1080} height={1920} fps={FPS} durationInFrames={5}
+    defaultProps={{short: 1, pos: 0.45, timeline: null as FilmTimeline | null}}
+    calculateMetadata={async ({props}) => {
+      const res = await fetch(staticFile(`film-r-indrajit-s${props.short}/timeline.json`));
+      const timeline: FilmTimeline = await res.json();
+      return {props: {...props, timeline}};
     }} />
   <Composition id="RigTest" component={RigTest} width={1920} height={1080} fps={FPS} durationInFrames={30} />
   <Composition id="SoftThumb" component={SoftThumb} width={1280} height={720} fps={FPS} durationInFrames={1} />
