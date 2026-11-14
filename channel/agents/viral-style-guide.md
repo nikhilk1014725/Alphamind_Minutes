@@ -77,3 +77,35 @@ Transcript used: YouTube's own Hindi captions (the video could not be downloaded
 | 10 | Source honesty clauses | at least 1, no unverified quote |
 
 A film that fails 1, 3 or 9 goes back to the scripter. This is the owner's view: engagement first, then correctness, and both are required.
+
+## 7. Hook spec and relatability (owner, 2026-11-14: "hooks ache se define karo, relatability chahiye")
+The Indrajit v1 script passed the 10 checks and still bored the owner. Why: its hook was a riddle about a dead stranger ("how did a mere man bring him down?"), nothing in it was about the viewer, and the next 25 lines were textbook exposition (birth, naming, boon, source disclaimers). Rules that fix this:
+
+### 7.1 What a hook is (the first 15 seconds, 5 required parts, in this order)
+1. **Pattern break in 3 seconds (line 1, 10 words or fewer):** a shocking claim, a number, or a forbidden image. Not a place name, not "this is the story of".
+2. **Stake for the viewer (line 2 to 3):** one line in second person ("tum", "aap") that makes the viewer feel it is about them: a choice, a fear, a habit, a family situation they know.
+3. **The loop (line 4):** one clear question the film will answer, in plain words.
+4. **The promise (line 5):** when and what they get ("film ke ant mein ek cheez, jo tum aaj raat se alag tarah dekhoge").
+5. **No names, no backstory, no source notes before second 20.** Names arrive only when the story needs them.
+Write 3 hooks of 3 different types, score each against these 5 parts, pick one, and say why.
+
+### 7.2 Relatability (the mirror)
+- Pick ONE human theme that a 20 to 30 year old Indian viewer lives today (loyalty to family when family is wrong, hiding your one weakness, rushing a thing you should finish, pride vs advice, a parent's expectations). Name it in one line at the top of the draft.
+- **Mirror lines:** 5 to 8 short second-person lines placed at the story's turns ("Tumne bhi kabhi...", "Agar tumhare ghar mein koi galat ho, to tum kiske saath khade ho?"). Each mirror line comes right after a story beat that proves it, never before.
+- The ending returns to the mirror: the last 30 seconds tie the story's lesson to the viewer's own life in one concrete image (not a moral lecture).
+
+### 7.3 Pace and re-hooks
+- Exposition budget: the first 3 minutes carry at most 25 percent of the backstory. Tell backstory only when a scene needs it, in 1 to 2 lines.
+- Every chapter ends on an open loop (a question, a threat, a "but", a sound). Every chapter starts with a concrete image or action, never a date or a place name.
+- A re-hook every 60 seconds at most: a reversal, a reveal, or a direct question to the viewer.
+- Number lists (arrow counts, army sizes) are cut to 2 hits for the whole film. Feeling beats facts. Source disclaimers go into the description and one short aside, not into long narration.
+- Language: spoken Hindi, short, warm. A friend telling a story at night, not a textbook.
+
+### 7.4 Checklist additions (score before the 10 checks)
+| # | Check | Pass |
+|---|---|---|
+| 11 | Hook has all 5 parts by second 15 | yes / no |
+| 12 | One named theme + 5 to 8 mirror lines | yes / no |
+| 13 | Exposition lines before the first conflict | 25 or fewer |
+| 14 | Chapters ending on an open loop | 12 of 14 or more |
+| 15 | Direct questions to the viewer | 4 or more |
