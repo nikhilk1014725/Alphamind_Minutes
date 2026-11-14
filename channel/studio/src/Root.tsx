@@ -12,6 +12,7 @@ import {StagePilot, ArenaPilot} from './stage/Pilot';
 import {FilmVideo, FilmThumb, FilmTimeline} from './stage/Film';
 import {SoftScene} from './soft/SoftScene';
 import {RigTest} from './soft/RigTest';
+import {SoftThumb} from './soft/Thumb';
 
 export const FPS = 30;
 
@@ -101,6 +102,7 @@ export const RemotionRoot: React.FC = () => (
       return {durationInFrames: Math.ceil(timeline.duration * FPS), props: {...props, timeline}};
     }} />
   <Composition id="RigTest" component={RigTest} width={1920} height={1080} fps={FPS} durationInFrames={30} />
+  <Composition id="SoftThumb" component={SoftThumb} width={1280} height={720} fps={FPS} durationInFrames={1} />
   <Composition id="SoftSample" component={SoftScene} width={1080} height={1920} fps={FPS} durationInFrames={300} />
   <Composition id="FilmThumb" component={FilmThumb} width={1280} height={720} fps={FPS} durationInFrames={1} defaultProps={{title: 'TITLE', hindi: 'शीर्षक'}} />
   {/* Epic Miniature cast sheet (studio only). */}
