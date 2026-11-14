@@ -1,0 +1,56 @@
+import React from 'react';
+import {ShotDef} from './shots';
+import {IND, INDY, LAK, RAM, VIB, HAN, JAM, RAV, SIT, BRA, INDRA, YOUTH, Black, Flash, Over, CLOSE} from './indra3-util';
+import {Rings, HangIcon, Particles, Glint, Tear, Burst, Arrow, LyingBow, Gate, ramp} from './props';
+import {AltarClose, Chariot, Army, Fallen, ArrowRain, Helmet, Plate, Swans} from './props2';
+import {Ladle, Torch, LoneFlame, BrokenBow} from '../soft/SoftProps';
+
+// Indrajit film v3, chapters 12 to 14 (S51 to S75).
+export const SHOTS_3C: ShotDef[] = [
+  {id: 'S51', at: '12.01', t0: 0, set: 'void', nite: 3, puppets: [], cam: [{x: 960, y: 640, zoom: 1.0}, {x: 960, y: 640, zoom: 1.04}],
+    extra: ({f, t}) => <><AltarClose f={f} size={0.62} lean={t > 1.2 ? 20 : 4} /><Ladle t={t} f={f} freeze={2.5} drop={2.6} gone={3.6} /></>},
+  {id: 'S52', at: '12.03', t0: 0, set: 'grv', altar: 0.7, g: 5, nite: 1, puppets: [{id: 'i', ...INDY, x: 1420, y: 1040, scale: 1.25, flip: true, pose: 'draw', mood: 'sad', tear: true, watch: 300, vis: [5, 99]}],
+    cam: [{x: 960, y: 640, zoom: 1.0}, {x: 1200, y: 640, zoom: 1.3}], extra: ({t}) => <><Fallen x0={1250} x1={1900} y={1000} n={7} seed={8} k={ramp(0, 4, t)} /></>},
+  {id: 'S53', at: '12.05', t0: 0, set: 'grv', altar: 0.4, g: 5, nite: 1, puppets: [{id: 'i', ...IND, x: 960, y: 1060, scale: 1.2, pose: 'fists', mood: 'angry', vis: [0, 3.2], kavach: true}],
+    cam: [{x: 960, y: 700, zoom: 1.8}, {x: 960, y: 640, zoom: 1.0}], extra: ({f, t}) => t > 3.2 ? <><AltarClose f={f} size={0.7} lean={24} /><g opacity={1 - ramp(3.2, 3.8, t)}><Ladle t={0} f={f} freeze={99} drop={0} gone={99} /></g></> : null},
+  {id: 'S54', at: '12.06a', t0: 0, set: 'grv', altar: 0.4, g: 5, nite: 1,
+    puppets: [{id: 'a', ...INDY, x: 960, y: 1040, scale: 1.25, gaze: true, mood: 'grit', vis: [0, 4]}, {id: 'b', ...INDY, x: 960, y: 1040, scale: 1.25, gaze: true, mood: 'worry', vis: [4, 99]}], cam: [{x: 960, y: 560, zoom: 2.4}, {x: 960, y: 520, zoom: 3.2}],
+    screen: ({t}) => <div style={{position: 'absolute', inset: 0, background: `linear-gradient(90deg, rgba(10,6,20,0) 40%, rgba(10,6,20,${0.55 * ramp(4, 6, t)}) 100%)`}} />},
+  {id: 'S55', at: '12.08', t0: 0, set: 'akh', g: 5, nite: 2, puppets: [{id: 'i', ...IND, x: 760, y: 960, scale: 1.0, pose: 'rest', mood: 'angry', walk: {dx: 300, t0: 1, t1: 4}}, {id: 'v', ...VIB, x: 1480, y: 940, scale: 0.9, sil: true, glow: false, pose: 'open', vis: [4.6, 99]}],
+    cam: [{x: 960, y: 640, zoom: 1.0}, {x: 1100, y: 640, zoom: 1.2}], extra: ({f}) => <><Chariot x={420} y={1000} s={0.7} f={f} fire={0} yoked={false} /><Chariot x={1050} y={1010} s={0.8} f={f} yoked /></>},
+  {id: 'S56', at: '12.10', t0: 0, set: 'akh', g: 6, nite: 2, puppets: [{id: 'i', ...IND, x: 620, y: 960, scale: 1.1, pose: 'point', mood: 'angry', brow: 1.9, talk: [0.4, 4.5], watch: 'v'}, {id: 'v', ...VIB, x: 1320, y: 950, scale: 1.0, flip: true, mood: 'sad', tear: true, talk: [5, 9], watch: 'i'}],
+    cam: [{x: 700, y: 600, zoom: 1.5}, {x: 1260, y: 600, zoom: 1.5}], extra: ({f}) => <Torch x={300} y={700} f={f} />},
+  {id: 'S57', at: '12.12', t0: 0, set: 'void', g: 6, nite: 2, puppets: [{id: 'v', ...VIB, x: 960, y: 1000, scale: 1.1, gaze: true, pose: 'open', mood: 'sad'}, {id: 'i', ...IND, x: 1500, y: 960, scale: 0.9, flip: true, sil: true, glow: false, pose: 'rest', vis: [4, 99]}],
+    cam: [{x: 960, y: 680, zoom: 1.1}, {x: 960, y: 560, zoom: 1.7}], extra: ({t}) => t < 4 ? <g opacity={1 - ramp(2, 4, t)}><Gate x={960} y={760 + ramp(0, 4, t) * 200} light={0.5} /></g> : null},
+  {id: 'S58', at: '12.13', t0: 0, set: 'grv', altar: 0, g: 6, nite: 3, puppets: [{id: 'i', ...IND, x: 960, y: 1040, scale: 1.25, mood: 'angry', brow: 1.9, vis: [0, 1.6]}], cam: [{x: 960, y: 520, zoom: 3.4}, {x: 960, y: 640, zoom: 1.12}]},
+  {id: 'S59', at: '13.01', t0: 0, set: 'akh', g: 4, nite: 2, shake: 5, puppets: [{id: 'a', ...IND, x: 960, y: 1040, scale: 1.25, mood: 'angry', brow: 1.9, vis: [0, 3.2]}, {id: 'b', ...IND, x: 1100, y: 960, scale: 1.0, pose: 'point', mood: 'smirk', vis: [3.2, 99]}],
+    cam: [{x: 960, y: 480, zoom: 3.5}, {x: 1000, y: 620, zoom: 1.3}], screen: ({t}) => <Flash a={0.7 * (1 - ramp(0, 0.2, t))} />},
+  {id: 'S60', at: '13.03', t0: 0, set: 'akh', g: 4, nite: 1, puppets: [{id: 'l', ...LAK, x: 960, y: 1040, scale: 1.2, mood: 'calm', brow: 1.2}], cam: [{x: 960, y: 520, zoom: 3.3}, {x: 960, y: 520, zoom: 3.8}]},
+  {id: 'S61', at: '13.05', t0: 0, set: 'akh', g: 4, nite: 2, puppets: [{id: 'l', ...LAK, x: 620, y: 960, scale: 1.0, pose: 'guard', mood: 'calm', watch: 'i'}, {id: 'i', ...IND, x: 1300, y: 960, scale: 1.0, pose: 'fists', mood: 'angry', watch: 'l'}],
+    cam: [{x: 960, y: 760, zoom: 1.3}, {x: 960, y: 640, zoom: 1.0}], extra: ({f, t}) => <><Army x0={0} x1={1920} y={800} n={10} seed={41} f={f} kind="rak" scale={0.55} /><HangIcon x={960} y={300} icon="god" a={ramp(0, 1, t) * (1 - ramp(2.5, 3.5, t))} f={f} s={1.2} topY={-300} /></>},
+  {id: 'S62', at: '13.07', t0: 0, set: 'akh', g: 4, nite: 2, shake: 4, puppets: [{id: 'l', ...LAK, x: 960, y: 960, scale: 1.2, pose: 'guard', mood: 'angry'}], cam: [{x: 960, y: 640, zoom: 1.0}, {x: 960, y: 560, zoom: 1.5}],
+    extra: ({f, t}) => <><ArrowRain k={ramp(0, 2, t)} f={f} n={90} seed={5} /><Glint x={1000} y={660} k={ramp(5, 6.2, t)} s={1.5} /></>, screen: ({t}) => <Plate hi="१०००" en="1,000" k={ramp(3, 3.3, t) * (1 - ramp(5, 5.5, t))} />},
+  {id: 'S63', at: '13.10', t0: 0, set: 'akh', g: 6, nite: 3, puppets: [], cam: [{x: 960, y: 640, zoom: 1.0}, {x: 960, y: 640, zoom: 1.0}],
+    extra: ({f, t}) => t < 4 ? <Torch x={960} y={560} f={t < 3 ? f : 0} s={1.2} /> : <><Chariot x={900} y={1000} s={0.9} f={f} yoked /><Army x0={1100} x1={1900} y={1010} n={6} seed={51} f={f} kind="vanar" scale={1.0} shake={3} /><Burst x={800} y={800} k={ramp(5, 6, t)} r={220} /></>},
+  {id: 'S64', at: '13.12a', t0: 0, set: 'akh', g: 6, nite: 3, puppets: [{id: 'i', ...IND, x: 960, y: 960, scale: 1.0, pose: 'rest', mood: 'fear', vis: [0, 3.8], kavach: false}], cam: [{x: 960, y: 640, zoom: 1.0}, {x: 960, y: 700, zoom: 1.2}],
+    extra: ({f, t}) => t > 3.8 ? <><circle cx={960} cy={560} r={200} fill="#ffcf70" opacity={0.2} /><HangIcon x={960} y={560} icon="elephant" a={1} lit={0.5} f={f} s={1.6} topY={-300} /><Arrow x0={560} y0={700} x1={1360} y1={560} k={1} trail={false} /></> : null},
+  {id: 'S65', at: '13.14', t0: 0, set: 'akh', g: 4, nite: 1, puppets: [{id: 'l', ...LAK, x: 960, y: 1040, scale: 1.2, pose: 'fists', mood: 'calm', brow: 1.4}], cam: [{x: 960, y: 520, zoom: 3.3}, {x: 960, y: 520, zoom: 3.8}], extra: () => <circle cx={960} cy={420} r={200} fill="#ffcf70" opacity={0.3} />},
+  {id: 'S66', at: '13.16', t0: 0, set: 'void', g: 4, nite: 1, puppets: [{id: 'l', ...LAK, x: 960, y: 980, scale: 0.7, pose: 'draw', vis: [0, 3]}], cam: [{x: 960, y: 760, zoom: 1.2}, {x: 960, y: 520, zoom: 1.0}],
+    extra: ({f, t}) => t > 3 ? <LoneFlame x={960} y={760} f={f} close={ramp(3, 5, t)} /> : null},
+  {id: 'S67', at: '13.19', t0: 0, set: 'akh', g: 4, nite: 1, puppets: [{id: 'l', ...LAK, x: 560, y: 960, scale: 1.0, pose: 'draw', mood: 'angry', vis: [0, 3.6]}], cam: [{x: 900, y: 620, zoom: 1.1}, {x: 900, y: 620, zoom: 1.1}],
+    extra: ({f, t}) => <>{t < 3.6 && <><Arrow x0={620} y0={640} x1={1700} y1={560} k={ramp(1.5, 3.2, t)} /><Swans t={t - 1.4} x0={600} x1={1700} y={600} f={f} /></>}{t > 5.5 && <Helmet x={940} y={920} glint={ramp(5.5, 6.5, t)} />}</>,
+    screen: ({t}) => <Black a={ramp(3.2, 3.6, t) * (1 - ramp(7.2, 7.6, t))} />},
+  {id: 'S68', at: '14.01', t0: 0, set: 'grv', altar: 0, g: 6, nite: 2, puppets: [{id: 'h', ...HAN, x: 960, y: 1040, scale: 1.2, mood: 'sad', vis: [4.2, 99]}], cam: [{x: 960, y: 640, zoom: 1.0}, {x: 960, y: 560, zoom: 1.6}]},
+  {id: 'S69', at: '14.04', t0: 0, set: 'riv', g: 6, nite: 1, puppets: [{id: 'r', ...RAM, x: 1100, y: 960, scale: 1.0, pose: 'hug', mood: 'smile', tear: true, vis: [0, 4]}, {id: 'l', ...LAK, x: 900, y: 960, scale: 1.0, pose: 'hug', mood: 'sad', vis: [0, 4]}, {id: 'v', ...RAV, x: 960, y: 960, scale: 1.0, pose: 'rest', mood: 'sad', rot: [5, 6.5, -86], vis: [4, 99], glow: false}],
+    cam: [{x: 960, y: 640, zoom: 1.2}, {x: 960, y: 700, zoom: 1.0}]},
+  {id: 'S70', at: '14.06', t0: 0, set: 'sab', g: 6, nite: 3, puppets: [{id: 'v', ...RAV, x: 960, y: 1040, scale: 1.25, mood: 'sad', tear: true, vis: [6, 99]}], cam: [{x: 960, y: 880, zoom: 1.5}, {x: 960, y: 560, zoom: 2.4}],
+    extra: ({t}) => t < 6 ? <><LyingBow x={800} y={960} r={-6} /><LyingBow x={1120} y={970} r={8} /><g transform={`translate(960 ${700 + ramp(2, 4, t) * 270})`}><BrokenBow x={0} y={0} /></g></> : null},
+  {id: 'S71', at: '14.10', t0: 0, set: 'sab', g: 6, nite: 3, puppets: [{id: 'v', ...RAV, x: 960, y: 960, scale: 0.9, mood: 'sad'}], cam: [{x: 960, y: 760, zoom: 1.8}, {x: 960, y: 620, zoom: 0.98}], extra: ({f, t}) => t > 6 ? <g opacity={ramp(6, 8, t)}><AltarClose f={f} size={0.2} lean={14} /></g> : null},
+  {id: 'S72', at: '14.12', t0: 0, set: 'void', nite: 2, puppets: [{id: 'i', ...IND, x: 300, y: 1000, scale: 1.0, sil: true, glow: false, pose: 'rest'}], cam: [{x: 960, y: 640, zoom: 1.0}, {x: 900, y: 640, zoom: 1.05}],
+    extra: ({f, t}) => <><AltarClose f={f} size={0.3 + ramp(0, 3, t) * 0.4 - ramp(3, 6, t) * 0.3} lean={ramp(3, 6, t) * 28} /><path d={`M300 1000 L${300 + ramp(3, 8, t) * 600} 1010`} stroke="#0a0710" strokeWidth={26} opacity={0.5} strokeLinecap="round" /></>},
+  {id: 'S73', at: '14.13a', t0: 0, set: 'home', g: 6, nite: 2, puppets: [{id: 'e', ...VIB, x: 1450, y: 900, scale: 1.0, sil: true, glow: false, pose: 'point', talk: [0.5, 5], flip: true}, {id: 'y', ...YOUTH, x: 700, y: 900, scale: 1.0, pose: 'rest', mood: 'sad', head: 14, vis: [3.4, 99]}], cam: [{x: 960, y: 640, zoom: 1.0}, {x: 800, y: 700, zoom: 1.5}]},
+  {id: 'S74', at: '14.13c', t0: 0, set: 'home', g: 6, nite: 2, puppets: [{id: 'y', ...YOUTH, x: 960, y: 1040, scale: 1.2, gaze: true, mood: 'worry', pose: 'rest'}], cam: [{x: 960, y: 560, zoom: 2.2}, {x: 960, y: 480, zoom: 3.0}]},
+  {id: 'S75', at: '14.14', t0: 0, set: 'void', nite: 2, puppets: [{id: 'v', ...VIB, x: 960, y: 1040, scale: 1.2, mood: 'sad', vis: [6, 99]}], cam: [{x: 960, y: 640, zoom: 1.0}, {x: 960, y: 640, zoom: 1.0}],
+    extra: ({f, t}) => t < 6 ? <AltarClose f={f} size={Math.max(0, 0.7 - ramp(1, 4.5, t) * 0.7)} lean={ramp(1, 4.5, t) * 26} /> : null,
+    screen: ({t}) => <><Black a={ramp(4.5, 4.7, t) * (1 - ramp(7.4, 7.6, t))} /><Plate hi="अगली कहानी" en="NEXT STORY" k={ramp(8, 8.5, t)} /></>},
+];

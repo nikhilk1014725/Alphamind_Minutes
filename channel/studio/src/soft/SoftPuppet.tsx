@@ -120,8 +120,8 @@ const Face: React.FC<{mood: Mood; fx: number; hy: number; skin: string; skinDk: 
 };
 
 export const SoftPuppet: React.FC<{kind: Kind; x: number; y: number; s?: number; dir?: 1 | -1; pose?: PoseName | Partial<Pose>; poseTo?: PoseName; k?: number;
-  lean?: number; head?: number; turn?: number; mood?: Mood; open?: boolean; talk?: number; f?: number; rot?: number; sil?: boolean; seed?: number; tear?: boolean; sweat?: boolean; look?: number; cloth?: string; skin?: string}> =
-({cloth: clothO, skin: skinO, kind, x, y, s = 1, dir = 1, pose = 'rest', poseTo, k = 0, lean = 0, head = 0, turn = 0, mood = 'calm', open = false, talk = 0, f = 0, rot = 0, sil, seed = 1, tear, sweat, look = 0}) => {
+  lean?: number; head?: number; turn?: number; mood?: Mood; open?: boolean; talk?: number; f?: number; rot?: number; sil?: boolean; seed?: number; tear?: boolean; sweat?: boolean; look?: number; gaze?: boolean; cloth?: string; skin?: string}> =
+({cloth: clothO, skin: skinO, kind, x, y, s = 1, dir = 1, pose = 'rest', poseTo, k = 0, lean = 0, head = 0, turn = 0, mood = 'calm', open = false, talk = 0, f = 0, rot = 0, sil, seed = 1, tear, sweat, look = 0, gaze}) => {
   const c0 = CAST[kind];
   const c = {...c0, ...(clothO ? {cloth: clothO, clothDk: clothO} : {}), ...(skinO ? {skin: skinO, skinDk: skinO} : {})};
   const base = typeof pose === 'string' ? POSE[pose] : {...POSE.rest, ...pose};
@@ -135,7 +135,7 @@ export const SoftPuppet: React.FC<{kind: Kind; x: number; y: number; s?: number;
   const bob = br * 3, sway = Math.sin(t * 0.8) * 1.1;
   const sc = s * (c.scale ?? 1);
   const hy = c.woman ? -628 : -650;
-  const fx = dir * 12 + turn * 14;
+  const fx = gaze ? 0 : dir * 12 + turn * 14;
   const sk = sil ? '#241420' : c.skin, skD = sil ? '#241420' : c.skinDk;
   const cl = sil ? '#241420' : c.cloth, clD = sil ? '#241420' : c.clothDk;
   const blink = (f + seed * 37) % 110 < 4;

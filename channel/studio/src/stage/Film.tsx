@@ -7,6 +7,7 @@ import {ShotTrack, Plaque, chaptersFrom, curtainOpen, ScreenOverlay} from './sho
 import {KARNA_SHOTS, TITLES} from './karna';
 import {INDRA_SHOTS, INDRA_TITLES} from './indrajit';
 import {SoftShotTrack} from '../soft/SoftShot';
+import {INDRA3_SHOTS, INDRA3_TITLES} from './indrajit3';
 
 // EpicFilm: the long film (1920x1080) and its Shorts (1080x1920) from one timeline. Chapters pick a scene from SCENES;
 // small English subtitles are drawn at the bottom from each line's `cap`. Voice = public/<id>/voice.wav (Hindi narration).
@@ -31,6 +32,7 @@ const Subtitle: React.FC<{text: string; format: 'film' | 'short'; soft?: boolean
 const FILMS: Record<string, {shots: typeof KARNA_SHOTS; titles: {hi: string; en: string}[]; soft?: boolean}> = {
   'film-m04-karna': {shots: KARNA_SHOTS, titles: TITLES},
   'film-r-indrajit': {shots: INDRA_SHOTS, titles: INDRA_TITLES, soft: true},
+  'film-r-indrajit-v3': {shots: INDRA3_SHOTS, titles: INDRA3_TITLES, soft: true},
 };
 
 export const FilmVideo: React.FC<FilmProps> = ({id, format, timeline, mute}) => {
@@ -51,7 +53,7 @@ export const FilmVideo: React.FC<FilmProps> = ({id, format, timeline, mute}) => 
       <AbsoluteFill style={{background: '#0d0710'}}>
         {film.soft ? <SoftShotTrack shots={shots} duration={timeline.duration} /> : <ShotTrack shots={shots} duration={timeline.duration} fallback={<StagePilot format={format} />} />}
         {film.soft ? <AbsoluteFill style={{background: '#14102a', opacity: 1 - curtainOpen(t, chapters, timeline.duration)}} /> : <ScreenOverlay width={width} height={height} curtains={format === 'film'} open={curtainOpen(t, chapters, timeline.duration)} />}
-        {ch && !(id === 'film-r-indrajit' && ch.n === 1) && <Plaque hi={ch.hi} en={ch.en} t={t - ch.start - 0.5} />}
+        {ch && !(id.startsWith('film-r-indrajit') && ch.n === 1) && <Plaque hi={ch.hi} en={ch.en} t={t - ch.start - 0.5} />}
         {line && <Subtitle text={line.cap} format={format} soft={!!film.soft} />}
         {!mute && <Audio src={staticFile(`${id}/voice.wav`)} />}
       </AbsoluteFill>

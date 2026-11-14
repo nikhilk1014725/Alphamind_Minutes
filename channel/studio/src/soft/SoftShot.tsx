@@ -7,6 +7,7 @@ import {ShotDef, PSpec} from '../stage/shots';
 import {talk} from '../stage/Puppet';
 import {SoftPuppet, Kind, PoseName, Mood} from './SoftPuppet';
 import {SoftArena, SoftHall, SoftGrove, SoftRiver, SoftVoid} from './SoftSets';
+import {SoftHome} from './SoftProps';
 
 // Soft-style shot view: same ShotDef data as the stage runner, drawn with the soft puppets and sets.
 const POSEMAP: Record<string, PoseName> = {stiff: 'rest', slap: 'fists', folded: 'fists', rest: 'rest', namaste: 'namaste', point: 'point', plead: 'plead', guard: 'guard', fists: 'fists', up: 'up', cheer: 'cheer', open: 'open', hug: 'hug', draw: 'draw', heart: 'heart'};
@@ -39,7 +40,7 @@ const SoftPuppetAt: React.FC<{p: PSpec; t: number; f: number; xs: Record<string,
   const open = true;
   const dir: 1 | -1 = p.flip ? -1 : 1;
   const sil = p.sil;
-  return <SoftPuppet kind={kind} x={x} y={y} s={(p.scale ?? 1) * 0.72} dir={dir} pose={pose} poseTo={poseTo} k={k} lean={lean} head={head} turn={turn * (dir === -1 ? -1 : 1)} mood={mood} open={open} talk={tk} f={f} rot={rot} sil={sil} seed={p.id.length + 1} tear={p.tear} sweat={p.sweat} look={(p.look ?? 0) + turn * 0.6} cloth={p.cloth && p.kind !== 'warrior' ? p.cloth : undefined} />;
+  return <SoftPuppet kind={kind} x={x} y={y} s={(p.scale ?? 1) * 0.72} dir={dir} pose={pose} poseTo={poseTo} k={k} lean={lean} head={head} turn={turn * (dir === -1 ? -1 : 1)} mood={mood} open={open} talk={tk} f={f} rot={rot} sil={sil} seed={p.id.length + 1} tear={p.tear} sweat={p.sweat} look={(p.look ?? 0) + turn * 0.6} gaze={p.gaze} cloth={p.sc ?? (p.cloth && p.kind !== 'warrior' ? p.cloth : undefined)} skin={p.ss} />;
 };
 
 export const SoftShotView: React.FC<{shot: ShotDef; dur: number}> = ({shot, dur}) => {
@@ -60,14 +61,16 @@ export const SoftShotView: React.FC<{shot: ShotDef; dur: number}> = ({shot, dur}
   const nite = shot.nite ?? 0;
   return (
     <AbsoluteFill style={{background: '#14102a'}}>
+      <AbsoluteFill style={{filter: shot.filter?.(ctx)}}>
       <World width={width} height={height} cam={cam}>
-        {shot.set === 'akh' ? <SoftArena g={g} f={f} nite={nite} /> : shot.set === 'sab' ? <SoftHall f={f} dim={Math.min(1, 0.25 + nite * 0.55)} /> : shot.set === 'riv' ? <SoftRiver f={f} dawn={shot.dawn ?? 0} /> : shot.set === 'grv' ? <SoftGrove f={f} light={shot.altar ?? 0.5} /> : <SoftVoid f={f} />}
+        {shot.set === 'akh' ? <SoftArena g={g} f={f} nite={nite} /> : shot.set === 'sab' ? <SoftHall f={f} dim={Math.min(1, 0.25 + nite * 0.55)} /> : shot.set === 'riv' ? <SoftRiver f={f} dawn={shot.dawn ?? 0} /> : shot.set === 'grv' ? <SoftGrove f={f} light={shot.altar ?? 0.5} /> : shot.set === 'home' ? <SoftHome f={f} /> : <SoftVoid f={f} />}
         {shot.back?.(ctx)}
         {ordered.map((p) => <SoftPuppetAt key={p.id} p={p} t={t} f={f} xs={xs} roar={(shot.shake ?? 0) >= 4} />)}
         {shot.extra?.(ctx)}
         {nite ? <Smoke f={f} a={0.1 * Math.min(1.2, nite)} /> : null}
         {shot.overlay?.(ctx)}
       </World>
+      </AbsoluteFill>
       {nite ? <AbsoluteFill style={{background: `radial-gradient(ellipse at 50% 55%, rgba(20,16,50,${0.05 * Math.min(1.5, nite)}) 0%, rgba(10,8,30,${0.38 * Math.min(1.5, nite)}) 100%)`}} /> : null}
       {shot.screen?.(ctx)}
     </AbsoluteFill>

@@ -5,7 +5,7 @@ import {C, FLAT} from './theme';
 
 // Jointed leather-puppet rig. Origin = centre of the feet, up is negative y. Own designs: king, queen, sage.
 export type Kind = 'king' | 'queen' | 'sage' | 'warrior';
-export type Mood = 'neutral' | 'angry' | 'sad' | 'wonder' | 'smile' | 'smirk' | 'fear';
+export type Mood = 'neutral' | 'angry' | 'sad' | 'wonder' | 'smile' | 'smirk' | 'fear' | 'calm' | 'joy' | 'grit' | 'worry' | 'shout';
 export type Look = {vanar?: boolean; crest?: boolean; blind?: boolean; mood?: Mood; look?: number; tear?: boolean; sweat?: boolean; brow?: number; stache?: boolean; kundal?: boolean; hair?: 'bun' | 'long'; crown?: boolean};
 export type Pose = {
   armL: [number, number]; // [shoulder, elbow] degrees, 0 = hanging down, positive = swing outward
@@ -109,13 +109,13 @@ const Arm: React.FC<{x: number; side: 1 | -1; a: [number, number]; skin: string;
   </g>
 );
 
-const BROW: Record<Mood, {a: number; lift: number}> = {
+const BROW: Partial<Record<Mood, {a: number; lift: number}>> = {
   neutral: {a: 0, lift: 0}, angry: {a: 15, lift: 2}, sad: {a: -15, lift: -1}, wonder: {a: 0, lift: -7}, smile: {a: -3, lift: -1}, smirk: {a: 6, lift: -1}, fear: {a: -12, lift: -6},
 };
 const Brow: React.FC<{kind: Kind; s: number; mood: Mood; w: number}> = ({kind, s, mood, w}) => {
   const d = kind === 'queen' ? 'M-12 -12 Q-1 -19 12 -13' : kind === 'sage' ? 'M-13 -11 Q-1 -20 12 -12' : 'M-12 -10 Q-1 -19 12 -11';
   const base = kind === 'queen' ? 2.2 : kind === 'sage' ? 5 : 4.2;
-  const m = BROW[mood];
+  const m = BROW[mood] ?? {a: 0, lift: 0};
   return <path d={d} stroke={kind === 'sage' ? '#d8d2c2' : INK} strokeWidth={base * w} strokeLinecap="round" fill="none" transform={`translate(${s * 13} ${-4 + m.lift}) rotate(${-s * m.a})`} />;
 };
 

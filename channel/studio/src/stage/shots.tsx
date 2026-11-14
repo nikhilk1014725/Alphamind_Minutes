@@ -20,15 +20,15 @@ export type PSpec = {
   lean?: number; head?: number; talk?: [number, number];          // local seconds the mouth moves (voice is off screen, so rare)
   walk?: {dx: number; t0: number; t1: number; dy?: number};                    // glide-walk: slide with a rock and a bob
   sil?: boolean; seed?: number; rot?: [number, number, number]; tremor?: number;
-  sk?: string; watch?: string | number; vis?: [number, number]; shut?: boolean;                 // id of another puppet this one looks at
+  sk?: string; sc?: string; ss?: string; gaze?: boolean; watch?: string | number; vis?: [number, number]; shut?: boolean;                 // id of another puppet this one looks at
   beats?: number[];               // local seconds: a nod + hand pulse (a reaction)
   width?: number; kavach?: boolean; bowPos?: 'hand' | 'shoulder' | 'none'; mace?: boolean; staff?: boolean; skin?: string; tail?: boolean;
 } & Look;
 export type ShotCtx = {t: number; f: number; T: number};
 export type ShotDef = {
-  id: string; t0: number; at?: string; empty?: boolean; set: 'akh' | 'sab' | 'riv' | 'void' | 'grv'; dawn?: number; altar?: number; nite?: number; g?: number | [number, number];
+  id: string; t0: number; at?: string; empty?: boolean; set: 'akh' | 'sab' | 'riv' | 'void' | 'grv' | 'home'; dawn?: number; altar?: number; nite?: number; g?: number | [number, number];
   puppets: PSpec[]; cam: [Cam, Cam]; ease?: 'slow' | 'whip'; shake?: number;
-  noPole?: boolean; cheer?: number;
+  noPole?: boolean; cheer?: number; filter?: (c: ShotCtx) => string;
   back?: (c: ShotCtx) => React.ReactNode;      // world-space drawn right after the set, behind the puppets (gate, altar)
   screen?: (c: ShotCtx) => React.ReactNode;    // screen-space HTML above everything (title card)
   extra?: (c: ShotCtx) => React.ReactNode;     // world-space props drawn above the puppets (tree, arrow, rings)
