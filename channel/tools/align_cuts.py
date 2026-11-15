@@ -79,6 +79,11 @@ def main():
     cuts = snapped
     # keep the cuts strictly increasing with a minimum line length: short lines the aligner could not tell apart share their stretch by character count
     tot = rt[-1][1]
+    try:                                   # never let a late Whisper stamp run past the real audio
+        dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", full], capture_output=True, text=True).stdout.strip())
+        tot = min(tot, dur)
+    except Exception:
+        pass
     w = [max(1, len(norm(l))) for l in lines]
     MIN = 0.3
     bounds = [0.0] + cuts + [tot]
