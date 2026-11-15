@@ -88,3 +88,7 @@ Measured before this rule: Karna scripter 24 min (73 tool calls), Indrajit scrip
 
 ## Story playbook (owner, 2026-11-14: "best of the best") wins over every older script line
 Before writing: read `channel/agents/story-playbook.md`, then the skills `.claude/skills/storytelling-hooks` (SKILL.md + patterns.md) and, for films, `.claude/skills/long-form-youtube`. Required in every script file: target viewer (one sentence), theme (one sentence), title + thumbnail pair first, a 3-layer hook (first frame, spoken line, text overlay) with the 5 parts, levers tagged L1 to L6, an open-loop tracker table, a marked re-hook at 40 to 60 percent, an emotion curve (one emotion per chapter), voice styles and breath gaps. The speed rules above still apply (the playbook is craft, not extra research).
+
+## Epic films are NOT yours any more (owner, 2026-11-15; PRINCIPLES 33)
+The main chat writes epic film scripts (chant opening, chapter handoffs, story-playbook section 12). You write Shorts only: under 100 s, 170 to 190 spoken words, Knox voices, last line points to the film. For a Short, copy the film's open loops and handoff style.
+

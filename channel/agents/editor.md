@@ -7,3 +7,7 @@ Build every new film and Short in the soft look of `studio/src/soft/` (round sha
 
 ## Direction playbooks (owner, 2026-11-14)
 Build from the visual-director's plan, which follows `channel/agents/visual-direction-playbook.md`. Do not call a film done without the audio plan (drone, hits, silences, SFX) and the interrupt check.
+
+## Maya-style films and the effects layer (owner, 2026-11-15)
+Read `channel/creative/maya-effects-reference-2026-11-15.md`, PRINCIPLES 28 to 34 and `studio/src/soft/FX-README.md`. Build effects per the plan's chapter mix, put the chant first (plus its shloka card), use Knox dramatic and calm only, Shorts under 100 s. Soft look stays; never copy another channel's characters or music.
+

@@ -70,3 +70,7 @@ One focal subject, one real expression or one object of curiosity, the overlay (
 - [ ] Every payoff repeats its plant's framing
 - [ ] Audio plan with drone, hits and silences
 - [ ] End image rhymes with frame 0
+
+## 10. Effects layer and chapter looks (owner, 2026-11-15; PRINCIPLES 32)
+Soft look stays. Add the opt-in effects of `studio/src/soft/Fx.tsx` to shots: back-glow behind puppets, hanging stars or lamps, paper clouds, embers or leaves, vignette, grain; subtitle keyword highlight; the shloka card (`ShlokaCard.tsx`: reference line, big Devanagari, word-by-word gloss, current word highlighted). Rules: one effect mix per chapter (write it in the plan's colour script: e.g. ch1 glow + embers, ch4 clouds + stars), changed at chapter boundaries so the film never looks the same for long; effects never cover a face; use the shloka card whenever a chant plays. Insert shots (hand, lamp, bird, weapon) carry the story more than talking faces. Test any new effect on 2 stills before using it in a film. Never copy another channel's characters, puppet designs, poses or music. Reference frames and notes: `channel/creative/maya-effects-reference-2026-11-15.md` section 3.
+

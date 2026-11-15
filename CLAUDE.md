@@ -53,3 +53,13 @@ Owner agreed the plan in `channel/pipeline/restructure-checkpoints-2026-11-12.md
 - Skills copied from github.com/yaxeen/storytelling-skills (MIT, credit in `.claude/skills/STORYTELLING-SKILLS-LICENSE`): `storytelling-hooks`, `long-form-youtube`, `titles-and-thumbnails`, `retention-audit`, `channel-formula`. Dropped as not useful: carousel-narratives, email-hooks, wireframe-writer, wireframe-reviewer.
 - Our rules built on them: `channel/agents/story-playbook.md` (scripting and storytelling), `channel/agents/visual-direction-playbook.md` (visual direction), `channel/agents/viral-style-guide.md` (hard checks). Scripter, script-auditor, visual-director and editor follow them; the soft style (`studio/src/soft/`) is final.
 - Packaging first: title + thumbnail pair is locked before the script. After a publish, run retention-audit with the Studio retention graph and update the channel formula.
+
+
+## Maya-style films (owner, 2026-11-15) — read before any new film or Short; wins over older lines
+Owner agreed the plan in `channel/creative/maya-effects-reference-2026-11-15.md` (target: Maya Effects' Kakbhushundi video). Hard rules: `channel/PRINCIPLES.md` rules 28 to 34. In short:
+- **Film opens with a real chant** (a person or a licensed recording; never fake it with TTS; ask the owner if none), then a mid-action hook; **every chapter ends with the question the next chapter answers** (handoff lines listed in the script); `story-playbook.md` section 12.
+- **Voice: Gemini Knox only**, dramatic for peaks and calm for quiet/viewer lines; no Cruz. **Shorts under 100 s**, 9:16.
+- **Look: soft style stays, plus the opt-in effects layer** (`studio/src/soft/Fx.tsx`, `ShlokaCard.tsx`, `FX-README.md`): glow, stars, paper clouds, embers, vignette, keyword highlight, shloka card with word-gloss; vary per chapter (`visual-direction-playbook.md` section 10). Never copy another channel's characters, puppets or music.
+- **The main chat writes epic film scripts** (not the scripter, which stays for Shorts) and the script-auditor reads them cold. **Next film: Vibhishana** (promised in the Indrajit outro, `ideas/epic-stories.md` R13), run `retention-audit` on the Indrajit film first (a one-time task writes `stats/retention-audit-indrajit-2026-11-16.md` on 16 Nov).
+- State of work on 2026-11-15: Indrajit film live (YouTube + Facebook); its 3 Shorts are scheduled on YouTube and Facebook (16, 18, 20 Nov 19:00 IST) and Instagram has 3 auto-post tasks; plan in `channel/pipeline/publish-schedule-indrajit-2026-11-15.md`; checkpoint `channel/pipeline/checkpoint-2026-11-14-indrajit-shorts.md`.
+

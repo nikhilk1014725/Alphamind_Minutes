@@ -5,6 +5,23 @@ This file did not exist before 2026-10-31. The owner asked for the one place whe
 Status words: **Decided** (owner said yes) / **Proposed** (needs the owner's yes) / **In test** / **Dropped**.
 Newest entry first. A decision that changes a hard rule is also added to `PRINCIPLES.md`, `tools/audit.py` and `agents/auditor.md` the same day (PRINCIPLES rule 9).
 
+
+---
+
+## 2026-11-15: Maya-style films (owner: "yeh waale plan se mai sehmat hun ... project level pr changes kr do")
+
+**Source:** the owner showed Maya Effects' video (https://www.youtube.com/watch?v=pGHePoI1TQ8) and the Indrajit film's weak first-day numbers (48 views, average view 0:49 of 11:33, CTR 1.0%). Study and gap table: `creative/maya-effects-reference-2026-11-15.md`.
+
+| # | Decision | Status |
+|---|---|---|
+| D50 | Every film opens with a real chant, then a mid-action hook (PRINCIPLES 29) | Decided (owner) |
+| D51 | Chapters are a ladder: each ends with the question the next answers (30) | Decided |
+| D52 | Voice = Gemini Knox only, dramatic + calm; chant is the third layer (31) | Decided |
+| D53 | Soft look stays; opt-in effects layer and shloka card; vary per chapter (32) | Decided (build started 2026-11-15) |
+| D54 | Main chat writes epic film scripts; scripter for Shorts (33) | Decided |
+| D55 | Shorts under 100 s (28). Next film: Vibhishana as the pilot (34) | Decided |
+| D56 | Who provides the chant (owner, a chanter, or a licensed recording) | Needs a decision |
+
 ---
 
 ## 2026-10-31: Frame 0 shows the premise; listed pops (owner: "Fix these! and then put these in the decisions")

@@ -92,3 +92,14 @@ No gap the film does not pay (clickbait kills retention and trust). Where tradit
 - [ ] Mirror lines placed after the beat that proves them (viral guide 7.2)
 - [ ] Voice styles and breath gaps marked
 - [ ] Honest source aside present, no unverified quote
+
+## 12. Maya-style structure (owner, 2026-11-15; PRINCIPLES 28 to 34) wins over older film-skeleton lines
+Study: `channel/creative/maya-effects-reference-2026-11-15.md`.
+- **Cold open = chant, then mid-action.** Line 1 is the chant (a real recording; the shloka's English gloss appears on screen later in the story, so the opening verse is also a plant). Then the most dramatic moment of the story as an action, not a summary; then a teaser of 3 concrete surprises; then the promise; then the first bridge question. No greeting, no "today we will".
+- **Chapter ladder.** For every chapter write a `handoff` line: the question or problem that the NEXT chapter answers. Chapter N+1 opens by answering it. List them in a table under the open-loop tracker. The script-auditor fails a film with a chapter that has no handoff.
+- **Repeating beats:** when the film has several parallel parts (worlds, sons, vows), give each the same shape (how it began, one surprise that differs), so viewers can follow without effort.
+- **Numbers as punches** and **one myth-busting line** per 3 minutes, with the source named.
+- **Calm narrator with lifts.** Mark in the script which lines are Knox dramatic (peaks: curse, roar, reveal) and which are Knox calm (quiet, viewer-directed). Mark where a chant plays (emotional peaks, over music).
+- **Payoff rhymes with the opening** (answer the opening question; close on the same image or sound).
+- **Description:** hook (Hindi + English), summary, "Verses chanted in the film" with exact references, named sources, one viewer question, chapters named as story beats.
+

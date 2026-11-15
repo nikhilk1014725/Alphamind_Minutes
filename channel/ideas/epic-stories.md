@@ -32,7 +32,7 @@ Goal: cover every old epic story we can tell well. The lane is the Ramayana, the
 | R10 | Kishkindha | Hanuman meets Ram; the search for Sita begins | not started | 1 video | |
 | R11 | Sundara | Hanuman's leap across the sea | not started | 1 video | |
 | R12 | Sundara | Hanuman in Ashok Vatika; Lanka burns | not started | 1 video | |
-| R13 | Yuddha | Vibhishan joins Ram; the bridge (setu) | PROMISED, not started | 1 video | NEXT FILM. The Indrajit film (published 2026-11-14) ends on the public promise "Why did Vibhishana leave his own brother? In the next story." (lines 14.15, 14.16). Make this film next, with the film angle: the one who spoke the truth and left. |
+| R13 | Yuddha | Vibhishan joins Ram; the bridge (setu) | PROMISED, PILOT of the Maya-style format (PRINCIPLES 28 to 34), not started | 1 video | NEXT FILM. The Indrajit film (published 2026-11-14) ends on the public promise "Why did Vibhishana leave his own brother? In the next story." (lines 14.15, 14.16). Make this film next, with the film angle: the one who spoke the truth and left. |
 | R14 | Yuddha | Lakshman's injury; the Sanjeevani mountain | not started | 1 video | |
 | R15 | Yuddha | Ravan's end | not started | 1 video | |
 | R16 | Yuddha | Sita's fire test (agni pariksha) | in build | 1 video | queued as 30-sita-agni-pariksha (owner approved 2026-11-03) |
