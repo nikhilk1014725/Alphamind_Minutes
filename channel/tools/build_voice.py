@@ -260,7 +260,7 @@ def gemini_groups(spec, lines, out, tmp, default_voice, default_style):
                 lj.write_text(json.dumps([l["say"] for l in sub], ensure_ascii=False))
                 subprocess.run([sys.executable, str(ROOT / "tools" / "align_cuts.py"), str(wavf), str(lj), str(cutsf)], check=True)
             os.environ["SPLIT_CUTS"] = str(cutsf)
-        s, r = gemini_tries(spec, sub, v, styles.get(v, default_style), out, d, tag=f"_{v}")
+        s, r = gemini_tries(spec, sub, v.split("~")[0], styles.get(v, default_style), out, d, tag=f"_{v}")   # "en-us-knox~calm" = Knox, second style (owner 2026-11-15)
         for i, p in zip(idxs, s):
             segs[i] = p
         rep_all[v] = r

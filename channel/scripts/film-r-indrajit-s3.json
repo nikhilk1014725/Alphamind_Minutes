@@ -6,8 +6,8 @@
  "music": "brand/music/cinematic.wav",
  "voice": {
   "engine": "gemini",
-  "name": "en-us-cruz",
-  "style": "Commanding with rich vocal modulation and dramatic pauses. A solemn epic narrator, speak in Hindi.",
+  "name": "en-us-knox",
+  "style": "Deep, grave and dramatic. A solemn epic narrator telling a story at night, speak in Hindi. Slow, with a hush on the dark moments, force on the roars and long dramatic pauses.",
   "fallback": "hi-IN-MadhurNeural"
  },
  "chapters": 1,
@@ -35,7 +35,7 @@
    "id": "03",
    "mood": "+0%",
    "pause_after": 0.35,
-   "gv": "en-us-knox"
+   "gv": "en-us-knox~calm"
   },
   {
    "say": "उसी चीज़ ने, अजेय योद्धा का सिर गिराया।",
@@ -188,7 +188,7 @@
    "id": "31",
    "mood": "+0%",
    "pause_after": 0.2,
-   "gv": "en-us-knox"
+   "gv": "en-us-knox~calm"
   },
   {
    "say": "जिसे देवता नहीं मार सके, एक बाण ने कैसे मार दिया?",
@@ -217,7 +217,7 @@
  ],
  "features": {},
  "gstyles": {
-  "en-us-cruz": "Commanding with rich vocal modulation and dramatic pauses. A solemn epic narrator telling a story at night, speak in Hindi. Slow, grave, with a hush on the dark moments and force on the roars.",
-  "en-us-knox": "Warm and neutral delivery with micro-pauses. Speak directly and softly to the listener, in Hindi, like a friend asking a quiet question."
+  "en-us-knox": "Deep, grave and dramatic. A solemn epic narrator telling a story at night, speak in Hindi. Slow, with a hush on the dark moments, force on the roars and long dramatic pauses.",
+  "en-us-knox~calm": "Warm and neutral delivery with micro-pauses. Speak directly and softly to the listener, in Hindi, like a friend asking a quiet question."
  }
 }
