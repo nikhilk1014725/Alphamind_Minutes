@@ -220,3 +220,87 @@ Titles and descriptions are filled as each video is built. Status lines say what
 - AI-use question: No (owner rule)
 - Thumbnail: thumbs/film-r-indrajit-v2.png 1280x720 (composition SoftThumb; overlay text: अधूरी आहुति)
 - Status: published 2026-11-14 on YouTube (Public, https://youtu.be/IE3d2c5_21A; thumbnail, 24 tags, Hindi language, English subtitles added; no playlist yet, channel has none) and posted on the Facebook Page (submitted, 'being processed', link not captured). Done at the owner's chat request of 2026-11-14.
+
+
+## 46 — Whose Side Would You Take? (Short 1)
+- File: ready/film-r-indrajit-s1.mp4 (from channel/out/shorts/film-r-indrajit-s1.mp4), 1080x1920, kind epicshort, voice Gemini Cruz (narration) + Knox (viewer lines), length 76 s, audit not run (visual check pending).
+- Title: Whose Side Would You Take? | बाप ग़लत हो, तो किसके साथ?
+- Title candidates: He Stood By a Wrong Father | ग़लत बाप के साथ खड़ा रहा; The Uncle Who Spoke Up | सच बोलने वाला चाचा
+- Description:
+  उसे पता था, बाप ग़लत है। फिर भी वह साथ खड़ा रहा। तुम होते, तो किसके साथ?
+  He knew his father was wrong. Still, he stood by him. If you were him, whose side would you take?
+
+  वाल्मीकि रामायण (युद्धकांड) के अनुसार, विभीषण ने रावण को सीता लौटाने की सलाह दी और जब रावण नहीं माना, तो उसका साथ छोड़ दिया। इंद्रजीत ने अपने पिता का साथ नहीं छोड़ा। उत्तरकांड की बाद की कथा के अनुसार, उसे यह शर्त मिली थी कि आहुति पूरी होने से पहले उठा, तो मारा जाएगा।
+  In Valmiki's Ramayana (Yuddha Kanda), Vibhishana advised Ravana to return Sita and, when Ravana refused, left his side. Indrajit did not leave his father. In a later telling from the Uttara Kanda, his condition was that if he rose before the offering was finished, he would be killed.
+
+  Source: Valmiki Ramayana, Yuddha Kanda 6.9 to 6.10, 6.16 (Vibhishana leaves Ravana), 6.87 (Vibhishana to Indrajit). The fire boon and its condition are from the Uttara Kanda, a later layer. Script, narration and pictures are our own.
+
+  Film: He Knew His Father Was Wrong | उसे पता था, बाप ग़लत है https://youtu.be/IE3d2c5_21A
+
+  तुम्हारे घर में सच कौन बोलता है? / In your home, who speaks the truth?
+  #Ramayan #Indrajit #Vibhishana #IndianEpics #Shorts
+- Hashtags (YouTube): #Ramayan #Indrajit #Vibhishana #IndianEpics #Shorts
+- Hashtags (Instagram, Facebook): #reels #ramayan #hindi
+- Hidden tags: indrajit, meghnad, vibhishana, ramayan short, ramayan story in hindi, indrajit and ravan, family loyalty, इंद्रजीत, विभीषण, रामायण कथा
+- Captions: subs/film-r-indrajit-s1.en.srt (tools/make_srt.py)
+- Playlist: none yet (channel has no playlists)
+- Audience: No, it's not Made for Kids
+- AI-use question: No (owner rule)
+- Posted by: publisher on YouTube, Instagram, Facebook, one per slot over 1 to 3 days after the film, ONLY after the owner's yes (PRINCIPLES 24).
+- Status: built, rendered 2026-11-15, owner not yet approved. Not in ready/ yet. Not posted.
+
+
+## 47 — Hanuman Saw Sita Die. It Was a Lie (Short 2)
+- File: ready/film-r-indrajit-s2.mp4 (from channel/out/shorts/film-r-indrajit-s2.mp4), 1080x1920, kind epicshort, voice Gemini Cruz (narration) + Knox (viewer lines), length 99 s, audit not run (visual check pending).
+- Title: Hanuman Saw Sita Die. It Was a Lie | हनुमान ने सीता को मरते देखा, पर वह झूठ था
+- Title candidates: The Killing That Never Happened | वह क़त्ल हुआ ही नहीं; Why Indrajit Lied About Sita | सीता का झूठ किसलिए?
+- Description:
+  हनुमान के सामने, सीता को मार दिया गया। पर यह क़त्ल कुछ और छिपा रहा था।
+  Right before Hanuman's eyes, Sita was killed. But that killing was hiding something.
+
+  वाल्मीकि रामायण (युद्धकांड) के अनुसार, इंद्रजीत ने रथ पर सीता जैसी एक माया रची और वानरों के सामने उसे मार दिया। ख़बर सुनकर राम गिर पड़े। तब विभीषण ने बताया कि यह माया थी, और इंद्रजीत निकुंभिला में आहुति देने गया है। आग का वरदान उत्तरकांड की बाद की कथा से है।
+  In Valmiki's Ramayana (Yuddha Kanda), Indrajit made an illusion of Sita in his chariot and killed it before the monkeys. Hearing the news, Rama fell. Vibhishana then told them it was an illusion, and that Indrajit had gone to Nikumbhila to make his offering. The fire's boon is from a later telling in the Uttara Kanda.
+
+  Source: Valmiki Ramayana, Yuddha Kanda (Indrajit's illusion; Vibhishana's reveal and the offering at Nikumbhila, 6.84 to 6.85; numbering as at valmikiramayan.net). The fire's boon is from the Uttara Kanda, a later layer. Script, narration and pictures are our own.
+
+  Film: He Knew His Father Was Wrong | उसे पता था, बाप ग़लत है https://youtu.be/IE3d2c5_21A
+
+  सबसे बुरी ख़बर आए, तो आप जाँचेंगे या टूट जाएँगे? / If the worst news came to you, would you check it or break?
+  #Ramayan #Hanuman #Indrajit #IndianEpics #Shorts
+- Hashtags (YouTube): #Ramayan #Hanuman #Indrajit #IndianEpics #Shorts
+- Hashtags (Instagram, Facebook): #reels #ramayan #hindi
+- Hidden tags: indrajit, maya sita, hanuman sita, sita illusion, ramayan short, ramayan story in hindi, vibhishana secret, सीता की माया, हनुमान और इंद्रजीत, विभीषण
+- Captions: subs/film-r-indrajit-s2.en.srt (tools/make_srt.py)
+- Playlist: none yet (channel has no playlists)
+- Audience: No, it's not Made for Kids
+- AI-use question: No (owner rule)
+- Posted by: publisher on YouTube, Instagram, Facebook, one per slot over 1 to 3 days after the film, ONLY after the owner's yes (PRINCIPLES 24).
+- Status: built, rendered 2026-11-15, owner not yet approved. Not in ready/ yet. Not posted.
+
+
+## 48 — What Did Lakshman Put on the Arrow? (Short 3)
+- File: ready/film-r-indrajit-s3.mp4 (from channel/out/shorts/film-r-indrajit-s3.mp4), 1080x1920, kind epicshort, voice Gemini Knox only (dramatic narration + calm viewer lines), length 93 s, audit not run (visual check pending).
+- Title: What Did Lakshman Put on the Arrow? | लक्ष्मण ने बाण पर क्या रखा?
+- Title candidates: The Arrow That Killed the Unbeatable | अजेय को एक बाण ने मारा; Lakshman's Vow and Three Lines | लक्ष्मण का वचन, तीन पंक्तियाँ
+- Description:
+  लक्ष्मण ने बाण पर कुछ रखा। बल नहीं। हथियार नहीं। वह क्या था?
+  Lakshman placed something on the arrow. Not strength. Not a weapon. What was it?
+
+  वाल्मीकि रामायण (युद्धकांड) के अनुसार, इंद्रजीत से लड़ते हुए लक्ष्मण ने इंद्र का बाण चढ़ाया और कहा: अगर राम धर्मात्मा हैं, सत्य पर अटल हैं और बल में बेजोड़ हैं, तो रावण के इस बेटे को मार गिराओ। आग का वरदान उत्तरकांड की बाद की कथा से है।
+  In Valmiki's Ramayana (Yuddha Kanda), fighting Indrajit, Lakshman fitted the arrow of Indra and said: if Rama is righteous, firm in truth and matchless in strength, strike down Ravana's son. The fire's boon is from a later telling in the Uttara Kanda.
+
+  Source: Valmiki Ramayana, Yuddha Kanda (Lakshman and Indrajit; the offering at Nikumbhila, 6.84 to 6.85, 6.87; the prayer is 6.90.71 at valmikiramayan.net, numbering differs by edition). The fire's boon is from the Uttara Kanda, a later layer. Script, narration and pictures are our own.
+
+  Film: He Knew His Father Was Wrong | उसे पता था, बाप ग़लत है https://youtu.be/IE3d2c5_21A
+
+  आप अपने तीर पर क्या रखते? / What would you put on your arrow?
+  #Ramayan #Lakshman #Indrajit #IndianEpics #Shorts
+- Hashtags (YouTube): #Ramayan #Lakshman #Indrajit #IndianEpics #Shorts
+- Hashtags (Instagram, Facebook): #reels #ramayan #hindi
+- Hidden tags: lakshman, lakshman indrajit, meghnad vadh, lakshman vs meghnad, ramayan short, ramayan story in hindi, लक्ष्मण और मेघनाद, लक्ष्मण का बाण, इंद्रजीत, रामायण कथा
+- Captions: subs/film-r-indrajit-s3.en.srt (tools/make_srt.py)
+- Playlist: none yet (channel has no playlists)
+- Audience: No, it's not Made for Kids
+- AI-use question: No (owner rule)
+- Posted by: publisher on YouTube, Instagram, Facebook, one per slot over 1 to 3 days after the film, ONLY after the owner's yes (PRINCIPLES 24).
+- Status: built, rendered 2026-11-15, owner not yet approved. Not in ready/ yet. Not posted.
