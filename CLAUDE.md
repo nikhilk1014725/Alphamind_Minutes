@@ -56,7 +56,7 @@ Owner agreed the plan in `channel/pipeline/restructure-checkpoints-2026-11-12.md
 
 
 ## Maya-style films (owner, 2026-11-15) — read before any new film or Short; wins over older lines
-Owner agreed the plan in `channel/creative/maya-effects-reference-2026-11-15.md` (target: Maya Effects' Kakbhushundi video). Hard rules: `channel/PRINCIPLES.md` rules 28 to 34. In short:
+Owner agreed the plan in `channel/creative/maya-effects-reference-2026-11-15.md` (target: Maya Effects' Kakbhushundi video). Hard rules: `channel/PRINCIPLES.md` rules 28 to 35 (35 = scripts that work for young AND elder viewers, and backgrounds full of traditional design elements). In short:
 - **Film opens with a real chant** (a person or a licensed recording; never fake it with TTS; ask the owner if none), then a mid-action hook; **every chapter ends with the question the next chapter answers** (handoff lines listed in the script); `story-playbook.md` section 12.
 - **Voice: Gemini Knox only**, dramatic for peaks and calm for quiet/viewer lines; no Cruz. **Shorts under 100 s**, 9:16.
 - **Look: soft style stays, plus the opt-in effects layer** (`studio/src/soft/Fx.tsx`, `ShlokaCard.tsx`, `FX-README.md`): glow, stars, paper clouds, embers, vignette, keyword highlight, shloka card with word-gloss; vary per chapter (`visual-direction-playbook.md` section 10). Never copy another channel's characters, puppets or music.
