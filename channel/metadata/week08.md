@@ -247,7 +247,7 @@ Titles and descriptions are filled as each video is built. Status lines say what
 - Audience: No, it's not Made for Kids
 - AI-use question: No (owner rule)
 - Posted by: publisher on YouTube, Instagram, Facebook, one per slot over 1 to 3 days after the film, ONLY after the owner's yes (PRINCIPLES 24).
-- Status: built, rendered 2026-11-15, owner not yet approved. Not in ready/ yet. Not posted.
+- Status: scheduled 2026-11-15 (owner's chat request): YouTube Public 16 Nov 2026 19:00 IST, Facebook Page reel 16 Nov 2026 19:00 IST. Instagram NOT scheduled (web composer has no scheduling; owner decision pending). File in ready/. Not yet moved to uploaded/.
 
 
 ## 47 — Hanuman Saw Sita Die. It Was a Lie (Short 2)
@@ -275,7 +275,7 @@ Titles and descriptions are filled as each video is built. Status lines say what
 - Audience: No, it's not Made for Kids
 - AI-use question: No (owner rule)
 - Posted by: publisher on YouTube, Instagram, Facebook, one per slot over 1 to 3 days after the film, ONLY after the owner's yes (PRINCIPLES 24).
-- Status: built, rendered 2026-11-15, owner not yet approved. Not in ready/ yet. Not posted.
+- Status: scheduled 2026-11-15 (owner's chat request): YouTube Public 18 Nov 2026 19:00 IST, Facebook Page reel 18 Nov 2026 19:00 IST. Instagram NOT scheduled (web composer has no scheduling; owner decision pending). File in ready/. Not yet moved to uploaded/.
 
 
 ## 48 — What Did Lakshman Put on the Arrow? (Short 3)
@@ -303,4 +303,4 @@ Titles and descriptions are filled as each video is built. Status lines say what
 - Audience: No, it's not Made for Kids
 - AI-use question: No (owner rule)
 - Posted by: publisher on YouTube, Instagram, Facebook, one per slot over 1 to 3 days after the film, ONLY after the owner's yes (PRINCIPLES 24).
-- Status: built, rendered 2026-11-15, owner not yet approved. Not in ready/ yet. Not posted.
+- Status: scheduled 2026-11-15 (owner's chat request): YouTube Public 20 Nov 2026 19:00 IST, Facebook Page reel 20 Nov 2026 19:00 IST. Instagram NOT scheduled (web composer has no scheduling; owner decision pending). File in ready/. Not yet moved to uploaded/.
