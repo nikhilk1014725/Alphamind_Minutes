@@ -17,7 +17,7 @@
    "hi": "आसमान में रुके पाँच"
   },
   {
-   "t": "0:53",
+   "t": "1:08",
    "en": "The Sentence He Said Five Times",
    "hi": "वो वाक्य जो पाँच बार कहा"
   },
@@ -27,59 +27,59 @@
    "hi": "भोर में उसके पास संकेत थे"
   },
   {
-   "t": "2:38",
+   "t": "2:37",
    "en": "The Answer That Broke the House",
    "hi": "वो जवाब जिसने घर तोड़ा"
   },
   {
-   "t": "3:26",
+   "t": "3:28",
    "en": "Spy or Brother?",
    "hi": "दुश्मन का भाई या अपना?"
   },
   {
-   "t": "3:56",
+   "t": "4:06",
    "en": "Four Doubted, One Did Not",
    "hi": "चार ने शक किया, एक ने नहीं"
   },
   {
-   "t": "4:40",
+   "t": "5:01",
    "en": "Even If Ravana Came",
    "hi": "रावण भी आता, तो?"
   },
   {
-   "t": "6:17",
+   "t": "6:20",
    "en": "The Secret He Gave Away",
    "hi": "जो भेद उसने खोल दिया"
   },
   {
-   "t": "7:20",
+   "t": "7:23",
    "en": "The Uncle Facing the Fire",
    "hi": "आग के सामने चाचा"
   },
   {
-   "t": "8:14",
+   "t": "8:33",
    "en": "The Day He Feared",
    "hi": "जिस दिन का डर था"
   },
   {
-   "t": "8:26",
+   "t": "8:57",
    "en": "Why Do You Lie in the Dust?",
    "hi": "भैया, आप धूल में क्यों?"
   },
   {
-   "t": "9:02",
+   "t": "9:37",
    "en": "The Killer Who Called Him His Own",
    "hi": "जिसने मारा, उसी ने अपना कहा"
   },
   {
-   "t": "9:48",
+   "t": "10:37",
    "en": "Who Is the Traitor?",
    "hi": "ग़द्दार कौन?"
   }
  ],
  "lines": [
   {
-   "say": "सकृदेव प्रपन्नाय तवास्मीति च याचते।",
+   "say": "सकृदेव प्रपन्नाय तवास्मीति च याचते। अभयं सर्वभूतेभ्यो ददाम्येतद्व्रतं मम॥",
    "cap": "Valmiki Ramayana, Yuddha Kanda 6.18.33",
    "scene": "ch01",
    "id": "01.00a",
@@ -515,8 +515,8 @@
    "pause_after": 0.4
   },
   {
-   "say": "और इस बार रावण ने उसे सबके सामने ठुकरा दिया।",
-   "cap": "And this time Ravana turned him away in front of everyone.",
+   "say": "और इस बार रावण का जवाब ज़हर था।",
+   "cap": "And this time Ravana’s answer was poison.",
    "scene": "ch03",
    "id": "03.10",
    "mood": "+0%",
@@ -1054,7 +1054,7 @@
    "pause_after": 0.4
   },
   {
-   "say": "बोला: मैंने लंका छोड़ी। मित्र छोड़े। धन छोड़ा। मेरा जीवन आपका है।",
+   "say": "बोला: मैंने लंका छोड़ी। मित्र छोड़े। धन छोड़ा।",
    "cap": "‘I left Lanka, my friends, my wealth. My life is yours.’",
    "scene": "ch07",
    "id": "07.11",
@@ -1110,16 +1110,16 @@
    "pause_after": 1.2
   },
   {
-   "say": "इस सवाल का जवाब अगली ही रात ने दिया।",
-   "cap": "The very next night answered that question.",
+   "say": "अगर पिछली कहानी देखी है,",
+   "cap": "If you saw the last story,",
    "scene": "ch08",
    "id": "08.01.1",
    "mood": "+0%",
    "pause_after": 0.25
   },
   {
-   "say": "उस रात की याद दिलाता हूँ।",
-   "cap": "Let me remind you of that night.",
+   "say": "तो अगली रात तुम्हें याद होगी।",
+   "cap": "you will remember the night that came next.",
    "scene": "ch08",
    "id": "08.01.2",
    "mood": "+0%",
@@ -1525,6 +1525,22 @@
    "gv": "en-us-knox~dramatic"
   },
   {
+   "say": "कई कथाओं में विभीषण ने बाण से पहले नाभि का अमृत बताया।",
+   "cap": "Many tellings say Vibhishana named the nectar in Ravana’s navel.",
+   "scene": "ch10",
+   "id": "10.03",
+   "mood": "+0%",
+   "pause_after": 0.4
+  },
+  {
+   "say": "वाल्मीकि के पाठ में ये बात नहीं मिलती।",
+   "cap": "Valmiki’s text does not have this.",
+   "scene": "ch10",
+   "id": "10.04",
+   "mood": "+0%",
+   "pause_after": 0.7
+  },
+  {
    "say": "वो भाई के पास पहुँचा।",
    "cap": "He walked up to his brother.",
    "scene": "ch10",
@@ -1550,7 +1566,7 @@
   },
   {
    "say": "भैया, आप तो ऊँचे पलंग पर सोते थे।",
-   "cap": "‘Brother, you used to sleep on a high royal bed.",
+   "cap": "‘Brother, you deserved a royal bed.",
    "scene": "ch11",
    "id": "11.02.1",
    "mood": "+0%",
@@ -1589,8 +1605,8 @@
    "pause_after": 0.25
   },
   {
-   "say": "सब रावण ने खो दिए।",
-   "cap": "Ravana lost them all.",
+   "say": "सबने सलाह ठुकराई।",
+   "cap": "all ignored good advice.",
    "scene": "ch11",
    "id": "11.04.2",
    "mood": "+0%",
@@ -1613,7 +1629,7 @@
    "pause_after": 0.7
   },
   {
-   "say": "विभीषण ने गिनाया: दान। वेद का ज्ञान। यज्ञ की अग्नि।",
+   "say": "दान। वेद का ज्ञान। यज्ञ की अग्नि।",
    "cap": "He counted Ravana’s good: his gifts, his Vedic learning, his sacred fire.",
    "scene": "ch11",
    "id": "11.06",
