@@ -8,6 +8,8 @@ import {C} from './theme';
 import {RiverBack, Void} from './props';
 import {GroveBack, Smoke} from './props2';
 import {Puppet, idle, talk, POSES, Kind, Look} from './Puppet';
+import type {FxConfig} from '../soft/Fx';
+import type {ShlokaCfg} from '../soft/ShlokaCard';
 
 // Shot runner (SR asset): a film is a list of shots; each shot is a set + grade + puppets + camera path + optional extra props.
 // Times are in seconds from the start of the whole film (from the voice timeline); local time inside a shot is `t`.
@@ -33,6 +35,8 @@ export type ShotDef = {
   screen?: (c: ShotCtx) => React.ReactNode;    // screen-space HTML above everything (title card)
   extra?: (c: ShotCtx) => React.ReactNode;     // world-space props drawn above the puppets (tree, arrow, rings)
   overlay?: (c: ShotCtx) => React.ReactNode;   // world-space drawn above everything in the world (vision ring mask)
+  fx?: FxConfig;                               // soft style only, opt-in: glow, hanging stars, paper clouds, embers, vignette, grain, tone (soft/Fx.tsx)
+  shloka?: ShlokaCfg;                          // soft style only, opt-in: chanted-verse card with word glosses (soft/ShlokaCard.tsx)
 };
 
 const refPose = (p: PoseRef | undefined) => {

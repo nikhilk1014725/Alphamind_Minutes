@@ -8,6 +8,8 @@ import {talk} from '../stage/Puppet';
 import {SoftPuppet, Kind, PoseName, Mood} from './SoftPuppet';
 import {SoftArena, SoftHall, SoftGrove, SoftRiver, SoftVoid} from './SoftSets';
 import {SoftHome} from './SoftProps';
+import {FxStack} from './Fx';
+import {ShlokaCard, shlokaScale} from './ShlokaCard';
 
 // Soft-style shot view: same ShotDef data as the stage runner, drawn with the soft puppets and sets.
 const POSEMAP: Record<string, PoseName> = {stiff: 'rest', slap: 'fists', folded: 'fists', rest: 'rest', namaste: 'namaste', point: 'point', plead: 'plead', guard: 'guard', fists: 'fists', up: 'up', cheer: 'cheer', open: 'open', hug: 'hug', draw: 'draw', heart: 'heart'};
@@ -43,6 +45,18 @@ const SoftPuppetAt: React.FC<{p: PSpec; t: number; f: number; xs: Record<string,
   return <SoftPuppet kind={kind} x={x} y={y} s={(p.scale ?? 1) * 0.72} dir={dir} pose={pose} poseTo={poseTo} k={k} lean={lean} head={head} turn={turn * (dir === -1 ? -1 : 1)} mood={mood} open={open} talk={tk} f={f} rot={rot} sil={sil} seed={p.id.length + 1} tear={p.tear} sweat={p.sweat} look={(p.look ?? 0) + turn * 0.6} gaze={p.gaze} cloth={p.sc ?? (p.cloth && p.kind !== 'warrior' ? p.cloth : undefined)} skin={p.ss} />;
 };
 
+// Glow anchor in screen pixels: neck height of the visible puppet nearest the camera centre (the one the shot is about), kept inside the frame.
+// Undefined = frame centre.
+const glowAnchor = (shot: ShotDef, t: number, xs: Record<string, number>, cam: Cam, width: number, height: number) => {
+  const vis = shot.puppets.filter((p) => !p.vis || (t >= p.vis[0] && t <= p.vis[1]));
+  if (!vis.length) return undefined;
+  const p = vis.reduce((a, q) => (Math.abs(xs[q.id] - cam.x) < Math.abs(xs[a.id] - cam.x) ? q : a));
+  const wx = xs[p.id], wy = p.y - 520 * (p.scale ?? 1) * 0.72;
+  const vh = 1080 / cam.zoom, vw = (vh * width) / height;
+  const sx = ((wx - (cam.x - vw / 2)) / vw) * width, sy = ((wy - (cam.y - vh / 2)) / vh) * height;
+  return {x: Math.max(width * 0.15, Math.min(width * 0.85, sx)), y: Math.max(height * 0.25, Math.min(height * 0.7, sy))};
+};
+
 export const SoftShotView: React.FC<{shot: ShotDef; dur: number}> = ({shot, dur}) => {
   const f = useCurrentFrame();
   const {width, height, fps} = useVideoConfig();
@@ -59,11 +73,14 @@ export const SoftShotView: React.FC<{shot: ShotDef; dur: number}> = ({shot, dur}
   shot.puppets.forEach((q) => { xs[q.id] = q.x + (q.walk ? q.walk.dx * Math.max(0, Math.min(1, (t - q.walk.t0) / (q.walk.t1 - q.walk.t0))) : 0); });
   const ordered = [...shot.puppets].sort((a, b) => a.y - b.y);
   const nite = shot.nite ?? 0;
-  return (
-    <AbsoluteFill style={{background: '#14102a'}}>
+  const fxAnchor = shot.fx?.glow ? glowAnchor(shot, t, xs, cam, width, height) : undefined;
+  // The scene itself (set, puppets, grade, front effects). While a shloka card is shown it is scaled down and anchored at the bottom so the top band is clean.
+  const scene = (
+    <>
       <AbsoluteFill style={{filter: shot.filter?.(ctx)}}>
       <World width={width} height={height} cam={cam}>
         {shot.set === 'akh' ? <SoftArena g={g} f={f} nite={nite} /> : shot.set === 'sab' ? <SoftHall f={f} dim={Math.min(1, 0.25 + nite * 0.55)} /> : shot.set === 'riv' ? <SoftRiver f={f} dawn={shot.dawn ?? 0} /> : shot.set === 'grv' ? <SoftGrove f={f} light={shot.altar ?? 0.5} /> : shot.set === 'home' ? <SoftHome f={f} /> : <SoftVoid f={f} />}
+        {shot.fx ? <FxStack fx={shot.fx} layer="back" anchor={fxAnchor} /> : null}
         {shot.back?.(ctx)}
         {ordered.map((p) => <SoftPuppetAt key={p.id} p={p} t={t} f={f} xs={xs} roar={(shot.shake ?? 0) >= 4} />)}
         {shot.extra?.(ctx)}
@@ -72,7 +89,15 @@ export const SoftShotView: React.FC<{shot: ShotDef; dur: number}> = ({shot, dur}
       </World>
       </AbsoluteFill>
       {nite ? <AbsoluteFill style={{background: `radial-gradient(ellipse at 50% 55%, rgba(20,16,50,${0.05 * Math.min(1.5, nite)}) 0%, rgba(10,8,30,${0.38 * Math.min(1.5, nite)}) 100%)`}} /> : null}
+      {shot.fx ? <FxStack fx={shot.fx} layer="front" /> : null}
+    </>
+  );
+  const mask = 'linear-gradient(to bottom, transparent 0, #000 6%), linear-gradient(to right, transparent 0, #000 4%, #000 96%, transparent 100%)';
+  return (
+    <AbsoluteFill style={{background: '#14102a'}}>
+      {shot.shloka ? <AbsoluteFill style={{transform: `scale(${shlokaScale(width, height)})`, transformOrigin: '50% 100%', maskImage: mask, WebkitMaskImage: mask, maskComposite: 'intersect', WebkitMaskComposite: 'source-in'}}>{scene}</AbsoluteFill> : scene}
       {shot.screen?.(ctx)}
+      {shot.shloka ? <ShlokaCard cfg={shot.shloka} t={t} T={T} /> : null}
     </AbsoluteFill>
   );
 };

@@ -21,12 +21,22 @@ export const SCENES: Record<string, React.FC<{format: 'film' | 'short'}>> = {
   pilot: StagePilot,
 };
 
-const Subtitle: React.FC<{text: string; format: 'film' | 'short'; soft?: boolean}> = ({text, format, soft}) => (
+// Optional keyword highlight (owner, 2026-11-15): a line in timeline.json may carry `hl: ["word", "two words"]`; those words are drawn teal.
+// No `hl` = the subtitle is drawn exactly as before. Matching ignores case and only matches whole words.
+const HL_TEAL = '#5fe0d0';
+const escRe = (x: string) => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const withHighlight = (text: string, hl?: string[]): React.ReactNode => {
+  const list = (hl ?? []).map((x) => x.trim()).filter(Boolean).sort((a, b) => b.length - a.length);
+  if (!list.length) return text;
+  const re = new RegExp(`(?<![\\p{L}\\p{N}])(${list.map(escRe).join('|')})(?![\\p{L}\\p{N}])`, 'giu');
+  return text.split(re).map((part, i) => (i % 2 ? <span key={i} style={{color: HL_TEAL}}>{part}</span> : part));
+};
+export const Subtitle: React.FC<{text: string; format: 'film' | 'short'; soft?: boolean; hl?: string[]}> = ({text, format, soft, hl}) => (
   <div style={{position: 'absolute', left: '8%', right: '8%', bottom: format === 'film' ? 54 : 260, textAlign: 'center'}}>
     <span style={{
       font: `600 ${format === 'film' ? 38 : 46}px/1.25 Georgia, serif`, color: soft ? '#fff' : C.goldPale, background: soft ? 'rgba(40,20,60,0.42)' : 'rgba(13,7,16,0.62)',
       padding: soft ? '8px 24px' : '6px 18px', borderRadius: soft ? 20 : 10, border: soft ? 'none' : `2px solid ${C.goldDeep}`,
-    }}>{text}</span>
+    }}>{withHighlight(text, hl)}</span>
   </div>
 );
 
@@ -61,7 +71,7 @@ export const FilmVideo: React.FC<FilmProps> = ({id, format, timeline, mute}) => 
         {film.soft ? <SoftShotTrack shots={shots} duration={timeline.duration} /> : <ShotTrack shots={shots} duration={timeline.duration} fallback={<StagePilot format={format} />} />}
         {film.soft ? <AbsoluteFill style={{background: '#14102a', opacity: 1 - (film.short ? Math.max(0, Math.min(1, (timeline.duration - t) / 0.5)) : curtainOpen(t, chapters, timeline.duration))}} /> : <ScreenOverlay width={width} height={height} curtains={format === 'film'} open={curtainOpen(t, chapters, timeline.duration)} />}
         {ch && !(id.startsWith('film-r-indrajit') && ch.n === 1) && <Plaque hi={ch.hi} en={ch.en} t={t - ch.start - 0.5} />}
-        {line && <Subtitle text={line.cap} format={format} soft={!!film.soft} />}
+        {line && <Subtitle text={line.cap} format={format} soft={!!film.soft} hl={(line as unknown as {hl?: string[]}).hl} />}
         {!mute && <Audio src={staticFile(`${id}/voice.wav`)} />}
       </AbsoluteFill>
     );
@@ -78,7 +88,7 @@ export const FilmVideo: React.FC<FilmProps> = ({id, format, timeline, mute}) => 
           </Sequence>
         );
       })}
-      {line && <Subtitle text={line.cap} format={format} />}
+      {line && <Subtitle text={line.cap} format={format} hl={(line as unknown as {hl?: string[]}).hl} />}
       {!mute && <Audio src={staticFile(`${id}/voice.wav`)} />}
     </AbsoluteFill>
   );
