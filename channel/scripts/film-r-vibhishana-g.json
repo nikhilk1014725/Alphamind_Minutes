@@ -27,52 +27,52 @@
    "hi": "भोर में उसके पास संकेत थे"
   },
   {
-   "t": "2:37",
+   "t": "2:39",
    "en": "The Answer That Broke the House",
    "hi": "वो जवाब जिसने घर तोड़ा"
   },
   {
-   "t": "3:28",
+   "t": "3:30",
    "en": "Spy or Brother?",
    "hi": "दुश्मन का भाई या अपना?"
   },
   {
-   "t": "4:06",
+   "t": "4:08",
    "en": "Four Doubted, One Did Not",
    "hi": "चार ने शक किया, एक ने नहीं"
   },
   {
-   "t": "5:01",
+   "t": "5:03",
    "en": "Even If Ravana Came",
    "hi": "रावण भी आता, तो?"
   },
   {
-   "t": "6:20",
+   "t": "6:22",
    "en": "The Secret He Gave Away",
    "hi": "जो भेद उसने खोल दिया"
   },
   {
-   "t": "7:23",
+   "t": "7:24",
    "en": "The Uncle Facing the Fire",
    "hi": "आग के सामने चाचा"
   },
   {
-   "t": "8:33",
+   "t": "8:34",
    "en": "The Day He Feared",
    "hi": "जिस दिन का डर था"
   },
   {
-   "t": "8:57",
+   "t": "8:58",
    "en": "Why Do You Lie in the Dust?",
    "hi": "भैया, आप धूल में क्यों?"
   },
   {
-   "t": "9:37",
+   "t": "9:40",
    "en": "The Killer Who Called Him His Own",
    "hi": "जिसने मारा, उसी ने अपना कहा"
   },
   {
-   "t": "10:37",
+   "t": "10:39",
    "en": "Who Is the Traitor?",
    "hi": "ग़द्दार कौन?"
   }
@@ -515,8 +515,8 @@
    "pause_after": 0.4
   },
   {
-   "say": "और इस बार रावण का जवाब ज़हर था।",
-   "cap": "And this time Ravana’s answer was poison.",
+   "say": "और इस बार रावण ने उसे सबके सामने ठुकरा दिया।",
+   "cap": "And this time Ravana turned him away in front of everyone.",
    "scene": "ch03",
    "id": "03.10",
    "mood": "+0%",
@@ -1055,7 +1055,7 @@
   },
   {
    "say": "बोला: मैंने लंका छोड़ी। मित्र छोड़े। धन छोड़ा।",
-   "cap": "‘I left Lanka, my friends, my wealth. My life is yours.’",
+   "cap": "‘I left Lanka, my friends, my wealth.’",
    "scene": "ch07",
    "id": "07.11",
    "mood": "+0%",
@@ -1110,16 +1110,16 @@
    "pause_after": 1.2
   },
   {
-   "say": "अगर पिछली कहानी देखी है,",
-   "cap": "If you saw the last story,",
+   "say": "इस सवाल का जवाब अगली ही रात ने दिया।",
+   "cap": "The very next night answered that question.",
    "scene": "ch08",
    "id": "08.01.1",
    "mood": "+0%",
    "pause_after": 0.25
   },
   {
-   "say": "तो अगली रात तुम्हें याद होगी।",
-   "cap": "you will remember the night that came next.",
+   "say": "उस रात की याद दिलाता हूँ।",
+   "cap": "Let me remind you of that night.",
    "scene": "ch08",
    "id": "08.01.2",
    "mood": "+0%",
@@ -1566,7 +1566,7 @@
   },
   {
    "say": "भैया, आप तो ऊँचे पलंग पर सोते थे।",
-   "cap": "‘Brother, you deserved a royal bed.",
+   "cap": "‘Brother, you used to sleep on a high royal bed.",
    "scene": "ch11",
    "id": "11.02.1",
    "mood": "+0%",
@@ -1605,8 +1605,8 @@
    "pause_after": 0.25
   },
   {
-   "say": "सबने सलाह ठुकराई।",
-   "cap": "all ignored good advice.",
+   "say": "सब रावण ने खो दिए।",
+   "cap": "Ravana lost them all.",
    "scene": "ch11",
    "id": "11.04.2",
    "mood": "+0%",
@@ -1629,7 +1629,7 @@
    "pause_after": 0.7
   },
   {
-   "say": "दान। वेद का ज्ञान। यज्ञ की अग्नि।",
+   "say": "विभीषण ने गिनाया: दान। वेद का ज्ञान। यज्ञ की अग्नि।",
    "cap": "He counted Ravana’s good: his gifts, his Vedic learning, his sacred fire.",
    "scene": "ch11",
    "id": "11.06",
