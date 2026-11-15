@@ -28,7 +28,7 @@ export type PSpec = {
 } & Look;
 export type ShotCtx = {t: number; f: number; T: number};
 export type ShotDef = {
-  id: string; t0: number; at?: string; empty?: boolean; set: 'akh' | 'sab' | 'riv' | 'void' | 'grv' | 'home'; dawn?: number; altar?: number; nite?: number; g?: number | [number, number];
+  id: string; t0: number; at?: string; dt?: number; empty?: boolean; set: 'akh' | 'sab' | 'riv' | 'void' | 'grv' | 'home'; dawn?: number; altar?: number; nite?: number; g?: number | [number, number];
   puppets: PSpec[]; cam: [Cam, Cam]; ease?: 'slow' | 'whip'; shake?: number;
   noPole?: boolean; cheer?: number; filter?: (c: ShotCtx) => string;
   back?: (c: ShotCtx) => React.ReactNode;      // world-space drawn right after the set, behind the puppets (gate, altar)

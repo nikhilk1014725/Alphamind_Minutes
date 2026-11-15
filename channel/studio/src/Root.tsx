@@ -15,6 +15,9 @@ import {SoftScene} from './soft/SoftScene';
 import {RigTest} from './soft/RigTest';
 import {SoftThumb} from './soft/Thumb';
 import {FxTest} from './soft/FxTest';
+import {VibCast} from './soft/VibCast';
+import {VibStill} from './stage/VibStill';
+import {VibSheet} from './stage/VibSheet';
 
 export const FPS = 30;
 
@@ -114,6 +117,22 @@ export const RemotionRoot: React.FC = () => (
   {/* Effects layer test frames (stills only; soft/Fx.tsx, soft/ShlokaCard.tsx). Not used by any film. */}
   <Composition id="FxTestFilm" component={FxTest} width={1920} height={1080} fps={FPS} durationInFrames={420} defaultProps={{what: 'fx' as const, format: 'film' as const, shot: 'S38', hl: ['quiet'] as string[]}} />
   <Composition id="FxTestShort" component={FxTest} width={1080} height={1920} fps={FPS} durationInFrames={420} defaultProps={{what: 'fx' as const, format: 'short' as const, shot: 'a12', hl: ['quiet'] as string[]}} />
+  {/* Vibhishana film: cast lineup sheets (stills only; frame = sheet). */}
+  <Composition id="VibCast" component={VibCast} width={1920} height={1080} fps={FPS} durationInFrames={3} />
+  <Composition id="VibStill" component={VibStill} width={1920} height={1080} fps={FPS} durationInFrames={1}
+    defaultProps={{shot: 'v01', pos: 0.4, sec: -1, dur: 0, sub: true, timeline: null as FilmTimeline | null}}
+    calculateMetadata={async ({props}) => {
+      const res = await fetch(staticFile('film-r-vibhishana-g/timeline.json'));
+      const timeline: FilmTimeline = await res.json();
+      return {props: {...props, timeline}};
+    }} />
+  <Composition id="VibSheet" component={VibSheet} width={1920} height={1080} fps={FPS} durationInFrames={30}
+    defaultProps={{ids: ['v01'] as string[], pos: 0.4, timeline: null as FilmTimeline | null}}
+    calculateMetadata={async ({props}) => {
+      const res = await fetch(staticFile('film-r-vibhishana-g/timeline.json'));
+      const timeline: FilmTimeline = await res.json();
+      return {props: {...props, timeline}};
+    }} />
   <Composition id="RigTest" component={RigTest} width={1920} height={1080} fps={FPS} durationInFrames={30} />
   <Composition id="SoftThumb" component={SoftThumb} width={1280} height={720} fps={FPS} durationInFrames={1} />
   <Composition id="SoftSample" component={SoftScene} width={1080} height={1920} fps={FPS} durationInFrames={300} />

@@ -9,6 +9,7 @@ import {INDRA_SHOTS, INDRA_TITLES} from './indrajit';
 import {SoftShotTrack} from '../soft/SoftShot';
 import {INDRA3_SHOTS, INDRA3_TITLES} from './indrajit3';
 import {SHORT1_SHOTS, SHORT2_SHOTS, SHORT3_SHOTS} from './indra3-shorts';
+import {VIB_SHOTS, VIB_TITLES} from './vibhishana';
 
 // EpicFilm: the long film (1920x1080) and its Shorts (1080x1920) from one timeline. Chapters pick a scene from SCENES;
 // small English subtitles are drawn at the bottom from each line's `cap`. Voice = public/<id>/voice.wav (Hindi narration).
@@ -50,6 +51,7 @@ const FILMS: Record<string, {shots: typeof KARNA_SHOTS; titles: {hi: string; en:
   'film-r-indrajit-s1': {shots: SHORT1_SHOTS, titles: SHORT_TITLES, soft: true, short: true},
   'film-r-indrajit-s2': {shots: SHORT2_SHOTS, titles: SHORT_TITLES, soft: true, short: true},
   'film-r-indrajit-s3': {shots: SHORT3_SHOTS, titles: SHORT_TITLES, soft: true, short: true},
+  'film-r-vibhishana-g': {shots: VIB_SHOTS, titles: VIB_TITLES, soft: true},
 };
 
 export const FilmVideo: React.FC<FilmProps> = ({id, format, timeline, mute}) => {
@@ -62,16 +64,21 @@ export const FilmVideo: React.FC<FilmProps> = ({id, format, timeline, mute}) => 
   if (film) {
     const startOf: Record<string, number> = {};
     timeline.lines.forEach((l) => { startOf[(l as unknown as {id: string}).id] = l.start; });
-    const shots = film.shots.map((s) => (s.at && startOf[s.at] !== undefined ? {...s, t0: s.at === (timeline.lines[0] as unknown as {id: string}).id ? 0 : startOf[s.at]} : s));
+    // `at` = line id, `dt` = seconds after that line starts (stages inside a line). The first line's shot starts at frame 0 so the opening picture shows at once.
+    const shots = film.shots.map((s) => (s.at && startOf[s.at] !== undefined ? {...s, t0: (s.at === (timeline.lines[0] as unknown as {id: string}).id ? 0 : startOf[s.at]) + (s.dt ?? 0)} : s));
     const lines = timeline.lines as unknown as {scene: string; start: number; end: number}[];
     const chapters = chaptersFrom(lines, timeline.duration, film.titles);
     const ch = chapters.find((c) => t >= c.start && t < c.end);
+    // Vibhishana film: frame 0 is the chant-opening picture (no fade-in from black), no chapter plaque on chapter 1, and no plaque or caption line while a shloka card owns the top band.
+    const vib = id.startsWith('film-r-vibhishana');
+    const onShloka = vib && !!shots.filter((x) => x.t0 <= t).sort((a, b) => b.t0 - a.t0)[0]?.shloka;
+    const dip = vib ? Math.max(0, Math.min(1, Math.min(...[...chapters.slice(1).map((c) => c.start), timeline.duration].map((b) => Math.abs(t - b))) / 0.5)) : curtainOpen(t, chapters, timeline.duration);
     return (
       <AbsoluteFill style={{background: '#0d0710'}}>
         {film.soft ? <SoftShotTrack shots={shots} duration={timeline.duration} /> : <ShotTrack shots={shots} duration={timeline.duration} fallback={<StagePilot format={format} />} />}
-        {film.soft ? <AbsoluteFill style={{background: '#14102a', opacity: 1 - (film.short ? Math.max(0, Math.min(1, (timeline.duration - t) / 0.5)) : curtainOpen(t, chapters, timeline.duration))}} /> : <ScreenOverlay width={width} height={height} curtains={format === 'film'} open={curtainOpen(t, chapters, timeline.duration)} />}
-        {ch && !(id.startsWith('film-r-indrajit') && ch.n === 1) && <Plaque hi={ch.hi} en={ch.en} t={t - ch.start - 0.5} />}
-        {line && <Subtitle text={line.cap} format={format} soft={!!film.soft} hl={(line as unknown as {hl?: string[]}).hl} />}
+        {film.soft ? <AbsoluteFill style={{background: '#14102a', opacity: 1 - (film.short ? Math.max(0, Math.min(1, (timeline.duration - t) / 0.5)) : dip)}} /> : <ScreenOverlay width={width} height={height} curtains={format === 'film'} open={curtainOpen(t, chapters, timeline.duration)} />}
+        {ch && !(id.startsWith('film-r-indrajit') && ch.n === 1) && !(vib && (ch.n === 1 || onShloka)) && <Plaque hi={ch.hi} en={ch.en} t={t - ch.start - 0.5} />}
+        {line && !(onShloka && (line as unknown as {chant?: boolean}).chant) && <Subtitle text={line.cap} format={format} soft={!!film.soft} hl={(line as unknown as {hl?: string[]}).hl} />}
         {!mute && <Audio src={staticFile(`${id}/voice.wav`)} />}
       </AbsoluteFill>
     );

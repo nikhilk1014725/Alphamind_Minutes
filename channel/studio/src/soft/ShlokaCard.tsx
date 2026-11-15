@@ -88,9 +88,9 @@ export const ShlokaCard: React.FC<{cfg: ShlokaCfg; t: number; T: number}> = ({cf
         </div>
       </div>
       {/* English meaning: a subtitle line at the bottom (same place and look as the film subtitle; bottom 260 px stays clear on a Short) */}
-      <div style={{position: 'absolute', left: '8%', right: '8%', bottom: short ? 260 : 54, textAlign: 'center'}}>
+      {cfg.meaning ? <div style={{position: 'absolute', left: '8%', right: '8%', bottom: short ? 260 : 54, textAlign: 'center'}}>
         <span style={{font: `600 ${short ? 42 : 38}px/1.25 Georgia, serif`, color: '#fff', background: 'rgba(40,20,60,0.42)', padding: '8px 24px', borderRadius: 20}}>{cfg.meaning}</span>
-      </div>
+      </div> : null}
     </AbsoluteFill>
   );
 };
