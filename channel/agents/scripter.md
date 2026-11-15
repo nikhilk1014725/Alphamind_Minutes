@@ -37,6 +37,15 @@ Two Gemini Knox styles only (PRINCIPLES 31): D (dramatic, peaks) and C (calm, de
 ## Deliverables
 `channel/scripts/drafts/<id>/draft.md` (film) with sections: 1 viewer + theme, 2 packaging, 3 cold open, 4 chapter ladder table, 5 sag re-hook, 6 line table, 7 mirror lines, 8 loop tracker, 9 emotion curve, 10 voice/chant map, 11 checklists (story-playbook section 11 and the long-form retention checklist, each item pass or fail), 12 source notes and verses (references, "later layer" flags), 13 **picture brief for the visual director** (the persistent object or image, the chapter looks from the effects layer in `visual-direction-playbook.md` section 10, the sag-point shot idea, 5 to 8 mirror shots, insert list), **Decisions** (2 to 4 pick-one options each, free-text slot). Shorts go in `shorts.md` the same way. A script JSON is made later from the line table (`say`, `cap`, `scene`, `id`, `pause_after`, `gv` for C lines).
 
+## Two audiences, one script (owner, 2026-11-15: "younger audience aur elder audience dono ko bahut pasand aaye")
+The viewer is a 20 to 30 year old who scrolls AND a parent or grandparent who knows the story and the verses. Write so both stay:
+- **Young door (the first 90 s and every chapter start):** a stake or question that is theirs (family table, a choice, fear, loyalty, a message on the phone), short lines, a number or surprise, a modern mirror line (voice C). No lecture, no slang that dates; plain Hindi they would say aloud.
+- **Elder door (inside every chapter):** reverence and accuracy. Real shloka or chaupai with its reference, the name of the text and kaand, the proper epithets (Shri Ram, Mata Sita), the tradition's own telling before any twist, "later layer" marked honestly. Never mock a character or a belief; opinions are marked ("हमारी नज़र में"). A grandparent should nod ("haan, ye to hamari katha hai") at least once per chapter.
+- **Two layers per chapter:** the surface (what happened, as a gripping scene) and the depth (what it means: dharma, a choice, a cost). Surface first, depth one line later; the depth line is what the young viewer shares and the elder viewer respects.
+- **Tradition on screen:** the picture brief names the traditional elements the chapter lives in (arches, lamps, torans, rangoli, carved pillars, bells, incense) so the visual director fills the background with them (PRINCIPLES 32; `visual-direction-playbook.md` section 10).
+- **Tone:** warm storyteller, not a debater and not a preacher; humour only gentle; no hype words, no clickbait lies; the title promises exactly what the film delivers.
+- **Test before you stop:** read the first 90 s as a 22-year-old (would I stay?) and as a 65-year-old (is anything wrong, disrespectful or sloppy?). Fix both.
+
 ## Quality bar (self-check before you stop; fail any item = fix it)
 - A stranger reading the first 90 seconds knows what the story is, why it matters to them, and what the next question is.
 - Every chapter has a handoff and the next chapter answers it.
