@@ -4,7 +4,7 @@ Status words: `draft` (made, owner has not said yes) / `approved (owner, date)` 
 
 | Name | Kind | Status | Code (file : name) | Still(s) | Used in |
 |---|---|---|---|---|---|
-| Rama | human, rig kind `ram` | in use (plain soft look); ornate preset = draft | soft/SoftPuppet.tsx : `ram`; soft/Ornate.tsx preset | out/vib-stills/characters.png, out/vib-stills/ornate-cast-1.png | Indrajit film, Vibhishana film (planned) |
+| Rama | human, rig kind `ram` | in use (plain soft look); ornate preset = draft (owner has seen it, no yes yet) | soft/SoftPuppet.tsx : `ram`; soft/Ornate.tsx preset | out/vib-stills/characters.png, out/vib-stills/ornate-cast-1.png | Indrajit film, Vibhishana film (planned) |
 | Lakshmana | human, `laks` | in use; ornate = draft | SoftPuppet.tsx : `laks` | out/vib-stills/characters.png | Indrajit film, Indrajit Shorts |
 | Sita | human, `sita` | in use | SoftPuppet.tsx : `sita` | stage stills of the Indrajit film | Indrajit film |
 | Indra | human, `indra` | in use | SoftPuppet.tsx : `indra` | | Indrajit film |
