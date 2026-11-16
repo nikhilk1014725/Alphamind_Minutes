@@ -27,7 +27,7 @@ Source: the Maya Effects Kakbhushundi video (credits, transcript and 4 frames on
 | 1 | Sugriva, Angada, Jambavan, counsellors (distinct faces) | Vibhishana film (vanara court), Sundara and Yuddha films | vanara anatomy first (Vanara job) |
 | 1 | Shiva (cobra on neck, trident, matted hair, crescent, Nandi bull, lingam) | Maya has it; Puranas lane | new god preset + Nandi + lingam prop |
 | 1 | Narada (veena, rishi), Valmiki, generic rishi/guru/Brahmin, Lomasha | many Ramayan stories need sages | rishi presets (beard, jata, rudraksha, veena) |
-| 2 | Ravana with ten heads, Kumbhakarna, Mandodari, Surpanakha, Maricha and the golden deer | next film: Ravana's end; Aranya Kanda | ten-head crown rig, giant scale, queen preset, deer creature |
+| 2 (prompt 02 ready) | Ravana with ten heads (ref refs/maya-ravana-ten-heads.png), Kumbhakarna, Mandodari, Surpanakha, Maricha and the golden deer | next film: Ravana's end; Aranya Kanda | ten-head crown rig, giant scale, queen preset, deer creature |
 | 2 | Baby Rama and children, Kausalya, Dasharatha, Kaikeyi, Bharata | Bala and Ayodhya Kanda | child proportions, royal women/king presets |
 | 2 | Vishnu (four arms), Lakshmi, Hiranyakashipu and Narasimha, Durga | Puranas lane, Maya's Narasimha | multi-arm rig, lion-man creature |
 | 2 | Garuda, Jatayu, Sampati, Crow (Kakbhushundi), swans | creature pass | see Garuda/Crow jobs |
@@ -35,3 +35,4 @@ Source: the Maya Effects Kakbhushundi video (credits, transcript and 4 frames on
 | 3 | Mahabharat: Karna (old pilot look needs the soft/ornate redo), Arjuna, Krishna, Bhishma, Draupadi, Drona, Duryodhana, Yudhishthira | Mahabharat films | presets on the soft rig |
 | 3 | Poet-saints and historical figures (Tulsidas, Kamban), Thai Nang Yai style figures | only if a film needs them | presets |
 Also not good enough yet: our sets (plain ground), vehicles (chariots, Pushpak, Indra's chariot), temples (lingam shrine), banyan and trees, sea and rivers, fire and altar, weapons (bows, maces, Brahmastra arrow), armour, and crowd scenes at scale.
+Prompt queue and ready-to-paste prompts: `channel/characters/prompts/` (`QUEUE.md`). References for Pushpak vimana, the golden deer and Surpanakha are saved in `channel/characters/refs/`.
