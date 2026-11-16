@@ -115,3 +115,11 @@ Presets (`ORN_PRESETS`): `vibhishana, rama, lakshmana, ravana, indrajit, hanuman
 Weapons (`mace`, `bow`) and the vanara tail get decoration too when `orn` is on.
 Notes: the glow of one puppet is drawn over a neighbour that is drawn earlier (same y), keep `glowA` low in crowded shots or set `glow: null`. Pattern and clip ids are shared by colour, which is safe because identical ids always hold identical shapes.
 Test stills: `npx remotion still OrnCast ../out/vib-stills/ornate-cast-1.png --frame=0` (frames 0 to 2 = cast sheets, 3 = full body, 4 = a real shot through `SoftShotView` with `orn` on the specs). Results are in `channel/out/vib-stills/ornate-*.png`.
+
+## Garuda (creature, 2026-11-16, stills only)
+`soft/Garuda.tsx`: `<Garuda pose="fan" | "perch" | "front" x y size flip glow f />`. Origin = chest centre; about 780 px wide at `size` 1 in the fan pose.
+- `fan`: side view, wings raised and fanned; flap loop on by default (4 keys, 32 frames). `flap={false}` to freeze.
+- `perch`: side view, wings folded, sits on a branch; chest breathing (`f` drives it).
+- `front`: front view, wings spread.
+- `glow`: warm back-glow. `flip`: face left. Old Garuda (`stage/props2.tsx`) is untouched.
+- Test still composition: `npx remotion still GarudaTest ../out/garuda-test/garuda-fan.png --props='{"pose":"fan"}'` (small: `"size":0.32`). Stills live in `channel/out/garuda-test/` and `channel/characters/drafts/garuda/`.

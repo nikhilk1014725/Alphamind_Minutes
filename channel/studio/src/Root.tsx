@@ -17,6 +17,7 @@ import {SoftThumb} from './soft/Thumb';
 import {FxTest} from './soft/FxTest';
 import {VibCast} from './soft/VibCast';
 import {OrnCast} from './soft/OrnCast';
+import {GarudaTest} from './soft/GarudaTest';
 import {VibStill} from './stage/VibStill';
 import {VibSheet} from './stage/VibSheet';
 
@@ -121,6 +122,8 @@ export const RemotionRoot: React.FC = () => (
   {/* Vibhishana film: cast lineup sheets (stills only; frame = sheet). */}
   <Composition id="VibCast" component={VibCast} width={1920} height={1080} fps={FPS} durationInFrames={3} />
   <Composition id="OrnCast" component={OrnCast} width={1920} height={1080} fps={FPS} durationInFrames={5} />
+  {/* Garuda sample (stills only; soft/Garuda.tsx). Not used by any film. */}
+  <Composition id="GarudaTest" component={GarudaTest} width={1920} height={1080} fps={FPS} durationInFrames={1} defaultProps={{pose: 'fan' as const, glow: true}} />
   <Composition id="VibStill" component={VibStill} width={1920} height={1080} fps={FPS} durationInFrames={1}
     defaultProps={{shot: 'v01', pos: 0.4, sec: -1, dur: 0, sub: true, timeline: null as FilmTimeline | null}}
     calculateMetadata={async ({props}) => {
