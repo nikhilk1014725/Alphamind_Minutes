@@ -7,6 +7,7 @@ import {gradeAt} from './grade';
 import {C} from './theme';
 import {RiverBack, Void} from './props';
 import {GroveBack, Smoke} from './props2';
+import type {OrnSpec} from '../soft/Ornate';
 import {Puppet, idle, talk, POSES, Kind, Look} from './Puppet';
 import type {FxConfig} from '../soft/Fx';
 import type {ShlokaCfg} from '../soft/ShlokaCard';
@@ -25,6 +26,7 @@ export type PSpec = {
   sk?: string; sc?: string; ss?: string; gaze?: boolean; watch?: string | number; vis?: [number, number]; shut?: boolean;                 // id of another puppet this one looks at
   beats?: number[];               // local seconds: a nod + hand pulse (a reaction)
   width?: number; kavach?: boolean; bowPos?: 'hand' | 'shoulder' | 'none'; mace?: boolean; staff?: boolean; skin?: string; tail?: boolean;
+  orn?: OrnSpec;                  // soft style only, opt-in: ornate skin (soft/Ornate.tsx); absent = draws as before
 } & Look;
 export type ShotCtx = {t: number; f: number; T: number};
 export type ShotDef = {
@@ -45,7 +47,7 @@ const refPose = (p: PoseRef | undefined) => {
 };
 
 const PuppetAt: React.FC<{p: PSpec; t: number; f: number; xs: Record<string, number>}> = ({p, t, f, xs}) => {
-  const {id: _i, vis: _vi, shut: _sh, rot: _ro, tremor: _tr, watch: _wa, beats: _be, kind: _k, x: _x, y: _y, scale: _s, flip: _f, cloth: _c, cloth2: _c2, accent: _a, glow: _g, pose: _p, poseTo: _pt, poseWin: _pw, lean: _l, head: _h, talk: _t, walk: _w, sil: _si, seed: _sd, ...cast} = p;
+  const {id: _i, vis: _vi, shut: _sh, rot: _ro, tremor: _tr, watch: _wa, beats: _be, orn: _orn, kind: _k, x: _x, y: _y, scale: _s, flip: _f, cloth: _c, cloth2: _c2, accent: _a, glow: _g, pose: _p, poseTo: _pt, poseWin: _pw, lean: _l, head: _h, talk: _t, walk: _w, sil: _si, seed: _sd, ...cast} = p;
   const a = refPose(p.pose);
   let armL = a.armL, armR = a.armR, lean = a.lean + (p.lean ?? 0), head = a.head + (p.head ?? 0);
   if (p.poseTo && p.poseWin) {

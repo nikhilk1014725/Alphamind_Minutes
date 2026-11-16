@@ -1,4 +1,5 @@
 import React from 'react';
+import {OrnSpec, OrnPreset, resolveOrn, OrnBack, OrnTail, OrnLower, OrnTorso, OrnUpperArm, OrnForeArm, OrnMace, OrnBow, OrnHead} from './Ornate';
 
 // Soft-style puppet rig (final look, owner 2026-11-13). Round shapes, no outlines, one flat shadow side, closed-eye faces by default.
 // Origin = centre of the feet, up is negative. Arms and head are jointed; the hips piece keeps the body joined when it leans.
@@ -43,12 +44,13 @@ export const CAST: Record<Kind, Spec> = {
   jamb: {skin: '#7a6a5a', skinDk: '#5e5044', cloth: '#9a9aa0', clothDk: '#7a7a82', hem: SP.gold, sash: '#c9c4b8', vanar: true, beard: true, weapon: 'staff', scale: 0.9},
 };
 
-const Arm: React.FC<{x: number; side: 1 | -1; a: readonly [number, number]; skin: string; skinDk: string; band: string; chest?: boolean}> = ({x, side, a, skin, skinDk, band}) => (
+const Arm: React.FC<{x: number; side: 1 | -1; a: readonly [number, number]; skin: string; skinDk: string; band: string; chest?: boolean; o?: OrnPreset | null}> = ({x, side, a, skin, skinDk, band, o}) => (
   <g transform={`translate(${x} -540) rotate(${a[0] * side})`}>
     <path d="M-27 0 C-32 56 -27 106 -22 138 L22 138 C27 106 32 56 27 0 Z" fill={skin} />
     <path d="M7 0 C13 56 13 106 22 138 L22 138 C27 106 32 56 27 0 Z" fill={skinDk} opacity={0.45} />
     <circle cx={0} cy={4} r={31} fill={skin} /><path d="M10 -26 C26 -20 34 -4 30 14 C20 16 12 8 10 -26 Z" fill={skinDk} opacity={0.3} />
     <rect x={-29} y={52} width={58} height={15} rx={7.5} fill={band} />
+    {o && <OrnUpperArm o={o} />}
     <g transform={`translate(0 134) rotate(${-a[1] * side})`}>
       <path d="M-23 0 C-25 50 -21 96 -17 120 L17 120 C21 96 25 50 23 0 Z" fill={skin} />
       <path d="M5 0 C11 50 11 96 17 120 L17 120 C21 96 25 50 23 0 Z" fill={skinDk} opacity={0.45} />
@@ -57,6 +59,7 @@ const Arm: React.FC<{x: number; side: 1 | -1; a: readonly [number, number]; skin
       <ellipse cx={-17} cy={116} rx={8} ry={14} fill={skin} transform="rotate(24 -17 116)" />
       <path d="M-6 132 q0 14 6 20 M6 132 q0 14 -2 20" fill="none" stroke={skinDk} strokeWidth={3} strokeLinecap="round" opacity={0.6} />
       <rect x={-23} y={90} width={46} height={12} rx={6} fill={band} />
+      {o && <OrnForeArm o={o} />}
     </g>
   </g>
 );
@@ -120,8 +123,8 @@ const Face: React.FC<{mood: Mood; fx: number; hy: number; skin: string; skinDk: 
 };
 
 export const SoftPuppet: React.FC<{kind: Kind; x: number; y: number; s?: number; dir?: 1 | -1; pose?: PoseName | Partial<Pose>; poseTo?: PoseName; k?: number;
-  lean?: number; head?: number; turn?: number; mood?: Mood; open?: boolean; talk?: number; f?: number; rot?: number; sil?: boolean; seed?: number; tear?: boolean; sweat?: boolean; look?: number; gaze?: boolean; cloth?: string; skin?: string}> =
-({cloth: clothO, skin: skinO, kind, x, y, s = 1, dir = 1, pose = 'rest', poseTo, k = 0, lean = 0, head = 0, turn = 0, mood = 'calm', open = false, talk = 0, f = 0, rot = 0, sil, seed = 1, tear, sweat, look = 0, gaze}) => {
+  lean?: number; head?: number; turn?: number; mood?: Mood; open?: boolean; talk?: number; f?: number; rot?: number; sil?: boolean; seed?: number; tear?: boolean; sweat?: boolean; look?: number; gaze?: boolean; cloth?: string; skin?: string; orn?: OrnSpec}> =
+({orn, cloth: clothO, skin: skinO, kind, x, y, s = 1, dir = 1, pose = 'rest', poseTo, k = 0, lean = 0, head = 0, turn = 0, mood = 'calm', open = false, talk = 0, f = 0, rot = 0, sil, seed = 1, tear, sweat, look = 0, gaze}) => {
   const c0 = CAST[kind];
   const c = {...c0, ...(clothO ? {cloth: clothO, clothDk: clothO} : {}), ...(skinO ? {skin: skinO, skinDk: skinO} : {})};
   const base = typeof pose === 'string' ? POSE[pose] : {...POSE.rest, ...pose};
@@ -140,10 +143,13 @@ export const SoftPuppet: React.FC<{kind: Kind; x: number; y: number; s?: number;
   const cl = sil ? '#241420' : c.cloth, clD = sil ? '#241420' : c.clothDk;
   const blink = (f + seed * 37) % 110 < 4;
   const moodX: Mood = mood;
+  const o = !sil && orn ? resolveOrn(orn, kind) : null;   // ornate skin: null = off, old shots draw exactly as before
   return (
     <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${sc * dir} ${sc})`}>
       <ellipse cx={0} cy={6} rx={150} ry={22} fill="#1f6a34" opacity={sil ? 0.2 : 0.28} />
+      {o && <OrnBack o={o} hy={hy} lean={lean} head={head} bob={bob} />}
       {c.tail && <path d="M30 -300 C150 -280 200 -400 150 -520 C140 -548 168 -556 186 -532" fill="none" stroke={sk} strokeWidth={22} strokeLinecap="round" />}
+      {o && c.tail && <OrnTail o={o} />}
       <g transform={`rotate(${sway} 0 0)`}>
         {/* lower cloth */}
         {c.woman ? (
@@ -152,6 +158,7 @@ export const SoftPuppet: React.FC<{kind: Kind; x: number; y: number; s?: number;
             <path d="M40 -330 C60 -200 110 -90 156 -8 L90 -8 C70 -100 40 -200 20 -330 Z" fill={clD} opacity={0.55} />
             {!sil && Array.from({length: 22}).map((_, i) => <circle key={i} cx={-110 + (i % 6) * 44 + (Math.floor(i / 6) % 2) * 20} cy={-60 - Math.floor(i / 6) * 70} r={4.5} fill={c.hem} />)}
             <rect x={-157} y={-26} width={314} height={22} rx={8} fill={sil ? '#241420' : c.hem} opacity={0.9} />
+            {o && <OrnLower o={o} woman skinDk={skD} />}
           </g>
         ) : (
           <g>
@@ -160,6 +167,7 @@ export const SoftPuppet: React.FC<{kind: Kind; x: number; y: number; s?: number;
             <rect x={-96} y={-70} width={192} height={18} rx={9} fill={sil ? '#241420' : c.hem} opacity={0.85} />
             {!sil && <g fill="none" stroke={clD} strokeWidth={5} strokeLinecap="round" opacity={0.7}><path d="M-50 -320 C-62 -240 -64 -150 -56 -56" /><path d="M-8 -320 C-14 -240 -10 -150 -6 -70" /><path d="M40 -320 C52 -240 58 -150 70 -56" /></g>}
             <ellipse cx={-48} cy={-20} rx={40} ry={18} fill={sk} /><ellipse cx={50} cy={-20} rx={40} ry={18} fill={sk} />{!sil && [-68, -52, -36, 34, 50, 66].map((tx) => <circle key={tx} cx={tx} cy={-10} r={4} fill={skD} opacity={0.55} />)}<rect x={-82} y={-30} width={68} height={7} rx={3.5} fill={SP.gold} opacity={0.8} /><rect x={16} y={-30} width={68} height={7} rx={3.5} fill={SP.gold} opacity={0.8} />
+            {o && <OrnLower o={o} skinDk={skD} />}
           </g>
         )}
         {/* upper body (leans about the waist; the hip piece keeps it joined) */}
@@ -176,16 +184,17 @@ export const SoftPuppet: React.FC<{kind: Kind; x: number; y: number; s?: number;
           {!sil && <path d="M-34 -496 q34 22 68 0" fill="none" stroke={skD} strokeWidth={4} strokeLinecap="round" opacity={0.5} />}
           {!c.woman && <g><rect x={-86} y={-346} width={172} height={34} rx={15} fill={sil ? '#241420' : c.sash} /><circle cx={0} cy={-329} r={16} fill={sil ? '#241420' : SP.gold} /></g>}
           {c.woman && <rect x={-64} y={-345} width={128} height={20} rx={8} fill={sil ? '#241420' : c.sash} />}
-          <Arm x={-84} side={1} a={L} skin={sk} skinDk={skD} band={sil ? '#241420' : SP.gold} />
+          {o && <OrnTorso o={o} woman={c.woman} kavach={c.kavach} chest={!!c.chestCloth} skinDk={skD} />}
+          <Arm x={-84} side={1} a={L} skin={sk} skinDk={skD} band={sil ? '#241420' : SP.gold} o={o} />
           {/* weapon rides on the right arm */}
           <g transform={`translate(84 -540) rotate(${R[0] * -1})`}>
             <g transform={`translate(0 134) rotate(${R[1]})`}>
-              {c.weapon === 'bow' && <g transform={`translate(0 126) rotate(${R[0] - R[1]})`}><path d="M0 -190 C-86 -80 -86 80 0 190" fill="none" stroke={sil ? '#241420' : '#c9a070'} strokeWidth={10} strokeLinecap="round" /><line x1={0} y1={-190} x2={0} y2={190} stroke="#f2e2c0" strokeWidth={3} opacity={0.8} /></g>}
-              {c.weapon === 'mace' && <g transform={`translate(0 126) rotate(${R[0] - R[1] + 8})`}><rect x={-7} y={-40} width={14} height={190} rx={7} fill={SP.goldDk} /><circle cx={0} cy={-64} r={44} fill={SP.gold} /><circle cx={-12} cy={-76} r={12} fill="#fff" opacity={0.3} /></g>}
+              {c.weapon === 'bow' && <g transform={`translate(0 126) rotate(${R[0] - R[1]})`}><path d="M0 -190 C-86 -80 -86 80 0 190" fill="none" stroke={sil ? '#241420' : '#c9a070'} strokeWidth={10} strokeLinecap="round" /><line x1={0} y1={-190} x2={0} y2={190} stroke="#f2e2c0" strokeWidth={3} opacity={0.8} />{o && <OrnBow o={o} />}</g>}
+              {c.weapon === 'mace' && <g transform={`translate(0 126) rotate(${R[0] - R[1] + 8})`}><rect x={-7} y={-40} width={14} height={190} rx={7} fill={SP.goldDk} /><circle cx={0} cy={-64} r={44} fill={SP.gold} /><circle cx={-12} cy={-76} r={12} fill="#fff" opacity={0.3} />{o && <OrnMace o={o} />}</g>}
               {c.weapon === 'staff' && <g transform={`translate(0 126) rotate(${R[0] - R[1]})`}><rect x={-6} y={-150} width={12} height={330} rx={6} fill="#b8895a" /><circle cx={0} cy={-156} r={14} fill={SP.gold} /></g>}
             </g>
           </g>
-          <Arm x={84} side={-1} a={R} skin={sk} skinDk={skD} band={sil ? '#241420' : SP.gold} />
+          <Arm x={84} side={-1} a={R} skin={sk} skinDk={skD} band={sil ? '#241420' : SP.gold} o={o} />
           {/* neck + head */}
           <g transform={`translate(0 ${-bob * 0.3}) rotate(${head} 0 ${hy + 70})`}>
             <rect x={-20} y={hy + 40} width={40} height={c.woman ? 84 : 66} rx={14} fill={skD} />
@@ -211,6 +220,7 @@ export const SoftPuppet: React.FC<{kind: Kind; x: number; y: number; s?: number;
                 <circle cx={c.woman ? -10 : 0} cy={hy - 100} r={38} fill={sil ? '#241420' : SP.hair} />
                 {!sil && <><path d={`M-62 ${hy - 40} L-10 ${hy - 56} L40 ${hy - 40}`} fill="none" stroke={SP.gold} strokeWidth={6} strokeLinecap="round" />{[-40, -18, 6, 28].map((q) => <circle key={q} cx={q} cy={hy - 50} r={5} fill="#fff" />)}</>}</g>
             )}
+            {o && <OrnHead o={o} hy={hy} crown={c.crown} crest={c.crest} vanar={c.vanar} plainBun={!c.crown && !c.vanar} woman={c.woman} kundal={c.kundal} skin={sk} />}
           </g>
         </g>
       </g>

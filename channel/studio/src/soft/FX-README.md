@@ -77,3 +77,41 @@ npx remotion still FxTestFilm ../out/fx-test/film-fx.png --frame=100
 npx remotion still FxTestShort ../out/fx-test/shloka-short.png --frame=100 --props='{"what":"shloka","format":"short","shot":"a12","hl":[]}'
 ```
 `what` = fx | all (every decor item) | shloka | plain. Stills in `channel/out/fx-test/`: film-fx, short-fx, film-decor-all, short-decor-all, shloka-film, shloka-short.
+
+## Ornate skin (opt-in, 2026-11-16)
+`orn` on a puppet makes the soft puppets rich like cut-leather temple puppets. Default OFF: no `orn` = draws exactly as before (checked: VibCast frames 0 and 1 and ShortsSheet page 0, same md5 before and after).
+Files: `Ornate.tsx` (presets + overlay pieces), `SoftPuppet.tsx` (prop `orn`, pieces drawn inside each body part's group so they follow the rig), `OrnCast.tsx` (test stills only). `PSpec.orn` in `stage/shots.tsx` passes it from a shot; the film's cast specs (`vib-cast.ts`) are NOT changed, so no film is affected.
+
+```ts
+// in a shot:  {id: 'b', ...RAM, x: 1000, y: 960, orn: true}          // preset by kind (ram -> 'rama')
+//             {id: 'a', ...VIB, orn: 'vibhishana'}                    // preset by name
+//             {id: 'x', ...COMP1, orn: {preset: 'comp1', neck: 3}}    // preset + overrides
+<SoftPuppet kind="ram" orn />   // same prop on the puppet itself
+```
+`orn` = `true` | preset name | `{preset?, ...fields}`. Silhouettes (`sil`) ignore it. Faces are never covered (head pieces stay above the brows and outside the face outline).
+
+Presets (`ORN_PRESETS`): `vibhishana, rama, lakshmana, ravana, indrajit, hanuman, sugriva, angada, sharabha, mainda, jambavan, brahma, sita, comp1..comp4, minister, diner`. Kind defaults: laks, ram, sita, indra (kavach Indrajit), indy (young; `comp1`), hanu, vib, ravan, brahma, jamb.
+
+| Field | What |
+|---|---|
+| `gold` `goldDk` `pale` `gem` `gem2` | metal, dark metal edge, pale highlight, two jewel colours |
+| `glow` `glowA` | warm back-glow disc behind the figure (colour or null, alpha). Drawn per puppet before the body |
+| `rim` | thin pale rim light on the left edges of torso, arms, cloth, head (null = off) |
+| `border` `borderBase` `borderMotif` | hem border band on the lower cloth: `lotus` / `zigzag` / `dots` / `paisley` / null, base and motif colours |
+| `pattern` `patCol` `patA` | fabric pattern clipped to the cloth (and chest sash, shawl): `dots` / `diamond` / `floral` / `stripe` / null |
+| `apron` | decorated kite-shaped front panel on the dhoti (needs a border) |
+| `neck` (0..4) `pendant` `collar` `beads` | necklace layers with beads, centre pendant, broad gold collar, prayer-bead string (colour) |
+| `armlet` (0..2) `bracelet` `anklet` `earring` `pauldron` | jewellery; two armlets = heavier; pauldron = gold shoulder plates |
+| `kavach` | lotus-scale plates, rim and medallion over the kavach (Indrajit) |
+| `crown` | `none` / `simple` / `jewel` (vanara crown) / `tall` (jewelled cone) / `ten` (cone + crests, Ravana) |
+| `halo` | `none` / `disc` (gold ring with dots) / `lotus` (petal fan); follows head tilt and lean |
+| `shawl` `shawlBorder` | two draped panels over the shoulders with border, fringe, pattern |
+| `chestCol` | recolours the Lakshmana-type diagonal chest sash |
+| `headband` | coloured cloth band on a crownless vanara |
+| `quiver` | quiver with arrows behind the right shoulder |
+| `bun` | jewelled circlet and cord on the hair bun (crownless humans) |
+| `perf` `rivets` `edge` | perforation dots on arms and torso edges; rivet circles at shoulder, elbow, wrist, hip and on the cloth (thigh, shin); thin darker inner edge on shapes |
+
+Weapons (`mace`, `bow`) and the vanara tail get decoration too when `orn` is on.
+Notes: the glow of one puppet is drawn over a neighbour that is drawn earlier (same y), keep `glowA` low in crowded shots or set `glow: null`. Pattern and clip ids are shared by colour, which is safe because identical ids always hold identical shapes.
+Test stills: `npx remotion still OrnCast ../out/vib-stills/ornate-cast-1.png --frame=0` (frames 0 to 2 = cast sheets, 3 = full body, 4 = a real shot through `SoftShotView` with `orn` on the specs). Results are in `channel/out/vib-stills/ornate-*.png`.

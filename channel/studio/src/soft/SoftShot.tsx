@@ -42,7 +42,7 @@ const SoftPuppetAt: React.FC<{p: PSpec; t: number; f: number; xs: Record<string,
   const open = true;
   const dir: 1 | -1 = p.flip ? -1 : 1;
   const sil = p.sil;
-  return <SoftPuppet kind={kind} x={x} y={y} s={(p.scale ?? 1) * 0.72} dir={dir} pose={pose} poseTo={poseTo} k={k} lean={lean} head={head} turn={turn * (dir === -1 ? -1 : 1)} mood={mood} open={open} talk={tk} f={f} rot={rot} sil={sil} seed={p.id.length + 1} tear={p.tear} sweat={p.sweat} look={(p.look ?? 0) + turn * 0.6} gaze={p.gaze} cloth={p.sc ?? (p.cloth && p.kind !== 'warrior' ? p.cloth : undefined)} skin={p.ss} />;
+  return <SoftPuppet kind={kind} x={x} y={y} s={(p.scale ?? 1) * 0.72} dir={dir} pose={pose} poseTo={poseTo} k={k} lean={lean} head={head} turn={turn * (dir === -1 ? -1 : 1)} mood={mood} open={open} talk={tk} f={f} rot={rot} sil={sil} seed={p.id.length + 1} tear={p.tear} sweat={p.sweat} look={(p.look ?? 0) + turn * 0.6} gaze={p.gaze} cloth={p.sc ?? (p.cloth && p.kind !== 'warrior' ? p.cloth : undefined)} skin={p.ss} orn={p.orn} />;
 };
 
 // Glow anchor in screen pixels: neck height of the visible puppet nearest the camera centre (the one the shot is about), kept inside the frame.

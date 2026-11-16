@@ -16,6 +16,7 @@ import {RigTest} from './soft/RigTest';
 import {SoftThumb} from './soft/Thumb';
 import {FxTest} from './soft/FxTest';
 import {VibCast} from './soft/VibCast';
+import {OrnCast} from './soft/OrnCast';
 import {VibStill} from './stage/VibStill';
 import {VibSheet} from './stage/VibSheet';
 
@@ -119,6 +120,7 @@ export const RemotionRoot: React.FC = () => (
   <Composition id="FxTestShort" component={FxTest} width={1080} height={1920} fps={FPS} durationInFrames={420} defaultProps={{what: 'fx' as const, format: 'short' as const, shot: 'a12', hl: ['quiet'] as string[]}} />
   {/* Vibhishana film: cast lineup sheets (stills only; frame = sheet). */}
   <Composition id="VibCast" component={VibCast} width={1920} height={1080} fps={FPS} durationInFrames={3} />
+  <Composition id="OrnCast" component={OrnCast} width={1920} height={1080} fps={FPS} durationInFrames={5} />
   <Composition id="VibStill" component={VibStill} width={1920} height={1080} fps={FPS} durationInFrames={1}
     defaultProps={{shot: 'v01', pos: 0.4, sec: -1, dur: 0, sub: true, timeline: null as FilmTimeline | null}}
     calculateMetadata={async ({props}) => {
