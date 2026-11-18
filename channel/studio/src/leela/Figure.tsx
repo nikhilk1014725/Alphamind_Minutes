@@ -13,8 +13,8 @@ const SW = 4;
 // ---------------------------------------------------------------- types
 export type FaceKind = 'hero' | 'female' | 'old' | 'child' | 'demon' | 'monkey' | 'bear' | 'lion';
 export type CrownKind = 'none' | 'rama' | 'cone' | 'king' | 'ravana' | 'queen' | 'krishna' | 'indra' | 'vanara' | 'band';
-export type HairKind = 'long' | 'braid' | 'bun' | 'jata' | 'open' | 'short' | 'none' | 'shikha';
-export type Item = 'bow' | 'gada' | 'trishul' | 'chakra' | 'conch' | 'lotus' | 'veena' | 'flute' | 'spear' | 'sword' | 'staff' | 'kamandalu' | 'vajra' | 'mala' | 'branch' | 'paduka' | 'stone' | 'damaru' | 'baby' | 'shield' | 'book' | 'none';
+export type HairKind = 'long' | 'braid' | 'bun' | 'jata' | 'open' | 'short' | 'none' | 'shikha' | 'choti';
+export type Item = 'bow' | 'gada' | 'trishul' | 'chakra' | 'conch' | 'lotus' | 'veena' | 'flute' | 'spear' | 'sword' | 'staff' | 'kamandalu' | 'vajra' | 'mala' | 'branch' | 'paduka' | 'stone' | 'damaru' | 'baby' | 'shield' | 'book' | 'karchhi' | 'jaal' | 'none';
 export type Lower = 'dhoti' | 'saree' | 'valkala' | 'tiger' | 'pitambar' | 'robe' | 'loin';
 export type Upper = 'none' | 'blouse' | 'kavach' | 'robe' | 'fur';
 
@@ -40,9 +40,12 @@ export type Char = {
   nose?: 'hook' | 'broad'; jaw?: 'square' | 'narrow'; // human face variants (default = old look)
   snout?: 'long' | 'short'; mane?: 'tall' | 'low'; browRidge?: boolean; // vanara face variants
   size?: number; // overall scale
+  shiver?: boolean; // cold tremble (hunter); off for every old preset
 };
 
-export type PoseName = 'stand' | 'bless' | 'bow' | 'fold' | 'point' | 'hold' | 'sit' | 'walk' | 'proud' | 'flute' | 'veena' | 'cradle' | 'angry' | 'think';
+export type PoseName = 'stand' | 'bless' | 'bow' | 'fold' | 'point' | 'hold' | 'sit' | 'walk' | 'proud' | 'flute' | 'veena' | 'cradle' | 'angry' | 'think'
+  // Vibhishana film additions (2026-11-18), all optional: old presets never use them
+  | 'pranam' | 'kneel' | 'kneel1' | 'lie' | 'touch' | 'coverMouth' | 'sitFloor' | 'sitFloorHold';
 export type Mood = 'calm' | 'smile' | 'angry' | 'sad' | 'wonder';
 
 type P = {
@@ -51,6 +54,8 @@ type P = {
   shL: number; elL: number; shR: number; elR: number;
   handL: 'relax' | 'open' | 'fist' | 'point' | 'flat'; handR: 'relax' | 'open' | 'fist' | 'point' | 'flat';
   wrL: number; wrR: number;
+  // optional whole-body transform for lying poses (undefined for every old pose)
+  rot?: number; ox?: number; fan?: boolean;
 };
 
 const BASE: P = {hipY: -268, pelvis: -3, torso: 4, head: -3, hipL: 3, knL: 0, hipR: -12, knR: 16, footL: 0, footR: 0,
@@ -72,6 +77,28 @@ export const pose = (name: PoseName, t = 0): P => {
     case 'veena': return {...p, shR: -40, elR: -70, handR: 'fist', shL: -30, elL: -96, handL: 'relax', head: 4};
     case 'cradle': return {...p, shR: -18, elR: -100, handR: 'flat', shL: -10, elL: -110, handL: 'flat', head: 10};
     case 'sit': return {...p, hipY: -150, pelvis: 0, torso: 2, hipL: -86, knL: 88, hipR: -92, knR: 96, footL: -2, footR: -4, shR: -28, elR: -100, handR: 'open', shL: 20, elL: -70, handL: 'relax'};
+    // ---- Vibhishana film poses. Facing right, origin = ground between the feet / hips.
+    // full prostration (dandavat): body flat on the ground, head to the right (towards the revered feet), arms stretched past the head
+    case 'pranam': return {...p, rot: 90, ox: -80, hipY: -66, pelvis: 0, torso: 0, head: 0, hipL: 0, knL: 0, hipR: 0, knR: 0, footL: 0, footR: 0,
+      shL: 176, elL: -8, shR: 180, elR: -6, handL: 'flat', handR: 'flat'};
+    // both knees on the ground, torso upright, hands folded
+    case 'kneel': return {...p, hipY: -143, pelvis: 0, torso: 3, hipL: 2, knL: 90, footL: 90, hipR: -3, knR: 90, footR: 90,
+      shR: 20, elR: -146, handR: 'flat', shL: -30, elL: -120, handL: 'flat', head: 6};
+    // one knee down (back leg), front shin vertical, right hand open in offering
+    case 'kneel1': return {...p, hipY: -147, pelvis: 0, torso: 4, hipL: 4, knL: 90, footL: 90, hipR: -90, knR: 90, footR: 0,
+      shR: -52, elR: -62, handR: 'open', shL: 26, elL: -34, handL: 'relax', head: 4};
+    // lying on the back, head to the left, face to the sky; `fan` spreads extra heads (Ravana) in a fan around the head
+    case 'lie': return {...p, rot: -90, ox: 40, hipY: -62, pelvis: 0, torso: 0, head: 0, hipL: 0, knL: 0, hipR: 0, knR: 0, footL: 0, footR: 0,
+      shL: 8, elL: -6, shR: -10, elR: -8, handR: 'relax', handL: 'relax', fan: true};
+    // right arm reaches forward, palm rests on the shoulder of a figure standing about 240 px in front, at the same height
+    case 'touch': return {...p, hipR: -14, knR: 14, torso: 5, head: 3, shR: -92, elR: -10, handR: 'open', wrR: -25};
+    // right hand over the mouth, head bowed (grief)
+    case 'coverMouth': return {...p, torso: 6, head: 8, shR: -90, elR: -150, handR: 'flat', shL: 14, elL: -16};
+    // cross-legged on the floor, hands folded (penance); sitFloorHold = right hand forward holding an item (ladle)
+    case 'sitFloor': return {...p, hipY: -58, pelvis: 0, torso: 2, hipL: -72, knL: 142, footL: 108, hipR: -84, knR: 150, footR: 112,
+      shR: 20, elR: -146, handR: 'flat', shL: -30, elL: -120, handL: 'flat', head: 6};
+    case 'sitFloorHold': return {...p, hipY: -58, pelvis: 0, torso: 3, hipL: -72, knL: 142, footL: 108, hipR: -84, knR: 150, footR: 112,
+      shR: -46, elR: -58, handR: 'fist', shL: 24, elL: -40, handL: 'relax', head: 6};
     case 'walk': {
       const s = Math.sin(t / 6);
       return {...p, pelvis: 0, torso: 3, hipL: 22 * s, knL: Math.max(0, -s) * 28, hipR: -22 * s, knR: Math.max(0, s) * 28,
@@ -255,6 +282,29 @@ export const ItemArt: React.FC<{it: Item; t: number}> = ({it, t}) => {
     case 'paduka': return <g transform="translate(0 -10) rotate(-20)">{[-14, 14].map((x) => <g key={x}><path d={`M ${x - 10} -30 Q ${x - 14} 0 ${x - 8} 30 L ${x + 8} 30 Q ${x + 14} 0 ${x + 10} -30 Q ${x} -38 ${x - 10} -30 Z`} fill="#c7802e" stroke={INK} strokeWidth={2.5} /><circle cx={x} cy={-16} r={4} fill={GOLD} stroke={INK} strokeWidth={1.5} /></g>)}</g>;
     case 'shield': return <g transform="translate(-6 10)"><circle r={50} fill="#7a3a1c" stroke={INK} strokeWidth={4} /><circle r={36} fill="none" stroke={GOLD} strokeWidth={4} strokeDasharray="4 6" /><circle r={10} fill={GOLD} stroke={INK} strokeWidth={2} /></g>;
     case 'book': return <g transform="translate(0 -6)"><rect x={-40} y={-12} width={80} height={24} rx={3} fill="#e8d3a0" stroke={INK} strokeWidth={3} />{[-28, -14, 0, 14, 28].map((x) => <line key={x} x1={x} y1={-10} x2={x} y2={10} stroke="#b9832a" strokeWidth={1.5} />)}<rect x={-44} y={-6} width={88} height={12} rx={3} fill="none" stroke={RED} strokeWidth={3} /></g>;
+    case 'karchhi': return (
+      <g transform="translate(0 14) rotate(-32)">
+        <rect x={-4.5} y={-150} width={9} height={180} rx={4} fill="#8a5a28" stroke={INK} strokeWidth={2.5} />
+        <Band y={-60} w={11} />
+        <path d="M -24 -150 Q -26 -108 0 -102 Q 26 -108 24 -150 Z" fill="#d6a23a" stroke={INK} strokeWidth={3} strokeLinejoin="round" />
+        <ellipse cx={0} cy={-150} rx={24} ry={7} fill="#7a4a10" stroke={INK} strokeWidth={2.5} />
+        <path d="M 0 -150 q 6 10 0 18" fill="none" stroke="#ffe08a" strokeWidth={3} strokeLinecap="round" />
+        <Dots pts={[[-12, -122], [0, -114], [12, -122]]} r={2.4} c={RED} />
+      </g>
+    );
+    case 'jaal': return (
+      <g transform="translate(0 20)">
+        <defs><clipPath id="jaal-clip"><path d="M -8 0 Q -64 30 -52 110 Q -38 170 4 176 Q 52 170 60 104 Q 62 34 8 0 Z" /></clipPath></defs>
+        <path d="M -8 0 Q -64 30 -52 110 Q -38 170 4 176 Q 52 170 60 104 Q 62 34 8 0 Z" fill="#cbb98a" opacity={0.35} />
+        <g clipPath="url(#jaal-clip)" stroke="#8a6a3a" strokeWidth={2.4} opacity={0.95}>
+          {Array.from({length: 12}, (_, i) => <line key={'a' + i} x1={-70 + i * 14} y1={0} x2={-70 + i * 14 + 120} y2={180} />)}
+          {Array.from({length: 12}, (_, i) => <line key={'b' + i} x1={70 - i * 14} y1={0} x2={70 - i * 14 - 120} y2={180} />)}
+        </g>
+        <path d="M -8 0 Q -64 30 -52 110 Q -38 170 4 176 Q 52 170 60 104 Q 62 34 8 0 Z" fill="none" stroke={INK} strokeWidth={3.5} />
+        <circle cy={-2} r={9} fill="none" stroke="#6a4a22" strokeWidth={5} />
+        {[[-40, 150], [-10, 166], [30, 160], [52, 128]].map(([x, y], i) => <circle key={i} cx={x} cy={y} r={5} fill="#7a5a30" stroke={INK} strokeWidth={1.5} />)}
+      </g>
+    );
     case 'baby': return null;
     default: return null;
   }
@@ -403,6 +453,14 @@ const HairBack: React.FC<{c: Char; t: number}> = ({c, t}) => {
 const HairTop: React.FC<{c: Char}> = ({c}) => {
   if (c.face === 'monkey' || c.face === 'lion' || c.face === 'bear') return null;
   if (c.hair === 'bun') return <g><path d="M -46 -16 Q -48 -64 0 -66 Q 38 -64 44 -30 Q 10 -50 -20 -40 Q -36 -30 -46 -16 Z" fill={c.hc} stroke={INK} strokeWidth={3} /><ellipse cx={-6} cy={-80} rx={26} ry={22} fill={c.hc} stroke={INK} strokeWidth={3} /><path d="M -24 -82 Q -6 -96 14 -80" fill="none" stroke={GOLD} strokeWidth={3} /><Dots pts={[[-18, -66], [6, -64]]} r={4} c="#fff" /></g>;
+  if (c.hair === 'choti') return (
+    <g>
+      <path d="M -46 -16 Q -48 -64 0 -66 Q 38 -64 44 -30 Q 10 -50 -46 -16 Z" fill={c.skinD} opacity={0.28} />
+      <path d="M -22 -64 Q -42 -96 -22 -116 Q -8 -96 -8 -66 Z" fill={c.hc} stroke={INK} strokeWidth={2.5} />
+      <path d="M -26 -70 L -6 -72" stroke={RED} strokeWidth={4} strokeLinecap="round" />
+      <path d="M -24 -94 q -10 6 -4 16" fill="none" stroke={c.hc} strokeWidth={3} strokeLinecap="round" />
+    </g>
+  );
   if (c.hair === 'shikha') return <g><path d="M -46 -16 Q -48 -64 0 -66 Q 38 -64 44 -30 Q 10 -46 -46 -16 Z" fill={c.hc} stroke={INK} strokeWidth={3} /><path d="M -14 -64 Q -30 -96 -8 -110 Q -2 -90 -4 -66 Z" fill={c.hc} stroke={INK} strokeWidth={2.5} /><circle cx={-8} cy={-110} r={7} fill="#f6f0e0" stroke={INK} strokeWidth={2} /></g>;
   if (c.hair === 'jata') return (
     <g>
@@ -653,15 +711,15 @@ export const Figure: React.FC<{c: Char; p?: P | PoseName; t?: number; mood?: Moo
   const sp = c.headSpread ?? 40;
   const headScale = c.body === 'child' ? 1.0 : 1.14;
   return (
-    <g transform={c.size ? `scale(${c.size})` : undefined}>
-      {strings && (
+    <g transform={[c.size ? `scale(${c.size})` : '', c.shiver ? `translate(${(Math.sin(t * 1.9) * 2.2).toFixed(2)} ${(Math.sin(t * 2.7) * 1.2).toFixed(2)})` : ''].join(' ').trim() || undefined}>
+      {strings && P0.rot === undefined && (
         <g stroke="#f6e3b8" strokeWidth={1.3} opacity={0.4}>
           <line x1={4} y1={hipY - 420} x2={4} y2={-1700} />
           <line x1={70} y1={hipY - 120} x2={86} y2={-1700} />
           <line x1={-60} y1={hipY - 120} x2={-74} y2={-1700} />
         </g>
       )}
-      <g transform={`translate(0 ${hipY}) rotate(${P0.pelvis + sway * 0.4})`}>
+      <g transform={`translate(${P0.ox ?? 0} ${hipY}) rotate(${(P0.rot ?? 0) + P0.pelvis + sway * 0.4})`}>
         {c.tail && <Tail c={c} t={t} />}
         {/* back leg */}
         {c.lower !== 'saree' && <Leg x={-legX} hip={P0.hipL} kn={P0.knL} foot={P0.footL} c={c} front={false} s={s} />}
@@ -687,11 +745,21 @@ export const Figure: React.FC<{c: Char; p?: P | PoseName; t?: number; mood?: Moo
           {(c.shawl || c.lower === 'saree') && <path d={`M ${shX - 6} ${shY - 6} Q ${10} ${shY + 40} ${-shX + 4} ${-30} L ${-shX + 26} ${-20} Q ${18} ${shY + 64} ${shX + 6} ${shY + 10} Z`} fill={c.shawl ?? c.lc} stroke={INK} strokeWidth={3} opacity={0.96} />}
           {/* neck + head(s) */}
           <rect x={-14} y={torsoTop - 26} width={28} height={30} fill={c.skin} stroke={INK} strokeWidth={SW} />
+          {heads > 1 && P0.fan && (
+            <g transform={`translate(4 ${torsoTop - 70}) rotate(${-((P0.rot ?? 0) + P0.torso + sway * 1.4)}) scale(${headScale})`}>
+              {Array.from({length: heads - 1}, (_, k) => {
+                // positions on an arc around the main head (world-aligned); orientation = the body's own (faces to the sky) plus a gentle fan tilt
+                const n = heads - 1, a = -168 + k * (156 / Math.max(1, n - 1)), r = (a * Math.PI) / 180;
+                const order = Math.abs(k - (n - 1) / 2), R0 = (P0.rot ?? 0) + P0.torso + sway * 1.4;
+                return <g key={'ff' + k} transform={`translate(${Math.cos(r) * 215} ${Math.sin(r) * 132}) rotate(${R0 + (a + 90) * 0.3}) scale(${0.94 - order * 0.012})`}><Head c={c} mood={mood} blink={blink} talk={0} t={t} dim /></g>;
+              })}
+            </g>
+          )}
           <g transform={`translate(4 ${torsoTop - 70}) rotate(${P0.head + Math.sin(t / 40) * 1.2}) scale(${headScale})`}>
-            {heads > 1 && Array.from({length: Math.floor((heads - 1) / 2) + ((heads - 1) % 2)}, (_, k) => (
+            {heads > 1 && !P0.fan && Array.from({length: Math.floor((heads - 1) / 2) + ((heads - 1) % 2)}, (_, k) => (
               <g key={'hl' + k} transform={`translate(${-(k + 1) * sp} ${(k + 1) * 5}) scale(${1 - (k + 1) * 0.06})`}><Head c={c} mood={mood} blink={blink} talk={0} t={t} dim /></g>
             ))}
-            {heads > 1 && Array.from({length: Math.floor((heads - 1) / 2)}, (_, k) => (
+            {heads > 1 && !P0.fan && Array.from({length: Math.floor((heads - 1) / 2)}, (_, k) => (
               <g key={'hr' + k} transform={`translate(${(k + 1) * sp} ${(k + 1) * 5}) scale(${1 - (k + 1) * 0.06})`}><Head c={c} mood={mood} blink={blink} talk={0} t={t} dim /></g>
             ))}
             <Head c={c} mood={mood} blink={blink} talk={talk} t={t} tear={tear} />

@@ -77,6 +77,21 @@ export const CAST: Record<string, Entry> = {
   draupadi: {p: 'stand', mood: 'calm', c: ch({id: 'draupadi', name: 'Draupadi', body: 'female', ...DUSK, lower: 'saree', lc: '#6a2a8a', lcD: '#4a1a6a', trim: '#e0a02a', upper: 'blouse', uc: '#e0a02a', face: 'female', hair: 'open', crown: 'queen', tilak: 'none', gem: '#c2372b'})},
   duryodhana: {p: 'proud', mood: 'angry', c: ch({id: 'duryodhana', name: 'Duryodhana', body: 'stout', ...DUSK, lc: '#3a2a1a', lcD: '#241a10', trim: '#c2372b', crown: 'king', moustache: true, upper: 'kavach', uc: '#8a6a2a', itemR: 'gada', gem: '#c2372b'})},
   yudhishthira: {p: 'bless', mood: 'calm', c: ch({id: 'yudhishthira', name: 'Yudhishthira', ...WHEAT, lc: '#f6efe0', lcD: '#d9cdb0', trim: '#e0a02a', crown: 'king', tilak: 'u', beard: 'short', itemL: 'spear', shawl: '#f6f3ea'})},
+  // ---- Vibhishana film (2026-11-18, second batch). Variants are separate ids (courtier1..3, pandit1..2, lankaCitizenM/F).
+  // courtiers: rakshasa darbaris, no crown, plain dhoti, varied skin/hair/face
+  courtier1: {p: 'stand', mood: 'smile', c: ch({id: 'courtier1', name: 'Courtier (laughing)', skin: '#a8452f', skinD: '#7e3120', face: 'demon', hair: 'short', hc: '#1d1410', moustache: true, lc: '#8a6a3a', lcD: '#6a4e26', trim: '#7a2a1a', crown: 'none', tilak: 'none', gem: '#c2372b'})},
+  courtier2: {p: 'fold', mood: 'calm', c: ch({id: 'courtier2', name: 'Courtier (bowing)', body: 'stout', nose: 'broad', jaw: 'square', skin: '#8a5a46', skinD: '#654030', hair: 'long', hc: '#2a1812', lc: '#3a5a6a', lcD: '#274250', trim: '#d9a53a', crown: 'none', tilak: 'line', shawl: '#6a2a3a'})},
+  courtier3: {p: 'stand', mood: 'calm', c: ch({id: 'courtier3', name: 'Courtier (minister)', body: 'lean', nose: 'hook', skin: '#9a7a46', skinD: '#725a30', face: 'demon', hair: 'bun', hc: '#241812', beard: 'short', lc: '#6a2a3a', lcD: '#4a1a28', trim: '#c9a46a', crown: 'none', tilak: 'dot', gem: '#e0a02a'})},
+  // pandits: shaved head with choti, janeu (the white sash line is drawn on every bare-chested man), white dhoti, cross-legged on the floor, ladle (karchhi)
+  pandit1: {p: 'sitFloorHold', mood: 'calm', c: ch({id: 'pandit1', name: 'Pandit (young)', ...FAIR, hair: 'choti', hc: '#1d1410', lc: '#f6f1e4', lcD: '#d9cdb0', trim: '#c2372b', crown: 'none', tilak: 'u', itemR: 'karchhi', garland: '#f6f0e0'})},
+  pandit2: {p: 'sitFloorHold', mood: 'smile', c: ch({id: 'pandit2', name: 'Pandit (elder)', body: 'old', ...WHEAT, hair: 'choti', hc: WHITE, beard: 'short', lc: '#f6f1e4', lcD: '#d9cdb0', trim: '#b9832a', crown: 'none', tilak: 'tripundra', itemR: 'karchhi'})},
+  // hunter (nishada): lean, dusky skin, loincloth, net, shivering with cold
+  hunter: {p: 'fold', mood: 'sad', c: ch({id: 'hunter', name: 'Hunter (Nishada)', body: 'lean', nose: 'broad', jaw: 'narrow', skin: '#7d5638', skinD: '#5a3c24', hair: 'open', hc: '#1a110d', lower: 'loin', lc: '#6a4a2a', lcD: '#4a3218', trim: '#8a2a1a', crown: 'none', tilak: 'none', itemL: 'jaal', shiver: true})},
+  // citizens of Lanka: plain cloth, folded hands (crowd: use crowdCitizen(i) for 8 different ones)
+  lankaCitizenM: {p: 'fold', mood: 'sad', c: ch({id: 'lankaCitizenM', name: 'Lanka citizen (man)', skin: '#b8704a', skinD: '#8c5034', hair: 'short', hc: '#1d1410', lc: '#e9e2cf', lcD: '#c4baa0', trim: '#8a8a7a', crown: 'none', tilak: 'none', shawl: '#cfc8b8'})},
+  lankaCitizenF: {p: 'fold', mood: 'sad', c: ch({id: 'lankaCitizenF', name: 'Lanka citizen (woman)', body: 'female', skin: '#b8704a', skinD: '#8c5034', lower: 'saree', lc: '#e4ddc8', lcD: '#bdb498', trim: '#7a7a6a', upper: 'blouse', uc: '#bdb498', face: 'female', hair: 'braid', hc: '#1d1410', crown: 'none', tilak: 'none'})},
+  // young Ravana at tapasya: ONE head, no crown, matted hair, cross-legged on the floor, hands folded
+  ravanaYoung: {p: 'sitFloor', mood: 'calm', c: ch({id: 'ravanaYoung', name: 'Ravana (young, tapasya)', body: 'lean', jaw: 'square', skin: '#c4553a', skinD: '#963a28', hair: 'jata', hc: '#2a1812', lower: 'valkala', lc: '#a07a4a', lcD: '#7a5a30', trim: '#7a5a30', crown: 'none', tilak: 'tripundra', gem: '#3fb37a', itemL: 'mala'})},
 };
 
 export const SHEETS: string[][] = [
@@ -88,4 +103,18 @@ export const SHEETS: string[][] = [
   ['vasishtha', 'vishvamitra', 'narada', 'lomasha', 'drona', 'hiranyakashipu'],
   ['krishna', 'arjuna', 'karna', 'bhishma', 'draupadi', 'duryodhana', 'yudhishthira'],
   ['prahasta', 'mainda', 'anala', 'sharabha', 'panasa', 'sampati', 'pramati'],
+  ['courtier1', 'courtier2', 'courtier3', 'pandit1', 'pandit2', 'hunter', 'ravanaYoung'],
+  ['lankaCitizenM', 'lankaCitizenF'],
 ];
+
+// 8 different Lanka citizens for the pyre crowd (i = 0..n): alternates man / woman, varies skin, cloth, hair and build.
+const CROWD_SKIN = [{skin: '#b8704a', skinD: '#8c5034'}, {skin: '#a8603e', skinD: '#7e4428'}, {skin: '#c98a58', skinD: '#9c653a'}, {skin: '#9a5a38', skinD: '#6e3d1f'}];
+const CROWD_CLOTH = [['#e9e2cf', '#c4baa0'], ['#d9d3c3', '#b0a890'], ['#efe6d2', '#cbbd9c'], ['#cfc8b8', '#a89f8a']];
+export const crowdCitizen = (i: number): Entry => {
+  const base = CAST[i % 2 ? 'lankaCitizenF' : 'lankaCitizenM'];
+  const sk = CROWD_SKIN[(i * 3 + (i >> 2) * 2 + 1) % 4], cl = CROWD_CLOTH[(i * 5 + (i >> 2) + 2) % 4];
+  const c: Char = {...base.c, id: `citizen${i}`, ...sk, lc: cl[0], lcD: cl[1]};
+  if (i % 2) { c.uc = cl[1]; c.hair = (['braid', 'bun', 'open', 'braid'] as const)[(i - 1) / 2]; }
+  else { c.shawl = cl[1]; c.body = (['old', 'male', 'lean', 'stout'] as const)[i / 2]; if (i === 0) c.hc = WHITE; if (i === 6) c.hair = 'bun'; }
+  return {...base, c};
+};

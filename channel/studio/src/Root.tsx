@@ -34,6 +34,10 @@ import {LeelaTeaserV2} from './leela/TeaserV2';
 import {LeelaIntro, LeelaOutro, LeelaShortOutro} from './leela/Bookends';
 import {LeelaTeaserV3, teaserFrames} from './leela/TeaserV3';
 import {LeelaPlace, LeelaPlacesSheet} from './leela/PlacesSheet';
+import {LeelaProp, LeelaPropsSheet} from './leela/PropsSheet';
+import {LeelaCastRegress} from './leela/CastRegress';
+import {LeelaVibPoses, LeelaVibCrowd, LeelaVibCreature} from './leela/VibCastSheets';
+import {VibhishanaFilm, VIB_FRAMES} from './leela/films/VibhishanaFilm';
 
 export const FPS = 30;
 
@@ -47,12 +51,20 @@ export const RemotionRoot: React.FC = () => (
   <Composition id="LeelaCastSheets" component={LeelaCastSheets} width={1920} height={1080} fps={FPS} durationInFrames={60} defaultProps={{sheet: 1}} />
   <Composition id="LeelaPlace" component={LeelaPlace} width={1920} height={1080} fps={FPS} durationInFrames={240} defaultProps={{place: 'sabha' as const, theme: 'talk' as const}} />
   <Composition id="LeelaPlacesSheet" component={LeelaPlacesSheet} width={1280} height={1440} fps={FPS} durationInFrames={240} />
+  <Composition id="LeelaPlacesSheet2" component={LeelaPlacesSheet} width={1280} height={1800} fps={FPS} durationInFrames={240} defaultProps={{second: true}} />
+  <Composition id="LeelaCastRegress" component={LeelaCastRegress} width={1920} height={1080} fps={FPS} durationInFrames={120} />
+  <Composition id="LeelaProp" component={LeelaProp} width={1920} height={1080} fps={FPS} durationInFrames={150} defaultProps={{name: 'handsThread'}} />
+  <Composition id="LeelaPropsSheet" component={LeelaPropsSheet} width={1920} height={1350} fps={FPS} durationInFrames={150} />
+  <Composition id="LeelaVibPoses" component={LeelaVibPoses} width={1920} height={1080} fps={FPS} durationInFrames={120} />
+  <Composition id="LeelaVibCrowd" component={LeelaVibCrowd} width={1920} height={1080} fps={FPS} durationInFrames={120} />
+  <Composition id="LeelaVibCreature" component={LeelaVibCreature} width={1920} height={1080} fps={FPS} durationInFrames={120} />
   <Composition id="LeelaThemes" component={LeelaThemeSheet} width={1920} height={1080} fps={FPS} durationInFrames={60} />
   <Composition id="LeelaIntro" component={LeelaIntro} width={1920} height={1080} fps={FPS} durationInFrames={120} defaultProps={{theme: 'talk' as const, audio: true}} />
   <Composition id="LeelaOutro" component={LeelaOutro} width={1920} height={1080} fps={FPS} durationInFrames={450} defaultProps={{theme: 'talk' as const, nextEn: "Ravana's Last Lesson", nextHi: 'रावण की आख़िरी सीख', audio: true}} />
   <Composition id="LeelaShortOutro" component={LeelaShortOutro} width={1080} height={1920} fps={FPS} durationInFrames={135} defaultProps={{audio: true}} />
   <Composition id="LeelaTeaserV3" component={LeelaTeaserV3} width={1920} height={1080} fps={FPS} durationInFrames={teaserFrames('film')} defaultProps={{format: 'film' as const}} />
   <Composition id="LeelaTeaserV3Short" component={LeelaTeaserV3} width={1080} height={1920} fps={FPS} durationInFrames={teaserFrames('short')} defaultProps={{format: 'short' as const}} />
+  <Composition id="FilmVibhishanaLeela" component={VibhishanaFilm} width={1920} height={1080} fps={FPS} durationInFrames={VIB_FRAMES} />
   <Composition id="LeelaTeaserV2" component={LeelaTeaserV2} width={1920} height={1080} fps={FPS} durationInFrames={1068} />
   <Composition id="LeelaTeaser" component={LeelaTeaser} width={1920} height={1080} fps={FPS} durationInFrames={1068} />
   <Composition

@@ -8,7 +8,7 @@ import React from 'react';
 import {random} from 'remotion';
 import {INK, GOLD, GOLD_D} from './Puppet';
 import {THEMES, ThemeId} from './Theme';
-import {Lanka, Fire, Flag, Spear, Dust} from './Set';
+import {Lanka, Fire, Flag, Spear, Dust, Hills} from './Set';
 
 const W = 1920, H = 1080;
 
@@ -25,7 +25,7 @@ export const COUNCIL_SEATS = Array.from({length: 8}, (_, k) => {
   return {x: Math.round(960 + 520 * Math.cos(a)), y: Math.round(800 + 150 * Math.sin(a)), s: +(0.75 + 0.35 * (Math.sin(a) + 1) / 2).toFixed(2)};
 });
 // theme pair rendered as stills: [home theme, second theme]
-export const PLACE_THEMES: Record<string, [ThemeId, ThemeId]> = {sabha: ['talk', 'war'], camp: ['night', 'grief'], dusk: ['divine', 'love'], council: ['talk', 'night']};
+export const PLACE_THEMES: Record<string, [ThemeId, ThemeId]> = {sabha: ['talk', 'war'], camp: ['night', 'grief'], dusk: ['divine', 'love'], council: ['talk', 'night'], yajna: ['night', 'talk'], dovetree: ['divine', 'night'], nikumbhila: ['war', 'night'], ranbhoomi: ['war', 'grief'], chita: ['grief', 'night']};
 
 // ---------- helpers ----------
 const hex = (c: string) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16));
@@ -802,5 +802,719 @@ export const RamaCouncil: React.FC<PlaceProps> = (props) => {
   );
 };
 
-export const PLACES = {sabha: LankaSabha, camp: ShoreCamp, dusk: SeaDusk, council: RamaCouncil};
+// ====================================================================================================
+// NEW PLACES for the Vibhishana film (2026-11-18, second batch): Yajnashala, DoveTree, Nikumbhila, Ranbhoomi, Chita.
+// Same rules as the four above: one component each, 1920x1080, parallax layers, characters are NOT part of the place.
+// Anchors (exported below) say where the editor stands characters, creatures and props.
+// ====================================================================================================
+
+// brass temple bell on a chain (sways)
+const Bell: React.FC<{c: Ctx; x: number; y?: number; len: number; ph: number; brass: string; s?: number}> = ({c, x, y = -10, len, ph, brass, s = 1}) => {
+  const sway = Math.sin(c.t / 46 + ph) * 3.2;
+  return (
+    <g transform={`translate(${x} ${y}) rotate(${sway})`}>
+      <line x1={0} y1={0} x2={0} y2={len} stroke={INK} strokeWidth={6} />
+      <line x1={0} y1={0} x2={0} y2={len} stroke={GOLD} strokeWidth={3} strokeDasharray="8 5" />
+      <g transform={`translate(0 ${len}) scale(${s})`}>
+        <circle cy={-2} r={9} fill={brass} stroke={INK} strokeWidth={3} />
+        <path d="M -34 56 Q -38 6 0 -2 Q 38 6 34 56 Z" fill={brass} stroke={INK} strokeWidth={4} />
+        <rect x={-38} y={50} width={76} height={12} rx={4} fill={mix(brass, '#000000', 0.2)} stroke={INK} strokeWidth={3} />
+        <path d="M -22 26 L 22 26 M -26 40 L 26 40" stroke={GOLD} strokeWidth={2.4} strokeDasharray="2 6" strokeLinecap="round" />
+        <circle cy={70} r={7} fill={GOLD_D} stroke={INK} strokeWidth={2.5} />
+      </g>
+    </g>
+  );
+};
+
+// weeping banyan: flared trunk, round canopy clusters, hanging aerial roots (sway)
+const Banyan: React.FC<{c: Ctx; x: number; y: number; s: number; bark: string; leaf: string; leafL: string; seed: string; roots?: number; canopy?: number; hollow?: boolean}> = ({c, x, y, s, bark, leaf, leafL, seed, roots = 11, canopy = -520, hollow = false}) => {
+  const cl = Array.from({length: 15}, (_, i) => {
+    const u = i / 14, cx = -400 + u * 800 + (random(`${seed}cx${i}`) - 0.5) * 50;
+    const cy = canopy - Math.sin(u * Math.PI) * 120 + (random(`${seed}cy${i}`) - 0.5) * 50;
+    return {cx, cy, r: 96 + random(`${seed}cr${i}`) * 60 + Math.sin(u * Math.PI) * 40};
+  });
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s})`}>
+      {Array.from({length: roots}, (_, k) => {
+        const rx = -380 + k * (760 / (roots - 1)) + (random(`${seed}rx${k}`) - 0.5) * 40, len = 200 + random(`${seed}rl${k}`) * 340, sw = Math.sin(c.t / 50 + k * 1.3) * 7;
+        const d = `M ${rx} ${canopy + 90} q ${sw} ${len * 0.3} 0 ${len * 0.5} t ${-sw * 0.6} ${len * 0.5}`;
+        return <g key={k}><path d={d} fill="none" stroke={INK} strokeWidth={11} strokeLinecap="round" /><path d={d} fill="none" stroke={bark} strokeWidth={6} strokeLinecap="round" /></g>;
+      })}
+      <path d="M -100 0 C -80 -110 -64 -250 -58 -540 L 58 -540 C 64 -250 80 -110 100 0 Z" fill={bark} stroke={INK} strokeWidth={5} />
+      <path d="M -100 0 Q -150 4 -204 30 L -90 30 Z M 100 0 Q 150 4 204 30 L 90 30 Z" fill={bark} stroke={INK} strokeWidth={4} />
+      <path d="M -40 -20 C -34 -160 -30 -300 -26 -500" stroke={mix(bark, '#fff3d0', 0.22)} strokeWidth={9} fill="none" strokeLinecap="round" opacity={0.6} />
+      {Array.from({length: 6}, (_, k) => <path key={k} d={`M ${-50 + k * 20} ${-30 - k * 50} q 12 -18 22 0`} fill="none" stroke={INK} strokeWidth={3} opacity={0.5} />)}
+      {hollow && <path d="M -34 0 L -34 -150 Q 0 -214 34 -150 L 34 0 Z" fill="#050303" stroke={INK} strokeWidth={4} />}
+      {cl.map((k, i) => <circle key={i} cx={k.cx} cy={k.cy} r={k.r + 5} fill={INK} />)}
+      {cl.map((k, i) => <circle key={i} cx={k.cx} cy={k.cy} r={k.r} fill={leaf} />)}
+      {cl.map((k, i) => <circle key={i} cx={k.cx - k.r * 0.3} cy={k.cy - k.r * 0.34} r={k.r * 0.5} fill={leafL} opacity={0.5} />)}
+      {cl.map((k, i) => <path key={i} d={`M ${k.cx - k.r * 0.7} ${k.cy + k.r * 0.5} q ${k.r * 0.7} ${k.r * 0.45} ${k.r * 1.4} 0`} fill="none" stroke={INK} strokeWidth={3} opacity={0.3} />)}
+    </g>
+  );
+};
+
+// falling rain (cheap, loops)
+const Rain: React.FC<{t: number; n: number; col: string; o: number; slant?: number; len?: number}> = ({t, n, col, o, slant = 22, len = 70}) => (
+  <g stroke={col} strokeLinecap="round" opacity={o}>
+    {Array.from({length: n}, (_, i) => {
+      const r1 = random(`rx${i}`), r2 = random(`ry${i}`), r3 = random(`rz${i}`);
+      const x = r1 * (W + 200) - 100 + ((t * 2) % 40), y = ((t * (16 + r3 * 10) + r2 * (H + 300)) % (H + 300)) - 150;
+      return <line key={i} x1={x} y1={y} x2={x - slant} y2={y + len * (0.6 + r3 * 0.6)} strokeWidth={1.6 + r3 * 1.6} />;
+    })}
+  </g>
+);
+
+// ---------- 5. YAJNASHALA: carved jali windows, hawan vedi, bells, brass vessels, dawn light shafts ----------
+export const YAJNA_FLOOR_Y = 800;
+export const YAJNA_KUND = {x: 960, y: 842};          // centre of the hawan vedi (feet level in front of it)
+export const YAJNA_SEATS = [{x: 700, y: 818, s: 0.8}, {x: 1220, y: 818, s: 0.8}, {x: 520, y: 884, s: 0.95}, {x: 1400, y: 884, s: 0.95}, {x: 760, y: 988, s: 1.15}, {x: 1160, y: 988, s: 1.15}];
+
+export const Yajnashala: React.FC<PlaceProps> = (props) => {
+  const c = ctx(props, 'yajna');
+  const {T, id, t, pan, dark} = c;
+  const wall = mix('#2a1c14', T.sky[1], 0.2), wallD = mix('#140c08', T.sky[2], 0.3), stone = mix('#2a1e18', T.hill[0], 0.2);
+  const gold = mix(GOLD, T.glow, 0.15), goldD = mix(GOLD_D, '#000000', 0.15), brass = mix('#c9953a', T.glow, 0.1);
+  const floorT = mix(T.ground[0], '#000000', 0.4), floorB = mix(T.ground[1], '#000000', 0.5);
+  const smokeC = dark > 0.5 ? '#16110e' : '#7a6c5c';
+  const wins = [400, 960, 1520];
+  const arch = (x: number) => `M ${x - 120} 650 L ${x - 120} 380 A 120 130 0 0 1 ${x + 120} 380 L ${x + 120} 650 Z`;
+  const kx = YAJNA_KUND.x, ky = YAJNA_KUND.y;
+  return (
+    <g>
+      <PlaceDefs c={c} />
+      <defs>
+        <linearGradient id={`${id}-fl`} x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stopColor={floorT} /><stop offset="100%" stopColor={floorB} /></linearGradient>
+        <linearGradient id={`${id}-dawn`} x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stopColor={mix(T.sky[1], '#ffd890', 0.4)} /><stop offset="100%" stopColor="#ffc060" /></linearGradient>
+        <linearGradient id={`${id}-beam`} x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stopColor="#ffd890" stopOpacity={0.75} /><stop offset="100%" stopColor="#ffc060" stopOpacity={0.12} /></linearGradient>
+        {wins.map((x, i) => <clipPath key={x} id={`${id}-w${i}`}><path d={arch(x)} /></clipPath>)}
+      </defs>
+      {c.back && (
+        <g>
+          <L d={0.1} pan={pan}>
+            <rect x={-150} y={-20} width={W + 300} height={YAJNA_FLOOR_Y + 20} fill={wall} />
+            <rect x={-150} y={0} width={W + 300} height={120} fill={wallD} />
+            <line x1={-150} x2={W + 150} y1={120} y2={120} stroke={goldD} strokeWidth={5} />
+            {/* lotus-petal frieze */}
+            {Array.from({length: 30}, (_, i) => (
+              <g key={i} transform={`translate(${-80 + i * 70} 0)`}>
+                <path d="M 0 100 Q -26 66 0 26 Q 26 66 0 100 Z" fill="none" stroke={gold} strokeWidth={3} />
+                <path d="M 0 96 Q -10 68 0 44 Q 10 68 0 96" fill={goldD} opacity={0.8} />
+                <circle cx={35} cy={96} r={4} fill={gold} />
+              </g>
+            ))}
+            {/* carved dado panels */}
+            {Array.from({length: 11}, (_, i) => (
+              <g key={i}>
+                <rect x={-60 + i * 190} y={690} width={150} height={104} fill={wallD} stroke={goldD} strokeWidth={3.5} />
+                <path d={`M ${-60 + i * 190 + 75} 700 L ${-60 + i * 190 + 128} 742 L ${-60 + i * 190 + 75} 784 L ${-60 + i * 190 + 22} 742 Z`} fill="none" stroke={gold} strokeWidth={2.4} strokeDasharray="2 7" strokeLinecap="round" />
+              </g>
+            ))}
+            {/* three carved jali windows with a sunrise behind them */}
+            {wins.map((x, i) => (
+              <g key={x}>
+                <path d={arch(x)} fill="#000" stroke={INK} strokeWidth={30} />
+                <g clipPath={`url(#${id}-w${i})`}>
+                  <rect x={x - 130} y={230} width={260} height={430} fill={`url(#${id}-dawn)`} />
+                  <circle cx={x + (i - 1) * 20} cy={610} r={62} fill="#fff0c0" opacity={0.9} />
+                  <circle cx={x + (i - 1) * 20} cy={610} r={130} fill={`url(#${id}-glow)`} />
+                  {Array.from({length: 21}, (_, k) => {
+                    const x1 = x - 130 + (k - 12) * 34;
+                    return <g key={k}><line x1={x1} y1={230} x2={x1 + 430} y2={660} stroke={INK} strokeWidth={7} /><line x1={x1 + 430} y1={230} x2={x1} y2={660} stroke={INK} strokeWidth={7} /></g>;
+                  })}
+                  {Array.from({length: 21}, (_, k) => {
+                    const x1 = x - 130 + (k - 12) * 34;
+                    return <g key={k}><line x1={x1} y1={230} x2={x1 + 430} y2={660} stroke={gold} strokeWidth={2} opacity={0.85} /><line x1={x1 + 430} y1={230} x2={x1} y2={660} stroke={gold} strokeWidth={2} opacity={0.85} /></g>;
+                  })}
+                  <circle cx={x} cy={440} r={44} fill={wall} stroke={INK} strokeWidth={6} />
+                  {Array.from({length: 8}, (_, k) => <path key={k} transform={`rotate(${k * 45} ${x} 440)`} d={`M ${x} 440 Q ${x - 9} 420 ${x} 400 Q ${x + 9} 420 ${x} 440`} fill={goldD} stroke={gold} strokeWidth={2} />)}
+                </g>
+                <path d={arch(x)} fill="none" stroke={goldD} strokeWidth={14} />
+                <path d={arch(x)} fill="none" stroke={gold} strokeWidth={4} strokeDasharray="2 11" strokeLinecap="round" />
+              </g>
+            ))}
+          </L>
+          {/* light shafts through the jali, slow sway */}
+          <L d={0.3} pan={pan}>
+            <g style={{mixBlendMode: 'screen'}} opacity={0.5 + 0.3 * c.dark}>
+              {wins.map((x, i) => {
+                const sw = Math.sin(t / 80 + i * 1.5) * 18;
+                return <path key={x} d={`M ${x - 112} 400 L ${x + 112} 400 L ${x + 112 + 420 + sw} 950 L ${x - 112 + 420 + sw} 950 Z`} fill={`url(#${id}-beam)`} />;
+              })}
+            </g>
+          </L>
+          {/* floor, rangoli */}
+          <L d={0.5} pan={pan}>
+            <rect x={-200} y={YAJNA_FLOOR_Y} width={W + 400} height={H - YAJNA_FLOOR_Y + 40} fill={`url(#${id}-fl)`} />
+            <line x1={-200} x2={W + 200} y1={YAJNA_FLOOR_Y} y2={YAJNA_FLOOR_Y} stroke={goldD} strokeWidth={4} />
+            {Array.from({length: 7}, (_, k) => <line key={k} x1={-200} x2={W + 200} y1={YAJNA_FLOOR_Y + Math.pow(k / 6, 1.6) * 280 + 18} y2={YAJNA_FLOOR_Y + Math.pow(k / 6, 1.6) * 280 + 18} stroke={goldD} strokeWidth={1.5} opacity={0.35} />)}
+            {Array.from({length: 17}, (_, k) => <line key={k} x1={kx + (k - 8) * 55} y1={YAJNA_FLOOR_Y} x2={kx + (k - 8) * 190} y2={H + 20} stroke={goldD} strokeWidth={1.4} opacity={0.3} />)}
+            {[{rx: 520, ry: 150}, {rx: 440, ry: 126}].map((e, i) => <path key={i} d={`M ${kx} ${ky + 20 - e.ry} L ${kx + e.rx} ${ky + 20} L ${kx} ${ky + 20 + e.ry} L ${kx - e.rx} ${ky + 20} Z`} fill="none" stroke={gold} strokeWidth={i ? 2.5 : 4} strokeDasharray={i ? '2 9' : undefined} strokeLinecap="round" opacity={0.75} />)}
+            {Array.from({length: 12}, (_, k) => { const a = k / 12 * Math.PI * 2; return <circle key={k} cx={kx + Math.cos(a) * 340} cy={ky + 20 + Math.sin(a) * 96} r={5} fill={gold} opacity={0.8} />; })}
+            {YAJNA_SEATS.map((sd, i) => (
+              <g key={i} transform={`translate(${sd.x} ${sd.y + 4}) scale(${sd.s})`}>
+                <ellipse rx={84} ry={22} fill="#7a5a2a" stroke={INK} strokeWidth={3.5} />
+                <ellipse rx={74} ry={18} fill="#d8b868" />
+                {Array.from({length: 9}, (_, k) => <line key={k} x1={-66 + k * 16.5} y1={-15} x2={-66 + k * 16.5} y2={15} stroke="#8a6a30" strokeWidth={2} opacity={0.7} />)}
+                <ellipse rx={74} ry={18} fill="none" stroke="#c2372b" strokeWidth={3} strokeDasharray="10 7" />
+              </g>
+            ))}
+          </L>
+          {/* the hawan vedi: three brick tiers, kalash at the corners, garland, ladle and ghee pot */}
+          <L d={0.55} pan={pan}>
+            {[{x1: 790, x2: 1130, y: 828, h: 50}, {x1: 836, x2: 1084, y: 794, h: 38}, {x1: 884, x2: 1036, y: 764, h: 34}].map((tr, i) => (
+              <g key={i}>
+                <rect x={tr.x1} y={tr.y} width={tr.x2 - tr.x1} height={tr.h} fill={mix('#7a3a22', T.sky[2], 0.2)} stroke={INK} strokeWidth={4} />
+                <line x1={tr.x1} x2={tr.x2} y1={tr.y + 2} y2={tr.y + 2} stroke={gold} strokeWidth={5} />
+                {Array.from({length: Math.floor((tr.x2 - tr.x1) / 26)}, (_, k) => <path key={k} d={`M ${tr.x1 + 8 + k * 26} ${tr.y + tr.h - 8} q 8 -16 16 0`} fill="none" stroke={gold} strokeWidth={2.4} />)}
+                {Array.from({length: Math.floor((tr.x2 - tr.x1) / 34)}, (_, k) => <circle key={k} cx={tr.x1 + 17 + k * 34} cy={tr.y + 12} r={4.5} fill="#e8861a" />)}
+              </g>
+            ))}
+            <ellipse cx={kx} cy={766} rx={64} ry={14} fill="#120806" stroke={INK} strokeWidth={4} />
+            <line x1={kx - 40} y1={768} x2={kx + 36} y2={760} stroke="#6a4020" strokeWidth={9} strokeLinecap="round" />
+            <line x1={kx + 40} y1={768} x2={kx - 34} y2={760} stroke="#5a3418" strokeWidth={9} strokeLinecap="round" />
+            {[{x: 780}, {x: 1140}].map((k) => (
+              <g key={k.x} transform={`translate(${k.x} 876)`}>
+                <path d="M -22 0 Q -30 -34 -14 -52 L 14 -52 Q 30 -34 22 0 Z" fill={brass} stroke={INK} strokeWidth={3.5} />
+                <path d="M -18 -52 L 0 -92 L 18 -52 Z" fill="#3f8a3a" stroke={INK} strokeWidth={3} />
+                <circle cy={-100} r={13} fill="#e8a02a" stroke={INK} strokeWidth={3} />
+              </g>
+            ))}
+            <path d="M 800 836 Q 960 900 1120 836" fill="none" stroke="#e8861a" strokeWidth={14} strokeDasharray="1 12" strokeLinecap="round" />
+            <path d="M 800 838 Q 960 904 1120 838" fill="none" stroke="#ffd04a" strokeWidth={8} strokeDasharray="1 15" strokeLinecap="round" />
+            <g transform="translate(1196 872)"><path d="M -20 0 Q -26 -28 -10 -40 L 10 -40 Q 26 -28 20 0 Z" fill={brass} stroke={INK} strokeWidth={3.5} /><line x1={24} y1={-24} x2={74} y2={-52} stroke={brass} strokeWidth={7} strokeLinecap="round" /><ellipse cx={80} cy={-56} rx={14} ry={8} fill={brass} stroke={INK} strokeWidth={3} /></g>
+            <Fire x={kx} y={ky - 78} s={2.3} t={t} ph={0} />
+            <Fire x={kx - 40} y={ky - 76} s={1.5} t={t} ph={2} />
+            <Fire x={kx + 42} y={ky - 76} s={1.7} t={t} ph={4} />
+          </L>
+          <g style={{mixBlendMode: 'screen'}}>
+            <L d={0.55} pan={pan}>
+              <Pool c={c} x={kx} y={ky - 70} r={420} ry={260} ph={0} k={1.1} />
+              <Pool c={c} x={kx} y={ky - 150} r={190} ph={1} />
+            </L>
+          </g>
+          {/* pillars, torana, bells on the beam */}
+          <L d={0.75} pan={pan}>
+            <Pillar x={250} w={120} top={30} bot={YAJNA_FLOOR_Y + 10} col={stone} gold={gold} goldD={goldD} />
+            <Pillar x={1670} w={120} top={30} bot={YAJNA_FLOOR_Y + 10} col={stone} gold={gold} goldD={goldD} />
+          </L>
+          <L d={0.8} pan={pan}>
+            <path d="M 250 120 Q 960 300 1670 120" fill="none" stroke="#2f7a30" strokeWidth={26} strokeDasharray="14 4" strokeLinecap="round" />
+            {Array.from({length: 22}, (_, k) => { const u = (k + 0.5) / 22, x = 250 + 1420 * u, y = 120 + 2 * 90 * u * (1 - u) * 2; return <path key={k} d={`M ${x - 11} ${y + 6} Q ${x} ${y + 62} ${x + 11} ${y + 6} Z`} fill={k % 2 ? '#3f8a3a' : '#2f7a30'} stroke={INK} strokeWidth={2.5} />; })}
+            <path d="M 250 128 Q 960 312 1670 128" fill="none" stroke="#e8861a" strokeWidth={13} strokeDasharray="1 13" strokeLinecap="round" />
+          </L>
+          <L d={0.9} pan={pan}>
+            {[560, 760, 1160, 1360].map((x, i) => <Bell key={x} c={c} x={x} y={240 - i % 2 * 20} len={70 + (i % 2) * 40} ph={i * 1.7} brass={brass} />)}
+          </L>
+          <Rays c={c} xs={[0.22, 0.5, 0.78]} spread={170} />
+        </g>
+      )}
+      {c.front && (
+        <g>
+          <L d={0.55} pan={pan}>
+            <Smoke c={c} x={kx + 10} y={ky - 150} seed="yk1" n={9} h={560} drift={70} col={smokeC} life={170} />
+          </L>
+          {/* brass thalis, bowls of curd and flowers, kusha on the floor */}
+          <L d={1.0} pan={pan}>
+            {[{x: 620, y: 960, s: 1.0}, {x: 1310, y: 950, s: 0.95}, {x: 430, y: 1026, s: 1.2}, {x: 1500, y: 1030, s: 1.2}].map((p, i) => (
+              <g key={i} transform={`translate(${p.x} ${p.y}) scale(${p.s})`}>
+                <ellipse rx={74} ry={20} fill={mix(brass, '#000000', 0.25)} stroke={INK} strokeWidth={3.5} />
+                <ellipse cy={-3} rx={66} ry={16} fill={brass} stroke={INK} strokeWidth={3} />
+                {Array.from({length: 11}, (_, k) => <circle key={k} cx={-46 + k * 9.2} cy={-6 + Math.sin(k * 1.7) * 4} r={6} fill={k % 3 ? '#ff9a1a' : '#ffd04a'} stroke={INK} strokeWidth={1.2} />)}
+                <path d="M 40 -4 Q 52 -26 66 -4 Z" fill="#b5652a" stroke={INK} strokeWidth={2.5} />
+                <Fire x={53} y={-5} s={0.34} t={t} ph={i * 2} />
+              </g>
+            ))}
+            {[{x: 880, y: 1010}, {x: 1040, y: 1016}].map((p, i) => (
+              <g key={i} transform={`translate(${p.x} ${p.y})`}>
+                <path d="M -26 0 Q -28 24 0 26 Q 28 24 26 0 Z" fill={brass} stroke={INK} strokeWidth={3.5} />
+                <ellipse rx={26} ry={7} fill={i ? '#f4ecd8' : '#d8b868'} stroke={INK} strokeWidth={2.5} />
+              </g>
+            ))}
+          </L>
+          <L d={1.2} pan={pan}>
+            <Pillar x={20} w={200} top={-40} bot={H + 60} col={mix(stone, '#000000', 0.35)} gold={gold} goldD={goldD} />
+            <Pillar x={1900} w={200} top={-40} bot={H + 60} col={mix(stone, '#000000', 0.35)} gold={gold} goldD={goldD} />
+          </L>
+          <Veil c={c} dust={80} />
+        </g>
+      )}
+    </g>
+  );
+};
+
+// ---------- 6. DOVE TREE: a banyan in the rain at dusk with a small shrine platform; sepia edge because it is shown inside an orb ----------
+export const DOVE_BRANCH = {x: 1040, y: 404};        // where the dove perches
+export const DOVE_HUNTER = {x: 690, y: 936};         // hunter shivers here, left of the platform
+export const DOVE_FIRE = {x: 960, y: 940};           // small fire the dove's friends light for him
+export const DOVE_CAGE = {x: 560, y: 960};           // cage and net at his feet
+
+export const DoveTree: React.FC<PlaceProps> = (props) => {
+  const c = ctx(props, 'dovetree');
+  const {T, id, t, pan, dark} = c;
+  const sep = (col: string, k = 0.38) => mix(col, '#8a6a3a', k);
+  const bark = sep('#5a3a22', 0.2), leaf = sep(mix('#2f5a2a', T.hill[0], 0.12), 0.25), leafL = sep(mix('#6a9a3a', T.glow, 0.15), 0.25);
+  const gold = mix(GOLD, T.glow, 0.15);
+  const hy = 700;
+  const grassG = sep(mix('#6a8a3a', T.hill[0], 0.5), 0.3);
+  return (
+    <g>
+      <PlaceDefs c={c} />
+      <defs>
+        <linearGradient id={`${id}-gr`} x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stopColor={sep(mix('#4a5a2a', T.ground[0], 0.5), 0.3)} /><stop offset="100%" stopColor={mix(T.ground[1], '#000000', 0.25)} /></linearGradient>
+        <linearGradient id={`${id}-dusk`} x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stopColor={sep(T.sky[1], 0.4)} /><stop offset="70%" stopColor={sep(mix(T.sky[0], '#e08a4a', 0.4), 0.3)} /><stop offset="100%" stopColor={sep('#c0662c', 0.2)} /></linearGradient>
+        <radialGradient id={`${id}-sep`} cx="50%" cy="50%" r="70%"><stop offset="45%" stopColor="#6a4a22" stopOpacity={0} /><stop offset="100%" stopColor="#4a2a0a" stopOpacity={0.85} /></radialGradient>
+      </defs>
+      {c.back && (
+        <g>
+          <L d={0.04} pan={pan}><rect x={-150} y={-20} width={W + 300} height={hy + 80} fill={`url(#${id}-dusk)`} /></L>
+          <L d={0.12} pan={pan}>
+            {[{x: 260, y: 150, s: 1.3}, {x: 880, y: 90, s: 1.0}, {x: 1500, y: 200, s: 1.4}, {x: 1800, y: 80, s: 0.9}].map((k, i) => <PaperCloud key={i} x={k.x + t * 0.14} y={k.y} s={k.s} col={sep(mix(T.sky[1], '#c0705a', 0.3), 0.3)} edge={sep(T.sky[2], 0.2)} seed={`dc${i}`} />)}
+          </L>
+          <L d={0.2} pan={pan}><Hills y={hy - 30} c={sep(mix(T.hill[0], T.sky[1], 0.4), 0.3)} seed="dh" amp={60} line={sep('#8a6232', 0.3)} /></L>
+          <L d={0.3} pan={pan}>
+            <Banyan c={c} x={1560} y={hy + 90} s={0.55} bark={bark} leaf={mix(leaf, T.sky[1], 0.35)} leafL={mix(leafL, T.sky[1], 0.35)} seed="db2" roots={7} />
+            <Banyan c={c} x={180} y={hy + 100} s={0.45} bark={bark} leaf={mix(leaf, T.sky[1], 0.35)} leafL={mix(leafL, T.sky[1], 0.35)} seed="db3" roots={6} />
+          </L>
+          <L d={0.5} pan={pan}>
+            <rect x={-200} y={hy + 70} width={W + 400} height={H - hy} fill={`url(#${id}-gr)`} />
+            <line x1={-200} x2={W + 200} y1={hy + 70} y2={hy + 70} stroke={gold} strokeWidth={2} opacity={0.4} />
+            {Array.from({length: 70}, (_, i) => { const y = hy + 100 + Math.pow(random(`dy${i}`), 1.3) * (H - hy - 100); return <Tuft key={i} x={random(`dx${i}`) * W} y={y} s={0.25 + (y - hy) / (H - hy) * 0.45} col={grassG} seed={`dt${i}`} blades={3} />; })}
+            {[{x: 520, y: 1010, rx: 180}, {x: 1380, y: 990, rx: 240}, {x: 1000, y: 1040, rx: 140}].map((p, i) => (
+              <g key={i}><ellipse cx={p.x} cy={p.y} rx={p.rx} ry={p.rx * 0.14} fill={sep('#8aa0b8', 0.3)} opacity={0.55} stroke={INK} strokeWidth={2} />
+                {[0, 1].map((k) => <ellipse key={k} cx={p.x + Math.sin(i * 9 + k * 4) * 40} cy={p.y} rx={((t * 0.5 + k * 20 + i * 11) % 40) * 1.2} ry={((t * 0.5 + k * 20 + i * 11) % 40) * 0.2} fill="none" stroke="#fff" strokeWidth={1.6} opacity={0.4 * (1 - ((t * 0.5 + k * 20 + i * 11) % 40) / 40)} />)}</g>
+            ))}
+          </L>
+          {/* the banyan, its shrine platform and the dove's branch */}
+          <L d={0.62} pan={pan}>
+            <Banyan c={c} x={790} y={hy + 215} s={1.28} bark={bark} leaf={leaf} leafL={leafL} seed="db1" roots={13} />
+            <path d="M 840 480 C 930 470 990 440 1100 410" fill="none" stroke={INK} strokeWidth={34} strokeLinecap="round" />
+            <path d="M 840 480 C 930 470 990 440 1100 410" fill="none" stroke={bark} strokeWidth={24} strokeLinecap="round" />
+            {[{x: 1090, y: 400, a: -20}, {x: 1060, y: 396, a: 30}, {x: 1000, y: 416, a: 60}].map((l, i) => <path key={i} transform={`translate(${l.x} ${l.y}) rotate(${l.a})`} d="M 0 0 Q 12 -20 30 -4 Q 12 8 0 0 Z" fill={leafL} stroke={INK} strokeWidth={2.5} />)}
+            {/* chabutra (platform) round the trunk: sindoor stones, red thread, bell, marigold garland */}
+            <ellipse cx={790} cy={hy + 236} rx={300} ry={46} fill={sep('#8a7a68', 0.2)} stroke={INK} strokeWidth={4} />
+            <ellipse cx={790} cy={hy + 224} rx={276} ry={36} fill={sep('#b8a88a', 0.2)} stroke={INK} strokeWidth={3} />
+            <ellipse cx={790} cy={hy + 224} rx={248} ry={30} fill="none" stroke={gold} strokeWidth={2.6} strokeDasharray="2 9" strokeLinecap="round" />
+            {[{x: 668, y: hy + 218, r: 22}, {x: 740, y: hy + 238, r: 16}, {x: 868, y: hy + 232, r: 20}].map((s, i) => <g key={i}><ellipse cx={s.x} cy={s.y} rx={s.r} ry={s.r * 1.2} fill={sep('#6a5a4a', 0.2)} stroke={INK} strokeWidth={3} /><path d={`M ${s.x - s.r * 0.5} ${s.y - s.r * 0.6} Q ${s.x} ${s.y - s.r * 1.4} ${s.x + s.r * 0.5} ${s.y - s.r * 0.6} Z`} fill="#c2372b" /></g>)}
+            {Array.from({length: 6}, (_, k) => <path key={k} d={`M ${730 + k * 0} ${hy + 120 - k * 14} Q 790 ${hy + 150 - k * 14} 850 ${hy + 120 - k * 14}`} fill="none" stroke="#c2372b" strokeWidth={4} opacity={0.9} />)}
+            <Bell c={c} x={940} y={500} len={60} ph={1} brass={sep('#c9953a', 0.2)} s={0.7} />
+            <path d="M 700 700 Q 790 780 880 700" fill="none" stroke="#e8861a" strokeWidth={10} strokeDasharray="1 11" strokeLinecap="round" />
+          </L>
+          <L d={0.6} pan={pan}>
+            {/* the little fire (embers, low) and a diya on the platform */}
+            <ellipse cx={DOVE_FIRE.x} cy={DOVE_FIRE.y + 6} rx={70} ry={18} fill="#3a2a1a" stroke={INK} strokeWidth={3} />
+            {Array.from({length: 9}, (_, k) => { const a = k / 9 * Math.PI * 2; return <ellipse key={k} cx={DOVE_FIRE.x + Math.cos(a) * 64} cy={DOVE_FIRE.y + 6 + Math.sin(a) * 16} rx={10} ry={6} fill="#8a7a66" stroke={INK} strokeWidth={2} />; })}
+            <Fire x={DOVE_FIRE.x} y={DOVE_FIRE.y + 4} s={0.9} t={t} ph={1} />
+            <g transform="translate(1010 900)"><path d="M -16 0 Q 0 14 16 0 Z" fill="#b5652a" stroke={INK} strokeWidth={2.5} /><Fire x={0} y={-2} s={0.38} t={t} ph={3} /></g>
+          </L>
+          <g style={{mixBlendMode: 'screen'}}>
+            <L d={0.6} pan={pan}>
+              <Pool c={c} x={DOVE_FIRE.x} y={DOVE_FIRE.y} r={380} ry={150} ph={1} k={1.1} />
+              <Pool c={c} x={1010} y={890} r={90} ph={3} />
+            </L>
+          </g>
+          <Rain t={t} n={70} col="#e8e0d0" o={0.28} />
+        </g>
+      )}
+      {c.front && (
+        <g>
+          <g filter={`url(#${id}-blur)`}>
+            {Array.from({length: 6}, (_, i) => <ellipse key={i} cx={((random(`dz${i}`) * W + t * (0.3 + i * 0.1)) % (W + 600)) - 300} cy={880 + i * 36} rx={380} ry={30} fill="#d8c8a8" opacity={0.1} />)}
+          </g>
+          <L d={1.2} pan={pan}>
+            {[110, 1810].map((x, i) => {
+              const len = 760 + i * 120;
+              const d = `M ${x} -20 q ${Math.sin(t / 50 + i) * 8} ${len * 0.3} 0 ${len * 0.5} t -4 ${len * 0.5}`;
+              return <g key={x}><path d={d} fill="none" stroke={INK} strokeWidth={22} strokeLinecap="round" /><path d={d} fill="none" stroke={bark} strokeWidth={13} strokeLinecap="round" /></g>;
+            })}
+            {Array.from({length: 12}, (_, i) => <Tuft key={i} x={i * 170 + random(`df${i}`) * 60} y={1094} s={0.9 + random(`ds${i}`) * 0.6} col={grassG} seed={`dg${i}`} blades={8} />)}
+          </L>
+          <Rain t={t + 40} n={60} col="#fff3e0" o={0.4} slant={30} len={90} />
+          <Veil c={c} dust={30} />
+          <rect width={W} height={H} fill={`url(#${id}-sep)`} />
+        </g>
+      )}
+    </g>
+  );
+};
+
+// ---------- 7. NIKUMBHILA: black banyan grove, cold altar, torn banners, cold mist ----------
+export const NIKU_ALTAR = {x: 960, y: 868};           // centre of the bujhi vedi (feet level in front of it)
+export const NIKU_SEAT = {x: 960, y: 860};            // Indrajit sits here, facing the dead fire
+export const NIKU_BANYAN = {x: 1500, y: 905};         // the great banyan Vibhishana points to (hollow in its trunk)
+export const NIKU_GROUND_Y = 830;
+
+const TornBanner: React.FC<{c: Ctx; x: number; y: number; h: number; lean: number; col: string; seed: string; s?: number}> = ({c, x, y, h, lean, col, seed, s = 1}) => {
+  const w = 120, sw = Math.sin(c.t / 55 + x) * 3;
+  const strips = Array.from({length: 5}, (_, i) => ({x: i * (w / 5), len: 70 + random(`${seed}t${i}`) * 110, o: (random(`${seed}o${i}`) - 0.5) * 14}));
+  return (
+    <g transform={`translate(${x} ${y}) rotate(${lean}) scale(${s})`}>
+      <line x1={0} y1={0} x2={0} y2={-h} stroke={INK} strokeWidth={13} strokeLinecap="round" />
+      <line x1={0} y1={0} x2={0} y2={-h} stroke="#5a3a1c" strokeWidth={8} strokeLinecap="round" />
+      <circle cy={-h - 4} r={11} fill={GOLD_D} stroke={INK} strokeWidth={3} />
+      <g transform={`translate(4 ${-h + 8})`}>
+        {strips.map((st, i) => <path key={i} d={`M ${st.x} 0 L ${st.x + w / 5} 0 L ${st.x + w / 5 + st.o + sw} ${st.len} L ${st.x + w / 10 + st.o} ${st.len - 22} L ${st.x + st.o * 0.4 + sw} ${st.len * 0.82} Z`} fill={i % 2 ? col : mix(col, '#000000', 0.25)} stroke={INK} strokeWidth={3} />)}
+        <line x1={0} y1={2} x2={w} y2={2} stroke={GOLD} strokeWidth={5} />
+      </g>
+    </g>
+  );
+};
+
+export const Nikumbhila: React.FC<PlaceProps> = (props) => {
+  const c = ctx(props, 'niku');
+  const {T, id, t, pan, dark} = c;
+  const dk = (col: string, k: number) => mix(col, '#000000', k);
+  const bark = mix('#2a1a12', T.hill[0], 0.3), barkL = mix('#3a2a1e', T.hill[0], 0.3);
+  const leaf0 = dk(mix('#1a2a1a', T.hill[0], 0.5), 0.15), leaf1 = dk(mix('#1f3a22', T.hill[0], 0.5), 0.1), leaf2 = mix('#2a4a2a', T.hill[1], 0.5);
+  const gold = mix(GOLD, T.glow, 0.15), goldD = mix(GOLD_D, '#000000', 0.25);
+  const stone = mix('#3a302a', T.hill[0], 0.4), stoneL = mix('#5a4c42', T.glow, 0.12);
+  const mistC = mix('#9fb0cc', T.glow, 0.25);
+  const ax = NIKU_ALTAR.x, ay = NIKU_ALTAR.y;
+  return (
+    <g>
+      <PlaceDefs c={c} />
+      <defs>
+        <linearGradient id={`${id}-gr`} x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stopColor={dk(mix(T.ground[0], '#2a2018', 0.4), 0.3)} /><stop offset="100%" stopColor={dk(T.ground[1], 0.4)} /></linearGradient>
+        <linearGradient id={`${id}-sk`} x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stopColor={dk(T.sky[1], 0.45)} /><stop offset="100%" stopColor={dk(T.sky[0], 0.5)} /></linearGradient>
+      </defs>
+      {c.back && (
+        <g>
+          <L d={0.04} pan={pan}>
+            <rect x={-150} y={-20} width={W + 300} height={NIKU_GROUND_Y + 60} fill={`url(#${id}-sk)`} />
+            <Stars c={c} y1={400} />
+          </L>
+          <L d={0.1} pan={pan}><Disc c={c} x={1560} y={190} r={40} /></L>
+          {/* far trunks and canopy dark wall */}
+          <L d={0.22} pan={pan}>
+            {Array.from({length: 18}, (_, i) => {
+              const x = -60 + i * 118 + random(`nf${i}`) * 50, w = 24 + random(`nw${i}`) * 26;
+              return <g key={i}><rect x={x} y={90} width={w} height={NIKU_GROUND_Y - 60} fill={dk(bark, 0.4)} /><circle cx={x + w / 2} cy={110 + random(`nc${i}`) * 90} r={90 + random(`nr${i}`) * 50} fill={dk(leaf0, 0.15)} /></g>;
+            })}
+          </L>
+          <L d={0.38} pan={pan}>
+            <Banyan c={c} x={240} y={NIKU_GROUND_Y + 30} s={0.8} bark={dk(bark, 0.15)} leaf={leaf0} leafL={leaf1} seed="nb1" roots={9} />
+            <Banyan c={c} x={1180} y={NIKU_GROUND_Y + 20} s={0.62} bark={dk(bark, 0.2)} leaf={leaf0} leafL={leaf1} seed="nb2" roots={8} />
+          </L>
+          {/* ground and roots */}
+          <L d={0.5} pan={pan}>
+            <rect x={-200} y={NIKU_GROUND_Y} width={W + 400} height={H - NIKU_GROUND_Y + 40} fill={`url(#${id}-gr)`} />
+            <line x1={-200} x2={W + 200} y1={NIKU_GROUND_Y} y2={NIKU_GROUND_Y} stroke={goldD} strokeWidth={3} opacity={0.5} />
+            {Array.from({length: 14}, (_, i) => { const x = random(`gr${i}`) * W, y = NIKU_GROUND_Y + 30 + random(`gq${i}`) * 200; return <path key={i} d={`M ${x} ${y} q 60 -30 130 -8 q 50 14 90 -6`} fill="none" stroke={INK} strokeWidth={10 + random(`gw${i}`) * 8} strokeLinecap="round" opacity={0.7} />; })}
+            {Array.from({length: 18}, (_, i) => { const x = random(`wm${i}`) * W, y = NIKU_GROUND_Y + 20 + random(`wn${i}`) * 230; return <circle key={i} cx={x} cy={y} r={5 + random(`wo${i}`) * 4} fill={i % 2 ? '#6a4a1a' : '#8a5a2a'} opacity={0.7} />; })}
+          </L>
+          {/* the great banyan with a hollow, and the shrine things round the altar */}
+          <L d={0.58} pan={pan}>
+            <Banyan c={c} x={NIKU_BANYAN.x} y={NIKU_BANYAN.y + 90} s={1.45} bark={bark} leaf={leaf1} leafL={leaf2} seed="nb3" roots={14} hollow canopy={-470} />
+            <path d="M 1450 840 q 20 -40 60 -10" fill="none" stroke={gold} strokeWidth={3} opacity={0.4} />
+          </L>
+          <L d={0.62} pan={pan}>
+            <TornBanner c={c} x={330} y={NIKU_GROUND_Y + 130} h={430} lean={-8} col="#9a2a22" seed="nt1" />
+            <TornBanner c={c} x={1650} y={NIKU_GROUND_Y + 140} h={380} lean={10} col="#b5652a" seed="nt2" s={0.9} />
+            <TornBanner c={c} x={640} y={NIKU_GROUND_Y + 40} h={300} lean={4} col="#7a2a3a" seed="nt3" s={0.7} />
+            {/* trishul planted at the left of the altar */}
+            <g transform={`translate(${ax - 300} ${ay + 40})`}>
+              <line y1={0} y2={-380} stroke={INK} strokeWidth={12} strokeLinecap="round" /><line y1={0} y2={-380} stroke="#4a3a2a" strokeWidth={7} strokeLinecap="round" />
+              <path d="M -34 -388 Q -34 -440 -30 -470 Q -16 -440 -12 -400 M 34 -388 Q 34 -440 30 -470 Q 16 -440 12 -400 M 0 -388 L 0 -490" fill="none" stroke={INK} strokeWidth={10} strokeLinecap="round" />
+              <path d="M -34 -388 Q -34 -440 -30 -470 Q -16 -440 -12 -400 M 34 -388 Q 34 -440 30 -470 Q 16 -440 12 -400 M 0 -388 L 0 -490 M -36 -388 L 36 -388" fill="none" stroke={mix('#b8b0a0', T.glow, 0.2)} strokeWidth={5} strokeLinecap="round" />
+              <path d="M -10 -330 q 20 10 24 40 q -18 -8 -24 -10 Z" fill="#9a2a22" stroke={INK} strokeWidth={2.5} />
+            </g>
+            {/* stepped altar (vedi), lotus border, dead fire pit, one ember */}
+            {[{x1: ax - 220, x2: ax + 220, y: ay - 24, h: 58}, {x1: ax - 176, x2: ax + 176, y: ay - 62, h: 40}, {x1: ax - 132, x2: ax + 132, y: ay - 94, h: 34}].map((tr, i) => (
+              <g key={i}>
+                <rect x={tr.x1} y={tr.y} width={tr.x2 - tr.x1} height={tr.h} fill={stone} stroke={INK} strokeWidth={4} />
+                <line x1={tr.x1} x2={tr.x2} y1={tr.y + 2} y2={tr.y + 2} stroke={stoneL} strokeWidth={5} />
+                {Array.from({length: Math.floor((tr.x2 - tr.x1) / 30)}, (_, k) => <path key={k} d={`M ${tr.x1 + 6 + k * 30} ${tr.y + tr.h - 6} q 9 -22 18 0`} fill="none" stroke={goldD} strokeWidth={2.4} />)}
+              </g>
+            ))}
+            <ellipse cx={ax} cy={ay - 95} rx={88} ry={18} fill="#0a0604" stroke={INK} strokeWidth={4} />
+            <path d={`M ${ax - 60} ${ay - 94} q 20 -10 40 0 q 20 -8 50 2`} fill="none" stroke="#3a3a3a" strokeWidth={8} strokeLinecap="round" opacity={0.8} />
+            <circle cx={ax + 12} cy={ay - 96} r={6 + Math.sin(t / 7) * 1.2} fill="#ff5a2a" opacity={0.85} />
+            <circle cx={ax + 12} cy={ay - 96} r={26} fill={`url(#${id}-fg)`} opacity={0.55 + 0.2 * Math.sin(t / 7)} />
+            {[ax - 280, ax + 280].map((x, i) => (
+              <g key={x} transform={`translate(${x} ${ay + 36})`}>
+                <path d="M -40 0 L 40 0 L 28 -16 L 14 -30 L -14 -30 L -28 -16 Z" fill={mix('#7a5a2a', T.hill[0], 0.3)} stroke={INK} strokeWidth={4} />
+                <rect x={-6} y={-250} width={12} height={222} fill={mix('#7a5a2a', T.hill[0], 0.3)} stroke={INK} strokeWidth={3} />
+                <path d="M -52 -250 Q 0 -222 52 -250 L 40 -266 Q 0 -244 -40 -266 Z" fill={mix('#7a5a2a', T.hill[0], 0.3)} stroke={INK} strokeWidth={3.5} />
+              </g>
+            ))}
+            {/* spilled kalash, withered marigolds */}
+            <g transform={`translate(${ax + 340} ${ay + 70}) rotate(78)`}><path d="M -22 0 Q -30 -34 -14 -52 L 14 -52 Q 30 -34 22 0 Z" fill={mix('#a8742a', T.hill[0], 0.4)} stroke={INK} strokeWidth={3.5} /></g>
+            {Array.from({length: 10}, (_, k) => <circle key={k} cx={ax - 120 + k * 36 + (random(`mg${k}`) - 0.5) * 30} cy={ay + 38 + (random(`mh${k}`) - 0.5) * 22} r={5 + random(`mi${k}`) * 3} fill={k % 2 ? '#7a4a14' : '#9a6a1a'} stroke={INK} strokeWidth={1.2} />)}
+          </L>
+          <g style={{mixBlendMode: 'screen'}}>
+            <L d={0.6} pan={pan}><Pool c={c} x={ax + 12} y={ay - 96} r={260} ry={110} ph={0} k={0.55} /></L>
+          </g>
+          {/* bats */}
+          <L d={0.3} pan={pan}>
+            {Array.from({length: 5}, (_, i) => { const x = ((random(`bx${i}`) * W + t * (1.2 + i * 0.3)) % (W + 200)) - 100, y = 120 + random(`by${i}`) * 220 + Math.sin(t / 12 + i) * 22, f = Math.sin(t / 3 + i) * 7; return <path key={i} transform={`translate(${x} ${y})`} d={`M 0 0 q -12 ${-14 + f} -30 ${-6 + f} q 10 4 14 10 q 4 -6 16 -4 q 12 -2 16 4 q 4 -6 14 -10 q -18 ${-8 - f} -30 ${6 - f} Z`} fill="#050308" opacity={0.85} />; })}
+          </L>
+          <Rays c={c} xs={[0.22, 0.7]} spread={150} />
+        </g>
+      )}
+      {c.front && (
+        <g>
+          <L d={0.6} pan={pan}>
+            <Smoke c={c} x={ax + 12} y={ay - 110} seed="nk1" n={3} h={120} drift={20} col="#4a4a50" life={220} />
+          </L>
+          {/* cold mist rolling over the ground */}
+          <g filter={`url(#${id}-blur)`}>
+            {Array.from({length: 7}, (_, i) => <ellipse key={i} cx={((random(`nz${i}`) * W + t * (0.35 + i * 0.12)) % (W + 700)) - 350} cy={NIKU_GROUND_Y + 70 + i * 38} rx={420} ry={34} fill={mistC} opacity={0.16 + 0.04 * i / 6} />)}
+          </g>
+          <L d={1.2} pan={pan}>
+            <Banyan c={c} x={-30} y={1200} s={1.1} bark={dk(bark, 0.4)} leaf={dk(leaf0, 0.3)} leafL={dk(leaf1, 0.3)} seed="nb4" roots={6} canopy={-640} />
+            <Banyan c={c} x={1960} y={1220} s={1.2} bark={dk(bark, 0.4)} leaf={dk(leaf0, 0.3)} leafL={dk(leaf1, 0.3)} seed="nb5" roots={6} canopy={-650} />
+          </L>
+          <Veil c={c} dust={36} />
+        </g>
+      )}
+    </g>
+  );
+};
+
+// ---------- 8. RANBHOOMI: flat battlefield after many days, broken wheels, still banners, ash, Lanka's towers, red sun ----------
+export const RANA_HORIZON_Y = 620;
+export const RANA_FALLEN = {x: 880, y: 940};          // Ravana lies here (head to the left)
+export const RANA_VIBHISHANA = {x: 1160, y: 950};     // Vibhishana kneels beside him
+export const RANA_RAMA = {x: 1400, y: 930};           // Rama stands for 13.10 and later
+
+const BrokenWheel: React.FC<{x: number; y: number; s: number; a: number; col: string}> = ({x, y, s, a, col}) => (
+  <g transform={`translate(${x} ${y}) rotate(${a}) scale(${s})`}>
+    <path d="M -70 0 A 70 70 0 1 1 40 -58" fill="none" stroke={INK} strokeWidth={17} strokeLinecap="round" />
+    <path d="M -70 0 A 70 70 0 1 1 40 -58" fill="none" stroke={col} strokeWidth={10} strokeLinecap="round" />
+    {[0, 40, 80, 120, 200, 250, 300].map((d) => <line key={d} x1={0} y1={0} x2={Math.cos(d * Math.PI / 180) * 66} y2={Math.sin(d * Math.PI / 180) * 66} stroke={col} strokeWidth={7} strokeLinecap="round" />)}
+    <circle r={15} fill={GOLD_D} stroke={INK} strokeWidth={4} />
+    <circle cx={-84} cy={14} r={5} fill={col} />
+  </g>
+);
+
+export const Ranbhoomi: React.FC<PlaceProps> = (props) => {
+  const c = ctx(props, 'rana');
+  const {T, id, t, pan, dark} = c;
+  const hy = RANA_HORIZON_Y;
+  const grief = props.theme === 'grief' || props.theme === 'night';
+  const ground0 = mix('#6a5a4a', T.ground[0], 0.5), ground1 = mix('#2a2018', T.ground[1], 0.5);
+  const ash = mix('#8a8a90', T.glow, 0.1);
+  const wood = mix('#6a4420', T.hill[0], 0.4), woodD = mix('#3a2412', T.hill[1], 0.4);
+  const gold = mix(GOLD, T.glow, 0.15), goldD = mix(GOLD_D, '#000000', 0.2);
+  const sunC = mix('#d8402a', T.sky[1], grief ? 0.35 : 0.1), sunX = 1270, sunY = hy - 8, sunR = 188;
+  const smokeCol = dark > 0.5 ? '#1c1410' : '#6a5a50';
+  const cloudCol = mix(T.sky[1], '#c0503a', 0.25);
+  return (
+    <g>
+      <PlaceDefs c={c} />
+      <defs>
+        <linearGradient id={`${id}-gr`} x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stopColor={ground0} /><stop offset="100%" stopColor={ground1} /></linearGradient>
+        <radialGradient id={`${id}-sun`}><stop offset="0%" stopColor="#ff8a4a" stopOpacity={0.9} /><stop offset="100%" stopColor="#ff5a2a" stopOpacity={0} /></radialGradient>
+        <clipPath id={`${id}-above`}><rect x={0} y={0} width={W} height={hy + 2} /></clipPath>
+      </defs>
+      {c.back && (
+        <g>
+          <L d={0.04} pan={pan}><rect x={-150} y={-20} width={W + 300} height={hy + 60} fill={`url(#${id}-sky)`} /></L>
+          <L d={0.06} pan={pan}>
+            <circle cx={sunX} cy={sunY} r={sunR * 3.2} fill={`url(#${id}-sun)`} opacity={0.85} />
+            <g clipPath={`url(#${id}-above)`}>
+              <circle cx={sunX} cy={sunY} r={sunR} fill={sunC} stroke={INK} strokeWidth={4} />
+              <circle cx={sunX} cy={sunY} r={sunR * 0.78} fill="none" stroke="#7a1a0a" strokeWidth={2.4} strokeDasharray="2 9" />
+              {[0.2, 0.4, 0.58].map((k, i) => <rect key={i} x={sunX - sunR} y={sunY - sunR * k} width={sunR * 2} height={7 + i * 3} fill={mix(sunC, '#3a0a04', 0.55)} opacity={0.5} />)}
+            </g>
+          </L>
+          <L d={0.15} pan={pan}>
+            {[{x: 300, y: 190, s: 1.5}, {x: 860, y: 120, s: 1.1}, {x: 1600, y: 300, s: 1.4}, {x: 1000, y: 380, s: 1.2}].map((k, i) => <PaperCloud key={i} x={k.x + t * 0.1} y={k.y} s={k.s} col={cloudCol} edge={mix(T.sky[2], '#000000', 0.3)} seed={`rk${i}`} />)}
+            {Array.from({length: 6}, (_, i) => { const x = ((random(`vx${i}`) * W + t * (0.8 + i * 0.2)) % (W + 160)) - 80, y = 170 + random(`vy${i}`) * 230 + Math.sin(t / 14 + i) * 14, f = Math.sin(t / 6 + i) * 4; return <path key={i} transform={`translate(${x} ${y})`} d={`M -22 ${-8 + f} Q -8 ${-2 + f} 0 6 Q 8 ${-2 - f} 22 ${-8 - f} Q 8 ${-8 - f} 0 0 Q -8 ${-8 + f} -22 ${-8 + f} Z`} fill="#0a0504" opacity={0.8} />; })}
+          </L>
+          {/* Lanka's towers on the horizon, glowing, with smoke columns leaning in the wind */}
+          <L d={0.2} pan={pan}>
+            <g opacity={0.9}><Lanka t={t} x={sunX - 80} y={hy + 6} s={0.78} /></g>
+            <g style={{mixBlendMode: 'screen'}}><ellipse cx={sunX - 80} cy={hy - 40} rx={420} ry={90} fill={`url(#${id}-sun)`} opacity={0.5} /></g>
+            {[{x: 880, s: 'rs1'}, {x: 1130, s: 'rs2'}, {x: 1470, s: 'rs3'}, {x: 1700, s: 'rs4'}].map((k) => <Smoke key={k.s} c={c} x={k.x} y={hy - 20} seed={k.s} n={6} h={340} drift={110} col={smokeCol} life={230} />)}
+          </L>
+          <L d={0.3} pan={pan}><Hills y={hy + 4} c={mix(T.hill[0], '#3a2418', 0.4)} seed="rh" amp={26} line={mix('#8a6232', '#000000', 0.3)} /></L>
+          {/* ground and cracks */}
+          <L d={0.5} pan={pan}>
+            <rect x={-200} y={hy + 6} width={W + 400} height={H - hy + 40} fill={`url(#${id}-gr)`} />
+            <line x1={-200} x2={W + 200} y1={hy + 6} y2={hy + 6} stroke={gold} strokeWidth={2.5} opacity={0.35} />
+            {Array.from({length: 16}, (_, i) => { const x0 = random(`ck${i}`) * W, y0 = hy + 30 + random(`cl${i}`) * 80; return <path key={i} d={`M ${x0} ${y0} l ${(x0 - sunX) * 0.18} 90 l ${(random(`cm${i}`) - 0.5) * 80} 110 l ${(x0 - sunX) * 0.2} 160`} fill="none" stroke={INK} strokeWidth={2.4 + i % 3} opacity={0.5} strokeLinecap="round" />; })}
+            {Array.from({length: 8}, (_, i) => { const x = random(`am${i}`) * W, y = hy + 80 + random(`an${i}`) * 300; return <ellipse key={i} cx={x} cy={y} rx={160 + random(`ao${i}`) * 140} ry={14 + random(`ap${i}`) * 10} fill={ash} opacity={0.32} />; })}
+          </L>
+          {/* broken carved gateway (torana) standing alone */}
+          <L d={0.55} pan={pan}>
+            <g transform={`translate(430 ${hy + 160})`}>
+              <rect x={-120} y={-250} width={40} height={250} fill={mix('#3a2a20', T.hill[0], 0.3)} stroke={INK} strokeWidth={4} />
+              <rect x={80} y={-170} width={40} height={170} fill={mix('#3a2a20', T.hill[0], 0.3)} stroke={INK} strokeWidth={4} />
+              <path d="M -126 -250 Q -60 -310 6 -270 L -30 -240 L 0 -230 Z" fill={mix('#3a2a20', T.hill[0], 0.3)} stroke={INK} strokeWidth={4} />
+              <path d="M -100 -230 L -100 -40" stroke={gold} strokeWidth={2.4} strokeDasharray="2 8" strokeLinecap="round" />
+              {Array.from({length: 5}, (_, k) => <circle key={k} cx={-100} cy={-210 + k * 40} r={6} fill={gold} />)}
+              <path d="M 100 -150 L 100 -30" stroke={gold} strokeWidth={2.4} strokeDasharray="2 8" strokeLinecap="round" />
+              <path d="M 20 0 l 22 -12 l 30 8 l 26 -6 l -20 14 Z" fill={mix('#3a2a20', T.hill[0], 0.2)} stroke={INK} strokeWidth={3} />
+            </g>
+          </L>
+          {/* debris: wheels, broken chariot, spears, shields, fallen banners, arrows */}
+          <L d={0.7} pan={pan}>
+            <BrokenWheel x={640} y={hy + 250} s={1.0} a={-12} col={wood} />
+            <BrokenWheel x={1560} y={hy + 230} s={0.9} a={18} col={wood} />
+            <g transform={`translate(1000 ${hy + 220})`}>
+              <path d="M -150 0 L 150 0 L 120 -70 L -90 -78 Z" fill={woodD} stroke={INK} strokeWidth={5} transform="rotate(8)" />
+              <path d="M -90 -78 L 0 -100 L 90 -72" fill="none" stroke={gold} strokeWidth={4} strokeDasharray="2 8" transform="rotate(8)" />
+              <line x1={150} y1={-6} x2={330} y2={-62} stroke={INK} strokeWidth={14} strokeLinecap="round" /><line x1={150} y1={-6} x2={330} y2={-62} stroke={wood} strokeWidth={8} strokeLinecap="round" />
+            </g>
+            {[{x: 300, y: hy + 300, a: -64}, {x: 1280, y: hy + 340, a: 70}, {x: 1750, y: hy + 300, a: -30}].map((k, i) => <Spear key={i} x={k.x} y={k.y} a={k.a} s={0.9} />)}
+            {[{x: 760, y: hy + 330}, {x: 1420, y: hy + 300}].map((k, i) => <g key={i} transform={`translate(${k.x} ${k.y}) scale(1 0.34)`}><circle r={54} fill={mix('#6a2a1a', T.hill[0], 0.3)} stroke={INK} strokeWidth={5} /><circle r={16} fill={GOLD_D} stroke={INK} strokeWidth={3.5} /><circle r={40} fill="none" stroke={gold} strokeWidth={2.4} strokeDasharray="2 7" /></g>)}
+            {/* fallen banners on the ground */}
+            {[{x: 140, y: hy + 330, a: -6, col: '#9a2a22'}, {x: 1540, y: hy + 390, a: 4, col: '#b5652a'}].map((b, i) => (
+              <g key={i} transform={`translate(${b.x} ${b.y}) rotate(${b.a})`}>
+                <line x1={0} y1={0} x2={260} y2={8} stroke={INK} strokeWidth={11} strokeLinecap="round" /><line x1={0} y1={0} x2={260} y2={8} stroke="#5a3a1c" strokeWidth={6} strokeLinecap="round" />
+                <path d="M 20 -2 L 110 -22 L 96 14 L 26 12 Z" fill={b.col} stroke={INK} strokeWidth={3.5} />
+                <circle cx={60} cy={-2} r={9} fill={gold} stroke={INK} strokeWidth={2.5} />
+              </g>
+            ))}
+            {Array.from({length: 9}, (_, i) => { const x = random(`ar${i}`) * W, y = hy + 260 + random(`as${i}`) * 200, a = (random(`at${i}`) - 0.5) * 110; return <g key={i} transform={`translate(${x} ${y}) rotate(${a})`}><line y2={-90} stroke="#8a6a3a" strokeWidth={4} /><path d="M -7 -90 L 0 -70 L 7 -90 L 0 -82 Z" fill={i % 2 ? '#c2372b' : '#f4ecd8'} stroke={INK} strokeWidth={1.5} /></g>; })}
+          </L>
+          {/* standing banners hanging still (dhvaja): no wind, t is frozen */}
+          <L d={0.45} pan={pan}>
+            <Flag x={760} y={hy + 150} t={0} s={1.1} ph={0} />
+            <Flag x={1180} y={hy + 160} t={0} s={1.0} ph={2} />
+            <Flag x={1700} y={hy + 150} t={0} s={1.2} ph={4} />
+          </L>
+          <g style={{mixBlendMode: 'screen'}}>
+            <L d={0.4} pan={pan}><ellipse cx={sunX} cy={hy + 220} rx={760} ry={120} fill={`url(#${id}-sun)`} opacity={0.3 + 0.1 * dark} /></L>
+          </g>
+          <Rays c={c} xs={[0.55, 0.66, 0.78]} spread={240} />
+        </g>
+      )}
+      {c.front && (
+        <g>
+          {/* low mist/ash over the field (grief = more) */}
+          <g filter={`url(#${id}-blur)`}>
+            {Array.from({length: 6}, (_, i) => <ellipse key={i} cx={((random(`rz${i}`) * W + t * (0.3 + i * 0.1)) % (W + 700)) - 350} cy={hy + 220 + i * 50} rx={420} ry={34} fill={grief ? '#9aa8c8' : '#8a7a6a'} opacity={grief ? 0.16 : 0.1} />)}
+          </g>
+          {/* ash and cinders drifting */}
+          <g>
+            {Array.from({length: 46}, (_, i) => {
+              const r1 = random(`fa${i}`), r2 = random(`fb${i}`), r3 = random(`fc${i}`);
+              const x = ((r1 * W + t * (0.5 + r3) + Math.sin(t / 30 + i) * 20) % (W + 100)) - 50, y = ((r2 * H + t * (0.35 + r3 * 0.5)) % (H + 80)) - 40;
+              return <circle key={i} cx={x} cy={y} r={1.6 + r3 * 3} fill={r3 > 0.8 ? '#ff7a3a' : '#bcb6ae'} opacity={r3 > 0.8 ? 0.7 : 0.45} />;
+            })}
+          </g>
+          <L d={1.2} pan={pan}>
+            <BrokenWheel x={190} y={1040} s={1.7} a={-20} col={wood} />
+            <g transform="translate(1810 1076)"><line y1={0} y2={-600} stroke={INK} strokeWidth={18} /><line y1={0} y2={-600} stroke="#5a3a1c" strokeWidth={11} /><path d="M 6 -590 L 150 -574 Q 124 -520 150 -460 L 6 -440 Z" fill="#9a2a22" stroke={INK} strokeWidth={4} /><circle cx={70} cy={-516} r={22} fill={gold} stroke={INK} strokeWidth={3} /><circle cy={-606} r={14} fill={GOLD_D} stroke={INK} strokeWidth={3} /></g>
+          </L>
+          <Veil c={c} dust={30} />
+        </g>
+      )}
+    </g>
+  );
+};
+
+// ---------- 9. CHITA: sandalwood pyre at dawn, mist, torches, mourners' terrace ----------
+export const CHITA_PYRE = {x: 960, y: 820};            // foot of the pyre
+export const CHITA_BODY = {x: 960, y: 618};            // top bed where the body lies (lay a prone figure here)
+export const CHITA_VIBHISHANA = {x: 1230, y: 975, s: 1.15};   // stands in front, hands joined, facing the pyre
+export const CHITA_MOURNERS = [
+  {x: 200, y: 880, s: 0.85}, {x: 330, y: 900, s: 0.9}, {x: 470, y: 880, s: 0.85}, {x: 590, y: 905, s: 0.9},
+  {x: 1330, y: 905, s: 0.9}, {x: 1450, y: 880, s: 0.85}, {x: 1590, y: 900, s: 0.9}, {x: 1720, y: 880, s: 0.85},
+  {x: 270, y: 800, s: 0.68}, {x: 420, y: 805, s: 0.66}, {x: 1500, y: 805, s: 0.66}, {x: 1650, y: 800, s: 0.68},
+];
+
+export const Chita: React.FC<PlaceProps & {lit?: number}> = (props) => {
+  const c = ctx(props, 'chita');
+  const lit = props.lit ?? 0.2;                         // 0 = unlit, ~0.2 = first small flames (default), 1 = tall straight gold flame (14.03)
+  const {T, id, t, pan, dark} = c;
+  const px = CHITA_PYRE.x, py = CHITA_PYRE.y;
+  const gold = mix(GOLD, T.glow, 0.15), goldD = mix(GOLD_D, '#000000', 0.2);
+  const logC = mix('#a86a3a', T.sky[1], 0.2), logD = mix('#5a3418', T.sky[2], 0.3), ringC = mix('#d8a468', T.glow, 0.15);
+  const floorT = mix(T.ground[0], '#000000', 0.2), floorB = mix(T.ground[1], '#000000', 0.35);
+  const white = mix('#f4ecd8', T.glow, 0.2);
+  const stone = mix('#8a7a68', T.hill[0], 0.45);
+  const rows = [{n: 11, y: 0, w: 52}, {n: 10, y: -50, w: 52}, {n: 9, y: -98, w: 52}, {n: 8, y: -144, w: 52}, {n: 7, y: -188, w: 52}];
+  return (
+    <g>
+      <PlaceDefs c={c} />
+      <defs>
+        <linearGradient id={`${id}-fl`} x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stopColor={floorT} /><stop offset="100%" stopColor={floorB} /></linearGradient>
+      </defs>
+      {c.back && (
+        <g>
+          <L d={0.04} pan={pan}><rect x={-150} y={-20} width={W + 300} height={720} fill={`url(#${id}-sky)`} /><Stars c={c} y1={340} /></L>
+          <L d={0.08} pan={pan}><Disc c={c} x={1480} y={250} r={58} /></L>
+          <L d={0.14} pan={pan}>
+            {[{x: 300, y: 170, s: 1.3}, {x: 960, y: 110, s: 1.0}, {x: 1700, y: 330, s: 1.2}].map((k, i) => <PaperCloud key={i} x={k.x + t * 0.1} y={k.y} s={k.s} col={mix(T.sky[1], T.glow, 0.2)} edge={mix(T.sky[2], '#000000', 0.3)} seed={`cc${i}`} />)}
+          </L>
+          <L d={0.22} pan={pan}>
+            <g opacity={0.55}><Lanka t={t} x={620} y={640} s={0.6} /></g>
+            <Hills y={650} c={mix(T.hill[0], T.sky[1], 0.35)} seed="ch" amp={34} line={mix('#8a6232', '#000000', 0.3)} />
+          </L>
+          {/* terrace floor, steps, mourners' marks */}
+          <L d={0.5} pan={pan}>
+            <rect x={-200} y={690} width={W + 400} height={H - 690 + 40} fill={`url(#${id}-fl)`} />
+            <line x1={-200} x2={W + 200} y1={690} y2={690} stroke={goldD} strokeWidth={3} opacity={0.6} />
+            {Array.from({length: 8}, (_, k) => <line key={k} x1={-200} x2={W + 200} y1={706 + Math.pow(k / 7, 1.6) * 360} y2={706 + Math.pow(k / 7, 1.6) * 360} stroke={goldD} strokeWidth={1.5} opacity={0.35} />)}
+            {Array.from({length: 21}, (_, k) => <line key={k} x1={px + (k - 10) * 70} y1={690} x2={px + (k - 10) * 230} y2={H + 20} stroke={goldD} strokeWidth={1.4} opacity={0.28} />)}
+            {[{x1: 60, x2: 700}, {x1: 1220, x2: 1860}].map((t0, i) => <g key={i}><path d={`M ${t0.x1} 780 L ${t0.x2} 780 L ${t0.x2 + 60} 950 L ${t0.x1 - 60} 950 Z`} fill={white} opacity={0.14} stroke={gold} strokeWidth={2.4} strokeDasharray="2 10" strokeLinecap="round" /></g>)}
+            {/* rangoli square round the pyre, ghee lines */}
+            {[{rx: 500, ry: 130}, {rx: 430, ry: 108}].map((e, i) => <path key={i} d={`M ${px} ${py + 40 - e.ry} L ${px + e.rx} ${py + 40} L ${px} ${py + 40 + e.ry} L ${px - e.rx} ${py + 40} Z`} fill="none" stroke={gold} strokeWidth={i ? 2.5 : 4} strokeDasharray={i ? '2 9' : undefined} strokeLinecap="round" opacity={0.7} />)}
+          </L>
+          {/* white banners and marigold garland between poles */}
+          <L d={0.55} pan={pan}>
+            {[330, 1590].map((x, i) => <g key={x} transform={`translate(${x} 760)`}><line y1={0} y2={-420} stroke={INK} strokeWidth={13} strokeLinecap="round" /><line y1={0} y2={-420} stroke="#6a4a2a" strokeWidth={8} strokeLinecap="round" /><circle cy={-426} r={11} fill={goldD} stroke={INK} strokeWidth={3} /><path d={`M 6 -410 L ${i ? -110 : 110} -392 Q ${i ? -90 : 90} -340 ${i ? -110 : 110} -290 L 6 -280 Z`} fill={white} stroke={INK} strokeWidth={3.5} /><line x1={i ? -10 : 10} y1={-380} x2={i ? -96 : 96} y2={-372} stroke={gold} strokeWidth={3} strokeDasharray="2 7" /></g>)}
+            <path d="M 330 360 Q 960 560 1590 360" fill="none" stroke="#e8861a" strokeWidth={14} strokeDasharray="1 12" strokeLinecap="round" />
+            <path d="M 330 366 Q 960 566 1590 366" fill="none" stroke="#ffd04a" strokeWidth={8} strokeDasharray="1 15" strokeLinecap="round" />
+          </L>
+          {/* the pyre: stacked sandalwood log ends, white-cloth bed on top, garlands, incense, ghee pots, kalash */}
+          <L d={0.62} pan={pan}>
+            <ellipse cx={px} cy={py + 20} rx={330} ry={36} fill={mix('#000000', T.ground[1], 0.5)} opacity={0.5} />
+            <rect x={px - 300} y={py - 4} width={600} height={24} fill={stone} stroke={INK} strokeWidth={4} />
+            {rows.map((r, ri) => Array.from({length: r.n}, (_, k) => {
+              const x = px - (r.n - 1) * r.w / 2 + k * r.w, y = py - 22 + r.y;
+              return <g key={`${ri}-${k}`}><circle cx={x} cy={y} r={27} fill={ri % 2 ? logC : mix(logC, '#000000', 0.12)} stroke={INK} strokeWidth={3.5} /><circle cx={x} cy={y} r={19} fill="none" stroke={ringC} strokeWidth={2} opacity={0.8} /><circle cx={x} cy={y} r={10} fill="none" stroke={logD} strokeWidth={2} /><circle cx={x} cy={y} r={3.4} fill={logD} /></g>;
+            }))}
+            <path d={`M ${px - 270} ${py - 214} L ${px + 270} ${py - 214} L ${px + 250} ${py - 196} L ${px - 250} ${py - 196} Z`} fill={white} stroke={INK} strokeWidth={4} />
+            <path d={`M ${px - 262} ${py - 206} L ${px + 262} ${py - 206}`} stroke={gold} strokeWidth={3} strokeDasharray="2 8" />
+            {Array.from({length: 18}, (_, k) => <circle key={k} cx={px - 255 + k * 30} cy={py - 215 + Math.sin(k * 1.9) * 2} r={6.5} fill={k % 3 ? '#ff9a1a' : '#ffd04a'} stroke={INK} strokeWidth={1.4} />)}
+            <path d={`M ${px - 300} ${py - 70} Q ${px} ${py - 18} ${px + 300} ${py - 70}`} fill="none" stroke="#e8861a" strokeWidth={13} strokeDasharray="1 12" strokeLinecap="round" />
+            {/* flames: lit 0..1 */}
+            {lit > 0.05 && [{x: -200, s: 0.7}, {x: -100, s: 1.0}, {x: 0, s: 1.1}, {x: 110, s: 0.9}, {x: 210, s: 0.7}].map((f, i) => <Fire key={i} x={px + f.x} y={py - 30 - (lit > 0.7 ? 60 : 0)} s={f.s * (0.6 + lit * 1.5)} t={t} ph={i * 2} />)}
+            {lit > 0.55 && <Fire x={px} y={py - 224} s={lit * 4.6} t={t} ph={5} />}
+            {[px - 400, px + 400].map((x, i) => <g key={x} transform={`translate(${x} ${py + 14})`}><path d="M -30 0 Q -40 -44 -18 -70 L 18 -70 Q 40 -44 30 0 Z" fill={mix('#c9953a', T.glow, 0.1)} stroke={INK} strokeWidth={4} /><path d="M -22 -70 L 0 -118 L 22 -70 Z" fill="#3f8a3a" stroke={INK} strokeWidth={3} /><circle cy={-126} r={15} fill="#e8a02a" stroke={INK} strokeWidth={3} /></g>)}
+            {/* incense sticks planted in a banana stem */}
+            <g transform={`translate(${px - 520} ${py + 30})`}><rect x={-20} y={-34} width={40} height={36} rx={8} fill="#8aa05a" stroke={INK} strokeWidth={3.5} />{[-12, 0, 12].map((x) => <line key={x} x1={x} y1={-34} x2={x * 1.4} y2={-110} stroke="#6a3a1a" strokeWidth={3} />)}{[-12, 0, 12].map((x) => <circle key={x} cx={x * 1.4} cy={-110} r={3} fill="#ff6a2a" />)}</g>
+          </L>
+          <g style={{mixBlendMode: 'screen'}}>
+            <L d={0.62} pan={pan}>
+              <Pool c={c} x={px} y={py - 80} r={360 + lit * 260} ry={220 + lit * 140} ph={1} k={0.5 + lit * 0.6} />
+              <Pool c={c} x={560} y={760} r={170} ph={2} />
+              <Pool c={c} x={1360} y={760} r={170} ph={4} />
+            </L>
+          </g>
+          {/* torches on the terrace */}
+          <L d={0.75} pan={pan}>
+            <Torch c={c} x={620} y={800} h={240} s={0.9} ph={1} />
+            <Torch c={c} x={1300} y={800} h={240} s={0.9} ph={3} />
+          </L>
+          <Rays c={c} xs={[0.3, 0.55, 0.8]} spread={220} />
+        </g>
+      )}
+      {c.front && (
+        <g>
+          <L d={0.62} pan={pan}>
+            <Smoke c={c} x={px} y={py - 230} seed="ck1" n={8} h={420} drift={60} col={dark > 0.4 ? '#4a4a50' : '#c8c0b4'} life={200} />
+            <Sparks c={c} x={px} y={py - 230} seed="ck2" n={14 + Math.round(lit * 14)} h={300 + lit * 200} w={150} />
+            <Smoke c={c} x={px - 520} y={py - 140} seed="ck3" n={3} h={160} drift={20} col="#d8d0c0" life={220} />
+          </L>
+          {/* mist over the ghat */}
+          <g filter={`url(#${id}-blur)`}>
+            {Array.from({length: 7}, (_, i) => <ellipse key={i} cx={((random(`cz${i}`) * W + t * (0.3 + i * 0.1)) % (W + 700)) - 350} cy={760 + i * 46} rx={420} ry={34} fill="#b8c4dc" opacity={0.15} />)}
+          </g>
+          <L d={1.1} pan={pan}>
+            <Torch c={c} x={140} y={1012} h={390} s={1.0} ph={2} />
+            <Torch c={c} x={1790} y={1012} h={390} s={1.0} ph={5} />
+            {[{x: 520, y: 1034}, {x: 1420, y: 1030}].map((p, i) => <g key={i} transform={`translate(${p.x} ${p.y})`}><path d="M -26 0 Q -28 24 0 26 Q 28 24 26 0 Z" fill={mix('#c9953a', T.glow, 0.1)} stroke={INK} strokeWidth={3.5} /><ellipse rx={26} ry={7} fill={i ? '#f4ecd8' : '#ffd04a'} stroke={INK} strokeWidth={2.5} /></g>)}
+          </L>
+          <Veil c={c} dust={50} />
+        </g>
+      )}
+    </g>
+  );
+};
+
+export const PLACES = {sabha: LankaSabha, camp: ShoreCamp, dusk: SeaDusk, council: RamaCouncil, yajna: Yajnashala, dovetree: DoveTree, nikumbhila: Nikumbhila, ranbhoomi: Ranbhoomi, chita: Chita};
 export type PlaceId = keyof typeof PLACES;

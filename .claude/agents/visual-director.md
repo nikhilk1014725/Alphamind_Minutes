@@ -1,6 +1,6 @@
 ---
 name: visual-director
-description: Plans every shot of one Leela-standard film or Short (cast presets, mood theme per scene, camera holds, frame 0 = characters + title, shloka card, outro). Text only. Use after the script auditor's PASS and the voice build, before the editor builds shots.
+description: Plans every shot of one Leela-standard film or Short (cast presets, mood theme per scene, camera holds, frame 0 = characters + title for Shorts, shloka card, outro). Text only. Use after the script auditor's PASS and the voice build, before the editor builds shots.
 tools: Read, Write, Edit, Bash, Glob, Grep, Skill
 model: sonnet
 effort: xhigh

@@ -1020,6 +1020,256 @@ export const Jatayu: React.FC<{t?: number}> = ({t = 0}) => {
 // =====================================================================================
 // Sheet
 // =====================================================================================
+// =====================================================================================
+// 12. DOVE (Vibhishana film, 2026-11-18): white dove. mode 'perch' (folded wings, head bob), 'flap' (wings close and open), 'bow' (bows low, pranam). caged = pinjra variant.
+// =====================================================================================
+const DV = '#f8f3ea', DV2 = '#e3dccd', DV3 = '#c8bfae', DBEAK = '#e8924a', DLEG = '#d9688a';
+
+const DoveCage: React.FC<{t: number}> = ({t}) => {
+  const bars = [-4, -3, -2, -1, 0, 1, 2, 3, 4];
+  const sway = Math.sin(t * 0.04) * 1.5;
+  const d = (x: number) => `M ${x * 36} -36 C ${x * 41} -190 ${x * 33} -300 ${x * 5} -436`;
+  return (
+    <g transform={`rotate(${sway} 0 -520)`}>
+      <path d="M 0 -520 L 0 -450" stroke={INK} strokeWidth={9} strokeLinecap="round" />
+      <path d="M 0 -520 L 0 -450" stroke={GOLD} strokeWidth={4} strokeLinecap="round" />
+      <circle cx={0} cy={-528} r={14} fill="none" stroke={INK} strokeWidth={8} /><circle cx={0} cy={-528} r={14} fill="none" stroke={GOLD} strokeWidth={4} />
+      {bars.map((x) => <path key={x} d={d(x)} fill="none" stroke={INK} strokeWidth={10} strokeLinecap="round" />)}
+      {bars.map((x) => <path key={'g' + x} d={d(x)} fill="none" stroke={GOLD_D} strokeWidth={5.5} strokeLinecap="round" />)}
+      {bars.map((x) => <path key={'h' + x} d={d(x)} fill="none" stroke="#ffe9a8" strokeWidth={1.6} strokeLinecap="round" transform="translate(-1.6 0)" opacity={0.7} />)}
+      <ellipse cx={0} cy={-232} rx={170} ry={20} fill="none" stroke={INK} strokeWidth={10} /><ellipse cx={0} cy={-232} rx={170} ry={20} fill="none" stroke={GOLD} strokeWidth={5} />
+      <ellipse cx={0} cy={-392} rx={62} ry={9} fill="none" stroke={INK} strokeWidth={8} /><ellipse cx={0} cy={-392} rx={62} ry={9} fill="none" stroke={GOLD} strokeWidth={4} />
+      <ellipse cx={0} cy={-440} rx={22} ry={7} fill={GOLD_D} stroke={INK} strokeWidth={3} />
+      <path d="M -190 -30 Q 0 -4 190 -30 L 172 4 Q 0 26 -172 4 Z" fill="#8a5a28" stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
+      <Dots pts={Array.from({length: 11}, (_, i) => [-150 + i * 30, -8 + Math.sin(i / 10 * Math.PI) * 4] as [number, number])} r={3.2} c={GOLD} />
+      <rect x={-34} y={-260} width={68} height={190} rx={6} fill="none" stroke={INK} strokeWidth={9} /><rect x={-34} y={-260} width={68} height={190} rx={6} fill="none" stroke={GOLD} strokeWidth={4} />
+      <circle cx={26} cy={-165} r={7} fill={RED} stroke={INK} strokeWidth={2.5} />
+      <circle cx={-34} cy={-228} r={5} fill={GOLD} stroke={INK} strokeWidth={2.5} /><circle cx={-34} cy={-100} r={5} fill={GOLD} stroke={INK} strokeWidth={2.5} />
+    </g>
+  );
+};
+
+export const Dove: React.FC<{t?: number; mode?: 'perch' | 'flap' | 'bow'; caged?: boolean}> = ({t = 0, mode = 'perch', caged = false}) => {
+  const o = mode === 'flap' ? 0.5 + 0.5 * Math.sin(t * 0.14) : 0;
+  const bw = mode === 'bow' ? 0.5 - 0.5 * Math.cos(t * 0.05) : 0;
+  const bob = mode === 'perch' ? Math.sin(t * 0.07) * 3 : 0;
+  const lerp = (a: number, b: number) => a + (b - a) * o;
+  const row = (n: number, len: number, w: number, fill: string, closedA: number, openA: number, spC: number, spO: number, tip: string) => (
+    Array.from({length: n}, (_, i) => {
+      const k = n === 1 ? 0 : i / (n - 1) - 0.5;
+      return <Feather key={i} len={len * lerp(0.74, 1)} w={w} fill={fill} a={lerp(closedA + k * spC, openA + k * spO)} tip={tip} quill="rgba(120,100,70,0.35)" />;
+    })
+  );
+  const wing = (dim: boolean) => (
+    <g transform={`translate(6 -190)`}>
+      {row(6, 150, 22, dim ? DV3 : DV2, -104, -62, 12, 96, GOLD)}
+      {row(5, 108, 26, dim ? DV2 : DV, -98, -66, 10, 80, GOLD)}
+      {row(4, 66, 28, DV, -92, -70, 8, 56, GOLD)}
+      <Pin x={0} y={0} r={6} />
+    </g>
+  );
+  const bird = (
+    <g transform={`translate(0 ${bob})`}>
+      <g transform={`rotate(${bw * 68} 10 -100) translate(${bw * 8} ${bw * 30})`}>
+        {/* tail */}
+        <g transform="translate(-80 -128)">
+          {[-124, -114, -104].map((a, i) => <Feather key={i} len={118 - i * 6} w={22} fill={i === 1 ? DV : DV2} a={a} tip={GOLD} quill="rgba(120,100,70,0.35)" />)}
+        </g>
+        {o > 0.02 && <g transform="translate(-6 -6)">{wing(true)}</g>}
+        <Blob fill={DV} ds={['M -92 -140 Q -82 -218 0 -226 Q 74 -226 94 -172 Q 106 -118 50 -90 Q -10 -74 -62 -94 Q -98 -106 -92 -140 Z']} />
+        <path d="M -40 -96 Q 10 -80 54 -100 Q 26 -112 -10 -108 Z" fill={DV2} />
+        <path d="M 30 -118 Q 82 -130 96 -168" fill="none" stroke={DV3} strokeWidth={4} strokeLinecap="round" opacity={0.7} />
+        {/* near wing */}
+        {wing(false)}
+        {o <= 0.02 && <Dots pts={[[-30, -176], [-60, -160], [-86, -146]]} r={3.2} c={GOLD} />}
+        {/* neck joins head and body */}
+        <P d="M 34 -214 Q 64 -252 98 -246 L 112 -208 Q 108 -156 66 -132 Z" fill={DV} />
+        <path d="M 60 -198 Q 84 -190 92 -168" fill="none" stroke={INK} strokeWidth={11} strokeLinecap="round" />
+        <path d="M 60 -198 Q 84 -190 92 -168" fill="none" stroke={GOLD} strokeWidth={6} strokeLinecap="round" />
+        <path d="M 60 -198 Q 84 -190 92 -168" fill="none" stroke={RED} strokeWidth={2} strokeDasharray="1 9" strokeLinecap="round" />
+        {/* head */}
+        <g transform={`translate(86 -252) rotate(${Math.sin(t * 0.06) * 2.5})`}>
+          <P d="M -44 6 Q -50 -44 0 -48 Q 50 -46 54 -2 Q 52 36 6 42 Q -40 42 -44 6 Z" fill={DV} />
+          <path d="M -34 -22 Q -14 -42 14 -40" fill="none" stroke={DV3} strokeWidth={4} strokeLinecap="round" opacity={0.7} />
+          <P d="M 46 -12 L 96 6 L 48 22 Z" fill={DBEAK} sw={3.5} />
+          <path d="M 48 4 L 90 6" stroke={INK} strokeWidth={2.5} strokeLinecap="round" />
+          <ellipse cx={52} cy={-8} rx={8} ry={5} fill="#fff3e0" stroke={INK} strokeWidth={2} />
+          <Eye x={20} y={-8} s={0.95} open={bl(t, 40)} flick={false} />
+          <Blush x={22} y={20} r={10} />
+          <circle cx={6} cy={-36} r={4.6} fill={RED} stroke={INK} strokeWidth={1.5} />
+        </g>
+        <Pin x={10} y={-100} r={6} />
+      </g>
+      {/* legs */}
+      {[-14, 22].map((x, i) => (
+        <g key={i}>
+          <Tube pts={[pt(x, -92, 13), pt(x + 2, -48, 10), pt(x + 3, -6, 8)]} fill={i ? '#e68aa2' : DLEG} sw={3.5} />
+          {[0, 1, 2].map((k) => <path key={k} d={`M ${x + 3} -4 Q ${x + 20 + k * 6} ${-8 + k * 2} ${x + 28 + k * 7} ${4 + k * 3}`} fill="none" stroke={INK} strokeWidth={7} strokeLinecap="round" />)}
+          {[0, 1, 2].map((k) => <path key={'f' + k} d={`M ${x + 3} -4 Q ${x + 20 + k * 6} ${-8 + k * 2} ${x + 28 + k * 7} ${4 + k * 3}`} fill="none" stroke={i ? '#e68aa2' : DLEG} strokeWidth={3.4} strokeLinecap="round" />)}
+          <g transform={`translate(${x + 2} -56)`}><Band y={0} w={12} /></g>
+        </g>
+      ))}
+    </g>
+  );
+  if (!caged) return bird;
+  return (
+    <g>
+      <DoveCage t={t} />
+      <g transform="translate(-6 -22) scale(0.84)">{bird}</g>
+      <g opacity={0.9}><DoveCageFront /></g>
+    </g>
+  );
+};
+// front bars drawn again over the bird so it sits INSIDE the cage
+const DoveCageFront: React.FC = () => {
+  const bars = [-3, -1, 1, 3];
+  const d = (x: number) => `M ${x * 36} -36 C ${x * 41} -190 ${x * 33} -300 ${x * 5} -436`;
+  return (
+    <g>
+      {bars.map((x) => <path key={x} d={d(x)} fill="none" stroke={INK} strokeWidth={10} strokeLinecap="round" />)}
+      {bars.map((x) => <path key={'g' + x} d={d(x)} fill="none" stroke={GOLD_D} strokeWidth={5.5} strokeLinecap="round" />)}
+    </g>
+  );
+};
+
+// =====================================================================================
+// 13. JACKAL (siyar): sits on a stone wall and howls (hua-hua). Reads well as a silhouette too.
+// =====================================================================================
+export const Jackal: React.FC<{t?: number; wall?: boolean}> = ({t = 0, wall = true}) => {
+  const FUR = '#a8885a', FURD = '#6e5a3a', FURL = '#e6d4a8', SADDLE = '#5a4630';
+  const h = 0.5 + 0.5 * Math.sin(t * 0.09);     // howl cycle
+  const jaw = 4 + h * 22;                          // jaw opening, degrees
+  const lift = Math.sin(t * 0.045) * 2;
+  const WY = -176;                                 // top of the wall
+  return (
+    <g>
+      {wall && (
+        <g>
+          <rect x={-320} y={WY} width={640} height={-WY} fill="#8f7e66" stroke={INK} strokeWidth={SW} />
+          {[0, 1, 2, 3].map((r) => <line key={r} x1={-320} x2={320} y1={WY + 34 + r * 36} y2={WY + 34 + r * 36} stroke={INK} strokeWidth={2.5} opacity={0.55} />)}
+          {[0, 1, 2, 3, 4].map((r) => Array.from({length: 7}, (_, k) => <line key={r + '-' + k} x1={-320 + k * 92 + (r % 2) * 46} x2={-320 + k * 92 + (r % 2) * 46} y1={WY + r * 36 - (r === 0 ? 0 : 2)} y2={WY + r * 36 + 34} stroke={INK} strokeWidth={2.5} opacity={0.5} />))}
+          <rect x={-336} y={WY - 24} width={672} height={26} rx={4} fill="#6a5a46" stroke={INK} strokeWidth={SW} />
+          <Dots pts={Array.from({length: 22}, (_, i) => [-320 + i * 30.5, WY - 11] as [number, number])} r={3.2} c={GOLD} />
+          {[-300, 300].map((x) => <path key={x} d={`M ${x - 34} ${WY - 24} L ${x - 34} ${WY - 62} L ${x + 34} ${WY - 62} L ${x + 34} ${WY - 24} Z`} fill="#8f7e66" stroke={INK} strokeWidth={SW} strokeLinejoin="round" />)}
+        </g>
+      )}
+      <g transform={`translate(0 ${WY - 24 + lift})`}>
+        {/* tail draped over the wall front */}
+        <Tube pts={[pt(-118, -20, 40), pt(-188, 0, 46), pt(-232, 52, 42), pt(-236, 118, 30)]} fill={FUR} />
+        <path d="M -236 108 Q -252 140 -234 160 Q -214 140 -222 108 Z" fill={SADDLE} stroke={INK} strokeWidth={3} strokeLinejoin="round" />
+        {/* far foreleg */}
+        <Tube pts={[pt(40, -62, 30), pt(46, -22, 24), pt(48, 0, 20)]} fill={FURD} />
+        {/* haunch + body */}
+        <Blob fill={FUR} ds={['M -128 0 Q -158 -86 -86 -138 Q -26 -166 22 -140 L 62 -88 Q 90 -46 68 0 Z']} />
+        <path d="M -118 -40 Q -76 -146 20 -138 Q -40 -96 -50 -20 Z" fill={SADDLE} opacity={0.75} />
+        <path d="M 6 -98 Q 62 -90 70 -28" fill="none" stroke={FURL} strokeWidth={14} strokeLinecap="round" opacity={0.9} />
+        <ellipse cx={-70} cy={-14} rx={52} ry={26} fill="#8a6e46" stroke={INK} strokeWidth={SW} />
+        <path d="M -100 -14 Q -70 -34 -40 -14" fill="none" stroke={GOLD} strokeWidth={3} strokeDasharray="1 8" strokeLinecap="round" />
+        {/* neck + head raised, howling */}
+        <Tube pts={[pt(14, -128, 76), pt(52, -184, 62), pt(92, -240, 48)]} fill={FUR} />
+        <path d="M 40 -150 Q 78 -190 104 -226" fill="none" stroke={FURL} strokeWidth={16} strokeLinecap="round" opacity={0.85} />
+        <g transform={`translate(112 -262) rotate(-26)`}>
+          {/* ear */}
+          <P d="M -30 -22 L -52 -92 L 4 -50 Z" fill={FURD} />
+          <path d="M -30 -30 L -42 -68 L -8 -46 Z" fill="#e8a99a" opacity={0.85} />
+          {/* skull + upper muzzle */}
+          <P d="M -34 4 Q -40 -42 0 -44 Q 34 -44 44 -22 L 110 -22 Q 124 -14 116 -2 L 40 14 Q 30 40 0 40 Q -30 40 -34 4 Z" fill={FUR} />
+          <ellipse cx={116} cy={-16} rx={10} ry={8} fill="#2a1a12" stroke={INK} strokeWidth={2.5} />
+          {/* lower jaw, opens as it howls */}
+          <g transform={`translate(30 16) rotate(${jaw})`}>
+            <P d="M 0 0 L 84 -4 Q 94 4 84 10 L 6 22 Q -10 16 0 0 Z" fill={FURL} />
+            <path d="M 14 -2 L 18 -12 L 24 -2 M 40 -2 L 44 -12 L 50 -2" fill="#fff" stroke={INK} strokeWidth={1.8} />
+          </g>
+          <path d="M 40 12 Q 80 10 106 -2" fill="#6a1a14" stroke={INK} strokeWidth={2} opacity={h > 0.15 ? 0.85 : 0} />
+          <Eye x={20} y={-14} s={0.8} open={0.45} flick={false} droop />
+          <path d="M 4 -34 Q 22 -40 40 -28" fill="none" stroke={INK} strokeWidth={3} strokeLinecap="round" />
+        </g>
+        {/* near foreleg */}
+        <Tube pts={[pt(62, -66, 32), pt(70, -24, 26), pt(72, -2, 22)]} fill={FUR} />
+        <path d="M 58 2 Q 74 -4 94 2 Q 90 10 58 10 Z" fill={FURD} stroke={INK} strokeWidth={3} />
+        <Pin x={66} y={-70} r={6} />
+        {/* sound arcs */}
+        {[0, 1, 2].map((i) => {
+          const a = ((t * 0.9 + i * 22) % 66) / 66;
+          return <path key={i} d={`M ${176 + a * 70} ${-346 - a * 40} q ${14 + a * 8} ${-18 - a * 6} ${4} ${-40 - a * 12}`} fill="none" stroke="#fff3d0" strokeWidth={5 - a * 3} strokeLinecap="round" opacity={(1 - a) * 0.8} />;
+        })}
+      </g>
+    </g>
+  );
+};
+
+// =====================================================================================
+// 14. ELEPHANT OF LANKA: grey war elephant (not Airavata). Iron head plate, ragged ears, capped tusks, crimson battle cloth, banner.
+//     turn 0..1: the head swings away from the keeper standing in front of it.
+// =====================================================================================
+const EG = '#8c8996', EGD = '#625f6c', EGL = '#a9a6b3', IRON = '#4a4a56', IRON_L = '#80808e', IVORY = '#efe4c8', CRIM = '#6a1a22';
+export const ElephantLanka: React.FC<{t?: number; turn?: number}> = ({t = 0, turn = 0}) => {
+  const sw = Math.sin(t * 0.07);
+  const tr = (k: number) => sw * k;
+  const trunk = [pt(280, -330, 76), pt(305, -255, 64), pt(322, -175, 50), pt(338 + tr(4), -112, 38), pt(378 + tr(10), -78, 30), pt(422 + tr(14), -92 + tr(4), 24), pt(436 + tr(14), -134 + tr(6), 19), pt(414 + tr(12), -158 + tr(6), 15)];
+  const tusk = [pt(282, -318, 30), pt(334, -258, 26), pt(402, -256, 17), pt(448, -308, 7)];
+  return (
+    <g>
+      {/* banner pole + flag on the back */}
+      <g transform={`rotate(${sw * 1.2} -70 -440)`}>
+        <rect x={-76} y={-720} width={10} height={300} rx={4} fill="#5a3a1c" stroke={INK} strokeWidth={3} />
+        <path d={`M -66 -716 Q -10 ${-730 + sw * 4} 48 ${-704} L 30 ${-672 + sw * 4} Q -16 ${-690} -66 ${-676} Z`} fill="#b8302a" stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
+        <circle cx={-22} cy={-696} r={11} fill={GOLD} stroke={INK} strokeWidth={2.5} />
+        <path d="M -76 -720 L -71 -744 L -66 -720 Z" fill={IRON_L} stroke={INK} strokeWidth={2.5} />
+      </g>
+      {/* tail */}
+      <Tube pts={[pt(-232, -330, 18), pt(-268, -298, 16), pt(-282, -230, 14), pt(-268 + tr(-5), -158, 12)]} fill={EGD} />
+      <path d={`M ${-268 + tr(-5)} -168 Q ${-290 + tr(-5)} -132 ${-270 + tr(-5)} -112 Q ${-248 + tr(-5)} -130 ${-268 + tr(-5)} -168 Z`} fill={IRON} stroke={INK} strokeWidth={SW} />
+      {/* far legs */}
+      <QLeg x={-96} y={-200} L1={100} L2={102} w0={84} w1={62} w2={54} a1={-3} a2={5} fill={EGD} hoof="elephant" anklet={false} />
+      <QLeg x={72} y={-200} L1={100} L2={102} w0={84} w1={62} w2={54} a1={5} a2={-4} fill={EGD} hoof="elephant" anklet={false} />
+      {/* body */}
+      <Blob fill={EG} ds={['M -240 -300 Q -252 -434 -120 -442 L 60 -432 Q 134 -420 142 -330 Q 150 -232 100 -190 L -200 -180 Q -252 -200 -240 -300 Z']} />
+      {/* skin wrinkles + old scars */}
+      <path d="M -200 -250 Q -170 -230 -150 -262 M -120 -214 Q -90 -194 -64 -222 M -210 -360 Q -184 -344 -164 -370 M 60 -240 Q 90 -222 112 -250" fill="none" stroke={EGD} strokeWidth={4} strokeLinecap="round" opacity={0.8} />
+      <path d="M -60 -400 L -30 -360 M -50 -410 L -10 -372" stroke="#c9c3d0" strokeWidth={3.5} strokeLinecap="round" opacity={0.7} />
+      {/* near legs */}
+      <QLeg x={-204} y={-200} L1={100} L2={102} w0={88} w1={64} w2={56} a1={6} a2={-11} fill={EG} hoof="elephant" anklet={false} />
+      <QLeg x={92} y={-200} L1={100} L2={102} w0={88} w1={64} w2={56} a1={-4} a2={6} fill={EG} hoof="elephant" anklet={false} />
+      {[-204, 92].map((x) => <g key={x} transform={`translate(${x + (x < 0 ? 4 : -2)} -78)`}><Band y={0} w={58} c={IRON_L} dot="#2a2a34" /></g>)}
+      {/* head (turns away from the keeper) */}
+      <g transform={`translate(150 -300) rotate(${-turn * 30}) scale(1.36) translate(-150 300)`}>
+        <Blob fill={EG} ds={['M 106 -420 Q 150 -482 222 -472 Q 292 -452 302 -382 Q 306 -330 282 -290 Q 242 -240 190 -250 Q 118 -270 104 -330 Z']} />
+        {/* capped tusk */}
+        <Tube pts={tusk} fill={IVORY} />
+        <path d="M 440 -296 Q 452 -306 456 -318 L 444 -322 Q 436 -310 430 -298 Z" fill={IRON_L} stroke={INK} strokeWidth={2.5} />
+        <circle cx={tusk[0].x + 6} cy={tusk[0].y + 6} r={tusk[0].w * 0.52} fill={IRON_L} stroke={INK} strokeWidth={2.5} />
+        {/* trunk */}
+        <Tube pts={trunk} fill={EG} ridges={{c: EGD, every: 3}} />
+        <g>{[0.3, 0.62].map((k, i) => { const s = sample(trunk, 8); const p = s[Math.floor(k * (s.length - 1))]; const {nx, ny} = norm(s, Math.floor(k * (s.length - 1))); return <g key={i}><line x1={p.x + nx * p.w * 0.5} y1={p.y + ny * p.w * 0.5} x2={p.x - nx * p.w * 0.5} y2={p.y - ny * p.w * 0.5} stroke={IRON_L} strokeWidth={8} strokeLinecap="round" /><circle cx={p.x} cy={p.y} r={2.6} fill="#2a2a34" /></g>; })}</g>
+        {/* iron face plate with spikes and rivets, red tassels */}
+        <path d="M 140 -452 Q 190 -498 258 -474 L 276 -430 Q 290 -392 284 -336 Q 262 -348 244 -392 Q 200 -430 150 -420 Z" fill={IRON} stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
+        <path d="M 156 -444 Q 196 -480 252 -462 L 266 -428 Q 238 -440 196 -424 Q 170 -420 156 -428 Z" fill={IRON_L} opacity={0.55} />
+        {[[196, -480], [226, -482], [256, -462]].map(([x, y], i) => <path key={i} d={`M ${x - 9} ${y + 8} L ${x} ${y - 30} L ${x + 9} ${y + 8} Z`} fill={IRON_L} stroke={INK} strokeWidth={2.5} strokeLinejoin="round" />)}
+        <Dots pts={[[166, -436], [190, -444], [214, -450], [238, -444], [258, -420], [266, -392]]} r={3.4} c="#c9c9d6" />
+        <path d="M 272 -418 L 282 -384 M 282 -418 L 296 -388" stroke={RED} strokeWidth={6} strokeLinecap="round" />
+        {/* ragged ear */}
+        <g transform={`rotate(${Math.sin(t * 0.09) * 3} 150 -400)`}>
+          <P d="M 156 -420 Q 80 -462 52 -396 L 36 -366 L 56 -350 L 40 -318 L 66 -298 L 84 -262 Q 140 -270 160 -330 Z" fill={EGD} />
+          <path d="M 142 -398 Q 92 -426 72 -378 L 66 -330 Q 92 -300 128 -322 Z" fill="#b8a0a8" opacity={0.6} />
+        </g>
+        <circle cx={204} cy={-452} r={8} fill={IRON_L} stroke={INK} strokeWidth={2.5} />
+        <Eye x={238} y={-386} s={1.15} open={bl(t)} flick={false} droop iris="#4a2a14" />
+        <path d="M 288 -296 Q 300 -286 316 -290" fill="none" stroke={INK} strokeWidth={3.2} strokeLinecap="round" />
+      </g>
+      <Pin x={150} y={-300} r={8} />
+      {/* battle cloth (crimson, iron studs) */}
+      <path d="M -170 -440 Q -60 -470 50 -434 L 50 -420 L -170 -420 Z" fill={IRON} stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
+      <Cloth x={-182} y={-428} w={238} h={196} n={6} fill={CRIM} sway={Math.sin(t * 0.05) * 1.2} />
+      <Dots pts={Array.from({length: 11}, (_, i) => [-168 + i * 21, -366] as [number, number])} r={4} c="#b8b8c8" />
+      {/* iron chain */}
+      <path d="M 118 -318 Q 172 -228 262 -268" fill="none" stroke={INK} strokeWidth={10} strokeLinecap="round" />
+      <path d="M 118 -318 Q 172 -228 262 -268" fill="none" stroke={IRON_L} strokeWidth={6} strokeDasharray="10 5" strokeLinecap="round" />
+      {[-150, -100, -50, 0, 40].map((x, i) => <g key={i} transform={`translate(${x} -216)`}><path d="M -8 0 L 0 18 L 8 0 Z" fill={IRON_L} stroke={INK} strokeWidth={2.5} strokeLinejoin="round" /></g>)}
+    </g>
+  );
+};
+
 type Slot = {C: React.ComponentType<any>; props?: any; w: number; h: number; ox: number; oy?: number; label: string; boost?: number};
 const SHEETS: Slot[][] = [
   [
@@ -1047,6 +1297,14 @@ const SHEETS: Slot[][] = [
     {C: Garuda, props: {wings: 'spread'}, w: 0, h: 0, ox: 0, label: 'Garuda'},
     {C: Shesha, props: {hoods: 7}, w: 0, h: 0, ox: 0, label: 'Shesha'},
     {C: Vasuki, props: {pose: 'rise'}, w: 0, h: 0, ox: 0, label: 'Vasuki'},
+  ],
+  // sheet 5: Vibhishana film (2026-11-18)
+  [
+    {C: Dove, props: {mode: 'flap'}, w: 0, h: 0, ox: 0, label: 'Dove (wings)'},
+    {C: Dove, props: {mode: 'bow'}, w: 0, h: 0, ox: 0, label: 'Dove (bows)'},
+    {C: Dove, props: {caged: true}, w: 0, h: 0, ox: 0, label: 'Dove (caged)'},
+    {C: Jackal, w: 0, h: 0, ox: 0, label: 'Jackal (howls on wall)'},
+    {C: ElephantLanka, props: {turn: 0.7}, w: 0, h: 0, ox: 0, label: 'Elephant of Lanka'},
   ],
 ];
 

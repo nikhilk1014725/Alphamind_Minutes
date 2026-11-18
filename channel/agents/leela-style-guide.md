@@ -49,7 +49,7 @@ Rules:
 ## 5. Outro and frame 0 (same in every video, owner 2026-11-18). No intro.
 Code: `studio/src/leela/Bookends.tsx`. Sample: `channel/creative/maya-study-2026-11-18/teaser-v3-film.mp4` / `teaser-v3-short.mp4` (`TeaserV3.tsx`). Sounds: `studio/public/leela/` (bells + drone made by us), shared outro voice `studio/public/leela-outro/`.
 - **No intro**: the owner dropped it ("intro sahi nahi lag raha"). `LeelaIntro` stays in the code, unused.
-- **Frame 0**: the main characters, large, plus the title plate (Hindi + English). Instagram shows frame 0 as the cover. No curtain, black or empty sky at frame 0.
+- **Frame 0 (Shorts)**: the main characters, large, plus the title plate (Hindi + English). Instagram shows frame 0 as the cover. No curtain, black or empty sky at frame 0. **Films** open normally (the scripted shloka opening; a dark stage and lamp is fine), owner 2026-11-18 (PRINCIPLES 43).
 - **Emblem**: the brand "AM" ring redrawn as a gold lotus mandala (`Emblem`).
 - **Film outro (~15 s, `LeelaOutro`, placed over the last scene with `bg={false}`)**: curtains close; left gold frame = YouTube end-screen "next video" element ("अगली कथा: <title>"); right emblem = subscribe element; four medallions Like / Share / Subscribe / Comment pop and light up as Knox says each word; a small Hanuman blesses the viewers. Set the YouTube end screen to these two boxes.
 - **Shorts outro (4.5 s, `LeelaShortOutro`, 9:16)**: curtains close on the emblem, Like / Share / Subscribe light up with Knox line 03, "पूरी कथा चैनल पर".

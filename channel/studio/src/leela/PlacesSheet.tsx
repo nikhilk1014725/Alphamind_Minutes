@@ -18,10 +18,12 @@ export const LeelaPlace: React.FC<{place: PlaceId; theme: ThemeId}> = ({place, t
   );
 };
 
-// Contact sheet: 4 places (rows) x 2 themes (columns).
-export const LeelaPlacesSheet: React.FC = () => {
+// Contact sheet: places (rows) x 2 themes (columns). Sheet 1 = the first four places, sheet 2 = the five Vibhishana-film places.
+const SHEET1: PlaceId[] = ['sabha', 'camp', 'dusk', 'council'];
+const SHEET2: PlaceId[] = ['yajna', 'dovetree', 'nikumbhila', 'ranbhoomi', 'chita'];
+export const LeelaPlacesSheet: React.FC<{second?: boolean}> = ({second = false}) => {
   const f = useCurrentFrame();
-  const ids = Object.keys(PLACES) as PlaceId[];
+  const ids = second ? SHEET2 : SHEET1;
   const CW = 640, CH = 360;
   return (
     <AbsoluteFill style={{background: '#120a05'}}>

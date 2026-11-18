@@ -266,3 +266,6 @@ Read on the web this run (valmikiramayan.net-style translations via ramayana-dfo
 - Chant caps 01.00a, 08.03, 13.13 now carry the English meaning (PRINCIPLES 45: Devanagari + English meaning on screen).
 - ch09 order (script.json): Rama asks → Vibhishana names Kumbhakarna / Indrajit / boon → "Ravana's fear came true" → Rama's hand, promise of kingship → vow → crowning. Matches Valmiki 6.19 order. Table in section 5 above shows the old order; script.json is the source.
 - Backup before edits: script.pre-coldread.json.
+
+## 10. Approvals
+- 2026-11-18: owner approved the script ("Haan, approve") and Knox voice v1 ("Voice theek hai"), 670.9 s, studio/public/film-r-vibhishana-leela/voice.wav (raw readings backed up in film-r-vibhishana-leela-raw-backup/). Do not regenerate this voice without asking.
