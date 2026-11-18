@@ -1,0 +1,34 @@
+[
+ {
+  "boundary": 0,
+  "expected": 6.122,
+  "cut": 5.492,
+  "silence_s": 0.751,
+  "forced": false,
+  "weak": false
+ },
+ {
+  "boundary": 1,
+  "expected": 9.254,
+  "cut": 9.226,
+  "silence_s": 0.737,
+  "forced": false,
+  "weak": false
+ },
+ {
+  "boundary": 2,
+  "expected": 11.76,
+  "cut": 11.394,
+  "silence_s": 0.744,
+  "forced": false,
+  "weak": false
+ },
+ {
+  "boundary": 3,
+  "expected": 13.639,
+  "cut": 13.578,
+  "silence_s": 0.739,
+  "forced": false,
+  "weak": false
+ }
+]

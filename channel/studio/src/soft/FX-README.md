@@ -123,3 +123,18 @@ Test stills: `npx remotion still OrnCast ../out/vib-stills/ornate-cast-1.png --f
 - `front`: front view, wings spread.
 - `glow`: warm back-glow. `flip`: face left. Old Garuda (`stage/props2.tsx`) is untouched.
 - Test still composition: `npx remotion still GarudaTest ../out/garuda-test/garuda-fan.png --props='{"pose":"fan"}'` (small: `"size":0.32`). Stills live in `channel/out/garuda-test/` and `channel/characters/drafts/garuda/`.
+
+## Vanara (monkey, 2026-11-16, stills only)
+`soft/Vanara.tsx`: `<Vanara x y s pose variant flip f spear glow mood />`. Feet at (x, y), head top about 360 * s above. Own drawing: the `hanu` rig in `SoftPuppet.tsx` is untouched.
+- `pose`: `stand`, `run` (4 keys: `f` % 4), `leap`, `hold` (raised tree trunk), `throw` (boulder), `sit`.
+- `variant`: `leader` (Hanuman-like: gold armlets, jewelled headband, dotted tail), `soldier` (red waist cloth; `spear` adds a spear), `crowd` (dark silhouette with a warm rim light, no face; for big crowds).
+- `mood` (leader and soldier faces): `calm`, `angry`, `wonder`, `sad`. `glow`: warm back-glow. `flip`: face left.
+- Crowd at 60 px: `s` = 0.167 (about 60 px tall). Test still composition: `npx remotion still VanaraTest ../characters/drafts/vanara/vanara-stand.png --frame=0` (frames 0 to 11 = the stills listed in REGISTRY.md; 11 = head close-up, not checked yet).
+
+## Mannequin kit and Hanuman (2026-11-16, stills only)
+`soft/Mannequin.tsx`: generic jointed figure. `<Mannequin pose="stand|walk|point|hold|sit|bow|namaste|leap|mountain" view="side|front" head="monkey|human|bird|deer" headView="profile|three|front" mood="calm|wonder|angry|shout|sad|joy" outline crown={5} pal={...} f x y s flip glow>{children}</Mannequin>`. `outline={false}` = same shapes without the dark outline. `poseJoints(pose, f, view)` gives hand and foot points for props (children are drawn last, in local units). `MannHead` draws a head alone (for face sheets).
+`soft/Hanuman.tsx`: `<Hanuman pose weapon="mace|spear|none" pal={...} crown flag .../>` on the kit. Default palette = `HANUMAN_PAL` (ochre, vermilion, gold). Crowd soldiers: change `pal`, `crown` (0 to 5) and `weapon`.
+Units: feet at (0,0), facing right, head top about -680 at s=1 (so s 0.36 is about 250 px). Stills: `npx remotion still HanumanTest ../characters/drafts/hanuman/<name>.png --frame=N` (pages listed at the top of the file); `npx remotion still HanumanSheet ../characters/drafts/hanuman/sheet-outline.png` (`--props='{"outline":false}'` for no outline). Not used by any film yet.
+
+## Ravana (ten heads, 2026-11-16, stills only)
+`soft/Ravana.tsx`: `<Ravana x y s flip mood="calm|angry|laugh|sad|stern|smirk|shout" mourn bust outline pal />`. Feet at (0, 0), main head centre about (0, -515), tallest crown about -790 at s = 1. Own drawing: uses the kit's `Cap`, `Shp`, `Ring`, `Dots`, `Crown`, `ik`, `poseJoints` from `Mannequin.tsx` (`ik` was exported; nothing else in the kit changed). `RavHead` draws one profile head alone. Palettes: `RAVANA_PAL` (green dhoti), `RAVANA_PLUM` (dark variant), `RAVANA_SIL` (silhouette). Stills: `npx remotion still RavanaSheet ../characters/drafts/ravana/sheet-outline.png` (`--props='{"outline":false}'` for no outline), `RavanaTest --frame=N` (pages listed at the top of the file), `RavanaSmall`. Not used by any film yet.

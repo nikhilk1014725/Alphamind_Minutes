@@ -247,7 +247,8 @@ Titles and descriptions are filled as each video is built. Status lines say what
 - Audience: No, it's not Made for Kids
 - AI-use question: No (owner rule)
 - Posted by: publisher on YouTube, Instagram, Facebook, one per slot over 1 to 3 days after the film, ONLY after the owner's yes (PRINCIPLES 24).
-- Status: scheduled 2026-11-15 (owner's chat request): YouTube Public 16 Nov 2026 19:00 IST, Facebook Page reel 16 Nov 2026 19:00 IST. Instagram NOT scheduled (web composer has no scheduling; owner decision pending). File in ready/. Not yet moved to uploaded/.
+- Status: LIVE on all 3 platforms (checked 2026-11-18): YouTube Public since 16 Nov 19:00 IST, https://youtu.be/gjf7u6xXnX4 (channel feed); Facebook Page published the scheduled reel (notification "published your scheduled post ... Whose Side", link not captured); Instagram see line below. File moved ready/ -> uploaded/ 2026-11-18. Earlier: scheduled 2026-11-15 (owner's chat request): YouTube Public 16 Nov 2026 19:00 IST, Facebook Page reel 16 Nov 2026 19:00 IST. Instagram NOT scheduled (web composer has no scheduling; owner decision pending). File in ready/. Not yet moved to uploaded/.
+- Instagram: posted 2026-11-16 19:04 IST, https://www.instagram.com/alphamindminutes/reel/DfzeQrmRp8w/ (auto-post task ig-post-indrajit-short1; Reel, public, crop Original, cover frame 0, AI label off, caption 446 chars with 3 tags; big-file route, 26763651 bytes arrived; profile posts 32 -> 33; caption lint warnings only: generic #reels, no ask). File moved to uploaded/ 2026-11-18 (live on all 3).
 
 
 ## 47 — Hanuman Saw Sita Die. It Was a Lie (Short 2)
@@ -304,3 +305,41 @@ Titles and descriptions are filled as each video is built. Status lines say what
 - AI-use question: No (owner rule)
 - Posted by: publisher on YouTube, Instagram, Facebook, one per slot over 1 to 3 days after the film, ONLY after the owner's yes (PRINCIPLES 24).
 - Status: scheduled 2026-11-15 (owner's chat request): YouTube Public 20 Nov 2026 19:00 IST, Facebook Page reel 20 Nov 2026 19:00 IST. Instagram NOT scheduled (web composer has no scheduling; owner decision pending). File in ready/. Not yet moved to uploaded/.
+
+## 49 — Why Vibhishana Left His Brother (Vibhishana film)
+- File: ready/film-r-vibhishana.mp4 (from channel/out/film-r-vibhishana-g4-final.mp4), script channel/scripts/film-r-vibhishana-g3.json, kind film, voice Gemini Knox (calm + dramatic + chant style; continuous build, take g4, owner-locked 2026-11-16), music + sfx mixed (tools/make_film_audio.py, cues scripts/audio-cues-film-r-vibhishana-g4.json, -16.1 LUFS, peak -0.4 dBFS), length 11:54, 1920x1080, v2 cast and v2 sets (PRINCIPLES rules 35, 37).
+- Title: Why Vibhishana Left His Brother | विभीषण ने भाई क्यों छोड़ा  (pair A; owner said yes 2026-11-16: "Haan, dono theek")
+- Description:
+  उसने अपने ही भाई का घर क्यों छोड़ा? ग़द्दार था, या सच का अकेला साथी?
+  Why did he leave his own brother's house? A traitor, or the one man who spoke the truth?
+
+  वाल्मीकि रामायण (युद्धकांड) के अनुसार, विभीषण ने रावण से पाँच बार एक ही बात कही: सीता को लौटा दो। रावण ने उसे अपमानित किया, और वह चार साथियों के साथ आकाश मार्ग से राम के पास आया। वानरों ने शक किया, पर राम ने कहा कि शरण में आए को वे कभी नहीं छोड़ते, चाहे रावण भी आए। आगे विभीषण ने निकुंभिला का भेद खोला, और युद्ध के बाद अपने भाई का अंतिम संस्कार भी किया।
+  According to Valmiki's Ramayana (Yuddha Kanda), Vibhishana told Ravana the same thing five times: return Sita. Ravana shamed him, and he crossed the sky with four companions to Rama. The monkeys doubted him, but Rama said he never turns away one who asks for refuge, even if Ravana himself came. Later Vibhishana gave away the secret of Nikumbhila, and after the war he also gave his brother the last rites.
+
+  Source: Valmiki Ramayana, Yuddha Kanda (advice 6.9, 6.10, 6.14; leaving Lanka 6.16, 6.17; Rama's vow 6.18.33; Nikumbhila 6.84; last rites and crowning 6.109 to 6.112). Numbering as at valmikiramayan.net; other editions differ by a sarga or two. Script, narration and pictures are our own.
+  Verse: 6.18.33  सकृदेव प्रपन्नाय तवास्मीति च याचते । अभयं सर्वभूतेभ्यो ददाम्येतद्व्रतं मम ॥ (To one who comes to me even once and asks "I am yours", I give safety from all beings: this is my vow.)
+
+  Chapters
+  0:00 आसमान में रुके पाँच | Five Shadows in the Sky
+  1:15 वो वाक्य जो पाँच बार कहा | The Sentence He Said Five Times
+  2:05 भोर में उसके पास संकेत थे | Signs Only He Dared to Name
+  2:59 वो जवाब जिसने घर तोड़ा | The Answer That Broke the House
+  3:50 दुश्मन का भाई या अपना? | Spy or Brother?
+  4:27 चार ने शक किया, एक ने नहीं | Four Doubted, One Did Not
+  5:16 रावण भी आता, तो? | Even If Ravana Came
+  6:38 जो भेद उसने खोल दिया | The Secret He Gave Away
+  7:47 आग के सामने चाचा | The Uncle Facing the Fire
+  8:54 जिस दिन का डर था | The Day He Feared
+  9:14 भैया, आप धूल में क्यों? | Why Do You Lie in the Dust?
+  9:54 जिसने मारा, उसी ने अपना कहा | The Killer Who Called Him His Own
+  10:52 ग़द्दार कौन? | Who Is the Traitor?
+
+  अगर आपके अपने ग़लत रास्ते पर हों, तो आप क्या करेंगे: साथ रहेंगे, या सच के साथ? नीचे लिखिए।
+  If your own people were on the wrong path, what would you do: stay with them, or stand with the truth? Tell us below.
+- Hashtags (YouTube): #Ramayan #IndianMythology #Hindi #Vibhishana
+- Hashtags (Facebook): #ramayan #vibhishana #hindi
+- Captions: subs/film-r-vibhishana-g4.en.srt (145 cues; tools/make_srt.py; lines 02.06, 03.01, 12.11 re-timed by Whisper 2026-11-16)
+- Audience: No, it's not Made for Kids
+- AI-use question: No (owner rule)
+- Thumbnail: thumbs/film-r-vibhishana.png 1280x720 (composition VibThumb, src/soft/vibthumb-index.tsx; text: पाँच बार, एक बात; owner said yes 2026-11-16)
+- Status: PUBLISHED 2026-11-17 (owner asked in chat: "es long video ko b upload kr do abi youtube aur facebook pr"). YouTube: Public, https://youtu.be/8LCWQSZSguA (thumbnail thumbs/film-r-vibhishana.png, 19 tags, language Hindi, Not Made for Kids, AI question No, English subtitles published from subs/film-r-vibhishana-g4.en.srt; Studio checks: no issues found). Facebook Page: posted Public as a video/reel (caption = title + hook + summary + question + #ramayan #vibhishana #hindi; English captions .srt attached; custom cover = thumbnail; AI label off); Posting spinner seen, no draft left; Facebook confirmed "Your reel has been published" and Content Library shows it Published 2026-11-17; link https://www.facebook.com/reel/2209071093819503/. File moved ready/ -> uploaded/ 2026-11-17. Earlier notes: in ready/ 2026-11-16 (owner asked in chat: "tab taak nahi rukna jab tak video ready mai nahi chali jaati"). NOT published. Title and thumbnail approved by the owner 2026-11-16. Open before publishing: the opening chant is Knox TTS (PRINCIPLES rule 29 asks for a real chanter; owner said to keep the mantra at the start); music + sfx mixed 2026-11-16 (owner: "Music mix pehle"); owner has not watched the full film. Fix pass 2026-11-17 (owner asked): 4 dark veils lightened (v13b, v22a, v22b, v107b), v22a smoke grey, ten-heads prop warm-lit, duplicate line ids renamed (03.08b, 04.08b, 09.01b) so first copies get their sfx, music fully dips at short mutes, Vibhishana namaste pose in 11 shots; 13 parts re-rendered and spliced, mix rebuilt (-16.1 LUFS); same length 11:54. Motion pass 2026-11-17 (owner asked "Haan, hilaao"): v2 cast now breathes, head sways, mouth opens on talk windows, pose changes play, deep leans become a bow; full film re-rendered.

@@ -1,0 +1,293 @@
+import React from 'react';
+import {cr, limbD, ePts} from './Shiv.draft';
+
+// Ashva (the white Ashvamedha horse), sketch-based draft (2026-11-16).
+// Look copied from the bible sketch (31-ashva.png): horse facing left, red cloth with gold hem,
+// three flags on poles, pale sun, dusty plain with a road going back to the horizon, warm evening light.
+// Owner rules: pure white horse, long flowing mane, four clear pairs of legs, strong neck, sharp eyes,
+// red and gold saddle cloth with gold embroidery (kadhai), gold forehead plate with ruby, gold bridle,
+// gold plume (kalgi), gold bells (ghunghru). No western saddle, no stirrups: only cloth and ornaments.
+// Body: neck and head are one shape with the body (no gap), legs stand on the ground (no ring joints).
+// Own file. Only imports the helpers cr, limbD, ePts from Shiv.draft (Shiv.draft is not edited).
+// Units: canvas 800 x 960. Hooves touch y = 858. Figure faces LEFT.
+
+type P = [number, number];
+
+export const ASH_S = {
+	skyTop: '#EDA564',
+	skyLow: '#F7D89C',
+	sun: '#F9DC97',
+	glow: '#FFF4D4',
+	plain: '#B8743F',
+	plainDark: '#6F4628',
+	road: '#E3B47C',
+	dust: '#F4DAAA',
+	haze: '#F9E3B6',
+	shadow: '#4A301E',
+	pole: '#5A3D22',
+	flagRed: '#B42A26',
+	flagOr: '#E08A2A',
+	flagBlue: '#2F5F8F',
+	ivory: '#FDFCF8',
+	ivoryShade: '#E4DFD3',
+	ivoryDeep: '#CFC7B5',
+	ink: '#4F3620',
+	red: '#B42A26',
+	redDark: '#7F1C1A',
+	gold: '#D9B45A',
+	goldDark: '#9A7233',
+	goldHi: '#F6E3A0',
+	ruby: '#C41E3A',
+	rubyHi: '#FFB3BF',
+	hoof: '#3E2A1C',
+	eye: '#2A1E18',
+	paper: '#EFE6D2',
+	sil: '#2A2420',
+};
+
+export type AshvaOpts = {outline?: boolean; mono?: string};
+
+const OW = 7;
+
+// Neck, head and body as one closed outline (clockwise from the poll). One shape = no gap at the neck.
+const BODY: P[] = [
+	[276, 326], [246, 330], [212, 344], [184, 368], [166, 396], [168, 420], [184, 436], [210, 442],
+	[236, 432], [262, 420], [278, 446], [288, 492], [292, 540], [276, 584], [252, 616], [254, 650],
+	[292, 682], [380, 696], [480, 690], [580, 676], [634, 650], [662, 608], [664, 556], [640, 512],
+	[578, 494], [470, 486], [384, 488], [340, 470], [312, 424], [296, 378], [286, 346],
+];
+
+// Tail: long and full, behind the body.
+const TAIL: P[] = [[648, 520], [690, 548], [716, 612], [726, 686], [714, 770], [694, 818]];
+const TAIL_W = [20, 34, 46, 50, 40, 16];
+
+// Four legs: [x of the hoof, lean]. Far legs use the shade colour for depth.
+const LEGS: {x: number; far: boolean}[] = [
+	{x: 616, far: true},
+	{x: 540, far: false},
+	{x: 350, far: true},
+	{x: 280, far: false},
+];
+
+// Mane: long white locks on the crest, flowing back to the right in the wind.
+const LOCKS: {pts: P[]; ws: number[]; shade: boolean}[] = [
+	{pts: [[288, 360], [306, 386], [334, 408], [374, 422], [418, 428], [456, 440]], ws: [12, 24, 28, 24, 16, 5], shade: false},
+	{pts: [[296, 392], [318, 418], [350, 438], [388, 450], [430, 458], [466, 472]], ws: [10, 22, 24, 20, 12, 4], shade: true},
+	{pts: [[316, 430], [344, 452], [376, 466], [410, 476], [440, 484]], ws: [12, 18, 16, 10, 4], shade: false},
+];
+
+// Red cloth on the back: top edge follows the back, bottom edge has a gold hem.
+const CAP: P[] = [[344, 484], [460, 478], [578, 490], [592, 600], [580, 668], [470, 690], [352, 676], [336, 600]];
+const CAP_INSET: P[] = [[364, 504], [460, 498], [566, 508], [576, 600], [566, 650], [470, 664], [366, 652], [352, 600]];
+
+// Hem height for a given x (follows the bottom edge of the cloth).
+const hemY = (x: number): number => (x < 470 ? 676 + ((x - 352) / 118) * 14 : 690 - ((x - 470) / 110) * 22);
+
+// Scenery: warm evening sky, pale sun, dusty plain, road to the horizon, three flags, dust.
+export const AshvaBackdrop: React.FC = () => (
+	<g>
+		<defs>
+			<linearGradient id="ashSky" x1="0" y1="0" x2="0" y2="1">
+				<stop offset="0" stopColor={ASH_S.skyTop} />
+				<stop offset="0.75" stopColor={ASH_S.skyLow} />
+			</linearGradient>
+			<radialGradient id="ashGlow">
+				<stop offset="0" stopColor={ASH_S.glow} stopOpacity={0.9} />
+				<stop offset="0.55" stopColor={ASH_S.glow} stopOpacity={0.35} />
+				<stop offset="1" stopColor={ASH_S.glow} stopOpacity={0} />
+			</radialGradient>
+			<linearGradient id="ashPlain" x1="0" y1="0" x2="0" y2="1">
+				<stop offset="0" stopColor={ASH_S.plain} />
+				<stop offset="1" stopColor={ASH_S.plainDark} />
+			</linearGradient>
+		</defs>
+		<rect width={800} height={960} fill="url(#ashSky)" />
+		<circle cx={400} cy={330} r={420} fill="url(#ashGlow)" />
+		<circle cx={400} cy={330} r={235} fill={ASH_S.sun} />
+
+		{/* Three flags on poles, far away. */}
+		<rect x={94} y={420} width={6} height={300} fill={ASH_S.pole} />
+		<path d="M100 428 L178 452 L100 476 Z" fill={ASH_S.flagRed} />
+		<rect x={557} y={420} width={6} height={300} fill={ASH_S.pole} />
+		<path d="M563 428 L636 452 L563 476 Z" fill={ASH_S.flagOr} />
+		<rect x={738} y={420} width={6} height={300} fill={ASH_S.pole} />
+		<path d="M738 428 L662 452 L738 476 Z" fill={ASH_S.flagBlue} />
+
+		{/* Dust arcs in the air, faint. */}
+		<path d="M20 600 Q45 586 70 600 M90 606 Q115 592 140 606 M690 612 Q715 598 740 612" fill="none" stroke={ASH_S.haze} strokeWidth={4} strokeLinecap="round" opacity={0.6} />
+
+		{/* Plain: horizon sloping, dusty ground down to the bottom edge. */}
+		<path d="M0 700 L800 680 L800 960 L0 960 Z" fill="url(#ashPlain)" />
+		{/* Road going back to a point on the horizon. */}
+		<path d="M372 690 L428 690 L660 960 L140 960 Z" fill={ASH_S.road} opacity={0.85} />
+		<path d="M398 690 L402 690 L440 960 L360 960 Z" fill={ASH_S.dust} opacity={0.35} />
+		<rect x={0} y={676} width={800} height={24} fill={ASH_S.haze} fillOpacity={0.5} />
+
+		{/* Dust puffs at the hooves, and the ground shadow. */}
+		<ellipse cx={200} cy={846} rx={120} ry={22} fill={ASH_S.dust} opacity={0.55} />
+		<ellipse cx={660} cy={850} rx={130} ry={24} fill={ASH_S.dust} opacity={0.55} />
+		<ellipse cx={430} cy={872} rx={300} ry={18} fill={ASH_S.shadow} opacity={0.45} />
+	</g>
+);
+
+export const AshvaFigure: React.FC<AshvaOpts> = ({outline = false, mono}) => {
+	const ol = outline && !mono;
+	const m = mono;
+	// Filled shape, with ink edge when outline is on.
+	const F = (d: string, fill: string) => (
+		<path d={d} fill={m ?? fill} stroke={ol ? ASH_S.ink : 'none'} strokeWidth={OW} strokeLinejoin="round" />
+	);
+	// Flat shape, no edge.
+	const Fl = (d: string, fill: string) => <path d={d} fill={m ?? fill} />;
+	// Detail line (hidden in silhouette).
+	const S = (d: string, col: string, w: number) =>
+		m ? null : <path d={d} fill="none" stroke={col} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round" />;
+	// Small dot (hidden in silhouette).
+	const D = (x: number, y: number, r: number, fill: string) => (m ? null : <circle cx={x} cy={y} r={r} fill={fill} />);
+
+	// Tail.
+	const tail = (
+		<>
+			{F(limbD(TAIL, TAIL_W), ASH_S.ivory)}
+			{F(cr(ePts(700, 828, 20, 14, -20, 14)), ASH_S.ivoryShade)}
+		</>
+	);
+
+	// Legs: tapered, with fetlock anklet and bells. Hooves on the ground.
+	const legParts = LEGS.map((L, i) => {
+		const x = L.x;
+		const c = L.far ? ASH_S.ivoryShade : ASH_S.ivory;
+		return (
+			<g key={`leg${i}`}>
+				{F(limbD([[x + 4, 626], [x, 700], [x - 2, 764], [x - 2, 814], [x, 850]], [80, 60, 46, 40, 46]), c)}
+				{!L.far && S(`M${x + 18} 650 Q${x + 16} 730 ${x + 14} 800`, ASH_S.ivoryDeep, 6)}
+				{F(cr(ePts(x, 846, 26, 12, 0, 14)), ASH_S.hoof)}
+				{F(limbD([[x - 24, 812], [x - 2, 814], [x + 20, 812]], [10, 10, 10]), ASH_S.gold)}
+				{D(x - 14, 824, 3.5, ASH_S.goldDark)}
+				{D(x - 2, 826, 4, ASH_S.goldDark)}
+				{D(x + 10, 824, 3.5, ASH_S.goldDark)}
+			</g>
+		);
+	});
+
+	// Main body: neck, head and torso in one shape.
+	const body = F(cr(BODY), ASH_S.ivory);
+	// Soft shade: shoulder, haunch, belly (light, so the white stays white).
+	const soft = (d: string) => (m ? null : <path d={d} fill={ASH_S.ivoryShade} opacity={0.45} />);
+	const shade = (
+		<>
+			{soft(cr(ePts(326, 584, 40, 54, 0, 16)))}
+			{soft(cr(ePts(606, 590, 36, 56, 0, 16)))}
+			{soft(cr(ePts(440, 678, 170, 12, 0, 20)))}
+		</>
+	);
+
+	// Red cloth with gold border, gold embroidery dots (kadhai), gold hem, tassels and bells.
+	const dots: {x: number; y: number; r: number}[] = [];
+	for (let r = 0; r < 4; r++) {
+		const y = 528 + r * 34;
+		const x0 = 372 + (r % 2) * 14;
+		for (let c = 0; c < 7; c++) {
+			const x = x0 + c * 30;
+			if (x < 560) dots.push({x, y, r: r % 2 ? 3 : 4});
+		}
+	}
+	const tassels = Array.from({length: 8}, (_, i) => 362 + i * 28);
+	const cap = (
+		<>
+			{F(cr(CAP), ASH_S.red)}
+			{S(cr(CAP_INSET), ASH_S.gold, 4)}
+			{dots.map((d, i) => (
+				<React.Fragment key={`kd${i}`}>{D(d.x, d.y, d.r, ASH_S.gold)}</React.Fragment>
+			))}
+			{S('M344 486 Q460 474 584 490', ASH_S.gold, 9)}
+			{S('M352 676 Q470 690 580 668', ASH_S.gold, 12)}
+			{tassels.map((x, i) => {
+				const y = hemY(x);
+				return (
+					<React.Fragment key={`ts${i}`}>
+						{S(`M${x} ${y + 4} L${x} ${y + 14}`, ASH_S.gold, 4)}
+						{D(x, y + 17, 3.5, ASH_S.goldDark)}
+					</React.Fragment>
+				);
+			})}
+		</>
+	);
+
+	// Chest strap with gold dots, and the gold rosette on the neck.
+	const chest = (
+		<>
+			{S('M300 470 Q290 530 276 586', ASH_S.gold, 6)}
+			{D(288, 500, 3, ASH_S.goldDark)}
+			{D(282, 548, 3, ASH_S.goldDark)}
+			{F(cr(ePts(292, 514, 9, 9, 0, 12)), ASH_S.gold)}
+			{D(292, 514, 3.5, ASH_S.ruby)}
+		</>
+	);
+
+	// Mane locks, drawn on top of the neck crest and the back.
+	const mane = LOCKS.map((L, i) => (
+		<React.Fragment key={`lk${i}`}>{F(limbD(L.pts, L.ws), L.shade ? ASH_S.ivoryShade : ASH_S.ivory)}</React.Fragment>
+	));
+
+	// Ears: pointed, white, with a shaded inner part. Far ear is shaded.
+	const ears = (
+		<>
+			{F(cr([[274, 336], [286, 302], [300, 290], [306, 316], [300, 340]]), ASH_S.ivoryShade)}
+			{F(cr([[254, 338], [262, 306], [276, 292], [290, 314], [290, 340]]), ASH_S.ivory)}
+			{Fl(cr([[264, 330], [268, 310], [278, 300], [284, 316], [280, 332]]), ASH_S.ivoryShade)}
+		</>
+	);
+
+	// Gold plume (kalgi): arches back from the poll, red tip.
+	const plume = (
+		<>
+			{F(limbD([[300, 322], [316, 290], [344, 268], [378, 262]], [12, 10, 8, 2]), ASH_S.goldDark)}
+			{F(limbD([[302, 324], [322, 292], [350, 270], [384, 262]], [16, 18, 12, 3]), ASH_S.gold)}
+			{S('M362 268 Q374 262 384 262', ASH_S.red, 6)}
+			{S('M318 300 Q340 282 360 272', ASH_S.goldHi, 3)}
+		</>
+	);
+
+	// Gold forehead plate with one ruby, and gold bridle (cheek strap, nose band, bells).
+	const head = (
+		<>
+			{F(cr([[226, 352], [236, 336], [256, 326], [274, 326], [276, 338], [262, 350], [244, 364], [230, 366]]), ASH_S.gold)}
+			{S('M236 348 Q252 338 268 330', ASH_S.goldHi, 3)}
+			{Fl(cr(ePts(252, 344, 5, 5, 0, 10)), ASH_S.ruby)}
+			{D(250, 342, 2, ASH_S.rubyHi)}
+			{S('M278 338 Q252 372 216 400', ASH_S.gold, 6)}
+			{S('M172 392 Q194 416 228 412', ASH_S.gold, 6)}
+			{D(216, 400, 4, ASH_S.goldDark)}
+			{D(250, 368, 3.5, ASH_S.goldDark)}
+			{D(232, 386, 3.5, ASH_S.goldDark)}
+			{D(232, 420, 4, ASH_S.gold)}
+		</>
+	);
+
+	// Eye: sharp almond with a bright dot and an upper lid line. Nostril and mouth line.
+	const face = (
+		<>
+			{m ? null : <path d="M210 370 Q226 358 242 368 Q226 380 210 370 Z" fill={ASH_S.eye} />}
+			{D(227, 368, 2.4, '#FFFFFF')}
+			{S('M208 366 Q226 356 244 364', ASH_S.ink, 3)}
+			{S('M170 404 Q176 412 186 410', ASH_S.ivoryDeep, 4)}
+		</>
+	);
+
+	return (
+		<g>
+			{tail}
+			{legParts}
+			{body}
+			{shade}
+			{cap}
+			{chest}
+			{mane}
+			{ears}
+			{plume}
+			{head}
+			{face}
+		</g>
+	);
+};

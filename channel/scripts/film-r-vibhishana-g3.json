@@ -1,0 +1,1263 @@
+{
+ "id": "film-r-vibhishana-g3",
+ "kind": "film",
+ "title": "Why Vibhishana Left His Brother | विभीषण ने भाई क्यों छोड़ा",
+ "topic": "epic",
+ "music": "brand/music/cinematic.wav",
+ "voice": {
+  "engine": "gemini",
+  "name": "en-us-knox",
+  "style": "Calm and warm: a gentle Hindi storyteller telling an old, sacred story at night. Unhurried, soft, clear and sincere, with natural micro-pauses. Speak in Hindi.",
+  "fallback": "hi-IN-MadhurNeural"
+ },
+ "chapters": [
+  {
+   "t": "0:00",
+   "en": "Five Shadows in the Sky",
+   "hi": "आसमान में रुके पाँच"
+  },
+  {
+   "t": "1:08",
+   "en": "The Sentence He Said Five Times",
+   "hi": "वो वाक्य जो पाँच बार कहा"
+  },
+  {
+   "t": "1:49",
+   "en": "Signs Only He Dared to Name",
+   "hi": "भोर में उसके पास संकेत थे"
+  },
+  {
+   "t": "2:39",
+   "en": "The Answer That Broke the House",
+   "hi": "वो जवाब जिसने घर तोड़ा"
+  },
+  {
+   "t": "3:30",
+   "en": "Spy or Brother?",
+   "hi": "दुश्मन का भाई या अपना?"
+  },
+  {
+   "t": "4:08",
+   "en": "Four Doubted, One Did Not",
+   "hi": "चार ने शक किया, एक ने नहीं"
+  },
+  {
+   "t": "5:03",
+   "en": "Even If Ravana Came",
+   "hi": "रावण भी आता, तो?"
+  },
+  {
+   "t": "6:22",
+   "en": "The Secret He Gave Away",
+   "hi": "जो भेद उसने खोल दिया"
+  },
+  {
+   "t": "7:24",
+   "en": "The Uncle Facing the Fire",
+   "hi": "आग के सामने चाचा"
+  },
+  {
+   "t": "8:32",
+   "en": "The Day He Feared",
+   "hi": "जिस दिन का डर था"
+  },
+  {
+   "t": "8:56",
+   "en": "Why Do You Lie in the Dust?",
+   "hi": "भैया, आप धूल में क्यों?"
+  },
+  {
+   "t": "9:38",
+   "en": "The Killer Who Called Him His Own",
+   "hi": "जिसने मारा, उसी ने अपना कहा"
+  },
+  {
+   "t": "10:37",
+   "en": "Who Is the Traitor?",
+   "hi": "ग़द्दार कौन?"
+  }
+ ],
+ "lines": [
+  {
+   "say": "सकृदेव प्रपन्नाय तवास्मीति च याचते। अभयं सर्वभूतेभ्यो ददाम्येतद्व्रतं मम॥",
+   "cap": "Valmiki Ramayana, Yuddha Kanda 6.18.33",
+   "scene": "ch01",
+   "id": "01.00a",
+   "mood": "+0%",
+   "chant": true,
+   "pause_after": 1.2,
+   "gv": "en-us-knox~chant"
+  },
+  {
+   "say": "आसमान में पाँच परछाइयाँ रुकी हैं।",
+   "cap": "Five shadows hang still in the sky.",
+   "scene": "ch01",
+   "id": "01.00b",
+   "mood": "+0%",
+   "pause_after": 0.4,
+   "gv": "en-us-knox~dramatic"
+  },
+  {
+   "say": "नीचे वानर पेड़ और पहाड़ उठाए हैं। पूछ रहे हैं: मार दें?",
+   "cap": "Below, monkeys hold up trees and mountains. They ask: shall we kill him?",
+   "scene": "ch01",
+   "id": "01.00c",
+   "mood": "+0%",
+   "pause_after": 0.6
+  },
+  {
+   "say": "ऊपर से एक आवाज़ आती है: राम से कहो, रावण का भाई आया है।",
+   "cap": "From above a voice calls: ‘Tell Rama that Ravana’s brother has come.’",
+   "scene": "ch01",
+   "id": "01.00d",
+   "mood": "+0%",
+   "pause_after": 0.9
+  },
+  {
+   "say": "इस कहानी में तीन बातें हैं, जो शायद तुमने नहीं सुनीं।",
+   "cap": "This story holds three things you may never have heard.",
+   "scene": "ch01",
+   "id": "01.00e",
+   "mood": "+0%",
+   "pause_after": 0.4
+  },
+  {
+   "say": "एक: राम ने कहा, रावण भी आए, तो मैं उसे भी बचाऊँगा।",
+   "cap": "One: Rama said that even Ravana, if he came, would be protected.",
+   "scene": "ch01",
+   "id": "01.00f",
+   "mood": "+0%",
+   "pause_after": 0.4
+  },
+  {
+   "say": "दो: इसी आदमी ने अपने भतीजे की मौत का रास्ता दिखाया।",
+   "cap": "Two: this same man showed the way to his own nephew’s death.",
+   "scene": "ch01",
+   "id": "01.00g",
+   "mood": "+0%",
+   "pause_after": 0.4
+  },
+  {
+   "say": "तीन: जिस भाई को छोड़ा, उसका अंतिम संस्कार भी इसी ने किया।",
+   "cap": "Three: the brother he left, he also gave the last rites.",
+   "scene": "ch01",
+   "id": "01.00h",
+   "mood": "+0%",
+   "pause_after": 0.6
+  },
+  {
+   "say": "अगर कभी अपने ही घर में कोई ग़लत था, तो ये कहानी तुम्हारे लिए है।",
+   "cap": "If someone in your own home was ever in the wrong, this story is for you.",
+   "scene": "ch01",
+   "id": "01.00i",
+   "mood": "+0%",
+   "pause_after": 0.4
+  },
+  {
+   "say": "और आख़िर में तुम तय करोगे: ये ग़द्दार था, या सच का आदमी?",
+   "cap": "At the end you decide: traitor, or the one man who spoke the truth?",
+   "scene": "ch01",
+   "id": "01.00j",
+   "mood": "+0%",
+   "pause_after": 0.6
+  },
+  {
+   "say": "पर पहले ये बताओ: ये पाँचों आसमान में पहुँचे कैसे?",
+   "cap": "But first: how did these five end up in the sky?",
+   "scene": "ch01",
+   "id": "01.00k",
+   "mood": "+0%",
+   "pause_after": 0.3
+  },
+  {
+   "say": "कुछ ही देर पहले ये लंका की सभा में था।",
+   "cap": "Only a short while ago, he stood in Lanka’s court.",
+   "scene": "ch01",
+   "id": "01.00l",
+   "mood": "+0%",
+   "pause_after": 0.8
+  },
+  {
+   "say": "लंका की सभा। मंत्री डींग हाँक रहे थे।",
+   "cap": "Lanka’s court. The ministers were boasting.",
+   "scene": "ch02",
+   "id": "02.01",
+   "mood": "+0%",
+   "pause_after": 0.3
+  },
+  {
+   "say": "तभी एक आदमी खड़ा हुआ। रावण का छोटा भाई, विभीषण।",
+   "cap": "Then one man stood up: Ravana’s younger brother, Vibhishana.",
+   "scene": "ch02",
+   "id": "02.02",
+   "mood": "+0%",
+   "pause_after": 0.3
+  },
+  {
+   "say": "उसने हथियार उठाए राक्षसों को हाथ से बिठाया।",
+   "cap": "He waved the armed rakshasas back into their seats.",
+   "scene": "ch02",
+   "id": "02.03",
+   "mood": "+0%",
+   "pause_after": 0.3
+  },
+  {
+   "say": "फिर हाथ जोड़कर कहा: भैया, ये युद्ध ठीक नहीं।",
+   "cap": "Then, with joined hands: ‘Brother, this war is not right.’",
+   "scene": "ch02",
+   "id": "02.04",
+   "mood": "+0%",
+   "pause_after": 0.4
+  },
+  {
+   "say": "एक वानर समंदर लाँघ आया। कौन सोच सकता था?",
+   "cap": "One monkey leapt the ocean. Who could have imagined it?",
+   "scene": "ch02",
+   "id": "02.05",
+   "mood": "+0%",
+   "pause_after": 0.4
+  },
+  {
+   "say": "राम ने रावण का क्या बिगाड़ा था?",
+   "cap": "‘What had Rama ever done to you?’",
+   "scene": "ch02",
+   "id": "02.06",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "एक वाक्य बार-बार लौटता था: सीता को लौटा दीजिए।",
+   "cap": "One sentence kept returning: ‘Give Sita back.’",
+   "scene": "ch02",
+   "id": "02.07",
+   "mood": "+0%",
+   "pause_after": 0.3
+  },
+  {
+   "say": "पाँच बार। एक ही वाक्य।",
+   "cap": "Five times. The same sentence.",
+   "scene": "ch02",
+   "id": "02.08",
+   "mood": "+0%",
+   "pause_after": 1.0
+  },
+  {
+   "say": "तुमने कभी सच बोला है, जब पूरा कमरा चुप था?",
+   "cap": "Have you ever spoken the truth while the whole room stayed silent?",
+   "scene": "ch02",
+   "id": "02.09",
+   "mood": "+0%",
+   "pause_after": 0.9
+  },
+  {
+   "say": "वो रात गुज़री। भोर होते ही वह फिर रावण के महल पहुँचा।",
+   "cap": "The night passed. At dawn he walked into Ravana’s palace again.",
+   "scene": "ch02",
+   "id": "02.10",
+   "mood": "+0%",
+   "pause_after": 0.4
+  },
+  {
+   "say": "इस बार उसके पास दलील नहीं थी। इस बार उसके पास संकेत थे।",
+   "cap": "This time he brought no arguments. He brought signs.",
+   "scene": "ch02",
+   "id": "02.11",
+   "mood": "+0%",
+   "pause_after": 0.7
+  },
+  {
+   "say": "भोर का समय। पंडित रावण की जीत का आशीर्वाद पढ़ रहे थे।",
+   "cap": "Dawn. Priests were chanting blessings for Ravana’s victory.",
+   "scene": "ch03",
+   "id": "03.01",
+   "mood": "+0%",
+   "pause_after": 0.3
+  },
+  {
+   "say": "विभीषण ने प्रणाम किया। नरमी से बात शुरू की।",
+   "cap": "He bowed, and began gently.",
+   "scene": "ch03",
+   "id": "03.02",
+   "mood": "+0%",
+   "pause_after": 0.4
+  },
+  {
+   "say": "भैया, जब से सीता लंका आई हैं, कुछ ठीक नहीं है।",
+   "cap": "‘Brother, since Sita came to Lanka, nothing has been right.’",
+   "scene": "ch03",
+   "id": "03.03",
+   "mood": "+0%",
+   "pause_after": 0.4
+  },
+  {
+   "say": "यज्ञ की आग में धुआँ उठता है। चिंगारियाँ उड़ती हैं।",
+   "cap": "The sacred fire smokes. It throws sparks, though the mantras are right.",
+   "scene": "ch03",
+   "id": "03.04",
+   "mood": "+0%",
+   "pause_after": 0.3
+  },
+  {
+   "say": "दूध जम जाता है। हाथी बिगड़ जाते हैं। घोड़े रोते हैं।",
+   "cap": "Milk curdles. Elephants lose their fire. Horses cry out.",
+   "scene": "ch03",
+   "id": "03.05",
+   "mood": "+0%",
+   "pause_after": 0.4
+  },
+  {
+   "say": "कौए छतों पर चीख़ते हैं। गिद्ध शहर के ऊपर घूमते हैं।",
+   "cap": "Crows scream from the rooftops. Vultures circle the city.",
+   "scene": "ch03",
+   "id": "03.06",
+   "mood": "+0%",
+   "pause_after": 0.7
+  },
+  {
+   "say": "बाक़ी सब चुप हैं। इसलिए मुझे बोलना पड़ रहा है।",
+   "cap": "‘Everyone else is silent. So I have to speak.’",
+   "scene": "ch03",
+   "id": "03.07",
+   "mood": "+0%",
+   "pause_after": 0.6
+  },
+  {
+   "say": "रावण ने कहा: मुझे किसी का डर नहीं।",
+   "cap": "Ravana answered: ‘I fear no one.’",
+   "scene": "ch03",
+   "id": "03.08",
+   "mood": "+0%",
+   "pause_after": 0.25,
+   "gv": "en-us-knox~dramatic"
+  },
+  {
+   "say": "और विभीषण को लौटा दिया।",
+   "cap": "And sent Vibhishana away.",
+   "scene": "ch03",
+   "id": "03.08",
+   "mood": "+0%",
+   "pause_after": 0.7
+  },
+  {
+   "say": "फिर भी वह रुका नहीं। उसने एक बार और कोशिश की।",
+   "cap": "Even so, he did not stop. He tried one more time.",
+   "scene": "ch03",
+   "id": "03.09",
+   "mood": "+0%",
+   "pause_after": 0.4
+  },
+  {
+   "say": "और इस बार रावण ने उसे सबके सामने ठुकरा दिया।",
+   "cap": "And this time Ravana turned him away in front of everyone.",
+   "scene": "ch03",
+   "id": "03.10",
+   "mood": "+0%",
+   "pause_after": 0.7
+  },
+  {
+   "say": "रावण के शब्द बहुत कड़वे थे। इतने कि घर टूट गया।",
+   "cap": "Ravana’s words were very bitter. Bitter enough to break a home.",
+   "scene": "ch04",
+   "id": "04.01",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "कई कथाओं में रावण लात भी मारता है।",
+   "cap": "Many tellings say Ravana also kicked him.",
+   "scene": "ch04",
+   "id": "04.02",
+   "mood": "+0%",
+   "pause_after": 0.4
+  },
+  {
+   "say": "वाल्मीकि के इस सर्ग में लात नहीं है। वो बाद की कथा है।",
+   "cap": "Valmiki’s text here has no kick. That is a later telling.",
+   "scene": "ch04",
+   "id": "04.03",
+   "mood": "+0%",
+   "pause_after": 0.6
+  },
+  {
+   "say": "मीठा बोलने वाले बहुत मिलते हैं।",
+   "cap": "‘Sweet talkers are easy to find.’",
+   "scene": "ch04",
+   "id": "04.04",
+   "mood": "+0%",
+   "pause_after": 0.4
+  },
+  {
+   "say": "कड़वा सच कहने वाले कम। सुनने वाले और भी कम।",
+   "cap": "‘Few speak a bitter truth. Fewer still can hear one.’",
+   "scene": "ch04",
+   "id": "04.05",
+   "mood": "+0%",
+   "pause_after": 0.8
+  },
+  {
+   "say": "उसने रावण को तब भी भैया कहा।",
+   "cap": "Even then he called Ravana brother.",
+   "scene": "ch04",
+   "id": "04.06",
+   "mood": "+0%",
+   "pause_after": 0.4
+  },
+  {
+   "say": "मैं तुम्हें राम के बाणों से मरता नहीं देख सकता।",
+   "cap": "‘I cannot bear to see you killed by Rama’s arrows.’",
+   "scene": "ch04",
+   "id": "04.07",
+   "mood": "+0%",
+   "pause_after": 0.8
+  },
+  {
+   "say": "फिर उसने गदा उठाई।",
+   "cap": "Then he took up his mace.",
+   "scene": "ch04",
+   "id": "04.08",
+   "mood": "+0%",
+   "pause_after": 0.25,
+   "gv": "en-us-knox~dramatic"
+  },
+  {
+   "say": "चार साथियों के साथ आसमान में उठ गया।",
+   "cap": "He rose into the sky with four companions.",
+   "scene": "ch04",
+   "id": "04.08",
+   "mood": "+0%",
+   "pause_after": 1.2
+  },
+  {
+   "say": "पीछे रह गए: पत्नी, बेटे, पूरा घर।",
+   "cap": "Left behind: his wife, his sons, his whole home.",
+   "scene": "ch04",
+   "id": "04.09",
+   "mood": "+0%",
+   "pause_after": 1.0
+  },
+  {
+   "say": "सही होने की क़ीमत, क्या कभी तुम्हारे अपने घर ने माँगी है?",
+   "cap": "Has being right ever cost you your own home?",
+   "scene": "ch04",
+   "id": "04.10",
+   "mood": "+0%",
+   "pause_after": 1.2
+  },
+  {
+   "say": "अब वापस उसी आसमान में चलो। नीचे सुग्रीव सब देख रहा था।",
+   "cap": "Back to that same sky. Below, Sugriva was watching.",
+   "scene": "ch04",
+   "id": "04.11",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "सुग्रीव ने वानरों से कहा: ये पाँचों मारने आए हैं।",
+   "cap": "Sugriva told the monkeys: ‘These five have come to kill us.’",
+   "scene": "ch05",
+   "id": "05.01",
+   "mood": "+0%",
+   "pause_after": 0.3
+  },
+  {
+   "say": "विभीषण नीचे नहीं उतरा। आसमान से ही बोला।",
+   "cap": "Vibhishana did not come down. He spoke from the sky.",
+   "scene": "ch05",
+   "id": "05.02",
+   "mood": "+0%",
+   "pause_after": 0.3
+  },
+  {
+   "say": "मैं रावण का छोटा भाई हूँ। मैंने उसे बार-बार समझाया।",
+   "cap": "‘I am Ravana’s younger brother. I urged him again and again.’",
+   "scene": "ch05",
+   "id": "05.03",
+   "mood": "+0%",
+   "pause_after": 0.3
+  },
+  {
+   "say": "उसने मेरा अपमान किया। मैं पत्नी और बेटे छोड़कर आया हूँ।",
+   "cap": "‘He insulted me. I left my wife and sons to come here.’",
+   "scene": "ch05",
+   "id": "05.04",
+   "mood": "+0%",
+   "pause_after": 0.7
+  },
+  {
+   "say": "बस राम तक ख़बर पहुँचा दो।",
+   "cap": "‘Just let Rama know I have come.’",
+   "scene": "ch05",
+   "id": "05.05",
+   "mood": "+0%",
+   "pause_after": 0.4
+  },
+  {
+   "say": "राक्षस रूप बदल लेते हैं। ग़ायब हो जाते हैं।",
+   "cap": "‘Rakshasas change shape. They vanish.’",
+   "scene": "ch05",
+   "id": "05.06",
+   "mood": "+0%",
+   "pause_after": 0.3
+  },
+  {
+   "say": "दुश्मन का भाई, भरोसे के लायक़ नहीं। इसे बाँध दीजिए।",
+   "cap": "‘An enemy’s brother cannot be trusted. Bind him.’",
+   "scene": "ch05",
+   "id": "05.07",
+   "mood": "+0%",
+   "pause_after": 0.6
+  },
+  {
+   "say": "राम ने सबकी बात सुनी। फिर पूछा: तुम सब क्या कहते हो?",
+   "cap": "Rama listened. Then asked: ‘What do all of you say?’",
+   "scene": "ch05",
+   "id": "05.08",
+   "mood": "+0%",
+   "pause_after": 0.8
+  },
+  {
+   "say": "अंगद बोले: दुश्मन के घर से आया है।",
+   "cap": "Angada: ‘He comes from the enemy’s house.’",
+   "scene": "ch06",
+   "id": "06.01",
+   "mood": "+0%",
+   "pause_after": 0.3
+  },
+  {
+   "say": "शरभ बोले: पहले जासूस भेजो।",
+   "cap": "Sharabha: ‘Send a spy first.’",
+   "scene": "ch06",
+   "id": "06.02",
+   "mood": "+0%",
+   "pause_after": 0.3
+  },
+  {
+   "say": "जांबवान बोले: बुरे वक़्त पर आया है।",
+   "cap": "Jambavan: ‘He came at a bad hour.’",
+   "scene": "ch06",
+   "id": "06.03",
+   "mood": "+0%",
+   "pause_after": 0.3
+  },
+  {
+   "say": "मैंद बोले: पहले पूछकर परखो।",
+   "cap": "Mainda: ‘Question him first.’",
+   "scene": "ch06",
+   "id": "06.04",
+   "mood": "+0%",
+   "pause_after": 0.4
+  },
+  {
+   "say": "चार सलाहकार। चारों को शक था।",
+   "cap": "Four counsellors. Four doubts.",
+   "scene": "ch06",
+   "id": "06.05",
+   "mood": "+0%",
+   "pause_after": 0.8
+  },
+  {
+   "say": "फिर हनुमान उठे। न झगड़ा, न ज़िद।",
+   "cap": "Then Hanuman rose. No quarrel, no stubbornness.",
+   "scene": "ch06",
+   "id": "06.06",
+   "mood": "+0%",
+   "pause_after": 0.3
+  },
+  {
+   "say": "उसका चेहरा देखो। मन की बात चेहरे से छुपती नहीं।",
+   "cap": "‘Look at his face. What is in the heart always shows.’",
+   "scene": "ch06",
+   "id": "06.07",
+   "mood": "+0%",
+   "pause_after": 0.6
+  },
+  {
+   "say": "फिर हनुमान ने वो कहा, जो कोई नहीं कहता।",
+   "cap": "Then Hanuman said what no one says aloud.",
+   "scene": "ch06",
+   "id": "06.08",
+   "mood": "+0%",
+   "pause_after": 0.4
+  },
+  {
+   "say": "हो सकता है, विभीषण को लंका का राज चाहिए।",
+   "cap": "‘Maybe Vibhishana wants the throne of Lanka.’",
+   "scene": "ch06",
+   "id": "06.09",
+   "mood": "+0%",
+   "pause_after": 0.8
+  },
+  {
+   "say": "उसने बाली का अंत देखा है। सुग्रीव का राजतिलक देखा है।",
+   "cap": "‘He has seen Vali’s end. He has seen Sugriva crowned.’",
+   "scene": "ch06",
+   "id": "06.10",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "हमारी नज़र में, यही सबसे ईमानदार बात थी। सच का साथ देने वाले को भी घर चाहिए।",
+   "cap": "In our view this was the most honest line: even a man who stands for truth needs a home.",
+   "scene": "ch06",
+   "id": "06.11",
+   "mood": "+0%",
+   "pause_after": 0.7
+  },
+  {
+   "say": "आख़िर में सबकी नज़रें राम पर टिक गईं।",
+   "cap": "In the end, every eye turned to Rama.",
+   "scene": "ch06",
+   "id": "06.12",
+   "mood": "+0%",
+   "pause_after": 1.0
+  },
+  {
+   "say": "राम ने सबको ध्यान से सुना। फिर सुग्रीव की ओर देखा।",
+   "cap": "Rama listened to all. Then he looked at Sugriva.",
+   "scene": "ch07",
+   "id": "07.01",
+   "mood": "+0%",
+   "pause_after": 0.4
+  },
+  {
+   "say": "पर जो शरण माँगने आए, मैं उसे लौटाता नहीं।",
+   "cap": "‘But one who comes asking for refuge, I do not turn away.’",
+   "scene": "ch07",
+   "id": "07.02",
+   "mood": "+0%",
+   "pause_after": 1.0
+  },
+  {
+   "say": "ध्यान दीजिए। ये वही श्लोक है, जो फ़िल्म की शुरुआत में गूँजा था।",
+   "cap": "Listen closely. This is the verse you heard at the start of this film.",
+   "scene": "ch07",
+   "id": "07.03",
+   "mood": "+0%",
+   "pause_after": 0.4
+  },
+  {
+   "say": "सकृदेव प्रपन्नाय तवास्मीति च याचते। अभयं सर्वभूतेभ्यो ददाम्येतद्व्रतं मम॥",
+   "cap": "Valmiki Ramayana, Yuddha Kanda 6.18.33",
+   "scene": "ch07",
+   "id": "07.04",
+   "mood": "+0%",
+   "chant": true,
+   "pause_after": 1.0,
+   "gv": "en-us-knox~chant"
+  },
+  {
+   "say": "जो एक बार कह दे: मैं आपका हूँ। राम उसे सब प्राणियों से अभय देते हैं।",
+   "cap": "‘Whoever says to me just once: I am yours, I give him safety from all beings.’",
+   "scene": "ch07",
+   "id": "07.05",
+   "mood": "+0%",
+   "pause_after": 0.4
+  },
+  {
+   "say": "ये मेरा व्रत है।",
+   "cap": "‘This is my vow.’",
+   "scene": "ch07",
+   "id": "07.06",
+   "mood": "+0%",
+   "pause_after": 1.5
+  },
+  {
+   "say": "और फिर राम ने वो कहा, जिसकी किसी को उम्मीद नहीं थी।",
+   "cap": "Then Rama said what no one expected.",
+   "scene": "ch07",
+   "id": "07.07",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "विभीषण हो, या ख़ुद रावण आ जाए। मैंने अभय दे दिया।",
+   "cap": "‘Be it Vibhishana, or Ravana himself. I have given safety.’",
+   "scene": "ch07",
+   "id": "07.08",
+   "mood": "+0%",
+   "pause_after": 1.5
+  },
+  {
+   "say": "रावण भी। हाँ। रावण भी।",
+   "cap": "Even Ravana. Yes. Even Ravana.",
+   "scene": "ch07",
+   "id": "07.09",
+   "mood": "+0%",
+   "pause_after": 0.9
+  },
+  {
+   "say": "विभीषण नीचे उतरा। राम के चरणों में सिर रख दिया।",
+   "cap": "Vibhishana came down. He placed his head at Rama’s feet.",
+   "scene": "ch07",
+   "id": "07.10",
+   "mood": "+0%",
+   "pause_after": 0.4
+  },
+  {
+   "say": "बोला: मैंने लंका छोड़ी। मित्र छोड़े। धन छोड़ा।",
+   "cap": "‘I left Lanka, my friends, my wealth.’",
+   "scene": "ch07",
+   "id": "07.11",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "राम ने उसी वक़्त समंदर का जल मँगवाया। और उसे लंका का राजा बना दिया।",
+   "cap": "At once, Rama had sea water brought. And crowned him king of Lanka.",
+   "scene": "ch07",
+   "id": "07.12",
+   "mood": "+0%",
+   "pause_after": 0.4
+  },
+  {
+   "say": "युद्ध शुरू होने से पहले। लंका अभी उसकी नहीं थी।",
+   "cap": "Before the war had even begun. Lanka was not yet his.",
+   "scene": "ch07",
+   "id": "07.13",
+   "mood": "+0%",
+   "pause_after": 0.7
+  },
+  {
+   "say": "पर अब सवाल बदल गया।",
+   "cap": "But now the question changed.",
+   "scene": "ch07",
+   "id": "07.14",
+   "mood": "+0%",
+   "pause_after": 0.8
+  },
+  {
+   "say": "क्या उसने भाई को एक गद्दी के लिए बेच दिया?",
+   "cap": "Did he sell his brother for a throne?",
+   "scene": "ch07",
+   "id": "07.15",
+   "mood": "+0%",
+   "pause_after": 1.2
+  },
+  {
+   "say": "इस सवाल का जवाब अगली ही रात ने दिया। उस रात की याद दिलाता हूँ।",
+   "cap": "The very next night answered that question. Let me remind you of that night.",
+   "scene": "ch08",
+   "id": "08.01",
+   "mood": "+0%",
+   "pause_after": 0.4
+  },
+  {
+   "say": "राम बेहोश पड़े थे। ख़बर आई थी: इंद्रजीत ने सीता को मार दिया।",
+   "cap": "Rama lay unconscious. The news: Indrajit had killed Sita.",
+   "scene": "ch08",
+   "id": "08.02",
+   "mood": "+0%",
+   "pause_after": 0.4
+  },
+  {
+   "say": "विभीषण आया। चार हथियारबंद साथी अब भी उसके साथ थे।",
+   "cap": "Vibhishana arrived. His four armed companions were still at his side.",
+   "scene": "ch08",
+   "id": "08.03",
+   "mood": "+0%",
+   "pause_after": 0.4
+  },
+  {
+   "say": "उसने कहा: ये झूठ है। मैं अपने भाई को जानता हूँ।",
+   "cap": "‘This is false. I know my brother.’",
+   "scene": "ch08",
+   "id": "08.04",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "फिर उसने वो बताया, जो सिर्फ़ घर का आदमी जानता था।",
+   "cap": "Then he told them what only a family member could know.",
+   "scene": "ch08",
+   "id": "08.05",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "निकुंभिला नाम की जगह। वहाँ इंद्रजीत हवन करेगा।",
+   "cap": "‘A place called Nikumbhila. Indrajit will make his fire offering there.’",
+   "scene": "ch08",
+   "id": "08.06",
+   "mood": "+0%",
+   "pause_after": 0.4
+  },
+  {
+   "say": "हवन पूरा हुआ, तो देवता भी उसे नहीं हरा पाएँगे।",
+   "cap": "‘If the rite is finished, even the gods cannot beat him.’",
+   "scene": "ch08",
+   "id": "08.07",
+   "mood": "+0%",
+   "pause_after": 0.5,
+   "gv": "en-us-knox~dramatic"
+  },
+  {
+   "say": "उससे पहले उसे रोकना होगा। लक्ष्मण को भेजिए।",
+   "cap": "‘Stop him before it ends. Send Lakshmana.’",
+   "scene": "ch08",
+   "id": "08.08",
+   "mood": "+0%",
+   "pause_after": 0.8
+  },
+  {
+   "say": "कहावत है: घर का भेदी, लंका ढाए। कहते हैं, ये इसी आदमी पर बनी।",
+   "cap": "There is a saying: ‘the traitor in the house brings Lanka down.’ They say it was made for him.",
+   "scene": "ch08",
+   "id": "08.09",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "पर क्या वो भेदी था?",
+   "cap": "But was he a traitor?",
+   "scene": "ch08",
+   "id": "08.10",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "हमारी नज़र में, भेद तब खुला, जब सारे रास्ते बंद हो चुके थे।",
+   "cap": "In our view, the secret came out only when every other road was closed.",
+   "scene": "ch08",
+   "id": "08.11",
+   "mood": "+0%",
+   "pause_after": 0.7
+  },
+  {
+   "say": "अगर सच तुम्हारे अपने भाई के ख़िलाफ़ जाए, तो क्या तुम बोलोगे?",
+   "cap": "If the truth went against your own brother, would you speak?",
+   "scene": "ch08",
+   "id": "08.12",
+   "mood": "+0%",
+   "pause_after": 1.1
+  },
+  {
+   "say": "लक्ष्मण के साथ वो बरगद पहुँचा। और सामने खड़ा था उसका अपना भतीजा।",
+   "cap": "He reached the banyan with Lakshmana. And waiting there was his own nephew.",
+   "scene": "ch08",
+   "id": "08.13",
+   "mood": "+0%",
+   "pause_after": 0.9
+  },
+  {
+   "say": "इंद्रजीत ने चाचा को देखा।",
+   "cap": "Indrajit saw his uncle.",
+   "scene": "ch09",
+   "id": "09.01",
+   "mood": "+0%",
+   "pause_after": 0.25
+  },
+  {
+   "say": "उसकी आवाज़ में आग थी।",
+   "cap": "His voice turned to fire.",
+   "scene": "ch09",
+   "id": "09.01",
+   "mood": "+0%",
+   "pause_after": 0.3,
+   "gv": "en-us-knox~dramatic"
+  },
+  {
+   "say": "आप मेरे पिता के भाई हैं। इसी घर में पले हैं।",
+   "cap": "‘You are my father’s brother. You grew up in this house.’",
+   "scene": "ch09",
+   "id": "09.02",
+   "mood": "+0%",
+   "pause_after": 0.3
+  },
+  {
+   "say": "आपको अपनों का मोह नहीं। आपने दुश्मन की शरण ली।",
+   "cap": "‘You have no love for your own. You took refuge with the enemy.’",
+   "scene": "ch09",
+   "id": "09.03",
+   "mood": "+0%",
+   "pause_after": 0.6
+  },
+  {
+   "say": "मैं राक्षसों के कुल में जन्मा हूँ। ये सच है।",
+   "cap": "‘I was born into a family of rakshasas. That is true.’",
+   "scene": "ch09",
+   "id": "09.04",
+   "mood": "+0%",
+   "pause_after": 0.4
+  },
+  {
+   "say": "पर मेरा स्वभाव राक्षस का नहीं।",
+   "cap": "‘But my nature is not a rakshasa’s.’",
+   "scene": "ch09",
+   "id": "09.05",
+   "mood": "+0%",
+   "pause_after": 1.0
+  },
+  {
+   "say": "क्रूरता में मेरा मन नहीं लगता। अधर्म में भी नहीं।",
+   "cap": "‘Cruelty gives me no joy. Neither does adharma.’",
+   "scene": "ch09",
+   "id": "09.06",
+   "mood": "+0%",
+   "pause_after": 0.4
+  },
+  {
+   "say": "तीन दोष गिनाए: पराया धन। पराई स्त्री। अपनों पर शक।",
+   "cap": "He named three faults: another’s wealth, another’s wife, distrust of friends.",
+   "scene": "ch09",
+   "id": "09.07",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "और आख़िर में: ये लंका नहीं टिकेगी। न तुम। न तुम्हारे पिता।",
+   "cap": "‘Lanka will not last. Not you, and not your father.’",
+   "scene": "ch09",
+   "id": "09.08",
+   "mood": "+0%",
+   "pause_after": 0.9,
+   "gv": "en-us-knox~dramatic"
+  },
+  {
+   "say": "ध्यान दीजिए। यहाँ भी उसने रावण को मेरा भाई ही कहा।",
+   "cap": "Notice: even here, he called Ravana ‘my brother’.",
+   "scene": "ch09",
+   "id": "09.09",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "फिर लक्ष्मण का बाण चला। इंद्रजीत गिर गया।",
+   "cap": "Then Lakshmana’s arrow flew. Indrajit fell.",
+   "scene": "ch09",
+   "id": "09.10",
+   "mood": "+0%",
+   "pause_after": 0.4
+  },
+  {
+   "say": "वो पूरी रात पिछली कहानी में है।",
+   "cap": "That whole night is in the last story.",
+   "scene": "ch09",
+   "id": "09.11",
+   "mood": "+0%",
+   "pause_after": 0.6
+  },
+  {
+   "say": "बेटा गया। भाई पहले गया था। अब रावण अकेला था।",
+   "cap": "The son was gone. The brother had gone before. Now Ravana stood alone.",
+   "scene": "ch09",
+   "id": "09.12",
+   "mood": "+0%",
+   "pause_after": 0.8
+  },
+  {
+   "say": "आख़िरी दिन आया। वही दिन, जिससे वह रावण को बचाना चाहता था।",
+   "cap": "The last day came: the very day he had tried to save Ravana from.",
+   "scene": "ch09",
+   "id": "09.13",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "राम का एक बाण। ब्रह्मास्त्र।",
+   "cap": "One arrow of Rama: the Brahma weapon.",
+   "scene": "ch10",
+   "id": "10.01",
+   "mood": "+0%",
+   "pause_after": 0.5,
+   "gv": "en-us-knox~dramatic"
+  },
+  {
+   "say": "रावण रथ से गिर पड़ा।",
+   "cap": "Ravana fell from his chariot.",
+   "scene": "ch10",
+   "id": "10.02",
+   "mood": "+0%",
+   "pause_after": 1.5,
+   "gv": "en-us-knox~dramatic"
+  },
+  {
+   "say": "कई कथाओं में विभीषण ने बाण से पहले नाभि का अमृत बताया।",
+   "cap": "Many tellings say Vibhishana named the nectar in Ravana’s navel.",
+   "scene": "ch10",
+   "id": "10.03",
+   "mood": "+0%",
+   "pause_after": 0.4
+  },
+  {
+   "say": "वाल्मीकि के पाठ में ये बात नहीं मिलती।",
+   "cap": "Valmiki’s text does not have this.",
+   "scene": "ch10",
+   "id": "10.04",
+   "mood": "+0%",
+   "pause_after": 0.7
+  },
+  {
+   "say": "वो भाई के पास पहुँचा। और क्या कहा उसने?",
+   "cap": "He walked up to his brother. And what did he say?",
+   "scene": "ch10",
+   "id": "10.05",
+   "mood": "+0%",
+   "pause_after": 0.8
+  },
+  {
+   "say": "वह फूट-फूटकर रोया।",
+   "cap": "He wept without stopping.",
+   "scene": "ch11",
+   "id": "11.01",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "भैया, आप तो ऊँचे पलंग पर सोते थे। आज धूल में क्यों?",
+   "cap": "‘Brother, you used to sleep on a high royal bed. Why do you lie in the dust?’",
+   "scene": "ch11",
+   "id": "11.02",
+   "mood": "+0%",
+   "pause_after": 0.7
+  },
+  {
+   "say": "मैंने कहा था। आपने नहीं सुना।",
+   "cap": "‘I told you. You did not listen.’",
+   "scene": "ch11",
+   "id": "11.03",
+   "mood": "+0%",
+   "pause_after": 1.1
+  },
+  {
+   "say": "प्रहस्त। इंद्रजीत। कुंभकर्ण। अतिकाय। नरांतक। सब रावण ने खो दिए।",
+   "cap": "Prahasta, Indrajit, Kumbhakarna, Atikaya, Narantaka: Ravana lost them all.",
+   "scene": "ch11",
+   "id": "11.04",
+   "mood": "+0%",
+   "pause_after": 0.6
+  },
+  {
+   "say": "सूरज गिर गया। चाँद अँधेरे में डूब गया।",
+   "cap": "‘The sun has fallen. The moon is swallowed by darkness.’",
+   "scene": "ch11",
+   "id": "11.05",
+   "mood": "+0%",
+   "pause_after": 0.7
+  },
+  {
+   "say": "विभीषण ने गिनाया: दान। वेद का ज्ञान। यज्ञ की अग्नि।",
+   "cap": "He counted Ravana’s good: his gifts, his Vedic learning, his sacred fire.",
+   "scene": "ch11",
+   "id": "11.06",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "राम ने कहा: वो कायर की तरह नहीं मरा। लड़ते हुए गिरा।",
+   "cap": "Rama said: ‘He did not die like a coward. He fell fighting.’",
+   "scene": "ch11",
+   "id": "11.07",
+   "mood": "+0%",
+   "pause_after": 0.7
+  },
+  {
+   "say": "विभीषण ने पूछा: क्या मैं भाई का अंतिम संस्कार कर सकता हूँ?",
+   "cap": "Vibhishana asked: ‘May I perform my brother’s last rites?’",
+   "scene": "ch11",
+   "id": "11.08",
+   "mood": "+0%",
+   "pause_after": 1.0
+  },
+  {
+   "say": "राम ने एक वाक्य कहा। हर घर के काम का।",
+   "cap": "Rama said one line, useful in every home.",
+   "scene": "ch12",
+   "id": "12.01",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "मरणान्तानि वैराणि निर्वृत्तं नः प्रयोजनम्।",
+   "cap": "Valmiki Ramayana, Yuddha Kanda 6.109.25",
+   "scene": "ch12",
+   "id": "12.02",
+   "mood": "+0%",
+   "chant": true,
+   "pause_after": 1.0,
+   "gv": "en-us-knox~chant"
+  },
+  {
+   "say": "मरने के साथ वैर ख़त्म हो जाता है।",
+   "cap": "‘Enmity ends with death.’",
+   "scene": "ch12",
+   "id": "12.03",
+   "mood": "+0%",
+   "pause_after": 0.4
+  },
+  {
+   "say": "हमारा काम पूरा हुआ। इसका संस्कार करो।",
+   "cap": "‘Our work is done. Perform his last rites.’",
+   "scene": "ch12",
+   "id": "12.04",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "ये मेरा भी उतना ही है, जितना तुम्हारा।",
+   "cap": "‘He is as much mine as he is yours.’",
+   "scene": "ch12",
+   "id": "12.05",
+   "mood": "+0%",
+   "pause_after": 1.5
+  },
+  {
+   "say": "जिसने उसे मारा, उसी ने उसे अपना कहा।",
+   "cap": "The one who killed him called him his own.",
+   "scene": "ch12",
+   "id": "12.06",
+   "mood": "+0%",
+   "pause_after": 0.9
+  },
+  {
+   "say": "विभीषण ने भाई का अंतिम संस्कार किया।",
+   "cap": "Vibhishana performed his brother’s last rites.",
+   "scene": "ch12",
+   "id": "12.07",
+   "mood": "+0%",
+   "pause_after": 1.1
+  },
+  {
+   "say": "फिर राम ने लक्ष्मण से कहा: विभीषण को लंका का राजा बनाओ।",
+   "cap": "Then Rama told Lakshmana: ‘Crown Vibhishana king of Lanka.’",
+   "scene": "ch12",
+   "id": "12.08",
+   "mood": "+0%",
+   "pause_after": 0.4
+  },
+  {
+   "say": "किनारे पर किया वादा, अब लंका में पूरा हुआ।",
+   "cap": "The promise made on the shore was now kept in Lanka.",
+   "scene": "ch12",
+   "id": "12.09",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "सोने का घड़ा। समंदर का जल। राक्षस और वानर, एक साथ।",
+   "cap": "A golden pot, sea water. Rakshasas and monkeys standing together.",
+   "scene": "ch12",
+   "id": "12.10",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "उसके वही चार साथी सबसे ज़्यादा ख़ुश थे।",
+   "cap": "His four companions were the happiest of all.",
+   "scene": "ch12",
+   "id": "12.11",
+   "mood": "+0%",
+   "pause_after": 0.7
+  },
+  {
+   "say": "लोग दही, अक्षत, मिठाई, फूल लाए।",
+   "cap": "The people brought curd, rice, sweets and flowers.",
+   "scene": "ch12",
+   "id": "12.12",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "तो अब, वही सवाल।",
+   "cap": "So now, the same question.",
+   "scene": "ch12",
+   "id": "12.13",
+   "mood": "+0%",
+   "pause_after": 0.6
+  },
+  {
+   "say": "विभीषण ने भाई को क्यों छोड़ा?",
+   "cap": "Why did Vibhishana leave his brother?",
+   "scene": "ch13",
+   "id": "13.01",
+   "mood": "+0%",
+   "pause_after": 0.7
+  },
+  {
+   "say": "वो अचानक नहीं गया। सभा में पाँच बार कहा। भोर में फिर कहा। फिर एक बार और।",
+   "cap": "He did not leave suddenly. Five times in court, again at dawn, and once more.",
+   "scene": "ch13",
+   "id": "13.02",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "हमारी नज़र में, वो इसलिए गया, क्योंकि चुप रहना भी साथ देना था।",
+   "cap": "In our view, he left because staying silent would also have meant going along.",
+   "scene": "ch13",
+   "id": "13.03",
+   "mood": "+0%",
+   "pause_after": 0.9
+  },
+  {
+   "say": "पर उसने रावण को आख़िर तक भाई कहा।",
+   "cap": "But to the very end, he called Ravana his brother.",
+   "scene": "ch13",
+   "id": "13.04",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "तो ग़द्दार कौन?",
+   "cap": "So who is the traitor?",
+   "scene": "ch13",
+   "id": "13.05",
+   "mood": "+0%",
+   "pause_after": 0.7
+  },
+  {
+   "say": "जो घर छोड़ गया? या जो डूबता घर देखकर भी चुप रहा?",
+   "cap": "The one who left? Or the one who watched the house sink and stayed silent?",
+   "scene": "ch13",
+   "id": "13.06",
+   "mood": "+0%",
+   "pause_after": 1.1
+  },
+  {
+   "say": "तुम्हारे घर में कोई ग़लत राह पर हो, तो तुम क्या करोगे?",
+   "cap": "If someone in your home is on a wrong path, what will you do?",
+   "scene": "ch13",
+   "id": "13.07",
+   "mood": "+0%",
+   "pause_after": 0.5
+  },
+  {
+   "say": "चुप रहोगे? समझाओगे? या छोड़ दोगे?",
+   "cap": "Stay silent? Explain? Or leave?",
+   "scene": "ch13",
+   "id": "13.08",
+   "mood": "+0%",
+   "pause_after": 1.0
+  },
+  {
+   "say": "सकृदेव प्रपन्नाय तवास्मीति च याचते।",
+   "cap": "Valmiki Ramayana, Yuddha Kanda 6.18.33",
+   "scene": "ch13",
+   "id": "13.09",
+   "mood": "+0%",
+   "chant": true,
+   "pause_after": 1.0,
+   "gv": "en-us-knox~chant"
+  },
+  {
+   "say": "आसमान में रुके वो पाँच, अब ज़मीन पर थे।",
+   "cap": "The five who hung in the sky now stood on solid ground.",
+   "scene": "ch13",
+   "id": "13.10",
+   "mood": "+0%",
+   "pause_after": 0.9
+  },
+  {
+   "say": "पर रावण असल में गिरा कैसे? उसका आख़िरी दिन, अगली कहानी में।",
+   "cap": "But how did Ravana really fall? His last day, in the next story.",
+   "scene": "ch13",
+   "id": "13.11",
+   "mood": "+0%",
+   "pause_after": 0.4
+  }
+ ],
+ "gstyles": {
+  "en-us-knox": "Calm and warm: a gentle Hindi storyteller telling an old, sacred story at night. Unhurried, soft, clear and sincere, with natural micro-pauses. Speak in Hindi.",
+  "en-us-knox~dramatic": "Deep, low and ominous: a hushed, fearful, dreadful voice for a frightening moment, slow and tense, with quiet menace, never shouting. Speak in Hindi.",
+  "en-us-knox~chant": "Recite this Sanskrit verse in correct classical Sanskrit pronunciation, slowly, in a resonant devotional chanting tone, like a pandit reciting a shloka at the start of a prayer, with a steady rising and falling cadence."
+ }
+}

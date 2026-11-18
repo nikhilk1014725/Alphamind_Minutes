@@ -8,3 +8,31 @@ channel/pipeline/fb-staging/
 spike-android/**/build/
 spike-android/local.properties
 *.log
+
+# Code only in git (owner, 2026-11-18): no photos, videos or voice/audio files.
+# They stay on disk; git just does not track or push them.
+*.png
+*.PNG
+*.jpg
+*.JPG
+*.jpeg
+*.gif
+*.webp
+*.heic
+*.bmp
+*.tif
+*.tiff
+*.mp4
+*.MP4
+*.mov
+*.m4v
+*.mkv
+*.webm
+*.avi
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.ogg
+*.opus

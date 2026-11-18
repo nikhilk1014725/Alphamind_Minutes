@@ -1,0 +1,71 @@
+{
+ "id": "film-r-vibhishana-patch",
+ "title": "patch",
+ "topic": "epic",
+ "features": {},
+ "voice_engine": "gemini",
+ "pops": [],
+ "duration": 21.077,
+ "lines": [
+  {
+   "say": "और इस बार रावण ने उसे सबके सामने ठुकरा दिया।",
+   "cap": "And this time Ravana turned him away in front of everyone.",
+   "scene": "ch01",
+   "id": "03.10",
+   "mood": "+0%",
+   "pause_after": 0.8,
+   "i": 0,
+   "start": 0.35,
+   "end": 5.288,
+   "next": 6.088
+  },
+  {
+   "say": "इस सवाल का जवाब अगली ही रात ने दिया।",
+   "cap": "The very next night answered that question.",
+   "scene": "ch01",
+   "id": "08.01.1",
+   "mood": "+0%",
+   "pause_after": 0.8,
+   "i": 1,
+   "start": 6.088,
+   "end": 9.067,
+   "next": 9.867
+  },
+  {
+   "say": "उस रात की याद दिलाता हूँ।",
+   "cap": "Let me remind you of that night.",
+   "scene": "ch01",
+   "id": "08.01.2",
+   "mood": "+0%",
+   "pause_after": 0.8,
+   "i": 2,
+   "start": 9.867,
+   "end": 11.23,
+   "next": 12.03
+  },
+  {
+   "say": "सब रावण ने खो दिए।",
+   "cap": "Ravana lost them all.",
+   "scene": "ch01",
+   "id": "11.04.2",
+   "mood": "+0%",
+   "pause_after": 0.8,
+   "i": 3,
+   "start": 12.03,
+   "end": 13.425,
+   "next": 14.225
+  },
+  {
+   "say": "विभीषण ने गिनाया: दान। वेद का ज्ञान। यज्ञ की अग्नि।",
+   "cap": "He counted Ravana’s good: his gifts, his Vedic learning, his sacred fire.",
+   "scene": "ch01",
+   "id": "11.06",
+   "mood": "+0%",
+   "pause_after": 0.8,
+   "i": 4,
+   "start": 14.225,
+   "end": 20.177,
+   "next": 21.077
+  }
+ ]
+}

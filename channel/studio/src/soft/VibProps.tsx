@@ -150,7 +150,7 @@ export const Bag: React.FC<{x: number; y: number; s?: number}> = ({x, y, s = 1})
 );
 
 // N8 TENHEADS: ten shadow heads with crowns in an arc on a wall. n = how many are shown (for the one-by-one reveal).
-export const TenHeads: React.FC<{x?: number; y?: number; s?: number; n?: number; f: number; color?: string; alpha?: number; spread?: number}> = ({x = 960, y = 340, s = 1, n = 10, f, color = '#07040b', alpha = 0.88, spread = 760}) => (
+export const TenHeads: React.FC<{x?: number; y?: number; s?: number; n?: number; f: number; color?: string; alpha?: number; spread?: number}> = ({x = 960, y = 340, s = 1, n = 10, f, color = '#c8743c', alpha = 0.6, spread = 760}) => (
   <g transform={`translate(${x} ${y}) scale(${s})`} opacity={alpha}>{Array.from({length: Math.min(10, n)}).map((_, i) => {
     const u = (i - 4.5) / 4.5, px = u * spread, py = u * u * 160 + Math.sin(f / 40 + i) * 3;
     return (
@@ -351,6 +351,18 @@ export const Hand: React.FC<{x: number; y: number; s?: number; rot?: number; kin
   </g>
 );
 
+// fix4 (2026-11-16): the hand of the v2 look. Same place and size rules as Hand, but the v2 cast skin (#C89A6B, shade #A87B50), tapered arm and fingers, no outline.
+export const HandV2: React.FC<{x: number; y: number; s?: number; rot?: number; skin?: string; shade?: string}> = ({x, y, s = 1, rot = 0, skin = '#C89A6B', shade = '#A87B50'}) => (
+  <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${s})`}>
+    <path d="M-40 300 C-42 210 -36 130 -28 66 L28 66 C36 130 42 210 40 300 Z" fill={skin} />
+    <path d="M14 300 C18 210 16 130 28 66 L28 66 C36 130 42 210 40 300 Z" fill={shade} opacity={0.5} />
+    <rect x={-34} y={140} width={68} height={14} rx={7} fill="#f2c23a" opacity={0.9} />
+    <ellipse cx={0} cy={28} rx={50} ry={52} fill={skin} />
+    {[-38, -13, 12, 37].map((fx, i) => { const top = -62 - (i === 1 || i === 2 ? 14 : 0); return <path key={fx} d={`M${fx - 14} 14 C${fx - 15} ${top + 40} ${fx - 10} ${top + 14} ${fx - 8} ${top + 8} Q${fx} ${top - 6} ${fx + 8} ${top + 8} C${fx + 10} ${top + 14} ${fx + 15} ${top + 40} ${fx + 14} 14 Z`} fill={skin} />; })}
+    <path d="M-30 6 C-58 -2 -72 22 -66 40 C-62 56 -48 62 -36 56 Z" fill={skin} />
+  </g>
+);
+
 // BANNER: a tall pole with a hanging cloth banner (torn when torn=true); hangs still, a little sway if sway > 0.
 export const Banner: React.FC<{x: number; y: number; h?: number; s?: number; torn?: boolean; sway?: number; f?: number; color?: string}> = ({x, y, h = 520, s = 1, torn = false, sway = 0, f = 0, color = '#a82028'}) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
@@ -408,4 +420,84 @@ export const Stairs: React.FC<{x?: number; y?: number; f: number; steps?: number
 // TABLE: a dark wooden table top seen from the front (for the phone shot).
 export const Table: React.FC<{y?: number}> = ({y = 760}) => (
   <g><rect x={-300} y={-400} width={2520} height={y + 400} fill="#2a2038" /><rect x={-300} y={y} width={2520} height={500} fill="#5a3a28" /><rect x={-300} y={y} width={2520} height={26} fill="#7a5238" /><rect x={-300} y={y + 80} width={2520} height={420} fill="#4a2e20" opacity={0.7} /></g>
+);
+
+// ---- FIX5 (2026-11-16): lit props for the Vibhishana film. No black fills, no brightness(0), no dark horses.
+
+// One wheel: rim, spokes, hub. Soft colours, no outline.
+const VibWheel: React.FC<{x: number; y: number; r: number; f: number}> = ({x, y, r, f}) => (
+  <g transform={`translate(${x} ${y}) rotate(${f * 3})`}>
+    <circle cx={0} cy={0} r={r} fill="#8a5a30" />
+    <circle cx={0} cy={0} r={r * 0.82} fill="#c8862e" />
+    {[0, 1, 2, 3, 4, 5, 6, 7].map((i) => <rect key={i} x={-4} y={-r * 0.8} width={8} height={r * 1.6} rx={4} fill="#e8b860" transform={`rotate(${i * 22.5})`} />)}
+    <circle cx={0} cy={0} r={r * 0.2} fill="#f2c23a" />
+  </g>
+);
+
+// One chestnut horse, facing left, lit with a gold harness. Origin = belly centre at ground level.
+const VibHorse: React.FC<{x: number; y: number; f: number; i: number}> = ({x, y, f, i}) => (
+  <g transform={`translate(${x} ${y + Math.sin(f / 4 + i) * 3})`}>
+    <ellipse cx={0} cy={0} rx={78} ry={40} fill="#c8703a" />
+    <ellipse cx={-8} cy={-16} rx={60} ry={16} fill="#f2a060" opacity={0.5} />
+    <path d="M-40 -18 C-70 -60 -80 -90 -110 -100 L-96 -70 C-70 -40 -60 -10 -40 10 Z" fill="#c8703a" />
+    <ellipse cx={-120} cy={-96} rx={34} ry={22} fill="#d98048" transform="rotate(-20 -120 -96)" />
+    <path d="M-100 -116 C-80 -122 -60 -100 -44 -74 L-62 -70 C-72 -90 -86 -104 -100 -106 Z" fill="#f2c23a" />
+    <circle cx={-132} cy={-102} r={5} fill="#3a2214" />
+    {[-50, -20, 20, 50].map((lx, k) => <rect key={k} x={lx - 7} y={24} width={14} height={62 + (k % 2) * 4} rx={7} fill="#a8703e" />)}
+    <path d="M-30 -40 H40" stroke="#f2c23a" strokeWidth={8} strokeLinecap="round" />
+  </g>
+);
+
+// Chariot (side view, faces left when yoked). Warm wood, gold trim, red banner. Replaces props2 Chariot in this film.
+export const VibChariot: React.FC<{x: number; y: number; s?: number; f: number; yoked?: boolean}> = ({x, y, s = 1, f, yoked = true}) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`}>
+    <ellipse cx={0} cy={94} rx={210} ry={22} fill="#000" opacity={0.28} />
+    <Glow x={0} y={-60} r={300} color="#ffcf70" a={0.22} />
+    <VibWheel x={-40} y={22} r={72} f={f} />
+    <VibWheel x={70} y={24} r={68} f={f + 5} />
+    <path d="M-120 -30 L130 -30 L100 -120 L-100 -120 Z" fill="#a8703e" />
+    <path d="M40 -30 L130 -30 L100 -120 L40 -120 Z" fill="#8a5a30" opacity={0.6} />
+    <rect x={-60} y={-104} width={120} height={46} rx={10} fill="#d9a020" />
+    <circle cx={0} cy={-81} r={14} fill="#d8323a" />
+    <rect x={-130} y={-44} width={266} height={20} rx={10} fill="#f2c23a" />
+    <rect x={92} y={-300} width={12} height={230} rx={6} fill="#8a5a30" />
+    <circle cx={98} cy={-308} r={12} fill="#f2c23a" />
+    <path d="M104 -292 C140 -300 170 -284 214 -262 C180 -246 140 -238 104 -244 Z" fill="#d8323a" />
+    <path d="M104 -292 C140 -300 170 -284 214 -262 L200 -258 C160 -276 136 -282 104 -274 Z" fill="#f2c23a" />
+    {yoked && <rect x={-330} y={-10} width={230} height={16} rx={8} fill="#c8862e" />}
+    {yoked && [0, 1].map((i) => <VibHorse key={i} x={-270 - i * 110} y={0} f={f} i={i} />)}
+  </g>
+);
+
+// Ceremonial arch (toran), solid and lit. The opening is a warm lit wall, never a black hole.
+export const Toran: React.FC<{x: number; y: number; s?: number}> = ({x, y, s = 1}) => {
+  const leaves = Array.from({length: 9}, (_, i) => { const a = Math.PI * (0.08 + i * 0.105); return [-240 * Math.cos(a), -380 - 110 * Math.sin(a)]; });
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s})`}>
+      <ellipse cx={0} cy={6} rx={320} ry={24} fill="#000" opacity={0.25} />
+      <path d="M-220 0 L-220 -380 Q0 -560 220 -380 L220 0 Z" fill="#ffd98a" />
+      <Glow x={0} y={-200} r={300} color="#ffe6a0" a={0.45} />
+      <path d="M-170 0 L-170 -300 Q0 -430 170 -300 L170 0 Z" fill="#f6c46a" opacity={0.7} />
+      <path d="M-236 -360 Q0 -600 236 -360 L200 -344 Q0 -560 -200 -344 Z" fill="#d9a020" />
+      {leaves.map(([lx, ly], i) => <ellipse key={i} cx={lx} cy={ly} rx={26} ry={12} fill={i % 2 ? '#5aa85a' : '#3a8a4a'} transform={`rotate(${(Math.atan2(ly + 380, lx) * 180) / Math.PI + 90} ${lx} ${ly})`} />)}
+      {leaves.map(([lx, ly], i) => <circle key={'m' + i} cx={lx * 0.97} cy={ly - 14} r={9} fill="#f2a020" />)}
+      <rect x={-260} y={-420} width={60} height={420} rx={10} fill="#c8862e" />
+      <rect x={200} y={-420} width={60} height={420} rx={10} fill="#c8862e" />
+      <rect x={-280} y={-20} width={100} height={36} rx={8} fill="#a8703e" />
+      <rect x={180} y={-20} width={100} height={36} rx={8} fill="#a8703e" />
+      <rect x={-300} y={-470} width={600} height={40} rx={18} fill="#d9a020" />
+      <circle cx={0} cy={-500} r={34} fill="#f2c23a" />
+      <circle cx={0} cy={-500} r={16} fill="#d8323a" />
+    </g>
+  );
+};
+
+// Old-style coin mark (replaces the rupee sign): lotus petals, a centre boss and a ring of punch marks.
+export const OldCoinMark: React.FC<{x: number; y: number}> = ({x, y}) => (
+  <g transform={`translate(${x} ${y})`}>
+    {[0, 1, 2, 3, 4, 5, 6, 7].map((i) => <ellipse key={i} cx={0} cy={-52} rx={20} ry={40} fill="#f4d27a" transform={`rotate(${i * 45})`} />)}
+    <circle cx={0} cy={0} r={34} fill="#c8862e" />
+    <circle cx={0} cy={0} r={16} fill="#f4d27a" />
+    {Array.from({length: 12}, (_, i) => { const a = (i / 12) * Math.PI * 2; return <circle key={i} cx={Math.cos(a) * 124} cy={Math.sin(a) * 124} r={i % 3 === 0 ? 9 : 6} fill="#a87810" />; })}
+  </g>
 );

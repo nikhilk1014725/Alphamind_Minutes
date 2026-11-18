@@ -4,7 +4,7 @@ import {V, P, SL, CU, cam, ramp, P05, P06, P07, P08, flat, macro, still, SHL2A, 
 import {LyingBow, HangIcon, Particles, Pot} from './props';
 import {Army} from './props2';
 import {Door} from '../soft/SoftProps';
-import {Glow, Mace, Pyre, HangLamps, LankaCut, Hand, Diya, Eye, Phone, Doorstep, SandDraw, RaisedTrees, Table} from '../soft/VibProps';
+import {Glow, Mace, Pyre, HangLamps, LankaCut, HandV2, Diya, Eye, Phone, Doorstep, SandDraw, RaisedTrees, Table} from '../soft/VibProps';
 
 const SKY = (y: number, s: number): ShotDef['puppets'] => [
   SL('c1', COMPS[0], 560, y + 30, {scale: s, pose: 'rest'}), SL('c2', COMPS[1], 760, y - 30, {scale: s, pose: 'rest'}),
@@ -123,12 +123,12 @@ export const SHOTS_VB: ShotDef[] = [
   V('v70b', '08.11.1', {set: 'sab', g: 6, nite: 2, fx: macro(P08, '#ff7a30', 0.3), cam: cam(960, 640, 1.0, 960, 660, 1.2),
     extra: ({f}) => <><rect x={-300} y={-300} width={2520} height={1700} fill="#1c1428" /><Door x={960} y={1000} s={1.8} f={f} /><g transform="translate(960 1000) scale(1.8)"><path d="M-150 0 L-150 -320 Q-150 -440 0 -440 Q150 -440 150 -320 L150 0 Z" fill="#3a2a40" /><path d="M0 0 L0 -440" stroke="#d9a020" strokeWidth={6} />{[-90, 90].map((x) => [-90, -200, -310].map((y) => <circle key={`${x}${y}`} cx={x} cy={y} r={9} fill="#d9a020" />))}</g></>}),
   V('v70c', '08.11.2', {set: 'sab', g: 6, nite: 2, fx: macro(P08, '#ff7a30', 0.3), cam: cam(960, 660, 1.2, 960, 700, 1.3),
-    extra: ({f, t}) => <><rect x={-300} y={-300} width={2520} height={1700} fill="#1c1428" /><g transform="translate(960 1000) scale(1.8)"><path d="M-150 0 L-150 -320 Q-150 -440 0 -440 Q150 -440 150 -320 L150 0 Z" fill="#3a2a40" /><path d="M0 0 L0 -440" stroke="#d9a020" strokeWidth={6} />{[-90, 90].map((x) => [-90, -200, -310].map((y) => <circle key={`${x}${y}`} cx={x} cy={y} r={9} fill="#d9a020" />))}</g><Hand x={1040} y={380 + ramp(0, 2.4, t) * 420} s={1.1} rot={188 + 8} /></>}),
+    extra: ({f, t}) => <><rect x={-300} y={-300} width={2520} height={1700} fill="#1c1428" /><g transform="translate(960 1000) scale(1.8)"><path d="M-150 0 L-150 -320 Q-150 -440 0 -440 Q150 -440 150 -320 L150 0 Z" fill="#3a2a40" /><path d="M0 0 L0 -440" stroke="#d9a020" strokeWidth={6} />{[-90, 90].map((x) => [-90, -200, -310].map((y) => <circle key={`${x}${y}`} cx={x} cy={y} r={9} fill="#d9a020" />))}</g><HandV2 x={1040} y={380 + ramp(0, 2.4, t) * 420} s={1.1} rot={188 + 8} /></>}),
   V('v71a', '08.12.1', {set: 'home', g: 6, nite: 2, fx: flat(P08), cam: cam(960, 640, 1.0, 960, 640, 1.08), extra: ({f}) => <><Table y={820} /><Phone x={960} y={600} s={1.5} mode="chat" f={f} /></>}),
   V('v71b', '08.12.2', {set: 'home', g: 6, nite: 2, fx: flat(P08), cam: cam(960, 700, 1.4, 960, 740, 2.2), extra: ({f}) => <><Table y={820} /><Phone x={960} y={600} s={1.5} mode="chat" typing f={f} /></>}),
   V('v72a', '08.13.1', {set: 'grv', g: 6, nite: 3, fx: still(P08), cam: cam(960, 700, 1.0, 960, 700, 1.05), puppets: [SL('vb', VIB, 640, 980, {scale: 0.85}), SL('l', LAK, 800, 990, {scale: 0.85, pose: 'guard'})]}),
   V('v72b', '08.13.2', {set: 'grv', g: 6, nite: 3, fx: {...P08, glow: {x: 0.7, y: 0.65, r: 0.4, color: '#ff7a30', strength: 1.1}}, cam: cam(960, 700, 1.1, 1040, 680, 1.35),
     puppets: [SL('vb', VIB, 560, 980, {scale: 0.85}), SL('l', LAK, 720, 990, {scale: 0.85, pose: 'guard'}), SL('i', IND, 1500, 970, {scale: 1.05, flip: true, pose: 'rest', walk: {dx: -240, dy: 0, t0: 0.4, t1: 3.2}})], extra: ({f}) => <Pyre x={1700} y={1010} s={0.7} lit={1} f={f} />}),
 ];
-void flat; void still; void CU; void LAK; void INDY; void Hand; void Diya; void HAN;
+void flat; void still; void CU; void LAK; void INDY; void Diya; void HAN;
 

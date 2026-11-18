@@ -17,7 +17,11 @@ import {SoftThumb} from './soft/Thumb';
 import {FxTest} from './soft/FxTest';
 import {VibCast} from './soft/VibCast';
 import {OrnCast} from './soft/OrnCast';
+import {VanaraTest} from './soft/VanaraTest';
 import {GarudaTest} from './soft/GarudaTest';
+import {HanumanTest, HanumanSheet} from './soft/HanumanTest';
+import {RavanaTest, RavanaSheet, RavanaSmall} from './soft/RavanaTest';
+import {SitaTest} from './soft/cast/SitaTest';
 import {VibStill} from './stage/VibStill';
 import {VibSheet} from './stage/VibSheet';
 
@@ -122,8 +126,18 @@ export const RemotionRoot: React.FC = () => (
   {/* Vibhishana film: cast lineup sheets (stills only; frame = sheet). */}
   <Composition id="VibCast" component={VibCast} width={1920} height={1080} fps={FPS} durationInFrames={3} />
   <Composition id="OrnCast" component={OrnCast} width={1920} height={1080} fps={FPS} durationInFrames={5} />
+  {/* Vanara sample (stills only; soft/Vanara.tsx). Not used by any film. */}
+  <Composition id="VanaraTest" component={VanaraTest} width={1920} height={1080} fps={FPS} durationInFrames={13} />
   {/* Garuda sample (stills only; soft/Garuda.tsx). Not used by any film. */}
   <Composition id="GarudaTest" component={GarudaTest} width={1920} height={1080} fps={FPS} durationInFrames={1} defaultProps={{pose: 'fan' as const, glow: true}} />
+  <Composition id="HanumanTest" component={HanumanTest} width={1920} height={1080} fps={FPS} durationInFrames={15} defaultProps={{outline: true}} />
+  <Composition id="HanumanSheet" component={HanumanSheet} width={2400} height={1400} fps={FPS} durationInFrames={1} defaultProps={{outline: true}} />
+  {/* Ravana sample (stills only; soft/Ravana.tsx). Not used by any film. */}
+  <Composition id="RavanaTest" component={RavanaTest} width={1920} height={1080} fps={FPS} durationInFrames={11} defaultProps={{outline: true}} />
+  <Composition id="RavanaSheet" component={RavanaSheet} width={2400} height={1400} fps={FPS} durationInFrames={1} defaultProps={{outline: true}} />
+  <Composition id="RavanaSmall" component={RavanaSmall} width={400} height={300} fps={FPS} durationInFrames={1} />
+  {/* Sita sample (stills only; soft/cast/Sita.tsx). Not used by any film. */}
+  <Composition id="CastSita" component={SitaTest} width={1920} height={1080} fps={FPS} durationInFrames={4} defaultProps={{outline: true}} />
   <Composition id="VibStill" component={VibStill} width={1920} height={1080} fps={FPS} durationInFrames={1}
     defaultProps={{shot: 'v01', pos: 0.4, sec: -1, dur: 0, sub: true, timeline: null as FilmTimeline | null}}
     calculateMetadata={async ({props}) => {

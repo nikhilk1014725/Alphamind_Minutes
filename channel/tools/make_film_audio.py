@@ -227,7 +227,8 @@ def main():
         dips.append((ta, tb))
     expr = "0.22"
     for ta, tb in dips:
-        expr += f"*(1-0.97*clip(min((t-{ta:.2f})/0.35,({tb:.2f}-t)/0.5),0,1))"
+        # music is fully down for the whole mute window: fade down 0.3 s before it, back up over 0.4 s after it (short mutes used to never reach full dip)
+        expr += f"*(1-0.97*clip(min((t-{ta - 0.3:.2f})/0.3,({tb + 0.4:.2f}-t)/0.4),0,1))"
     mix = pub / "mix.wav"
     ff("-i", str(pub / "voice.wav"), "-i", str(music), "-i", str(sfx),
        "-filter_complex",

@@ -1,5 +1,7 @@
-import React from 'react';
+import React, {useContext} from 'react';
 import {C, W, rand, STK} from './theme';
+import {V2Swap} from './v2-adapter';
+import {V2Figure, V2_CAST} from '../soft/cast/V2Cast';
 import {Flame, Stars} from './fx';
 import {ramp} from './props';
 
@@ -85,7 +87,29 @@ export const GroveBack: React.FC<{f: number; light?: number}> = ({f, light = 0.5
 );
 
 // Armies as faceless silhouettes: vanar (tail) or rakshasa (spiked crown, spear). rim = warm torch rim light.
-export const Army: React.FC<{x0: number; x1: number; y: number; n: number; seed?: number; f: number; kind: 'vanar' | 'rak'; scale?: number; fall?: number; shake?: number}> = ({x0, x1, y, n, seed = 1, f, kind, scale = 0.6, fall = 0, shake = 0}) => (
+// Owner 2026-11-16 ("characters dark like shadow kyu hain?"): in the v2 film the army is drawn as small lit v2 figures, not black cut-outs.
+const ARMY_V = ['hanuman', 'sugriva', 'angada', 'mainda', 'sharabha'];
+const ARMY_R = ['comp1', 'comp2', 'comp3', 'comp4'];
+export const Army: React.FC<{x0: number; x1: number; y: number; n: number; seed?: number; f: number; kind: 'vanar' | 'rak'; scale?: number; fall?: number; shake?: number}> = (props) => {
+  const v2 = useContext(V2Swap);
+  if (!v2) return <ArmyOld {...props} />;
+  const {x0, x1, y, n, seed = 1, f, kind, scale = 0.6, fall = 0, shake = 0} = props;
+  const keys = kind === 'vanar' ? ARMY_V : ARMY_R;
+  return (
+    <g>{Array.from({length: n}).map((_, i) => {
+      const r = rand(seed + i * 4.3), x = x0 + (x1 - x0) * (i + 0.5) / n + (r - 0.5) * 20 + (shake ? Math.sin(f * 1.7 + i) * shake : 0);
+      const down = fall > 0 && rand(seed + i * 9) < fall;
+      const sc = scale * (0.85 + r * 0.3) * 0.36, by = y + (i % 2) * 18;
+      const pose = i % 3 === 0 ? 'raise' : i % 3 === 1 ? 'stand' : 'cheer';
+      return (
+        <g key={i} transform={`translate(${x} ${by}) scale(${sc}) ${down ? 'rotate(82 0 0)' : ''}`}>
+          <V2Figure cfg={V2_CAST[keys[(i + seed) % keys.length]].cfg} pose={pose} mood={kind === 'vanar' ? 'firm' : 'angry'} />
+        </g>
+      );
+    })}</g>
+  );
+};
+const ArmyOld: React.FC<{x0: number; x1: number; y: number; n: number; seed?: number; f: number; kind: 'vanar' | 'rak'; scale?: number; fall?: number; shake?: number}> = ({x0, x1, y, n, seed = 1, f, kind, scale = 0.6, fall = 0, shake = 0}) => (
   <g>{Array.from({length: n}).map((_, i) => {
     const r = rand(seed + i * 4.3), x = x0 + (x1 - x0) * (i + 0.5) / n + (r - 0.5) * 20 + (shake ? Math.sin(f * 1.7 + i) * shake : 0);
     const down = fall > 0 && rand(seed + i * 9) < fall;

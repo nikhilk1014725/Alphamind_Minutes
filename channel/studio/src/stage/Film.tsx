@@ -52,6 +52,7 @@ const FILMS: Record<string, {shots: typeof KARNA_SHOTS; titles: {hi: string; en:
   'film-r-indrajit-s2': {shots: SHORT2_SHOTS, titles: SHORT_TITLES, soft: true, short: true},
   'film-r-indrajit-s3': {shots: SHORT3_SHOTS, titles: SHORT_TITLES, soft: true, short: true},
   'film-r-vibhishana-g': {shots: VIB_SHOTS, titles: VIB_TITLES, soft: true},
+  'film-r-vibhishana-g4': {shots: VIB_SHOTS, titles: VIB_TITLES, soft: true},
 };
 
 export const FilmVideo: React.FC<FilmProps> = ({id, format, timeline, mute}) => {
@@ -64,8 +65,17 @@ export const FilmVideo: React.FC<FilmProps> = ({id, format, timeline, mute}) => 
   if (film) {
     const startOf: Record<string, number> = {};
     timeline.lines.forEach((l) => { startOf[(l as unknown as {id: string}).id] = l.start; });
+    // g4 voice merged old X.1/X.2 lines; `aliases` (tools/vib_g4_aliases.py) gives each old sub-id its time in the new voice.
+    Object.entries((timeline as unknown as {aliases?: Record<string, number>}).aliases ?? {}).forEach(([k, v]) => { if (startOf[k] === undefined) startOf[k] = v; });
     // `at` = line id, `dt` = seconds after that line starts (stages inside a line). The first line's shot starts at frame 0 so the opening picture shows at once.
-    const shots = film.shots.map((s) => (s.at && startOf[s.at] !== undefined ? {...s, t0: (s.at === (timeline.lines[0] as unknown as {id: string}).id ? 0 : startOf[s.at]) + (s.dt ?? 0)} : s));
+    // fix4 (2026-11-16): one central rule for every shot, reuse(...) shots included. A shot never starts after the next line begins: an old `dt` (seconds inside the old take) could push a shot past its own line and bring the old picture back over the next line (v16b ran over 02.09 at 108 s).
+    const lineStarts = timeline.lines.map((l) => l.start).sort((a, b) => a - b);
+    const nextLineAfter = (t: number) => lineStarts.find((x) => x > t + 1e-6) ?? Infinity;
+    const shots = film.shots.map((s) => {
+      if (!(s.at && startOf[s.at] !== undefined)) return s;
+      const base = s.at === (timeline.lines[0] as unknown as {id: string}).id ? 0 : startOf[s.at];
+      return {...s, t0: Math.min(base + (s.dt ?? 0), nextLineAfter(startOf[s.at]))};
+    });
     const lines = timeline.lines as unknown as {scene: string; start: number; end: number}[];
     const chapters = chaptersFrom(lines, timeline.duration, film.titles);
     const ch = chapters.find((c) => t >= c.start && t < c.end);
@@ -75,7 +85,7 @@ export const FilmVideo: React.FC<FilmProps> = ({id, format, timeline, mute}) => 
     const dip = vib ? Math.max(0, Math.min(1, Math.min(...[...chapters.slice(1).map((c) => c.start), timeline.duration].map((b) => Math.abs(t - b))) / 0.5)) : curtainOpen(t, chapters, timeline.duration);
     return (
       <AbsoluteFill style={{background: '#0d0710'}}>
-        {film.soft ? <SoftShotTrack shots={shots} duration={timeline.duration} /> : <ShotTrack shots={shots} duration={timeline.duration} fallback={<StagePilot format={format} />} />}
+        {film.soft ? <SoftShotTrack shots={shots} duration={timeline.duration} v2={id === 'film-r-vibhishana-g4'} /> : <ShotTrack shots={shots} duration={timeline.duration} fallback={<StagePilot format={format} />} />}
         {film.soft ? <AbsoluteFill style={{background: '#14102a', opacity: 1 - (film.short ? Math.max(0, Math.min(1, (timeline.duration - t) / 0.5)) : dip)}} /> : <ScreenOverlay width={width} height={height} curtains={format === 'film'} open={curtainOpen(t, chapters, timeline.duration)} />}
         {ch && !(id.startsWith('film-r-indrajit') && ch.n === 1) && !(vib && (ch.n === 1 || onShloka)) && <Plaque hi={ch.hi} en={ch.en} t={t - ch.start - 0.5} />}
         {line && !(onShloka && (line as unknown as {chant?: boolean}).chant) && <Subtitle text={line.cap} format={format} soft={!!film.soft} hl={(line as unknown as {hl?: string[]}).hl} />}

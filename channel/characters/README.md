@@ -18,3 +18,18 @@ Owner (2026-11-16): "koi common jagah jahan actual characters ko save karte hain
 4. **Never copy another channel's characters, puppets, poses or music.** Study references only.
 5. Old shots must keep rendering identically: new looks are opt-in (`orn`, new components), never edits to what a published video used.
 6. Do not delete a character; mark it `retired` in the registry with a reason.
+
+## Only the v2 cast (owner, 2026-11-16)
+Use only the new v2 characters (`studio/src/soft/cast/V2Cast.tsx`, Vibhishana v2). Never the old puppets, never black silhouettes for characters. Missing character = build it in v2 first. `PRINCIPLES.md` rule 37.
+
+## Quality bar for new characters (owner, 2026-11-16)
+Owner approved these tips. Every agent that draws a character follows them. Each one is checked by looking at the still, not by guessing.
+1. **Limbs:** tapered segments, never equal-width sticks. Show the elbow and knee bend with a curve. Give each limb a darker shade on one side, so it has volume.
+2. **Hands and feet:** mitten or simple shape, with a clear grip or plant. Feet must touch the ground in walk, leap and bow. No floating legs.
+3. **Animal head in profile:** a round skull and a short muzzle. Keep the mane spikes small, few and inside the outline, so the silhouette reads as the animal and not as a lion or hedgehog.
+4. **Faces:** readable at 250 px. Show the mood with brow and mouth, not with detail that is lost when small.
+5. **Costume:** fold lines and a pattern that repeats on the dhoti or skirt. Add a hem fringe. No flat bands.
+6. **Ornament:** dot rows and borders in 2 or 3 sizes. Never cover the face, the hands or the weapon grip.
+7. **Crowds and small roles:** at 60 px high, the character needs a bold silhouette and one clear prop.
+8. **Checks before reporting:** look at the outline sheet AND the no-outline sheet after the last change. Check the figure at 250 px and as a silhouette. Compare with the Maya reference side by side. Give the md5 check result for the old stills.
+9. **Honest report:** list the weakest parts in plain words. Do not say "done" until the checks above are done.

@@ -49,7 +49,7 @@ Caution: Maya Effects is an established channel; views are not only about the vi
 5. **Next film (Vibhishana)** is the pilot: write it the Maya way (cold open, ladder, 4 beats with a repeating shape), then build the effects.
 
 ## Decisions (pick one each; free-text slot at the end)
-1. **Style direction:** Keep the soft vector look and add the glow/particles/shloka-card effects layer / Switch to a puppet-theatre look like theirs / Both, test first on one shot. Suggestion: ____
+1. **Style direction:** DECIDED by the owner 2026-11-15: keep the soft vector look and add the glow/particles/shloka-card effects layer (opt-in, `soft/Fx.tsx`). Build started; test stills first.
 2. **Chant:** I find a chanter or a licensed recording / Owner provides the chant / Skip chants, use calm + dramatic Knox only. Suggestion: ____
 3. **Next film:** Vibhishana in this new structure (pilot) / A different topic / Wait for the Indrajit retention graph first (16 Nov). Suggestion: ____
 4. **This file:** Mark reviewed / Keep open. Suggestion: ____
