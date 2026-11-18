@@ -240,3 +240,6 @@ For the owner to approve or reject. `PRINCIPLES.md` is not edited by the publish
 8. **End card wording and platform words:** when the owner decides the neutral end card (R-F), the YouTube description carries "Subscribe kijiye" and the Instagram caption carries "Follow kijiye"; both in Roman Hinglish.
 
 Unverified and to be learned by looking, then added to section 5B: how much of the bottom of a Short and a Reel is covered by platform UI (caption safe zone), whether either platform recompresses a video, and whether Instagram's web player shows the loop the same way as the phone.
+
+## Leela outro end screen (owner, 2026-11-18)
+New films end with the voiced Leela outro (~15 s). In YouTube Studio set the end screen for the last 15 s with two elements placed on the outro's boxes: **Video** (the next film / "best for viewer") over the left gold frame, **Subscribe** over the AM emblem on the right. Shorts have no end screen; their 4.5 s outro already says like / share / subscribe. The old neutral end-card question (R-F) does not apply to Leela videos.

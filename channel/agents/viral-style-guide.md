@@ -1,5 +1,8 @@
 # Viral story style guide (from the owner's reference film, 2026-11-12)
 
+> **2026-11-18:** where this file disagrees with `agents/scripter.md` (Leela standard, Maya study) or `voice-playbook.md`, those win: hook 20-40 s (no 3-surprise teaser, no 1:20 cold open), at most 2 lines talking to the viewer (no 5-8 "mirror lines"), tone tags from the voice playbook, shloka required (Knox chant).
+
+
 Reference: "What Ravana Told Lakshmana Before He Died" by Maya Effects, https://www.youtube.com/watch?v=i60jgkHo4D0 (11:43, about 413,000 views). The owner is not satisfied with our Karna pilot because it did not bring engagement. This guide says what the reference does that our script did not. **Every film and Short script (scripter, script-auditor, visual-director, editor) follows it from now on.** It does not replace PRINCIPLES rules; it sits on top of them. Never copy the reference's words, order of events or picture ideas. Copy the craft.
 
 Transcript used: YouTube's own Hindi captions (the video could not be downloaded: no browser cookies on this Mac). Saved at `channel/reference/maya-effects-ravan-transcript.txt`.
@@ -91,7 +94,7 @@ Write 3 hooks of 3 different types, score each against these 5 parts, pick one, 
 
 ### 7.2 Relatability (the mirror)
 - Pick ONE human theme that a 20 to 30 year old Indian viewer lives today (loyalty to family when family is wrong, hiding your one weakness, rushing a thing you should finish, pride vs advice, a parent's expectations). Name it in one line at the top of the draft.
-- **Mirror lines:** 5 to 8 short second-person lines placed at the story's turns ("Tumne bhi kabhi...", "Agar tumhare ghar mein koi galat ho, to tum kiske saath khade ho?"). Each mirror line comes right after a story beat that proves it, never before.
+- **Viewer lines (max 2, 2026-11-18):** short second-person lines placed at the story's turns ("Tumne bhi kabhi...", "Agar tumhare ghar mein koi galat ho, to tum kiske saath khade ho?"). Each mirror line comes right after a story beat that proves it, never before.
 - The ending returns to the mirror: the last 30 seconds tie the story's lesson to the viewer's own life in one concrete image (not a moral lecture).
 
 ### 7.3 Pace and re-hooks
@@ -105,7 +108,7 @@ Write 3 hooks of 3 different types, score each against these 5 parts, pick one, 
 | # | Check | Pass |
 |---|---|---|
 | 11 | Hook has all 5 parts by second 15 | yes / no |
-| 12 | One named theme + 5 to 8 mirror lines | yes / no |
+| 12 | One named theme + at most 2 viewer lines | yes / no |
 | 13 | Exposition lines before the first conflict | 25 or fewer |
 | 14 | Chapters ending on an open loop | 12 of 14 or more |
 | 15 | Direct questions to the viewer | 4 or more |

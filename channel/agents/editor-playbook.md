@@ -221,7 +221,10 @@ Short, plain, verdict first: which flag was on; what changed; build order you ra
 
 New script JSON gets `"voice": {"engine": "gemini_or_edge", "name": "auto", "fallback": "hi-IN-MadhurNeural"}`. `build_voice.py` tries Gemini TTS first (free tier, ONE request per video, 10 requests a day, voice by topic from `tools/voices.json`, Knox for self-growth). If Gemini is not available (daily cap, no key, network, bad audio) it uses Edge Madhur and prints which engine it used. Kokoro and Chatterbox were rejected by the owner's ear: do not use them. Videos already built with Edge keep their voice until the owner asks for a rebuild: a rebuild changes `voice.wav` and wipes `word_times` (see above). The printed line `engine=gemini` or `engine=edge` goes into the posting note, so the owner knows which voice a video has.
 
-## Epic stories: Epic Miniature look (owner, 2026-11-05, PRINCIPLES 19)
+## Epic stories: Epic Miniature look (owner, 2026-11-05) — RETIRED 2026-11-18
+**Superseded by the Leela standard (PRINCIPLES 38-45, `leela-style-guide.md`, code `studio/src/leela/`). The notes below are kept only for rebuilding old videos; never use them for new work.**
+
+### Old Epic Miniature notes
 Owner chose this look as the best ("faces pe expressions kaafi dikh rahe hain") and it is the only look for Ramayan, Mahabharat, Puranas and Veda/Upanishad story videos.
 - Engine: `studio/src/epic/mini/` (README there). Composition `EpicMini`. Characters: `Person.tsx` (ram, lakshman, sita, surp, ravan, minister; tiers vana and raja; 10 moods incl. `quiet`; poses incl. namaste, chest, stop, lungeS, foldlow). Scenes: `scenes.tsx` (clearing, arch window, camp, court, map). Props: `props.tsx`. Frame layer: `frame.tsx` (border, caption tablet, place plaque, ember).
 - Each line is one shot component. Faces must carry the feeling of the line, also in wide shots; use an arch-window close-up for the key feeling (head about 270 px tall). Heroes: calm, human, no halo. Armies: faceless silhouettes. No blood or wounds.

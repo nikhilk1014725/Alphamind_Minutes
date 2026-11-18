@@ -17,7 +17,7 @@ Step 0 of every builder run, before the loop:
 5. Also fill missing metadata: any video in `ready/` or in build with no entry in `metadata/week*.md` gets a title, description, hashtags and hidden tags written per `agents/publisher.md` section 2 (the upload queue blocks on it, rule 14).
 
 ## Story videos (owner, 2026-11-03)
-- **Look (owner, 2026-11-05, PRINCIPLES rule 19):** epic-story videos are built with the epic engine, style `miniature` (`studio/src/epic/`), planned by the visual director in that look. Not the old cards.
+- **Look (owner, 2026-11-18, PRINCIPLES 38-45):** every new epic film and Short is built in the Leela standard (`studio/src/leela/`, `agents/leela-style-guide.md`), planned by the visual director in that look.
 A story video is a Gen-Z spirituality or Epic stories video. Its length is 50 to 72 seconds (1.2 min, PRINCIPLES rule 18). Motivation and small videos are under 50 s. A longer story is split into parts.
 
 1. **Topic pool.** Rows marked `researched` in `ideas/epic-stories.md`, or Gen-Z topics that passed the verse check in step 3. Never a `sensitive` or `owner decides` row. When you register a tracker row, set it to `in build`. The publisher run sets it to `done` after publishing.
@@ -46,10 +46,10 @@ A story video is a Gen-Z spirituality or Epic stories video. Its length is 50 to
 ## How to do each action
 | `action` | Who does it | Heavy | Notes |
 |---|---|---|---|
-| `scripter` | Agent tool, `subagent_type: scripter` (if not listed, a general agent told to read `channel/agents/scripter.md`). Give it the id, topic, hook type from state and the slot in `metadata/weekNN.md` | no | 3 drafts in `scripts/drafts/<id>/` |
-| `script-auditor` | Agent tool, `subagent_type: script-auditor` (or general agent told to read `channel/agents/script-auditor.md`), a fresh agent, never the scripter | no | writes `verdict.md`, `winner.json` |
+| `scripter` | Agent tool, `subagent_type: scripter` (if not listed, a general agent told to read `channel/agents/scripter.md`). Give it the id, topic, hook type from state and the slot in `metadata/weekNN.md` | no | one draft: `scripts/drafts/<id>/draft.md` + `script.json`, checked with `tools/leela_script_check.py` |
+| `script-auditor` | Agent tool, `subagent_type: script-auditor` (or general agent told to read `channel/agents/script-auditor.md`), a fresh agent, never the scripter | no | writes `verdict.md` (PASS/FIX + line notes); on FIX the scripter revises once |
 | `visual-director` | Agent tool, `subagent_type: visual-director` (or a general agent told to read `channel/agents/visual-director.md`, with the Skill tool). A fresh agent, after `script-auditor` and before `editor:script` | no | writes `scripts/visuals/<id>/concepts.md` and `visual-plan.json` (PRINCIPLES 17; `audit.py` check `visual-plan` blocks #26 and up without it) |
-| `editor:script` | you, following `agents/editor-handoff.md` and `agents/editor-playbook.md` | no | full script JSON from `winner.json`, cards, `visual_tags`; run `audit.py <id>` early; story videos: the length check in "Story videos" |
+| `editor:script` | you, following `agents/editor-handoff.md` and `agents/editor-playbook.md` | no | full script JSON from the scripter's `script.json`, `visual_tags`; run `audit.py <id>` early; story videos: the length check in "Story videos" |
 | `editor:voice` | you | **yes** | `build_voice.py`; one heavy command at a time. Story videos: only after the length check in "Story videos" passes (50 to 72 s) |
 | `editor:render` | you | **yes** | one render, `--concurrency=2`; run `pop_scan.py` after |
 | `editor:thumbnail` | you | no | SPEC in `tools/make_thumbs.py`, then run it (PRINCIPLES 12) |

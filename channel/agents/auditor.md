@@ -111,6 +111,5 @@ The English topic chip ("WISDOM" etc.) and the "Subscribe" button are allowed: n
 ## Default agent for audits (owner, 2026-11-02)
 Audits run as sonnet 5.5 at MEDIUM effort, one audit at a time (never two auditors in parallel). The auditor decides ship-or-fix: a real glitch it finds is a FAIL with a fix list, not a PASS with a warning.
 
-## Epic Miniature videos (owner, 2026-11-05)
-Scripts with `"engine": "epic-mini"` are built in the Epic Miniature look (PRINCIPLES 19). In the frame review also check: every face shows the feeling of its line, no caption or plaque covers a face, heroes have no halo, no blood or wound, armies are faceless, the shared EndCard is on the last line, all text is Roman Hinglish. The pop-scan warnings for the cut flash and the portrait window slide are expected only if you confirm them in the frames.
-
+## Leela videos (owner, 2026-11-18; replaces the Epic Miniature section)
+New films and Shorts are built in the Leela standard (PRINCIPLES 38-45). In the frame review also check: frame 0 shows the main characters large plus the title; a shloka line is spoken (audit.py "no-shloka") with its Devanagari card and English meaning; every scene's background matches its mood theme; characters stand naturally (no stiff straight-legged figures) and are lit; no intro; the voiced Leela outro (or Shorts outro) is the last thing; loudness about -14 LUFS (`ffmpeg -af ebur128`). The old shared `EndCard` / WISDOM chip rule is for old videos only.

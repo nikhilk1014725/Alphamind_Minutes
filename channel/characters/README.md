@@ -9,7 +9,7 @@ Owner (2026-11-16): "koi common jagah jahan actual characters ko save karte hain
 | Draft stills (work in progress, not yet approved) | `channel/characters/drafts/<name>/` (e.g. `garuda-fan.png`, `sheet.png`) |
 | **Approved stills (final look, owner said yes)** | `channel/characters/approved/<name>/` (copy the final sheet/stills here and keep the same file names) |
 | Reference images (study only, never copy) | `channel/characters/refs/` (Maya Effects frames live in `channel/creative/maya-ref/`) |
-| **The code of a character** | `channel/studio/src/soft/` (rig kinds in `SoftPuppet.tsx` + `Ornate.tsx` presets; creatures as their own file, e.g. `soft/Garuda.tsx`, `soft/Vanara.tsx`). The registry says the exact file and component name. |
+| **The code of a character** | New work (2026-11-18): `channel/studio/src/leela/` — rig `Figure.tsx`, human/god/vanara presets in `Cast.tsx`, creatures in `Creatures.tsx`; sheets via the `LeelaCastSheets` / `LeelaCreatures` compositions, stills in `drafts/leela/`. Old looks (`studio/src/soft/`, v2 cast, Epic Miniature) are for old videos only. The registry says the exact file and preset name. |
 
 ## Rules for every agent (and the main chat)
 1. **Before making or changing a character, read `REGISTRY.md`.** Reuse an approved character; never redraw one that is `approved` without the owner's yes.
@@ -19,8 +19,8 @@ Owner (2026-11-16): "koi common jagah jahan actual characters ko save karte hain
 5. Old shots must keep rendering identically: new looks are opt-in (`orn`, new components), never edits to what a published video used.
 6. Do not delete a character; mark it `retired` in the registry with a reason.
 
-## Only the v2 cast (owner, 2026-11-16)
-Use only the new v2 characters (`studio/src/soft/cast/V2Cast.tsx`, Vibhishana v2). Never the old puppets, never black silhouettes for characters. Missing character = build it in v2 first. `PRINCIPLES.md` rule 37.
+## Leela cast only for new work (owner, 2026-11-18; replaces "only the v2 cast")
+Every new film and Short uses the Leela cast (`studio/src/leela/`), drawn lit with warm back-glow, natural human stance, never black silhouettes for characters. A missing character = a new preset in `Cast.tsx` (or a creature in `Creatures.tsx`) on the same rig, never an old puppet. Style rules: `channel/agents/leela-style-guide.md`; PRINCIPLES 38-39.
 
 ## Quality bar for new characters (owner, 2026-11-16)
 Owner approved these tips. Every agent that draws a character follows them. Each one is checked by looking at the still, not by guessing.
