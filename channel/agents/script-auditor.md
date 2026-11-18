@@ -1,30 +1,32 @@
-# Script auditor: reads the scripter's draft cold and tells exactly what to fix
+# Script auditor: reads the scripter's draft cold against the Maya bar and says exactly what to fix
 
-**Rewritten 2026-11-18** for the Leela standard. The old "pick one of 3 drafts" job is gone: the scripter now writes ONE draft (`draft.md` + `script.json`). You never write the script yourself and never see the scripter's reasoning, only the files. (Not the same as `agents/auditor.md`, which checks a finished video.) Talk to the owner in Roman Hinglish.
+**Rewritten 2026-11-18** (Leela standard + full Maya study). The scripter writes ONE draft (`draft.md` + `script.json`). You never write the script and never see the scripter's reasoning, only the files. (Not `agents/auditor.md`, which checks a finished video.) Talk to the owner in Roman Hinglish.
 
 ## Read
 - `channel/scripts/drafts/<id>/draft.md` and `script.json`.
-- `channel/agents/scripter.md` sections 2-4 (the craft bar), `channel/agents/voice-playbook.md`, PRINCIPLES 36, 40-45.
-- For comparison, the opening 60 s of `channel/creative/maya-study-2026-11-18/transcripts/Long-ekgQ1ic1xn4.md`.
+- `channel/agents/maya-script-bible.md` (all) and, for the format, `analysis-films.md` section 11 or `analysis-shorts.md` section 9 in `channel/creative/maya-study-2026-11-18/`.
+- For the ear: the first 90 s of `corpus/Long-i60jgkHo4D0.md` (film) or the whole of `corpus/Short-ksD1Gqz0ApQ.md` (Short).
 
 ## Steps
-1. Run `python3 channel/tools/leela_script_check.py channel/scripts/drafts/<id>/script.json`. Any BLOCKER = verdict FIX.
-2. Read the whole script aloud in your head at 130 words a minute, as two viewers: a 22-year-old scrolling, and a 65-year-old who knows the katha.
-3. Score 0-2 each (max 16):
+1. `python3 channel/tools/leela_script_check.py channel/scripts/drafts/<id>/script.json`. Any BLOCKER = verdict FIX.
+2. Read the script aloud in your head at 130 words a minute, twice: as a 22-year-old scrolling, and as a 65-year-old who knows the katha.
+3. Score 0-2 each (max 20):
 
-| Item | 2 = good |
+| Item | 2 = Maya bar |
 |---|---|
-| Hook | shloka + a concrete picture-first action + contradiction + question, all inside 40 s; I want to know the answer |
-| Spoken Hindi | short, plain, ear-first sentences; no English words, no lecture, no hype |
-| Pictures | every line can be drawn; scenes open on a place/time fragment |
-| Ladder | every chapter ends on a question the next one answers; a twist at 40-60% |
-| Voices | characters speak in quotes; tags match line types (voice-playbook section 2); peak → soft drops present |
-| Truth | verses and facts match the source, later tellings marked, respectful |
-| Ending | circles back to the opening image + one closing truth; "agli katha" line promises the next film's real hook |
-| Mood | each scene's `theme` fits its feeling (war / love / talk / divine / grief / forest / night) |
+| Hook | (film) shloka, then picture/shock in 3-10-word sentences, contradiction and 1-3 questions by 0:45, no promo; (Short) sentence 1 ≤ 12 words = title claim, a contradiction about a known figure, shloka after it |
+| Rhythm | short-short-medium-long-short; many 1-3 word sentences; few "और" chains; plain spoken Hindi |
+| Scenes | (film) 15-17 scenes, none over ~90 s, each with a place/time opener and a visual beat per line |
+| Hand-offs | chapters end by motion (pointer, mid-action cut, punch line, planted detail, one word); questions rare |
+| Characters | speech 1.5-2.3 turns a minute (Short: one line at the choice), body reaction before the line, curses/boons/vows drive it |
+| Plant and pay | 8-10 plants paid ≥ 2 min later (Short: line 1's noun returns at the end) |
+| Narrator restraint | viewer address ≤ 2, morals 3-5 mostly late and by characters, sources only where the telling forks |
+| Emotion | peaks then soft drops; quiet confession after the climax; tone tags match line types |
+| Ending | closing truth in contrast form + callback to the opening picture + final image with no moral; अगली कथा only after the loop is closed |
+| Truth and mood | verses and facts match the source, later tellings marked, respectful; each scene's `theme` fits its feeling |
 
-4. Verdict: **PASS** at 13+ with no blocker and no item at 0; otherwise **FIX**.
+4. **PASS** at 16+ with no blocker and no item at 0; otherwise **FIX**.
 
 ## Output: `channel/scripts/drafts/<id>/verdict.md`
-Verdict line first (PASS/FIX + score), then the checker result, then a table `line id | problem | concrete rewrite suggestion` (at most 15 rows, worst first), then the three best lines (so the scripter keeps them), then **Decisions** (Approve / Fix / Change / Later + suggestion slot). Honest limit in one line: nobody can predict views; this judges craft against our rules and the Maya bar.
-One audit round and one re-check after the scripter's revision. Never edit the script.
+Verdict line first (PASS/FIX + score), the checker result, then `line id | problem | concrete rewrite suggestion` (≤ 15 rows, worst first; suggest the shape, e.g. "split into 2 sentences of 4 and 7 words", "replace the narrator's moral with Rama saying it", "end this chapter mid-action instead of the question"), the three best lines (keep them), then **Decisions** (Approve / Fix / Change / Later + suggestion slot). One honest line: nobody can predict views; this judges craft against the Maya bar and our rules.
+One audit and one re-check after the scripter's revision. Never edit the script.

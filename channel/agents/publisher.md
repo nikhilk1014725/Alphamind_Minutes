@@ -243,3 +243,7 @@ Unverified and to be learned by looking, then added to section 5B: how much of t
 
 ## Leela outro end screen (owner, 2026-11-18)
 New films end with the voiced Leela outro (~15 s). In YouTube Studio set the end screen for the last 15 s with two elements placed on the outro's boxes: **Video** (the next film / "best for viewer") over the left gold frame, **Subscribe** over the AM emblem on the right. Shorts have no end screen; their 4.5 s outro already says like / share / subscribe. The old neutral end-card question (R-F) does not apply to Leela videos.
+
+## Packaging the Maya way (owner, 2026-11-18)
+Titles, descriptions, the comment question and the pinned comment follow `agents/maya-script-bible.md` section E and the templates and pre-publish lint in `creative/maya-study-2026-11-18/analysis-shorts.md` section 10 (10.1-10.6): Short title = the first spoken claim (67-72 characters, no "Episode"); film title `English | देवनागरी`; description hook Hindi + English in the first 125 characters, synopsis without the twist, ONE A-or-B comment question, our own Leela style line (never Maya's "Tholu Bommalata" line or their credits), source with kanda/parva and the verse with its meaning, film chapters from 0:00; Shorts 3 hashtags incl. #shorts; pin a comment with the related link; grep for placeholder tokens before publishing.
+

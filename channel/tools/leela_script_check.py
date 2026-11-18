@@ -79,16 +79,17 @@ def main(path):
             add("BLOCKER", "film has no 'pichhli katha' line (part prev)")
         if "next" not in parts:
             add("BLOCKER", "film has no 'agli katha' line (part next)")
-        if parts and parts[0] != "hook":
+        if parts and parts[0] != "hook":  # films: shloka/hook first
             add("BLOCKER", "film must open with the hook")
     if kind == "short":
         if "prev" in parts:
             add("BLOCKER", "Shorts have no 'pichhli katha' line")
         tot = sum(words(l["say"]) for l in L if not l.get("chant"))
-        if not 170 <= tot <= 190:
-            add("BLOCKER", f"Short has {tot} spoken words (170-190)")
-        if L and "चैनल" not in L[-1].get("say", ""):
-            add("warn", "last line should point to the full film (पूरी कथा चैनल पर…)")
+        lo, hi = (150, 185) if ch else (175, 205)
+        if not 140 <= tot <= 215:
+            add("BLOCKER", f"Short has {tot} spoken words (aim {lo}-{hi})")
+        elif not lo <= tot <= hi:
+            add("warn", f"Short has {tot} spoken words (aim {lo}-{hi})")
     # hook length
     hook = [l for l in L if l.get("part") == "hook" and not l.get("chant")]
     hs = sum(words(l["say"]) for l in hook) / WPM * 60
@@ -107,6 +108,65 @@ def main(path):
         drops = sum(1 for a, b in zip(story, story[1:]) if a.get("gv") == "en-us-knox~dramatic" and b.get("gv") == "en-us-knox~soft")
         if kind == "film" and drops < 3:
             add("warn", f"only {drops} peak→soft drops (aim one per chapter)")
+    # ---- Maya bible metrics (agents/maya-script-bible.md) ----
+    body = [l for l in L if not l.get("chant")]
+    lens = [words(l.get("say", "")) for l in body]
+    if lens:
+        mean = sum(lens) / len(lens)
+        tiny = sum(1 for n in lens if n <= 3) / len(lens)
+        big = sum(1 for n in lens if n > 20) / len(lens)
+        aur = sum(1 for l in body if l.get("say", "").strip().startswith("और")) / len(body)
+        if not 6.5 <= mean <= 10.5:
+            add("warn", f"mean sentence {mean:.1f} words (Maya 8-9)")
+        if tiny < 0.08 and len(body) > 25:
+            add("warn", f"only {tiny:.0%} of sentences are 1-3 words (Maya ≥ 8%: 'रावण गिरा।', 'सन्नाटा।')")
+        if big > 0.03:
+            add("warn", f"{big:.0%} of sentences are over 20 words (Maya ≤ 3%)")
+        if aur > 0.10:
+            add("warn", f"{aur:.0%} of sentences start with 'और' (Maya top films 6-7%); use short declaratives and 'पर' as the hinge")
+    speech = sum(1 for l in body if re.search(r'[“"]', l.get("say", "")) or l.get("gv") == "en-us-knox~character")
+    qs = sum(1 for l in body if l.get("say", "").strip().endswith("?") and l.get("part") != "hook")
+    mins = max(0.5, sum(words(l["say"]) for l in body) / WPM)
+    if kind == "film":
+        if speech / mins < 1.2:
+            add("warn", f"{speech} speech lines in ~{mins:.0f} min ({speech/mins:.1f}/min; Maya 1.5-2.3). Put direct speech in “…” quotes")
+        if qs > 6:
+            add("warn", f"{qs} narrator questions outside the hook (Maya 4-5)")
+        scenes = {}
+        for l in body:
+            scenes.setdefault(l.get("scene"), 0)
+            scenes[l.get("scene")] += words(l.get("say", ""))
+        longs = [k for k, v in scenes.items() if v > 200]
+        if longs:
+            add("warn", f"scenes over ~90 s (200+ words): {', '.join(map(str, longs))} — Maya changes scene every 40-55 s")
+        if len(scenes) < 12 and mins > 8:
+            add("warn", f"only {len(scenes)} scenes (Maya 15-17 in 12 min)")
+        tot = sum(lens)
+        if mins > 6 and not 1100 <= tot <= 1700:
+            add("warn", f"{tot} spoken words (12-min film ≈ 1,350-1,500)")
+        if "next" in parts and "close" in parts and parts.index("next") < max(i for i, p in enumerate(parts) if p == "close"):
+            add("BLOCKER", "'agli katha' line must come after the closing (close the loop first)")
+    if kind == "short" and body:
+        first = body[0]
+        if L[0].get("chant"):
+            add("BLOCKER", "Short opens with the shloka: put the claim first, the shloka after the hook (Maya: chant-first 0.7x vs 5.2x)")
+        n1 = words(first.get("say", ""))
+        if n1 > 15:
+            add("BLOCKER", f"Short's first sentence has {n1} words (≤ 12 like the 20x Shorts)")
+        elif n1 > 12:
+            add("warn", f"Short's first sentence has {n1} words (aim ≤ 12)")
+        if re.search(r"एपिसोड|भाग \d|Episode|Part", " ".join(l.get("say", "") for l in L)):
+            add("BLOCKER", "no series or episode labels in Shorts")
+        if "चैनल" in body[-1].get("say", ""):
+            add("warn", "the film pointer belongs to the shared Shorts outro; end the story on the mirror line")
+        k1 = {w for w in re.findall(r"[\u0900-\u097F]{3,}", first.get("say", ""))}
+        kl = {w for w in re.findall(r"[\u0900-\u097F]{3,}", body[-1].get("say", ""))}
+        if not (k1 & kl):
+            add("warn", "the last line does not reuse a key word of line 1 (mirror close: 15 of 18 good Maya Shorts)")
+        if speech > 3:
+            add("warn", f"{speech} speech lines (Maya Shorts: 1-2, at the choice)")
+        if qs > 2:
+            add("warn", f"{qs} questions (top Shorts ask about 1)")
     # talking to the viewer
     viewer = sum(1 for l in L if re.search(r"ध्यान दीजिए|सोचिए|आप भी|आपके साथ", l.get("say", "")))
     if viewer > 2:

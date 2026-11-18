@@ -250,3 +250,26 @@ export const Sub: React.FC<{text: string; key2?: string; o: number; bottom?: num
     </div>
   );
 };
+
+// Orb inset (Maya grammar 2026-11-18): a glowing circle that shows a vision (future/curse), a memory (past/gift),
+// a wish, or a medallion of an earlier promise, next to the present scene. Children are drawn in orb-local
+// coordinates centred on (0,0) and clipped to the circle. tint: 'vision' (red) | 'memory' (sepia) | 'dream' (blue-gold).
+export const Orb: React.FC<{x: number; y: number; r: number; open: number; t: number; tint?: 'vision' | 'memory' | 'dream'; id: string; children?: React.ReactNode}> = ({x, y, r, open, t, tint = 'memory', id, children}) => {
+  if (open <= 0) return null;
+  const col = tint === 'vision' ? ['#e8562a', '#7a1a0a'] : tint === 'dream' ? ['#cfe0ff', '#4a5a9a'] : ['#f0d9a0', '#7a5a30'];
+  const rr = r * Math.min(1, open);
+  return (
+    <g transform={`translate(${x} ${y})`} opacity={Math.min(1, open * 1.5)}>
+      <defs>
+        <clipPath id={`orb-${id}`}><circle r={rr} /></clipPath>
+        <radialGradient id={`orbg-${id}`}><stop offset="0%" stopColor={col[0]} stopOpacity={0.9} /><stop offset="100%" stopColor={col[1]} stopOpacity={0.95} /></radialGradient>
+      </defs>
+      <circle r={rr * 1.6} fill="url(#lz-glow)" opacity={0.8} />
+      <circle r={rr} fill={`url(#orbg-${id})`} />
+      <g clipPath={`url(#orb-${id})`}>{children}</g>
+      <circle r={rr} fill="none" stroke={GOLD} strokeWidth={4} />
+      <circle r={rr + 10} fill="none" stroke={GOLD} strokeWidth={2} strokeDasharray="2 9" transform={`rotate(${t * 0.5})`} />
+      {tint === 'memory' && <circle r={rr} fill="#7a5a30" opacity={0.18} />}
+    </g>
+  );
+};
