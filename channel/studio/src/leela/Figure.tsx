@@ -45,7 +45,13 @@ export type Char = {
 
 export type PoseName = 'stand' | 'bless' | 'bow' | 'fold' | 'point' | 'hold' | 'sit' | 'walk' | 'proud' | 'flute' | 'veena' | 'cradle' | 'angry' | 'think'
   // Vibhishana film additions (2026-11-18), all optional: old presets never use them
-  | 'pranam' | 'kneel' | 'kneel1' | 'lie' | 'touch' | 'coverMouth' | 'sitFloor' | 'sitFloorHold';
+  | 'pranam' | 'kneel' | 'kneel1' | 'lie' | 'touch' | 'coverMouth' | 'sitFloor' | 'sitFloorHold'
+  // body-physics sample pose (2026-11-18): lunge with mace raised in right hand
+  | 'lungeMace'
+  // royal seated pose on the Lanka sabha throne (2026-11-18): hips on the cushion, legs different
+  | 'sitThrone'
+  // cross-legged on the floor (sukhasana, 2026-11-18): hips on the ground, shins crossed; legs foreshortened via `ls` (they turn out of the side plane)
+  | 'sitCross';
 export type Mood = 'calm' | 'smile' | 'angry' | 'sad' | 'wonder';
 
 type P = {
@@ -56,6 +62,10 @@ type P = {
   wrL: number; wrR: number;
   // optional whole-body transform for lying poses (undefined for every old pose)
   rot?: number; ox?: number; fan?: boolean;
+  // optional leg foreshortening [thighL, shankL, thighR, shankR] for poses where the legs turn out of the side plane (sitCross); undefined = 1, 1, 1, 1
+  ls?: [number, number, number, number];
+  // optional cloth length factor for floor poses: the waist drape and the back fall of the shawl are shortened so they rest on the floor instead of hanging through it (undefined = 1)
+  cloth?: number;
 };
 
 const BASE: P = {hipY: -268, pelvis: -3, torso: 4, head: -3, hipL: 3, knL: 0, hipR: -12, knR: 16, footL: 0, footR: 0,
@@ -76,6 +86,13 @@ export const pose = (name: PoseName, t = 0): P => {
     case 'flute': return {...p, hipR: 18, knR: 6, footR: -6, shR: -70, elR: -108, handR: 'fist', shL: -58, elL: -120, handL: 'fist', head: 6, torso: 2};
     case 'veena': return {...p, shR: -40, elR: -70, handR: 'fist', shL: -30, elL: -96, handL: 'relax', head: 4};
     case 'cradle': return {...p, shR: -18, elR: -100, handR: 'flat', shL: -10, elL: -110, handL: 'flat', head: 10};
+    // sitThrone: hip joint 22 above the seat cushion top (rig y -98 when the feet stand on the dais), both feet flat on the step.
+    // near leg (hipR): thigh 10 deg above horizontal, shin 5 deg forward -> knee 95; far leg (hipL): thigh 6.6 deg up, foot tucked back under the knee, knee 116.6.
+    case 'sitThrone': return {...p, hipY: -122, ox: -40, pelvis: 0, torso: 2, head: 0, hipL: -96.6, knL: 116.6, footL: -20, hipR: -100, knR: 95, footR: 5,
+      shR: -28, elR: -100, handR: 'open', shL: 20, elL: -70, handL: 'relax'};
+    // sitCross: hip joint 22 above the floor (sitting bones on it). Legs built in 3D and projected (view 5 deg), values from PhysicsSampleRamaMath.ts DESIGN (yaw 24, near knee up 22, far knee on the floor)
+    case 'sitCross': return {...p, hipY: -22, ox: 0, pelvis: 0, torso: 2, head: 0, hipL: -90, knL: 166.1, footL: -76.1, hipR: -113.1, knR: 160.9, footR: -47.7, ls: [0.875, 0.16, 0.953, 0.371], cloth: 0.62,
+      shR: 13.75, elR: -118, handR: 'relax', shL: -30.75, elL: -42.25, handL: 'relax'};
     case 'sit': return {...p, hipY: -150, pelvis: 0, torso: 2, hipL: -86, knL: 88, hipR: -92, knR: 96, footL: -2, footR: -4, shR: -28, elR: -100, handR: 'open', shL: 20, elL: -70, handL: 'relax'};
     // ---- Vibhishana film poses. Facing right, origin = ground between the feet / hips.
     // full prostration (dandavat): body flat on the ground, head to the right (towards the revered feet), arms stretched past the head
@@ -99,6 +116,8 @@ export const pose = (name: PoseName, t = 0): P => {
       shR: 20, elR: -146, handR: 'flat', shL: -30, elL: -120, handL: 'flat', head: 6};
     case 'sitFloorHold': return {...p, hipY: -58, pelvis: 0, torso: 3, hipL: -72, knL: 142, footL: 108, hipR: -84, knR: 150, footR: 112,
       shR: -46, elR: -58, handR: 'fist', shL: 24, elL: -40, handL: 'relax', head: 6};
+    case 'lungeMace': return {...p, hipY: -225.3, pelvis: -3, torso: 8, head: -6, hipL: 14, knL: 49, footL: 12, hipR: -45, knR: 54, footR: -6,
+      shL: 18, elL: -40, shR: -88, elR: -92, wrL: 0, wrR: 0, handR: 'fist', handL: 'open', ox: 14};
     case 'walk': {
       const s = Math.sin(t / 6);
       return {...p, pelvis: 0, torso: 3, hipL: 22 * s, knL: Math.max(0, -s) * 28, hipR: -22 * s, knR: Math.max(0, s) * 28,
@@ -549,11 +568,11 @@ export const Head: React.FC<{c: Char; mood: Mood; blink: number; talk: number; t
 };
 
 // ---------------------------------------------------------------- body parts
-const Leg: React.FC<{x: number; hip: number; kn: number; foot: number; c: Char; front: boolean; s: number}> = ({x, hip, kn, foot, c, front, s}) => {
+const Leg: React.FC<{x: number; hip: number; kn: number; foot: number; c: Char; front: boolean; s: number; l1?: number; l2?: number}> = ({x, hip, kn, foot, c, front, s, l1 = 1, l2 = 1}) => {
   const sk = front ? c.skin : c.skinD;
   const cl = front ? c.lc : c.lcD;
   const short = c.lower === 'dhoti' || c.lower === 'pitambar' || c.lower === 'valkala' || c.lower === 'tiger' || c.lower === 'loin';
-  const L1 = 124 * s, L2 = 126 * s;
+  const L1 = 124 * s * l1, L2 = 126 * s * l2;
   const fur = c.face === 'monkey' || c.face === 'bear';
   return (
     <g transform={`translate(${x} 0) rotate(${hip})`}>
@@ -635,17 +654,17 @@ const Torso: React.FC<{c: Char; br: number}> = ({c, br}) => {
   );
 };
 
-const Waist: React.FC<{c: Char}> = ({c}) => {
+const Waist: React.FC<{c: Char; cloth?: number}> = ({c, cloth = 1}) => {
   const fem = c.body === 'female';
   const wa = fem ? 30 : c.body === 'stout' ? 62 : c.body === 'child' ? 34 : 40;
   if (c.lower === 'saree') return null;
   return (
     <g>
-      <path d={`M ${-wa - 6} -24 Q 0 -14 ${wa + 6} -24 L ${wa + 14} 30 Q 0 44 ${-wa - 14} 30 Z`} fill={c.lc} stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
+      <path d={`M ${-wa - 6} -24 Q 0 -14 ${wa + 6} -24 L ${wa + 14} ${-24 + 54 * (cloth === 1 ? 1 : cloth * 0.9)} Q 0 ${-24 + 68 * (cloth === 1 ? 1 : cloth * 0.9)} ${-wa - 14} ${-24 + 54 * (cloth === 1 ? 1 : cloth * 0.9)} Z`} fill={c.lc} stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
       {c.lower === 'tiger' && [-20, 0, 20].map((x) => <path key={x} d={`M ${x - 6} -10 q 6 14 0 30`} stroke={INK} strokeWidth={5} fill="none" />)}
       {c.lower === 'valkala' && [-24, -8, 8, 24].map((x) => <path key={x} d={`M ${x} -16 L ${x} 34`} stroke={c.lcD} strokeWidth={3} />)}
       {(c.lower === 'dhoti' || c.lower === 'pitambar') && (
-        <g>
+        <g transform={cloth === 1 ? undefined : `translate(0 -12) scale(1 ${cloth * 0.4}) translate(0 12)`}>
           <path d="M 4 -12 Q 18 40 6 110 L 26 110 Q 36 40 22 -12 Z" fill={c.lcD} stroke={INK} strokeWidth={3} />
           {[10, 16].map((x) => <path key={x} d={`M ${x} -6 Q ${x + 8} 40 ${x + 2} 104`} fill="none" stroke={c.lc} strokeWidth={2} />)}
           <path d="M 6 104 L 26 104" stroke={c.trim} strokeWidth={6} />
@@ -722,7 +741,7 @@ export const Figure: React.FC<{c: Char; p?: P | PoseName; t?: number; mood?: Moo
       <g transform={`translate(${P0.ox ?? 0} ${hipY}) rotate(${(P0.rot ?? 0) + P0.pelvis + sway * 0.4})`}>
         {c.tail && <Tail c={c} t={t} />}
         {/* back leg */}
-        {c.lower !== 'saree' && <Leg x={-legX} hip={P0.hipL} kn={P0.knL} foot={P0.footL} c={c} front={false} s={s} />}
+        {c.lower !== 'saree' && <Leg x={-legX} hip={P0.hipL} kn={P0.knL} foot={P0.footL} c={c} front={false} s={s} l1={P0.ls?.[0]} l2={P0.ls?.[1]} />}
         {/* torso group */}
         <g transform={`rotate(${P0.torso - P0.pelvis + sway})`}>
           {/* back arms (extra) */}
@@ -731,14 +750,14 @@ export const Figure: React.FC<{c: Char; p?: P | PoseName; t?: number; mood?: Moo
           ))}
           <Arm x={-shX} y={shY} sh={P0.shL} el={P0.elL} wr={P0.wrL} hand={P0.handL} c={c} front={false} item={c.itemL} t={t} s={s} base={P0.torso + sway} />
           {/* shawl back fall */}
-          {c.shawl && <path d={`M ${-shX + 6} ${shY - 4} Q ${-shX - 30} ${shY + 120} ${-shX - 12 + sway * 3} ${shY + 260} L ${-shX + 14} ${shY + 250} Q ${-shX + 4} ${shY + 120} ${-shX + 24} ${shY + 6} Z`} fill={c.shawl} stroke={INK} strokeWidth={3} />}
+          {c.shawl && <path d={`M ${-shX + 6} ${shY - 4} Q ${-shX - 30} ${shY + 120 * (P0.cloth ?? 1)} ${-shX - 12 + sway * 3} ${shY + 260 * (P0.cloth ?? 1)} L ${-shX + 14} ${shY + 250 * (P0.cloth ?? 1)} Q ${-shX + 4} ${shY + 120 * (P0.cloth ?? 1)} ${-shX + 24} ${shY + 6} Z`} fill={c.shawl} stroke={INK} strokeWidth={3} />}
           <Torso c={c} br={br} />
         </g>
         {/* front leg + waist garment */}
-        {c.lower !== 'saree' && <Leg x={legX} hip={P0.hipR} kn={P0.knR} foot={P0.footR} c={c} front s={s} />}
+        {c.lower !== 'saree' && <Leg x={legX} hip={P0.hipR} kn={P0.knR} foot={P0.footR} c={c} front s={s} l1={P0.ls?.[2]} l2={P0.ls?.[3]} />}
         {c.lower === 'saree'
           ? <Skirt c={c} fl={fk(-legX, P0.hipL, P0.knL)} fr={fk(legX, P0.hipR, P0.knR)} />
-          : <Waist c={c} />}
+          : <Waist c={c} cloth={P0.cloth} />}
         {c.lower === 'saree' && <g>{[[-legX, P0.hipL, P0.knL, P0.footL], [legX, P0.hipR, P0.knR, P0.footR]].map(([x, a, k], i) => { const [fx, fy] = fk(x, a, k); return <g key={i} transform={`translate(${fx} ${fy - 4})`}><path d="M -13 -6 Q -15 12 -7 17 L 30 17 Q 37 13 30 7 Q 16 1 11 -6 Z" fill={i ? c.skin : c.skinD} stroke={INK} strokeWidth={SW} /><rect x={-12} y={-8} width={26} height={6} rx={3} fill={GOLD} stroke={INK} strokeWidth={1.5} /></g>; })}</g>}
         <g transform={`rotate(${P0.torso - P0.pelvis + sway})`}>
           {/* pallu / shawl front drape over the shoulder */}

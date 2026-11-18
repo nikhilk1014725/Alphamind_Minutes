@@ -346,7 +346,7 @@ Titles and descriptions are filled as each video is built. Status lines say what
 - Status: PUBLISHED 2026-11-17 (owner asked in chat: "es long video ko b upload kr do abi youtube aur facebook pr"). YouTube: Public, https://youtu.be/8LCWQSZSguA (thumbnail thumbs/film-r-vibhishana.png, 19 tags, language Hindi, Not Made for Kids, AI question No, English subtitles published from subs/film-r-vibhishana-g4.en.srt; Studio checks: no issues found). Facebook Page: posted Public as a video/reel (caption = title + hook + summary + question + #ramayan #vibhishana #hindi; English captions .srt attached; custom cover = thumbnail; AI label off); Posting spinner seen, no draft left; Facebook confirmed "Your reel has been published" and Content Library shows it Published 2026-11-17; link https://www.facebook.com/reel/2209071093819503/. File moved ready/ -> uploaded/ 2026-11-17. Earlier notes: in ready/ 2026-11-16 (owner asked in chat: "tab taak nahi rukna jab tak video ready mai nahi chali jaati"). NOT published. Title and thumbnail approved by the owner 2026-11-16. Open before publishing: the opening chant is Knox TTS (PRINCIPLES rule 29 asks for a real chanter; owner said to keep the mantra at the start); music + sfx mixed 2026-11-16 (owner: "Music mix pehle"); owner has not watched the full film. Fix pass 2026-11-17 (owner asked): 4 dark veils lightened (v13b, v22a, v22b, v107b), v22a smoke grey, ten-heads prop warm-lit, duplicate line ids renamed (03.08b, 04.08b, 09.01b) so first copies get their sfx, music fully dips at short mutes, Vibhishana namaste pose in 11 shots; 13 parts re-rendered and spliced, mix rebuilt (-16.1 LUFS); same length 11:54. Motion pass 2026-11-17 (owner asked "Haan, hilaao"): v2 cast now breathes, head sways, mouth opens on talk windows, pose changes play, deep leans become a bow; full film re-rendered.
 
 ## 50 — What Ravana Said to Vibhishana Before He Left (Vibhishana Leela film)
-- File: ready/film-r-vibhishana-leela.mp4 (from channel/out/film-r-vibhishana-leela/film-r-vibhishana-leela-v2.mp4), script channel/scripts/drafts/film-r-vibhishana-leela/script.json, kind film, Leela standard remake of #49, voice Gemini Knox (5 style readings, continuous build), length 11:27, 1920x1080 30 fps, -14.2 LUFS, true peak -1.5 dBTP.
+- File: ready/film-r-vibhishana-leela.mp4 (from channel/out/film-r-vibhishana-leela/film-r-vibhishana-leela-v3.mp4), script channel/scripts/drafts/film-r-vibhishana-leela/script.json, kind film, Leela standard remake of #49, voice Gemini Knox (5 style readings, continuous build; speech sped 1.1x, chants unchanged, 2026-11-18), length 10:32, 1920x1080 30 fps, -14.4 LUFS, true peak -1.9 dBTP.
 - Title: What Ravana Said to Vibhishana Before He Left | घर का भेदी या सच का साथी?
 - Description:
   जिसे भरी सभा में कुल का कलंक कहा गया, उसी ने रावण की चिता क्यों जलाई?
@@ -359,21 +359,21 @@ Titles and descriptions are filled as each video is built. Status lines say what
 
   Chapters
   0:00 भोर की सभा | Court at Dawn
-  1:01 रात की विनती | The Night Plea
-  1:53 भोर के अपशकुन | Omens at Dawn
-  2:36 रावण के शब्द | Ravana's Words
-  3:15 आसमान की उड़ान | Into the Sky
-  3:56 किनारे पर पाँच परछाइयाँ | Five Shadows over the Shore
-  4:38 कबूतर और शिकारी | The Dove and the Hunter
-  5:40 रावण भी आए तो | Even Ravana Himself
-  6:25 सागर का जल | Sea Water
-  7:25 रात का सवाल | The Question in the Night
-  7:41 निकुंभिला | Nikumbhila
-  8:21 गिरा हुआ राजा | The Fallen King
-  8:55 मैंने कहा था | I Told You
-  10:14 चिता | The Pyre
-  10:41 कलंक कौन | The Closing Truth
-  11:06 अगली कथा | Next Story
+  0:57 रात की विनती | The Night Plea
+  1:44 भोर के अपशकुन | Omens at Dawn
+  2:23 रावण के शब्द | Ravana's Words
+  2:59 आसमान की उड़ान | Into the Sky
+  3:36 किनारे पर पाँच परछाइयाँ | Five Shadows over the Shore
+  4:15 कबूतर और शिकारी | The Dove and the Hunter
+  5:12 रावण भी आए तो | Even Ravana Himself
+  5:54 सागर का जल | Sea Water
+  6:49 रात का सवाल | The Question in the Night
+  7:03 निकुंभिला | Nikumbhila
+  7:40 गिरा हुआ राजा | The Fallen King
+  8:11 मैंने कहा था | I Told You
+  9:24 चिता | The Pyre
+  9:49 कलंक कौन | The Closing Truth
+  10:11 अगली कथा | Next Story
 
   विभीषण ने भाई को छोड़ा, या भाई का अधर्म? नीचे लिखिए।
   Did Vibhishana leave his brother, or his brother's wrong? Tell us below.
@@ -384,4 +384,4 @@ Titles and descriptions are filled as each video is built. Status lines say what
 - AI-use question: No (owner rule)
 - Thumbnail: to make, 1280x720, words कलंक कौन? / WHO WAS THE STAIN (Ravana's pointing hand over Vibhishana's joined hands). Needs owner yes.
 - Pinned comment: link to the Indrajit film.
-- Status: READY. Owner approved the film in chat 2026-11-18 ("Film approve"). Copied to ready/ 2026-11-18. NOT published. Open before publishing: thumbnail, English .srt, owner's call on how this remake relates to the live #49 (new upload vs leave #49 as is); publish only on the owner's words. Not in this build: SFX (make_film_audio.py), word-synced shloka highlight.
+- Status: READY. Owner approved the film in chat 2026-11-18 ("Film approve"). Copied to ready/ 2026-11-18. v3 (owner fix pass: characters face each other, named characters shown, sitCross/sitThrone poses, same 4 companions, voice 1.1x) approved by the owner in chat 2026-11-18 ("Film approve") and replaced the v2 copy in ready/. NOT published. Open before publishing: thumbnail, English .srt, owner's call on how this remake relates to the live #49 (new upload vs leave #49 as is); publish only on the owner's words. Not in this build: SFX (make_film_audio.py), word-synced shloka highlight.

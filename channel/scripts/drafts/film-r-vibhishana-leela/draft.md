@@ -270,3 +270,4 @@ Read on the web this run (valmikiramayan.net-style translations via ramayana-dfo
 ## 10. Approvals
 - 2026-11-18: owner approved the script ("Haan, approve") and Knox voice v1 ("Voice theek hai"), 670.9 s, studio/public/film-r-vibhishana-leela/voice.wav (raw readings backed up in film-r-vibhishana-leela-raw-backup/). Do not regenerate this voice without asking.
 - Film v2 approved by the owner in chat 2026-11-18: "Film approve" (after the shadow fix: dread shots show the full puppet dimmed). File: out/film-r-vibhishana-leela/film-r-vibhishana-leela-v2.mp4, copied to ready/film-r-vibhishana-leela.mp4; metadata entry #50 in metadata/week08.md. Not published.
+- Film v3 approved by the owner in chat 2026-11-18: "Film approve" (fix pass: facing, named = shown, sitCross/sitThrone, same 4 companions, speech 1.1x). File out/film-r-vibhishana-leela/film-r-vibhishana-leela-v3.mp4 (10:32, -14.4 LUFS) replaced the v2 copy in ready/. Not published.
