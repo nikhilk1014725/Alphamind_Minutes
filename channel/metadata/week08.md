@@ -379,9 +379,9 @@ Titles and descriptions are filled as each video is built. Status lines say what
   Did Vibhishana leave his brother, or his brother's wrong? Tell us below.
 - Hashtags (YouTube): #Ramayan #IndianMythology #Hindi #Vibhishana
 - Hashtags (Facebook): #ramayan #vibhishana #hindi
-- Captions: to make (tools/make_srt.py from the v2 timeline) before publishing.
+- Captions: subs/film-r-vibhishana-leela.en.srt (179 cues, tools/make_srt.py from the v3 timeline, 2026-11-18)
 - Audience: No, it's not Made for Kids
 - AI-use question: No (owner rule)
-- Thumbnail: to make, 1280x720, words कलंक कौन? / WHO WAS THE STAIN (Ravana's pointing hand over Vibhishana's joined hands). Needs owner yes.
+- Thumbnail: thumbs/film-r-vibhishana-leela.png 1280x720 (variant B: split frame, Ravana's angry face vs Vibhishana's calm face, name plates रावण / विभीषण, text कलंक कौन?; composition VibLeelaThumbB in src/leela/VibLeelaThumb.tsx; owner picked B in chat 2026-11-18: "B lo")
 - Pinned comment: link to the Indrajit film.
-- Status: READY. Owner approved the film in chat 2026-11-18 ("Film approve"). Copied to ready/ 2026-11-18. v3 (owner fix pass: characters face each other, named characters shown, sitCross/sitThrone poses, same 4 companions, voice 1.1x) approved by the owner in chat 2026-11-18 ("Film approve") and replaced the v2 copy in ready/. NOT published. Open before publishing: thumbnail, English .srt, owner's call on how this remake relates to the live #49 (new upload vs leave #49 as is); publish only on the owner's words. Not in this build: SFX (make_film_audio.py), word-synced shloka highlight.
+- Status: READY. Owner approved the film in chat 2026-11-18 ("Film approve"). Copied to ready/ 2026-11-18. v3 (owner fix pass: characters face each other, named characters shown, sitCross/sitThrone poses, same 4 companions, voice 1.1x) approved by the owner in chat 2026-11-18 ("Film approve") and replaced the v2 copy in ready/. NOT published. Open before publishing: owner's call on how this remake relates to the live #49 (new upload vs leave #49 as is); publish only on the owner's words. Not in this build: SFX (make_film_audio.py), word-synced shloka highlight.

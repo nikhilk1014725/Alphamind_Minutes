@@ -39,6 +39,7 @@ import {LeelaCastRegress} from './leela/CastRegress';
 import {LeelaVibPoses, LeelaVibCrowd, LeelaVibCreature} from './leela/VibCastSheets';
 import {PoseLungeMace} from './leela/PoseLungeMace';
 import {PhysicsSampleVib, PHYS_SAMPLE_FRAMES} from './leela/PhysicsSampleVib';
+import {VibLeelaThumbA, VibLeelaThumbB} from './leela/VibLeelaThumb';
 import {PhysicsSampleRama, PHYS_RAMA_FRAMES} from './leela/PhysicsSampleRama';
 import {VibhishanaFilm, VIB_FRAMES} from './leela/films/VibhishanaFilm';
 
@@ -58,6 +59,8 @@ export const RemotionRoot: React.FC = () => (
   <Composition id="LeelaCastRegress" component={LeelaCastRegress} width={1920} height={1080} fps={FPS} durationInFrames={120} />
   <Composition id="PoseLungeMace" component={PoseLungeMace} width={1920} height={1080} fps={FPS} durationInFrames={1} defaultProps={{debug: false}} />
   <Composition id="PhysicsSampleVib" component={PhysicsSampleVib} width={1920} height={1080} fps={FPS} durationInFrames={PHYS_SAMPLE_FRAMES} />
+  <Composition id="VibLeelaThumbA" component={VibLeelaThumbA} width={1280} height={720} fps={FPS} durationInFrames={1} />
+  <Composition id="VibLeelaThumbB" component={VibLeelaThumbB} width={1280} height={720} fps={FPS} durationInFrames={1} />
   <Composition id="PhysicsSampleRama" component={PhysicsSampleRama} width={1920} height={1080} fps={FPS} durationInFrames={PHYS_RAMA_FRAMES} defaultProps={{debug: false}} />
   <Composition id="PoseLungeMaceDebug" component={PoseLungeMace} width={1920} height={1080} fps={FPS} durationInFrames={1} defaultProps={{debug: true}} />
   <Composition id="LeelaProp" component={LeelaProp} width={1920} height={1080} fps={FPS} durationInFrames={150} defaultProps={{name: 'handsThread'}} />
