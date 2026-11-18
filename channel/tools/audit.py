@@ -550,6 +550,13 @@ def audit(sid):
             add("blocker", "length", "script", f"Length {dur:.1f}s is not under {MAX_SECONDS:.0f}s. Motivation and small videos must be under 50s. Cut a line.")
         if dur < MIN_SECONDS:
             add("warn", "length", "script", f"Length {dur:.1f}s is under {MIN_SECONDS:.0f}s. Thin for a Short.")
+    # Shloka rule (owner, 2026-11-18, PRINCIPLES 45): every film and Short speaks a shloka from the text it tells. Teasers are exempt.
+    if kind in NEW_KINDS and not str(sid).startswith("teaser"):
+        sl = [l for l in script.get("lines", []) if l.get("chant")]
+        if not sl:
+            add("blocker", "no-shloka", "script", "No shloka line (\"chant\": true). Every film and Short must speak a verse from the text this story comes from, with its source in \"cap\" (e.g. Valmiki Ramayana 6.18.33).")
+        elif not all((l.get("cap") or "").strip() for l in sl):
+            add("blocker", "no-shloka", "script", "A shloka line has no source in \"cap\". Name the text, book and verse.")
     if abs(dur - tl["duration"]) > 1.0:
         add("blocker", "sync", "render", f"Video is {dur:.1f}s but timeline says {tl['duration']:.1f}s. Render is stale.")
     title_name = re.sub(r"( v\d+)?\.mp4$", ".mp4", re.sub(r"^\d+ - ", "", pathlib.Path(video).name))

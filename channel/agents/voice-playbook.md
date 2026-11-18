@@ -95,7 +95,7 @@ Also check by ear: every tag change, the first 30 s, and every peak → soft dro
 ## 6. Every film's order: hook → last time → story → next time → voiced outro (owner, 2026-11-18; intro dropped by the owner)
 | Part | Length | What is said | Tag |
 |---|---|---|---|
-| Hook (`"part": "hook"`) | 5-10 s | chant (if any) + the shocking claim + one question | `~chant`, `~dramatic` |
+| Hook (`"part": "hook"`) | 5-15 s | **shloka (required, PRINCIPLES 45)** + the shocking claim + one question | `~chant`, `~dramatic` |
 | Last time (`"part": "prev"`) | 1-2 sentences, ≤ 12 s | "पिछली कथा में हमने देखा…" + one line that links it to today's story | calm (warm, like reminding a friend) |
 | Story | 8-12 min | chapters as in sections 2-3 | as above |
 | Next time (`"part": "next"`) | 2 sentences, ≤ 12 s | "अगली कथा में…" + the next story's hook as a question | first sentence `~dramatic`, last `~soft` |
@@ -103,4 +103,5 @@ Also check by ear: every tag change, the first 30 s, and every peak → soft dro
 
 - The "last time" line names the previous video in our channel order (`ideas/epic-stories.md`); the very first video of a series says "आज से शुरू होती है…" instead.
 - The "next time" line must promise something the next video really opens with (same as its hook).
+- **Shloka is required in every film and every Short** (only teasers may skip it): a verse from the source text, `"chant": true`, source in `"cap"`.
 - Shorts: no "last time" line. The last story line points to the full film, then the 4.5 s `LeelaShortOutro` with the shared Knox line 03 "लाइक, शेयर और सब्सक्राइब कीजिए, पूरी कथा चैनल पर है".
