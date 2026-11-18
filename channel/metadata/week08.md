@@ -277,6 +277,7 @@ Titles and descriptions are filled as each video is built. Status lines say what
 - AI-use question: No (owner rule)
 - Posted by: publisher on YouTube, Instagram, Facebook, one per slot over 1 to 3 days after the film, ONLY after the owner's yes (PRINCIPLES 24).
 - Status: scheduled 2026-11-15 (owner's chat request): YouTube Public 18 Nov 2026 19:00 IST, Facebook Page reel 18 Nov 2026 19:00 IST. Instagram NOT scheduled (web composer has no scheduling; owner decision pending). File in ready/. Not yet moved to uploaded/.
+- Instagram: FAILED 2026-11-18 19:00 IST (scheduled task ig-post-indrajit-short2): Claude in Chrome extension not connected (Edge open, 0 browsers linked after 3 tries). Nothing uploaded, bigfile server never started. Reel still to post.
 
 
 ## 48 — What Did Lakshman Put on the Arrow? (Short 3)
@@ -343,3 +344,44 @@ Titles and descriptions are filled as each video is built. Status lines say what
 - AI-use question: No (owner rule)
 - Thumbnail: thumbs/film-r-vibhishana.png 1280x720 (composition VibThumb, src/soft/vibthumb-index.tsx; text: पाँच बार, एक बात; owner said yes 2026-11-16)
 - Status: PUBLISHED 2026-11-17 (owner asked in chat: "es long video ko b upload kr do abi youtube aur facebook pr"). YouTube: Public, https://youtu.be/8LCWQSZSguA (thumbnail thumbs/film-r-vibhishana.png, 19 tags, language Hindi, Not Made for Kids, AI question No, English subtitles published from subs/film-r-vibhishana-g4.en.srt; Studio checks: no issues found). Facebook Page: posted Public as a video/reel (caption = title + hook + summary + question + #ramayan #vibhishana #hindi; English captions .srt attached; custom cover = thumbnail; AI label off); Posting spinner seen, no draft left; Facebook confirmed "Your reel has been published" and Content Library shows it Published 2026-11-17; link https://www.facebook.com/reel/2209071093819503/. File moved ready/ -> uploaded/ 2026-11-17. Earlier notes: in ready/ 2026-11-16 (owner asked in chat: "tab taak nahi rukna jab tak video ready mai nahi chali jaati"). NOT published. Title and thumbnail approved by the owner 2026-11-16. Open before publishing: the opening chant is Knox TTS (PRINCIPLES rule 29 asks for a real chanter; owner said to keep the mantra at the start); music + sfx mixed 2026-11-16 (owner: "Music mix pehle"); owner has not watched the full film. Fix pass 2026-11-17 (owner asked): 4 dark veils lightened (v13b, v22a, v22b, v107b), v22a smoke grey, ten-heads prop warm-lit, duplicate line ids renamed (03.08b, 04.08b, 09.01b) so first copies get their sfx, music fully dips at short mutes, Vibhishana namaste pose in 11 shots; 13 parts re-rendered and spliced, mix rebuilt (-16.1 LUFS); same length 11:54. Motion pass 2026-11-17 (owner asked "Haan, hilaao"): v2 cast now breathes, head sways, mouth opens on talk windows, pose changes play, deep leans become a bow; full film re-rendered.
+
+## 50 — What Ravana Said to Vibhishana Before He Left (Vibhishana Leela film)
+- File: ready/film-r-vibhishana-leela.mp4 (from channel/out/film-r-vibhishana-leela/film-r-vibhishana-leela-v2.mp4), script channel/scripts/drafts/film-r-vibhishana-leela/script.json, kind film, Leela standard remake of #49, voice Gemini Knox (5 style readings, continuous build), length 11:27, 1920x1080 30 fps, -14.2 LUFS, true peak -1.5 dBTP.
+- Title: What Ravana Said to Vibhishana Before He Left | घर का भेदी या सच का साथी?
+- Description:
+  जिसे भरी सभा में कुल का कलंक कहा गया, उसी ने रावण की चिता क्यों जलाई?
+  Called a stain on his house in open court, why did Vibhishana light Ravana's pyre?
+
+  लंका में तीन चेतावनियाँ, वो शब्द जिनसे रावण ने जवाब दिया, समुद्र किनारे पाँच परछाइयाँ, एक कबूतर की कथा, और वो वचन जो राम ने एक अजनबी को दिया। लीला कठपुतली रंगमंच के रूप में, AlphaMind Minutes की प्रस्तुति। हिंदी कथा, अंग्रेज़ी सबटाइटल।
+  Three warnings in Lanka, the words Ravana answered with, five shadows over the sea shore, a dove's story, and the vow Rama gave to a stranger. Told as Leela puppet theatre by AlphaMind Minutes. Hindi narration, English subtitles.
+
+  Source: Valmiki Ramayana, Yuddha Kanda (sargas 9, 10, 16, 17, 18, 19, 84, 109). Verses chanted: 6.18.33 (Rama's vow), 6.18.34 (bring him, even if it is Ravana), 6.109.25 (enmity ends with death). Numbering follows valmikiramayan.net; other editions shift by one. Script, narration and pictures are our own.
+
+  Chapters
+  0:00 भोर की सभा | Court at Dawn
+  1:01 रात की विनती | The Night Plea
+  1:53 भोर के अपशकुन | Omens at Dawn
+  2:36 रावण के शब्द | Ravana's Words
+  3:15 आसमान की उड़ान | Into the Sky
+  3:56 किनारे पर पाँच परछाइयाँ | Five Shadows over the Shore
+  4:38 कबूतर और शिकारी | The Dove and the Hunter
+  5:40 रावण भी आए तो | Even Ravana Himself
+  6:25 सागर का जल | Sea Water
+  7:25 रात का सवाल | The Question in the Night
+  7:41 निकुंभिला | Nikumbhila
+  8:21 गिरा हुआ राजा | The Fallen King
+  8:55 मैंने कहा था | I Told You
+  10:14 चिता | The Pyre
+  10:41 कलंक कौन | The Closing Truth
+  11:06 अगली कथा | Next Story
+
+  विभीषण ने भाई को छोड़ा, या भाई का अधर्म? नीचे लिखिए।
+  Did Vibhishana leave his brother, or his brother's wrong? Tell us below.
+- Hashtags (YouTube): #Ramayan #IndianMythology #Hindi #Vibhishana
+- Hashtags (Facebook): #ramayan #vibhishana #hindi
+- Captions: to make (tools/make_srt.py from the v2 timeline) before publishing.
+- Audience: No, it's not Made for Kids
+- AI-use question: No (owner rule)
+- Thumbnail: to make, 1280x720, words कलंक कौन? / WHO WAS THE STAIN (Ravana's pointing hand over Vibhishana's joined hands). Needs owner yes.
+- Pinned comment: link to the Indrajit film.
+- Status: READY. Owner approved the film in chat 2026-11-18 ("Film approve"). Copied to ready/ 2026-11-18. NOT published. Open before publishing: thumbnail, English .srt, owner's call on how this remake relates to the live #49 (new upload vs leave #49 as is); publish only on the owner's words. Not in this build: SFX (make_film_audio.py), word-synced shloka highlight.
