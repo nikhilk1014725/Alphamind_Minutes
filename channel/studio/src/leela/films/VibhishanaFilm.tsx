@@ -506,7 +506,12 @@ export const VibhishanaFilm: React.FC = () => (
       <Defs />
       <defs>
         <filter id="vf-sil" x="-20%" y="-20%" width="140%" height="140%">
-          <feColorMatrix type="matrix" values="0 0 0 0 0.12  0 0 0 0 0.07  0 0 0 0 0.05  0 0 0 1 0" />
+          {/* owner 2026-11-18: no flat shadows; dread shots keep the full puppet, only dimmed and cooled */}
+          <feComponentTransfer>
+            <feFuncR type="linear" slope="0.72" intercept="0.01" />
+            <feFuncG type="linear" slope="0.7" intercept="0.01" />
+            <feFuncB type="linear" slope="0.78" intercept="0.02" />
+          </feComponentTransfer>
         </filter>
       </defs>
     </svg>
