@@ -25,6 +25,14 @@ import {SitaTest} from './soft/cast/SitaTest';
 import {VibStill} from './stage/VibStill';
 import {VibSheet} from './stage/VibSheet';
 
+import {LeelaCastSheet} from './leela/CastSheet';
+import {LeelaTeaser} from './leela/Teaser';
+import {LeelaCreatureSheet} from './leela/Creatures';
+import {LeelaCastSheets} from './leela/CastSheets';
+import {LeelaThemeSheet} from './leela/ThemeSheet';
+import {LeelaTeaserV2} from './leela/TeaserV2';
+import {LeelaIntro, LeelaOutro, LeelaShortOutro} from './leela/Bookends';
+
 export const FPS = 30;
 
 // Which Short to render: set SHORT_ID env var, e.g. SHORT_ID=06-sat-money.
@@ -32,6 +40,15 @@ const SHORT_ID = process.env.REMOTION_SHORT_ID ?? '06-sat-money';
 
 export const RemotionRoot: React.FC = () => (
   <>
+  <Composition id="LeelaCast" component={LeelaCastSheet} width={1920} height={1080} fps={FPS} durationInFrames={60} />
+  <Composition id="LeelaCreatures" component={LeelaCreatureSheet} width={1920} height={1080} fps={FPS} durationInFrames={60} defaultProps={{sheet: 1}} />
+  <Composition id="LeelaCastSheets" component={LeelaCastSheets} width={1920} height={1080} fps={FPS} durationInFrames={60} defaultProps={{sheet: 1}} />
+  <Composition id="LeelaThemes" component={LeelaThemeSheet} width={1920} height={1080} fps={FPS} durationInFrames={60} />
+  <Composition id="LeelaIntro" component={LeelaIntro} width={1920} height={1080} fps={FPS} durationInFrames={120} defaultProps={{theme: 'talk' as const, audio: true}} />
+  <Composition id="LeelaOutro" component={LeelaOutro} width={1920} height={1080} fps={FPS} durationInFrames={300} defaultProps={{theme: 'talk' as const, nextEn: "Ravana's Last Lesson", nextHi: 'रावण की आख़िरी सीख', audio: true}} />
+  <Composition id="LeelaShortOutro" component={LeelaShortOutro} width={1080} height={1920} fps={FPS} durationInFrames={90} defaultProps={{audio: true}} />
+  <Composition id="LeelaTeaserV2" component={LeelaTeaserV2} width={1920} height={1080} fps={FPS} durationInFrames={1068} />
+  <Composition id="LeelaTeaser" component={LeelaTeaser} width={1920} height={1080} fps={FPS} durationInFrames={1068} />
   <Composition
     id="Short"
     component={Short}

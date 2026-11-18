@@ -1,0 +1,82 @@
+// Leela cast v2 (2026-11-18): every character from channel/characters/REGISTRY.md rebuilt on the Leela rig.
+import type {Char, PoseName, Mood} from './Figure';
+
+const BLUE = {skin: '#3f8fbf', skinD: '#2a6690'};
+const DEEPBLUE = {skin: '#3a6fb0', skinD: '#27508a'};
+const WHEAT = {skin: '#eab67c', skinD: '#c48a52'};
+const FAIR = {skin: '#f0c28e', skinD: '#c9935e'};
+const DUSK = {skin: '#c98a58', skinD: '#9c653a'};
+const BRONZE = {skin: '#9a5a32', skinD: '#6e3d1f'};
+const RAKSHASA = {skin: '#b8452f', skinD: '#86301f'};
+const HAIR = '#1d1410', WHITE = '#efe9dc', GREY = '#9a948a';
+
+export type Entry = {c: Char; p: PoseName; mood?: Mood};
+
+const ch = (c: Partial<Char> & {id: string; name: string}): Char => ({
+  body: 'male', ...WHEAT, lower: 'dhoti', lc: '#f0b93a', lcD: '#c98b1f', trim: '#c2372b', face: 'hero', hair: 'long', hc: HAIR, crown: 'none', tilak: 'line', ...c,
+} as Char);
+
+export const CAST: Record<string, Entry> = {
+  // ---- Ramayana: Ayodhya
+  rama: {p: 'bless', c: ch({id: 'rama', name: 'Rama', ...BLUE, lc: '#f0b93a', lcD: '#c98b1f', trim: '#c2372b', crown: 'rama', tilak: 'u', itemL: 'bow', shawl: '#d0452f', garland: '#f08aa6'})},
+  ramaKing: {p: 'proud', mood: 'smile', c: ch({id: 'ramaKing', name: 'Rama (king)', ...BLUE, lc: '#f5c542', lcD: '#cf9a22', trim: '#8a2a5a', crown: 'king', tilak: 'u', itemR: 'bow', shawl: '#8a2a5a', gem: '#2f8a5a', garland: '#f6f0e0'})},
+  lakshmana: {p: 'bow', c: ch({id: 'lakshmana', name: 'Lakshmana', ...WHEAT, lc: '#e0762a', lcD: '#b0541a', trim: '#2f8a5a', crown: 'cone', itemR: 'bow', shawl: '#2f8a5a'})},
+  sita: {p: 'fold', mood: 'calm', c: ch({id: 'sita', name: 'Sita', body: 'female', ...FAIR, lower: 'saree', lc: '#e98a2a', lcD: '#bf6a1a', trim: '#8a1f2a', upper: 'blouse', uc: '#8a1f2a', face: 'female', hair: 'braid', crown: 'queen', tilak: 'none', gem: '#2f8a5a'})},
+  bharata: {p: 'hold', mood: 'sad', c: ch({id: 'bharata', name: 'Bharata', ...DEEPBLUE, lower: 'valkala', lc: '#c98a3a', lcD: '#9c6420', trim: '#9c6420', hair: 'bun', tilak: 'u', itemR: 'paduka', shawl: '#c9a46a'})},
+  shatrughna: {p: 'stand', c: ch({id: 'shatrughna', name: 'Shatrughna', ...FAIR, lc: '#3a8a8a', lcD: '#276464', trim: '#e0a02a', crown: 'cone', itemR: 'spear'})},
+  dasharatha: {p: 'sit', mood: 'smile', c: ch({id: 'dasharatha', name: 'Dasharatha', body: 'old', ...DUSK, lc: '#f5c542', lcD: '#cf9a22', trim: '#8a1f2a', hc: WHITE, beard: 'short', moustache: true, crown: 'king', gem: '#2f8a5a', shawl: '#8a1f2a'})},
+  kausalya: {p: 'cradle', mood: 'smile', c: ch({id: 'kausalya', name: 'Kausalya', body: 'female', ...FAIR, lower: 'saree', lc: '#f6efe0', lcD: '#d9cdb0', trim: '#c2372b', upper: 'blouse', uc: '#c2372b', face: 'female', hair: 'braid', crown: 'queen', tilak: 'none', itemR: 'baby'})},
+  kaikeyi: {p: 'proud', mood: 'angry', c: ch({id: 'kaikeyi', name: 'Kaikeyi', body: 'female', ...WHEAT, lower: 'saree', lc: '#2f7a4a', lcD: '#1f5a34', trim: '#e0a02a', upper: 'blouse', uc: '#a8243a', face: 'female', hair: 'braid', crown: 'queen', tilak: 'none', gem: '#a8243a'})},
+  babyRama: {p: 'bow', mood: 'smile', c: ch({id: 'babyRama', name: 'Young Rama', body: 'child', ...BLUE, face: 'child', lc: '#f0b93a', lcD: '#c98b1f', hair: 'bun', tilak: 'dot', itemR: 'bow'})},
+  babyLakshmana: {p: 'stand', mood: 'smile', c: ch({id: 'babyLakshmana', name: 'Young Lakshmana', body: 'child', ...FAIR, face: 'child', lc: '#c2372b', lcD: '#962620', hair: 'bun', tilak: 'dot', itemR: 'bow'})},
+  babyBharata: {p: 'fold', mood: 'smile', c: ch({id: 'babyBharata', name: 'Young Bharata', body: 'child', ...BLUE, face: 'child', lc: '#2f8a5a', lcD: '#1f6a42', hair: 'bun', tilak: 'dot'})},
+  babyShatrughna: {p: 'point', mood: 'wonder', c: ch({id: 'babyShatrughna', name: 'Young Shatrughna', body: 'child', ...FAIR, face: 'child', lc: '#e0762a', lcD: '#b0541a', hair: 'bun', tilak: 'dot'})},
+  // ---- sages
+  vasishtha: {p: 'bless', mood: 'calm', c: ch({id: 'vasishtha', name: 'Vasishtha', body: 'old', ...DUSK, lower: 'robe', lc: '#f2c58a', lcD: '#d09a5a', trim: '#c2372b', hair: 'jata', hc: WHITE, beard: 'long', tilak: 'tripundra', itemL: 'staff', shawl: '#e8a456'})},
+  vishvamitra: {p: 'point', mood: 'angry', c: ch({id: 'vishvamitra', name: 'Vishvamitra', body: 'lean', ...DUSK, lower: 'robe', lc: '#d8641e', lcD: '#a8480e', trim: '#8a1f2a', hair: 'jata', hc: GREY, beard: 'short', tilak: 'tripundra', itemL: 'mala', shawl: '#c8501a'})},
+  narada: {p: 'veena', mood: 'smile', c: ch({id: 'narada', name: 'Narada', ...FAIR, lower: 'robe', lc: '#f6f0e0', lcD: '#d9cdb0', trim: '#e0a02a', hair: 'shikha', tilak: 'u', itemR: 'veena', garland: '#f08aa6'})},
+  lomasha: {p: 'hold', mood: 'calm', c: ch({id: 'lomasha', name: 'Lomasha', body: 'old', ...DUSK, lower: 'valkala', lc: '#a07a4a', lcD: '#7a5a30', trim: '#7a5a30', hair: 'open', hc: WHITE, beard: 'long', hairy: true, tilak: 'tripundra', itemR: 'staff'})},
+  drona: {p: 'bow', mood: 'calm', c: ch({id: 'drona', name: 'Dronacharya', body: 'old', ...DUSK, lc: '#f6efe0', lcD: '#d9cdb0', trim: '#c2372b', hair: 'bun', hc: GREY, beard: 'long', tilak: 'tripundra', itemR: 'bow', shawl: '#e8a456'})},
+  // ---- Lanka
+  ravana: {p: 'proud', mood: 'angry', c: ch({id: 'ravana', name: 'Ravana', ...RAKSHASA, lc: '#3f7f4f', lcD: '#2b5c38', trim: '#f2c14e', face: 'demon', crown: 'ravana', heads: 10, headSpread: 36, gem: '#3fb37a', itemR: 'sword', shawl: '#6a2a5a', upper: 'kavach', uc: '#d9a53a'})},
+  mandodari: {p: 'fold', mood: 'sad', c: ch({id: 'mandodari', name: 'Mandodari', body: 'female', ...DUSK, lower: 'saree', lc: '#6a2a7a', lcD: '#4a1a5a', trim: '#e0a02a', upper: 'blouse', uc: '#e0a02a', face: 'female', hair: 'braid', crown: 'queen', tilak: 'none', gem: '#3fb37a'})},
+  vibhishana: {p: 'fold', mood: 'calm', c: ch({id: 'vibhishana', name: 'Vibhishana', ...DUSK, lc: '#f6efe0', lcD: '#d9cdb0', trim: '#2f8a5a', crown: 'king', gem: '#2f8a5a', moustache: true, tilak: 'u', shawl: '#2f8a5a'})},
+  indrajit: {p: 'bow', mood: 'angry', c: ch({id: 'indrajit', name: 'Indrajit', ...RAKSHASA, lc: '#2b2b4a', lcD: '#1a1a30', trim: '#e0a02a', face: 'demon', crown: 'ravana', itemR: 'bow', upper: 'kavach', uc: '#b9832a', gem: '#5a8ad0'})},
+  kumbhakarna: {p: 'angry', mood: 'angry', c: ch({id: 'kumbhakarna', name: 'Kumbhakarna', body: 'stout', ...BRONZE, lc: '#a8243a', lcD: '#7a1a2a', trim: '#e0a02a', face: 'demon', crown: 'band', hair: 'open', itemR: 'gada', size: 1.25})},
+  surpanakha: {p: 'point', mood: 'angry', c: ch({id: 'surpanakha', name: 'Surpanakha', body: 'female', ...RAKSHASA, lower: 'saree', lc: '#3a2a5a', lcD: '#241a3a', trim: '#c2372b', upper: 'blouse', uc: '#c2372b', face: 'female', hair: 'open', crown: 'band', tilak: 'none'})},
+  // ---- vanaras and allies
+  hanuman: {p: 'hold', mood: 'smile', c: ch({id: 'hanuman', name: 'Hanuman', skin: '#e2843a', skinD: '#b8622a', muzzle: '#f6d9a8', face: 'monkey', hc: '#c8641e', lc: '#c2372b', lcD: '#962620', trim: '#f2c14e', crown: 'vanara', tail: true, itemR: 'gada', tilak: 'line', garland: '#f6c34a'})},
+  sugriva: {p: 'proud', c: ch({id: 'sugriva', name: 'Sugriva', skin: '#c99a4a', skinD: '#9c7430', muzzle: '#f2dcae', face: 'monkey', hc: '#a8782a', lc: '#2f7a4a', lcD: '#1f5a34', trim: '#e0a02a', crown: 'king', tail: true, gem: '#2f8a5a', shawl: '#c2372b'})},
+  angada: {p: 'hold', mood: 'smile', c: ch({id: 'angada', name: 'Angada', skin: '#d9a050', skinD: '#ae7a32', muzzle: '#f6e2b8', face: 'monkey', hc: '#b8802a', lc: '#3a6aa8', lcD: '#284e80', trim: '#f2c14e', crown: 'vanara', tail: true, itemR: 'gada', gem: '#3a6aa8'})},
+  nala: {p: 'hold', c: ch({id: 'nala', name: 'Nala', skin: '#b8864a', skinD: '#8c6230', muzzle: '#efd6a6', face: 'monkey', hc: '#9c6a2a', lc: '#7a5a30', lcD: '#5a4020', trim: '#e0a02a', crown: 'band', tail: true, itemR: 'stone'})},
+  nila: {p: 'hold', c: ch({id: 'nila', name: 'Nila', body: 'lean', skin: '#8f8a86', skinD: '#6a6662', muzzle: '#e6ddd0', face: 'monkey', hc: '#6a6662', lc: '#3a6a6a', lcD: '#284e4e', trim: '#e0a02a', crown: 'band', tail: true, itemR: 'stone'})},
+  vanara: {p: 'hold', mood: 'smile', c: ch({id: 'vanara', name: 'Vanara soldier', skin: '#a8784a', skinD: '#7c5630', muzzle: '#efd6a6', face: 'monkey', hc: '#8a5a2a', lower: 'loin', lc: '#6a4a2a', lcD: '#4a3218', trim: '#c2372b', tail: true, itemR: 'branch', tilak: 'none'})},
+  jambavan: {p: 'bless', mood: 'calm', c: ch({id: 'jambavan', name: 'Jambavan', body: 'stout', skin: '#4a3a32', skinD: '#2e231e', muzzle: '#b89a7a', face: 'bear', hc: '#2e231e', lc: '#c2372b', lcD: '#962620', trim: '#e0a02a', crown: 'band', itemL: 'staff', garland: '#f6c34a'})},
+  // ---- gods
+  brahma: {p: 'bless', mood: 'calm', c: ch({id: 'brahma', name: 'Brahma', body: 'old', skin: '#f0b45a', skinD: '#c88a34', lc: '#f6efe0', lcD: '#d9cdb0', trim: '#c2372b', hc: WHITE, beard: 'long', crown: 'king', heads: 3, headSpread: 46, arms: 4, extra: ['book', 'kamandalu'], itemL: 'mala', shawl: '#c2372b'})},
+  vishnu: {p: 'bless', mood: 'smile', c: ch({id: 'vishnu', name: 'Vishnu', ...DEEPBLUE, lower: 'pitambar', lc: '#f5c542', lcD: '#cf9a22', trim: '#c2372b', crown: 'king', tilak: 'u', arms: 4, extra: ['conch', 'chakra'], itemL: 'gada', gem: '#2f8a5a', garland: '#f08aa6'})},
+  lakshmi: {p: 'bless', mood: 'smile', c: ch({id: 'lakshmi', name: 'Lakshmi', body: 'female', ...FAIR, lower: 'saree', lc: '#d02a4a', lcD: '#a01a34', trim: '#f2c14e', upper: 'blouse', uc: '#f2c14e', face: 'female', hair: 'braid', crown: 'queen', tilak: 'none', arms: 4, extra: ['lotus', 'lotus'], gem: '#2f8a5a'})},
+  shiva: {p: 'hold', mood: 'calm', c: ch({id: 'shiva', name: 'Shiva', skin: '#7fa9c9', skinD: '#5a83a3', lower: 'tiger', lc: '#e0902a', lcD: '#b06a1a', trim: '#3a1d0e', hair: 'jata', hc: '#3a2a20', crescent: true, snake: true, tilak: 'tripundra', itemR: 'trishul', itemL: 'damaru', garland: '#7a3a1c'})},
+  indra: {p: 'hold', c: ch({id: 'indra', name: 'Indra', ...FAIR, lc: '#f5c542', lcD: '#cf9a22', trim: '#3a6aa8', crown: 'indra', itemR: 'vajra', moustache: true, shawl: '#3a6aa8', gem: '#3a6aa8'})},
+  narasimha: {p: 'angry', mood: 'angry', c: ch({id: 'narasimha', name: 'Narasimha', skin: '#e8a24a', skinD: '#c07a2a', muzzle: '#f6dcae', face: 'lion', hc: '#e8732a', lower: 'pitambar', lc: '#f5c542', lcD: '#cf9a22', trim: '#c2372b', crown: 'king', arms: 4, extra: ['conch', 'chakra'], garland: '#f08aa6'})},
+  durga: {p: 'bless', mood: 'calm', c: ch({id: 'durga', name: 'Durga', body: 'female', ...WHEAT, lower: 'saree', lc: '#c8202e', lcD: '#981620', trim: '#f2c14e', upper: 'blouse', uc: '#f2c14e', face: 'female', hair: 'open', crown: 'queen', tilak: 'dot', arms: 8, extra: ['sword', 'chakra', 'conch', 'trishul', 'lotus', 'bow'], itemL: 'none', gem: '#c8202e'})},
+  hiranyakashipu: {p: 'proud', mood: 'angry', c: ch({id: 'hiranyakashipu', name: 'Hiranyakashipu', ...BRONZE, lc: '#1a1a1a', lcD: '#0e0e0e', trim: '#c2372b', face: 'demon', crown: 'king', gem: '#c2372b', upper: 'kavach', uc: '#8a6a2a', itemR: 'sword'})},
+  // ---- Mahabharata
+  krishna: {p: 'flute', mood: 'smile', c: ch({id: 'krishna', name: 'Krishna', ...DEEPBLUE, lower: 'pitambar', lc: '#f5c542', lcD: '#cf9a22', trim: '#2f8a5a', crown: 'krishna', tilak: 'u', itemR: 'flute', garland: '#f6f0e0', gem: '#2f8a5a'})},
+  arjuna: {p: 'bow', c: ch({id: 'arjuna', name: 'Arjuna', ...DUSK, lc: '#f6efe0', lcD: '#d9cdb0', trim: '#3a6aa8', crown: 'cone', itemR: 'bow', upper: 'kavach', uc: '#c9c3b0', gem: '#3a6aa8'})},
+  karna: {p: 'proud', c: ch({id: 'karna', name: 'Karna', ...WHEAT, lc: '#c2372b', lcD: '#962620', trim: '#f2c14e', crown: 'king', upper: 'kavach', uc: '#f2c14e', gem: '#e8562a', itemR: 'bow'})},
+  bhishma: {p: 'hold', mood: 'calm', c: ch({id: 'bhishma', name: 'Bhishma', body: 'old', ...FAIR, lc: '#f6f3ea', lcD: '#d9d3c3', trim: '#b9832a', hc: WHITE, hair: 'long', beard: 'long', crown: 'band', upper: 'kavach', uc: '#c9c9c9', itemR: 'bow', shawl: '#f6f3ea'})},
+  draupadi: {p: 'stand', mood: 'calm', c: ch({id: 'draupadi', name: 'Draupadi', body: 'female', ...DUSK, lower: 'saree', lc: '#6a2a8a', lcD: '#4a1a6a', trim: '#e0a02a', upper: 'blouse', uc: '#e0a02a', face: 'female', hair: 'open', crown: 'queen', tilak: 'none', gem: '#c2372b'})},
+  duryodhana: {p: 'proud', mood: 'angry', c: ch({id: 'duryodhana', name: 'Duryodhana', body: 'stout', ...DUSK, lc: '#3a2a1a', lcD: '#241a10', trim: '#c2372b', crown: 'king', moustache: true, upper: 'kavach', uc: '#8a6a2a', itemR: 'gada', gem: '#c2372b'})},
+  yudhishthira: {p: 'bless', mood: 'calm', c: ch({id: 'yudhishthira', name: 'Yudhishthira', ...WHEAT, lc: '#f6efe0', lcD: '#d9cdb0', trim: '#e0a02a', crown: 'king', tilak: 'u', beard: 'short', itemL: 'spear', shawl: '#f6f3ea'})},
+};
+
+export const SHEETS: string[][] = [
+  ['rama', 'lakshmana', 'sita', 'bharata', 'shatrughna', 'ramaKing'],
+  ['dasharatha', 'kausalya', 'kaikeyi', 'babyRama', 'babyLakshmana', 'babyBharata', 'babyShatrughna'],
+  ['ravana', 'mandodari', 'vibhishana', 'indrajit', 'kumbhakarna', 'surpanakha'],
+  ['hanuman', 'sugriva', 'angada', 'nala', 'nila', 'vanara', 'jambavan'],
+  ['brahma', 'vishnu', 'lakshmi', 'shiva', 'indra', 'narasimha', 'durga'],
+  ['vasishtha', 'vishvamitra', 'narada', 'lomasha', 'drona', 'hiranyakashipu'],
+  ['krishna', 'arjuna', 'karna', 'bhishma', 'draupadi', 'duryodhana', 'yudhishthira'],
+];

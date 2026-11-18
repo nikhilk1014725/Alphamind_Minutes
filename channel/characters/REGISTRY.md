@@ -81,3 +81,16 @@ Look rule: our own designs, inspired by leather-puppet craft, never a copy of Ma
 | YOUTH (young diner, modern, present day) | soft/cast/V2Cast.tsx : `V2_CAST.youth` (new cfg options `crown: crop`, `upper: kurta`, `lower: trousers`, `wrist`; old presets untouched) | draft (2026-11-16): characters/drafts/youth/youth-sheet.png (stand calm/grave/smile, sit grave); film still out/vib-stills/youth-112.png |
 | Mace (prop) | soft/cast/V2Cast.tsx : `held: 'mace'` | on Hanuman and companion 3 in the sheets |
 | Lanka court set (shot v12a pilot) | soft/cast/LankaCourt.tsx : `LankaCourt` | out/vib-stills/v2-key-lanka-court.png |
+
+## Leela cast v2 (2026-11-18): new puppet-theatre style, Maya Effects as the baseline (owner)
+All rows below: **draft** (owner has not said yes). Code: `studio/src/leela/Figure.tsx` (rig v2, natural stance), presets in `studio/src/leela/Cast.tsx`, sheets via composition `LeelaCastSheets` (`sheet` 1-7). Stills: `channel/characters/drafts/leela/v2/sheet-1.png` ... `sheet-7.png`, mood themes `themes.png`. Style rules: `channel/agents/leela-style-guide.md`.
+| Sheet | Characters (preset ids) |
+|---|---|
+| 1 | rama, lakshmana, sita, bharata, shatrughna, ramaKing |
+| 2 | dasharatha (on throne), kausalya (with baby Rama), kaikeyi, babyRama, babyLakshmana, babyBharata, babyShatrughna |
+| 3 | ravana (ten heads), mandodari, vibhishana, indrajit, kumbhakarna (new), surpanakha (new) |
+| 4 | hanuman, sugriva, angada, nala, nila, vanara soldier, jambavan (bear) |
+| 5 | brahma, vishnu, lakshmi, shiva, indra, narasimha, durga |
+| 6 | vasishtha, vishvamitra, narada, lomasha, drona, hiranyakashipu |
+| 7 | krishna, arjuna, karna, bhishma, draupadi, duryodhana, yudhishthira |
+| creatures | `studio/src/leela/Creatures.tsx`: Garuda (bird form, 2026-11-18), Shesha (7 hoods), Vasuki (new: rise / rope pose), Airavata, Ashva, Kamadhenu, Golden deer, Nandi, Lion, Crow, Jatayu — stills `drafts/leela/creatures-1.png`, `creatures-2.png`, `creatures-4.png` (Garuda, Shesha, Vasuki big) |

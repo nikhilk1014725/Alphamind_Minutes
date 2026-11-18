@@ -1,0 +1,105 @@
+{
+ "id": "teaser-r-ravan-end",
+ "title": "Ravana's Last Lesson | रावण की आख़िरी सीख (style sample)",
+ "topic": "epic",
+ "features": {},
+ "voice_engine": "gemini",
+ "pops": [],
+ "duration": 31.488,
+ "lines": [
+  {
+   "id": "01",
+   "scene": "s2",
+   "say": "लंका का युद्धक्षेत्र।",
+   "cap": "The battlefield of Lanka.",
+   "gv": "en-us-knox~soft",
+   "pause_after": 0.5,
+   "i": 0,
+   "start": 0.35,
+   "end": 2.61,
+   "next": 3.11
+  },
+  {
+   "id": "02",
+   "scene": "s2",
+   "say": "धरती पर रावण पड़ा है, और उसकी साँसें गिनती की बची हैं।",
+   "cap": "Ravana lies on the earth, his breaths almost gone.",
+   "pause_after": 0.3,
+   "i": 1,
+   "start": 3.11,
+   "end": 8.075,
+   "next": 8.375
+  },
+  {
+   "id": "03",
+   "scene": "s3",
+   "say": "तभी श्रीराम ने वो किया, जो किसी ने नहीं सोचा था।",
+   "cap": "Then Rama did what no one expected.",
+   "gv": "en-us-knox~dramatic",
+   "pause_after": 0.3,
+   "i": 2,
+   "start": 8.375,
+   "end": 12.218,
+   "next": 12.518
+  },
+  {
+   "id": "04",
+   "scene": "s3",
+   "say": "लक्ष्मण, जाओ और रावण से वो ज्ञान ले लो, जो आज उसके साथ जा रहा है!",
+   "cap": "\"Lakshmana, go. Take the wisdom that is leaving with him today.\"",
+   "gv": "en-us-knox~character",
+   "pause_after": 0.3,
+   "i": 3,
+   "start": 12.518,
+   "end": 17.157,
+   "next": 17.457
+  },
+  {
+   "id": "05",
+   "scene": "s4",
+   "say": "लक्ष्मण उसके सिरहाने जाकर खड़े हो गए।",
+   "cap": "Lakshmana went and stood at his head.",
+   "pause_after": 0.2,
+   "i": 4,
+   "start": 17.457,
+   "end": 19.884,
+   "next": 20.084
+  },
+  {
+   "id": "06",
+   "scene": "s5",
+   "say": "पर रावण चुप रहा।",
+   "cap": "But Ravana stayed silent.",
+   "gv": "en-us-knox~soft",
+   "pause_after": 0.8,
+   "i": 5,
+   "start": 20.084,
+   "end": 22.089,
+   "next": 22.889
+  },
+  {
+   "id": "07",
+   "scene": "s5",
+   "say": "जिसने सीता को चुराया, उससे राम अपने भाई को क्या सिखाना चाहते थे?",
+   "cap": "What could Rama want his brother to learn from the man who took Sita?",
+   "gv": "en-us-knox~dramatic",
+   "pause_after": 0.6,
+   "i": 6,
+   "start": 22.889,
+   "end": 27.8,
+   "next": 28.4
+  },
+  {
+   "id": "08",
+   "scene": "s6",
+   "say": "पूरी कथा, बहुत जल्द।",
+   "cap": "The full story, very soon.",
+   "gv": "en-us-knox~soft",
+   "pause_after": 0.5,
+   "i": 7,
+   "start": 28.4,
+   "end": 30.588,
+   "next": 31.488
+  }
+ ]
+}
