@@ -1,38 +1,34 @@
-// Vibhishana film, Leela standard (id film-r-vibhishana-leela). Built 2026-11-18 by the editor.
+// Vibhishana film, Leela standard (id film-r-vibhishana-leela).
 // Data: public/film-r-vibhishana-leela/timeline.json (line times, subtitles, shloka) and
-// channel/scripts/drafts/film-r-vibhishana-leela/shots.json (place, type, cast, theme, on-screen text, new assets).
-// Owner decision D1: film opens normally (dark stage, one lamp, verse card). Frame 0 cover is for Shorts only.
-// Placeholders: every <Missing name="..."/> is an asset still being made (other agents). Swap = replace that
-// one <Missing> call with the real component. Full list with line ids: channel/scripts/drafts/film-r-vibhishana-leela/build-notes.md
-// PLACEHOLDERS (35 names, 2026-11-18). Name: line ids where it shows (ranges rounded; exact ids in build-notes.md).
-//   place:chita 14.01-14.07 | place:dovetree 07.01-07.05 | place:nikumbhila 11.01-11.08 | place:ranbhoomi 12.01-13.16, 16.01
-//   place:yajnashala 03.01-03.06 | courtier 01.02-04.11, 12.04, 15.03 | pandit 03.02-03.03 | hunter 07.01-07.05
-//   dove 07.01-07.05 | lankaCitizen 14.05 | ravanaYoung 13.07 | jackal 03.06 | elephantLanka 03.05
-//   kneelPose 08.08, 13.01-13.10 | liePose 12.12-12.15, 13.01, 13.16 | touchPose 09.04, 13.10 | pranamPose 03.08, 08.08
-//   coverMouth 11.12 | handsThread 01.04, 14.04, 15.06 | diyaMacro 05.09, 15.02, 15.06 | hawanKund 03.03
-//   mapTable 04.07 | mapSand 09.11 | lotusDrop 04.08 | dryCloud 04.09 | ladduThali 05.04 | shadowNoose 05.06
-//   eyeArrows 05.07 | crownRock 06.09, 10.02 | crownDust 16.02 | cageNet 07.03 | kalash 09.15
-//   orbGrove 01.12 | orbDove 06.12 | orbPenance 13.07
+// channel/scripts/drafts/film-r-vibhishana-leela/shots.json (hold, place, type, cast, theme, on-screen text, assets).
+// Owner D1: film opens normally (dark stage, one lamp). Frame 0 cover is for Shorts only.
+// v1 (2026-11-18): all assets wired in, 0 placeholders. Scene segments dissolve 1 s when place, theme or picture kind changes.
 import React from 'react';
 import {AbsoluteFill, Audio, Sequence, interpolate, staticFile, useCurrentFrame} from 'remotion';
-import {Figure, INK, GOLD} from '../Figure';
+import {Figure, GOLD} from '../Figure';
 import type {Mood, PoseName} from '../Figure';
-import {CAST} from '../Cast';
-import {Defs, Fire, Lanka, Dust, Sub, Orb} from '../Set';
-import {LankaSabha, ShoreCamp, SeaDusk, RamaCouncil} from '../Places';
+import {CAST, crowdCitizen} from '../Cast';
+import type {Entry as CastEntry} from '../Cast';
+import {Defs, Fire, Dust, Sub, Orb, Lanka} from '../Set';
+import {
+  LankaSabha, ShoreCamp, SeaDusk, RamaCouncil, Yajnashala, DoveTree, Nikumbhila, Ranbhoomi, Chita,
+  YAJNA_SEATS, DOVE_BRANCH, DOVE_HUNTER, NIKU_SEAT, RANA_FALLEN, RANA_VIBHISHANA, RANA_RAMA, CHITA_VIBHISHANA, CHITA_MOURNERS,
+} from '../Places';
+import type {PlaceProps} from '../Places';
 import {ThemeBackdrop, ThemeId} from '../Theme';
-import {Ashva, Crow} from '../Creatures';
+import {Ashva, Crow, Dove, Jackal, ElephantLanka} from '../Creatures';
+import {HandsThread, DiyaMacro, HawanKund, MapTable, MapSand, LotusDrop, DryCloud, LadduThali, ShadowNoose, EyeArrows, CrownRock, CrownDust, CageNet, Kalash} from '../Props';
 import {LeelaOutro, OUTRO_FILM_SEC} from '../Bookends';
 import timeline from '../../../public/film-r-vibhishana-leela/timeline.json';
 import shotsFile from '../../../../scripts/drafts/film-r-vibhishana-leela/shots.json';
 
 const FPS = 30;
-const OVER = 18; // frames each hold keeps playing under the next one (cross-fade)
+const OVER = 30; // 1 s dissolve between scene segments (theme blend)
 
 type Line = {id: string; say: string; cap: string; chant: boolean; start: number; end: number; next?: number; theme: string};
 type Shot = {hold: string; type: string; place: string; theme: string; cast: string; on_screen_text: string; new_assets?: string[]; screen_start: number; screen_end: number; chapter: string};
 
-const LINES = (timeline.lines as unknown as Line[]);
+const LINES = timeline.lines as unknown as Line[];
 const LINE: Record<string, Line> = Object.fromEntries(LINES.map((l) => [l.id, l]));
 const SHOTS = shotsFile.shots as unknown as Record<string, Shot>;
 const SHOT_DUR: number = shotsFile.duration;
@@ -42,25 +38,23 @@ const FR = (s: number) => Math.round(s * FPS);
 const clamp01 = (x: number) => Math.max(0, Math.min(1, x));
 const iv = (t: number, a: number[], b: number[]) => interpolate(t, a, b, {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
 
-// ---------------------------------------------------------------- cast language (shots.json "cast" text)
-const POSES = new Set(['stand', 'bless', 'bow', 'fold', 'point', 'hold', 'sit', 'walk', 'proud', 'think', 'flute', 'veena', 'cradle', 'kneel', 'lie', 'touch', 'pranam', 'coverMouth']);
+// ---------------------------------------------------------------- cast text (shots.json "cast")
+const POSES = new Set(['stand', 'bless', 'bow', 'fold', 'point', 'hold', 'sit', 'walk', 'proud', 'think', 'flute', 'veena', 'cradle',
+  'kneel', 'kneel1', 'lie', 'touch', 'pranam', 'coverMouth', 'sitFloor', 'sitFloorHold']);
 const MOODS = new Set(['calm', 'smile', 'angry', 'sad', 'wonder']);
-// characters that do not exist yet (Cast.tsx / Creatures.tsx) -> placeholder
-const MISSING_NAMES = new Set(['courtier', 'pandit', 'hunter', 'lankaCitizen', 'ravanaYoung', 'dove', 'jackal', 'elephantLanka']);
-// poses that do not exist yet in Figure.tsx -> placeholder named after the pose asset
-const MISSING_POSE: Record<string, string> = {kneel: 'kneelPose', lie: 'liePose', pranam: 'pranamPose', touch: 'touchPose', coverMouth: 'coverMouth'};
 const ALIAS: Record<string, string[]> = {
   'courtier shadows': ['courtier'], ministers: ['courtier'], 'rakshasa fighters': ['courtier'],
   'five silhouettes': ['anala', 'panasa', 'sampati', 'pramati'], 'ten shadows': ['ravana'],
 };
-const ASSET_PLACES = new Set(['yajnashala', 'dovetree', 'nikumbhila', 'ranbhoomi', 'chita']);
+const CREATURES = new Set(['ashva', 'crow', 'dove', 'jackal', 'elephantLanka']);
+const PROP_NAMES = new Set(['handsThread', 'diyaMacro', 'hawanKund', 'mapTable', 'mapSand', 'lotusDrop', 'dryCloud', 'ladduThali', 'shadowNoose',
+  'eyeArrows', 'crownRock', 'crownDust', 'cageNet', 'kalash']);
 
-type Entry = {name: string; pose: string; mood: Mood; talk: boolean; count: number; dark: boolean};
-
+type Ent = {name: string; pose?: string; mood?: Mood; talk: boolean; count: number; dark: boolean};
 const bare = (raw: string) => raw.replace(/\([^)]*\)/g, ' ').trim();
 
-function parseCast(raw: string): Entry[] {
-  const out: Entry[] = [];
+function parseCast(raw: string): Ent[] {
+  const out: Ent[] = [];
   const b = bare(raw);
   if (b === '' || b === 'none' || b === 'same') return out;
   for (const part0 of raw.split(';')) {
@@ -76,8 +70,8 @@ function parseCast(raw: string): Entry[] {
     const nm = (ci >= 0 ? part.slice(0, ci) : part).trim();
     const rest = ci >= 0 ? part.slice(ci + 1) : '';
     const toks = rest.split(/[,\s]+/).filter(Boolean);
-    const pose = toks.find((x) => POSES.has(x)) ?? 'stand';
-    const mood = (toks.find((x) => MOODS.has(x)) ?? 'calm') as Mood;
+    const pose = toks.find((x) => POSES.has(x));
+    const mood = toks.find((x) => MOODS.has(x)) as Mood | undefined;
     const talk = toks.includes('talk');
     const names = ALIAS[nm] ?? nm.split('/').map((s) => s.trim()).filter(Boolean);
     for (const n of names) out.push({name: n, pose, mood, talk, count, dark});
@@ -85,16 +79,39 @@ function parseCast(raw: string): Entry[] {
   return out;
 }
 
-// ---------------------------------------------------------------- places
-type Kind = 'sabha' | 'camp' | 'dusk' | 'council' | 'insert' | 'missing';
-function kindOf(place: string): {kind: Kind; name: string} {
-  if (place === 'SABHA') return {kind: 'sabha', name: ''};
-  if (place === 'CAMP') return {kind: 'camp', name: ''};
-  if (place === 'DUSK') return {kind: 'dusk', name: ''};
-  if (place === 'COUNCIL') return {kind: 'council', name: ''};
-  if (place.startsWith('NEW PLACE NEEDED:')) return {kind: 'missing', name: place.split(':')[1].trim()};
-  return {kind: 'insert', name: ''};
+// entries per line; 'same' copies the previous line of the same hold
+const HOLDS_ORDER: Record<string, string[]> = {};
+const ENTS: Record<string, Ent[]> = {};
+for (const l of LINES) {
+  const sh = SHOTS[l.id];
+  (HOLDS_ORDER[sh.hold] ??= []).push(l.id);
 }
+for (const l of LINES) {
+  const sh = SHOTS[l.id];
+  if (bare(sh.cast) === 'same') {
+    const seq = HOLDS_ORDER[sh.hold];
+    const i = seq.indexOf(l.id);
+    ENTS[l.id] = i > 0 ? ENTS[seq[i - 1]] : [];
+  } else ENTS[l.id] = parseCast(sh.cast);
+}
+
+// owner fix (stills-v2): 10.02 asks about Vibhishana, so he is the figure on screen (crownRock orb kept)
+ENTS['10.02'] = parseCast('vibhishana:stand,calm');
+
+// ---------------------------------------------------------------- places and slots
+type Kind = 'sabha' | 'camp' | 'dusk' | 'council' | 'yajna' | 'dovetree' | 'niku' | 'rana' | 'chita' | 'insert';
+const NEW_KIND: Record<string, Kind> = {yajnashala: 'yajna', dovetree: 'dovetree', nikumbhila: 'niku', ranbhoomi: 'rana', chita: 'chita'};
+function kindOf(place: string): Kind {
+  if (place === 'SABHA') return 'sabha';
+  if (place === 'CAMP') return 'camp';
+  if (place === 'DUSK') return 'dusk';
+  if (place === 'COUNCIL') return 'council';
+  if (place.startsWith('NEW PLACE NEEDED:')) return NEW_KIND[place.split(':')[1].trim()] ?? 'insert';
+  return 'insert';
+}
+const PLACE_COMP: Record<Exclude<Kind, 'insert'>, React.FC<PlaceProps>> = {
+  sabha: LankaSabha, camp: ShoreCamp, dusk: SeaDusk, council: RamaCouncil, yajna: Yajnashala, dovetree: DoveTree, niku: Nikumbhila, rana: Ranbhoomi, chita: Chita,
+};
 
 type Slot = {x: number; y: number; s: number};
 const SLOTS: Record<string, Record<string, Slot>> = {
@@ -120,7 +137,31 @@ const SLOTS: Record<string, Record<string, Slot>> = {
   },
 };
 const SABHA_SPARE = [330, 1560, 220, 1680, 440, 1450];
-function slotFor(kind: Kind, name: string, idx: number): Slot {
+function slotFor(kind: Kind, name: string, idx: number, pose?: string): Slot {
+  if (kind === 'rana') {
+    if (name === 'vibhishana') return pose === 'kneel' || pose === 'kneel1' ? {x: RANA_VIBHISHANA.x, y: RANA_VIBHISHANA.y, s: 0.9} : {x: 700, y: 900, s: 0.84};
+    if (name === 'ravana') return {x: RANA_FALLEN.x, y: RANA_FALLEN.y, s: 0.9};
+    if (name === 'rama') return {x: RANA_RAMA.x, y: RANA_RAMA.y, s: 0.9};
+    return {x: 560 + ((idx * 260) % 900), y: 900, s: 0.85};
+  }
+  if (kind === 'chita') return name === 'vibhishana' ? CHITA_VIBHISHANA : CHITA_MOURNERS[idx % CHITA_MOURNERS.length];
+  if (kind === 'niku') {
+    if (name === 'indrajit') return {x: NIKU_SEAT.x, y: NIKU_SEAT.y, s: 0.95};
+    if (name === 'vibhishana') return {x: 640, y: 846, s: 0.84};
+    if (name === 'lakshmana') return {x: 1280, y: 846, s: 0.84};
+    return {x: 1400 + idx * 120, y: 846, s: 0.84};
+  }
+  if (kind === 'dovetree') {
+    if (name === 'dove') return pose === 'bow' ? {x: 800, y: 900, s: 0.55} : {x: DOVE_BRANCH.x, y: DOVE_BRANCH.y, s: 0.5};
+    if (name === 'hunter') return {x: DOVE_HUNTER.x, y: DOVE_HUNTER.y, s: 0.95};
+    return {x: 690 + idx * 220, y: 936, s: 0.95};
+  }
+  if (kind === 'yajna') {
+    if (name === 'elephantLanka') return {x: 460, y: 800, s: 0.6};
+    if (name === 'ashva') return {x: 1400, y: 820, s: 0.9};
+    if (name === 'jackal') return {x: 1600, y: 520, s: 0.6};
+    return YAJNA_SEATS[idx % YAJNA_SEATS.length];
+  }
   const hit = SLOTS[kind]?.[name];
   if (hit) return hit;
   if (kind === 'dusk') return {x: 560 + ((idx * 210) % 900), y: 420 + (idx % 2) * 90, s: 0.55};
@@ -136,78 +177,113 @@ const ORB: Record<string, {x: number; y: number; r: number}> = {
   '14.06': {x: 700, y: 520, r: 230}, '14.07': {x: 960, y: 520, r: 260},
 };
 
-// ---------------------------------------------------------------- placeholder
-export const Missing: React.FC<{name: string; x?: number; y?: number; w?: number; h?: number; o?: number}> = ({name, x = 960, y = 540, w = 260, h = 340, o = 0.9}) => {
-  const fs = Math.max(16, Math.min(30, w / 9));
-  return (
-    <g opacity={o}>
-      <rect x={x - w / 2} y={y - h / 2} width={w} height={h} rx={10} fill="#120a06" fillOpacity={0.55} stroke={GOLD} strokeWidth={3} strokeDasharray="12 8" />
-      <text x={x} y={y - fs * 0.3} textAnchor="middle" fontFamily="monospace" fontSize={fs * 0.8} fill={GOLD}>MISSING</text>
-      <text x={x} y={y + fs * 0.9} textAnchor="middle" fontFamily="monospace" fontSize={fs} fill="#fbf1dc">{name}</text>
-    </g>
-  );
+// on-screen text from shots.json is sometimes a plan note ("none (silent punch)", "-", "n/a", "—"): draw nothing for those
+const isOnScreenText = (raw: string | undefined): boolean => {
+  if (!raw) return false;
+  const core = raw.replace(/\([^)]*\)/g, ' ').trim();
+  return !(core === '' || core === '-' || core === '—' || /^(none|n\/a)\b/i.test(core));
 };
+// ---------------------------------------------------------------- picture pieces
+const SIL = 'url(#vf-sil)';
+function charFor(name: string, c: number): CastEntry | undefined {
+  if (name === 'courtier') return CAST[`courtier${(c % 3) + 1}`];
+  if (name === 'pandit') return CAST[`pandit${(c % 2) + 1}`];
+  if (name === 'lankaCitizen') return crowdCitizen(c);
+  return CAST[name];
+}
 
-// ---------------------------------------------------------------- holds (camera moves)
+function Entries({lineId, ents, kind, f, lt, dur, dark, lineIdx}: {lineId: string; ents: Ent[]; kind: Kind; f: number; lt: number; dur: number; dark: boolean; lineIdx: number}) {
+  const out: React.ReactNode[] = [];
+  const order = ents.map((e, idx) => ({e, idx})).sort((a, b) => (b.e.count > 1 ? 1 : 0) - (a.e.count > 1 ? 1 : 0));
+  order.forEach(({e, idx}) => {
+    const crowd = e.count > 1;
+    const copies = crowd ? Math.min(e.count, 8) : 1;
+    const sl0 = slotFor(kind, e.name, idx, e.pose);
+    for (let c = 0; c < copies; c++) {
+      let x = sl0.x, y = sl0.y, s = sl0.s;
+      if (crowd) {
+        if (kind === 'chita') { const m = CHITA_MOURNERS[c % CHITA_MOURNERS.length]; x = m.x; y = m.y; s = m.s; }
+        else if (e.name === 'crow') { x = 200 + c * (1500 / Math.max(1, copies - 1)); y = 300 + (c % 2) * 40; s = 0.42; }
+        else { x = 240 + (copies > 1 ? c * (1440 / (copies - 1)) : 0); y = sl0.y - 40 + (c % 2) * 14; s = sl0.s * 0.78; }
+      }
+      const key = `${lineIdx}-${idx}-${c}`;
+      const wrap = (inner: React.ReactNode) => (
+        <g key={key} filter={dark || e.dark ? SIL : undefined}>
+          <g transform={`translate(${x} ${y}) scale(${s})`}>{inner}</g>
+        </g>
+      );
+      const n = e.name;
+      if (n === 'ashva') { out.push(wrap(<g transform="scale(0.5) translate(-60 -150)"><Ashva t={f} /></g>)); continue; }
+      if (n === 'crow') { out.push(wrap(<g transform="translate(-80 -240)"><Crow t={f} /></g>)); continue; }
+      if (n === 'dove') { out.push(wrap(<Dove t={f} mode={e.pose === 'bow' ? 'bow' : 'perch'} />)); continue; }
+      if (n === 'jackal') { out.push(wrap(<Jackal t={f} wall />)); continue; }
+      if (n === 'elephantLanka') { out.push(wrap(<ElephantLanka t={f} turn={clamp01(lt / Math.max(dur, 0.1))} />)); continue; }
+      const ch = charFor(n, c);
+      if (!ch) continue;
+      const pose = (e.pose ?? ch.p ?? 'stand') as PoseName;
+      const mood = (e.mood ?? ch.mood ?? 'calm') as Mood;
+      const talkAmt = e.talk ? 0.9 * Math.abs(Math.sin(f * 0.9)) : 0;
+      out.push(wrap(<Figure c={ch.c} p={pose} t={f} mood={mood} talk={talkAmt} strings={false} />));
+    }
+  });
+  return <g data-line={lineId}>{out}</g>;
+}
+
+// full-frame prop picture for an insert line (lt = seconds into the line)
+function propFor(asset: string, lineId: string, lt: number, dur: number): React.ReactNode {
+  const u = clamp01(lt / Math.max(dur, 0.1));
+  switch (asset) {
+    case 'handsThread': return <HandsThread t={lt} />;
+    case 'diyaMacro':
+      if (lineId === '05.09') return <DiyaMacro t={lt} state="out" />;
+      if (lineId === '15.02' || lineId === '15.04') return <DiyaMacro t={lt} setup="two" />;
+      if (lineId === '15.06') return <DiyaMacro t={lt} setup="cupped" state="steady" />;
+      return <DiyaMacro t={lt} state="lit" />;
+    case 'hawanKund': return <HawanKund t={lt} state="smoke" pour={lineId === '03.03'} />;
+    case 'mapTable': return <MapTable t={lt} progress={u} />;
+    case 'mapSand': return <MapSand t={lt} route={u} />;
+    case 'lotusDrop': return <LotusDrop t={lt} />;
+    case 'dryCloud': return <DryCloud t={lt} />;
+    case 'ladduThali': return <LadduThali t={lt} push={u} />;
+    case 'shadowNoose': return <ShadowNoose t={lt} close={u} />;
+    case 'eyeArrows': return <EyeArrows t={lt} />;
+    case 'crownRock': return <CrownRock t={lt} />;
+    case 'crownDust': return <CrownDust t={lt} />;
+    case 'cageNet': return <CageNet t={lt} dove={<Dove t={lt} mode="perch" caged />} />;
+    case 'kalash': return <Kalash t={lt} />;
+    default: return null;
+  }
+}
+
+// ---------------------------------------------------------------- holds: camera per hold (continuous over its segments)
 type Hold = {id: string; start: number; end: number; lines: string[]};
 const HOLDS: Hold[] = [];
 for (const l of LINES) {
   const sh = SHOTS[l.id];
   let cur = HOLDS[HOLDS.length - 1];
-  if (!cur || cur.id !== sh.hold) {
-    cur = {id: sh.hold, start: sh.screen_start, end: sh.screen_end, lines: []};
-    HOLDS.push(cur);
-  }
+  if (!cur || cur.id !== sh.hold) { cur = {id: sh.hold, start: sh.screen_start, end: sh.screen_end, lines: []}; HOLDS.push(cur); }
   cur.lines.push(l.id);
   cur.end = sh.screen_end;
 }
+const HOLD_BY_ID: Record<string, Hold> = Object.fromEntries(HOLDS.map((h) => [h.id, h]));
 
-// entries for line i of a hold ('same' repeats the previous line)
-function entriesOf(lines: string[], i: number): Entry[] {
-  const raw = SHOTS[lines[i]].cast;
-  if (bare(raw) === 'same') return i > 0 ? entriesOf(lines, i - 1) : [];
-  return parseCast(raw);
+// ---------------------------------------------------------------- segments: runs of lines with the same hold, place, theme and picture kind
+type Seg = {hold: Hold; lines: string[]; start: number; end: number};
+const SEGS: Seg[] = [];
+{
+  let prev: {hold: string; place: string; theme: string; type: string; chant: boolean} | null = null;
+  for (const l of LINES) {
+    const sh = SHOTS[l.id];
+    const cur = {hold: sh.hold, place: sh.place, theme: sh.theme, type: sh.type, chant: !!l.chant};
+    const same = !!prev && prev.hold === cur.hold && prev.place === cur.place && prev.theme === cur.theme &&
+      (prev.type === 'I') === (cur.type === 'I') && (prev.type === 'O') === (cur.type === 'O') && !cur.chant && !prev.chant;
+    if (!same) SEGS.push({hold: HOLD_BY_ID[sh.hold], lines: [l.id], start: sh.screen_start, end: sh.screen_end});
+    else { const s = SEGS[SEGS.length - 1]; s.lines.push(l.id); s.end = sh.screen_end; }
+    prev = cur;
+  }
 }
 
-// ---------------------------------------------------------------- figure drawing
-const SIL = 'url(#vf-sil)';
-const COPY_DX = 170;
-
-function Entries({ents, kind, f, dark, lineIdx, dim}: {ents: Entry[]; kind: Kind; f: number; dark: boolean; lineIdx: number; dim?: boolean}) {
-  const out: React.ReactNode[] = [];
-  // crowds (count > 1) are drawn first, spread along a back row; single figures go in front
-  const order = ents.map((e, idx) => ({e, idx})).sort((a, b) => (b.e.count > 1 ? 1 : 0) - (a.e.count > 1 ? 1 : 0));
-  order.forEach(({e, idx}) => {
-    const sl0 = slotFor(kind, e.name, idx);
-    const crowd = e.count > 1;
-    const copies = crowd ? Math.min(e.count, 6) : 1;
-    const sl = crowd ? {x: sl0.x, y: sl0.y - 40, s: sl0.s * 0.78} : sl0;
-    for (let c = 0; c < copies; c++) {
-      const x = crowd ? 240 + (copies > 1 ? c * (1440 / (copies - 1)) : 0) : sl0.x;
-      const y = crowd ? sl.y + (c % 2) * 14 : sl0.y;
-      const key = `${lineIdx}-${idx}-${c}`;
-      const pose = MISSING_POSE[e.pose];
-      const grp = (inner: React.ReactNode) => (
-        <g key={key} filter={dark || e.dark ? SIL : undefined} opacity={dim ? 0.8 : 1}>
-          <g transform={`translate(${x} ${y}) scale(${sl.s})`}>{inner}</g>
-        </g>
-      );
-      if (e.name === 'ashva') { out.push(grp(<g transform="scale(0.5) translate(-60 -150)"><Ashva t={f} /></g>)); continue; }
-      if (e.name === 'crow') { out.push(grp(<g transform="scale(0.45) translate(-80 -240)"><Crow t={f} /></g>)); continue; }
-      if (MISSING_NAMES.has(e.name) || pose) {
-        out.push(<Missing key={key} name={pose ?? e.name} x={x} y={y - 150 * sl.s} w={170 * sl.s} h={300 * sl.s} />);
-        continue;
-      }
-      const ch = CAST[e.name];
-      if (!ch) { out.push(<Missing key={key} name={e.name} x={x} y={y - 150 * sl.s} w={170 * sl.s} h={300 * sl.s} />); continue; }
-      const talkAmt = e.talk ? 0.9 * Math.abs(Math.sin(f * 0.9)) : 0;
-      out.push(grp(<Figure c={ch.c} p={e.pose as PoseName} t={f} mood={e.mood} talk={talkAmt} strings={false} />));
-    }
-  });
-  return <>{out}</>;
-}
-
-// ---------------------------------------------------------------- one hold (picture)
+// ---------------------------------------------------------------- hook (01.00a): black stage, one lamp
 const HookScene: React.FC<{f: number}> = ({f}) => {
   const t = f / FPS;
   const lamp = iv(t, [0.35, 1.6], [0, 1]) * (0.94 + 0.06 * Math.sin(t * 9));
@@ -226,96 +302,116 @@ const HookScene: React.FC<{f: number}> = ({f}) => {
   );
 };
 
-const HoldScene: React.FC<{hold: Hold; first: boolean}> = ({hold, first}) => {
+// ---------------------------------------------------------------- one segment (picture)
+const SegScene: React.FC<{seg: Seg; first: boolean}> = ({seg, first}) => {
   const f = useCurrentFrame();
   const t = f / FPS;
-  const gt = hold.start + t;
+  const gt = seg.start + t;
+  if (seg.lines[0] === '01.00a') return <HookScene f={f} />;
+  const hold = seg.hold;
   const D = hold.end - hold.start;
   const dFr = Math.round(D * FPS);
-  const fade = first ? 1 : interpolate(t, [0, 0.6], [0, 1], {extrapolateRight: 'clamp'});
+  const fade = first ? 1 : interpolate(t, [0, OVER / FPS], [0, 1], {extrapolateRight: 'clamp'});
+  const sid = seg.lines[0].replace(/\W/g, '_');
 
-  if (hold.lines[0] === '01.00a') return <HookScene f={f} />;
-
-  // active line = last line that has started
   let ai = 0;
-  hold.lines.forEach((id, i) => { if (gt >= LINE[id].start - 0.05) ai = i; });
-  const act = SHOTS[hold.lines[ai]];
-  const actLine = LINE[hold.lines[ai]];
+  seg.lines.forEach((id, i) => { if (gt >= LINE[id].start - 0.05) ai = i; });
+  const lineId = seg.lines[ai];
+  const actLine = LINE[lineId];
+  const act = SHOTS[lineId];
   const type = act.type;
   const theme = act.theme as ThemeId;
-  const hid = hold.id.replace(/[^A-Za-z0-9]/g, '');
+  const lt = gt - actLine.start;
+  const ldur = actLine.end - actLine.start;
   const pk = kindOf(act.place);
+  const assets = act.new_assets ?? [];
+  const propName = assets.find((a) => PROP_NAMES.has(a)) ?? null;
+  const orbAssets = assets.filter((a) => a.startsWith('orb'));
 
-  // hold camera (set by the hold's first non-insert line)
-  const firstNI = hold.lines.findIndex((id) => SHOTS[id].type !== 'I');
-  const focEnts = firstNI >= 0 ? entriesOf(hold.lines, firstNI) : [];
-  const focKind = firstNI >= 0 ? kindOf(SHOTS[hold.lines[firstNI]].place).kind : 'sabha';
+  // hold camera: set by the hold's first non-insert line
+  const firstNI = hold.lines.find((id) => SHOTS[id].type !== 'I');
+  const focEnt = firstNI ? ENTS[firstNI][0] : undefined;
+  const focKind = firstNI ? kindOf(SHOTS[firstNI].place) : 'sabha';
   const holdType = SHOTS[hold.lines[0]].type;
-  const foc = focEnts.length ? slotFor(focKind, focEnts[0].name, 0) : {x: 960, y: 540, s: 1};
+  const foc = focEnt ? slotFor(focKind, focEnt.name, 0, focEnt.pose) : {x: 960, y: 540, s: 1};
   let z0 = 1, z1 = 1.07, fx = 960, fy = 540;
   if (holdType === 'C') { z0 = 1.9; z1 = 2.2; fx = foc.x; fy = foc.y - 230 * foc.s; }
   else if (holdType === 'M') { z0 = 1.2; z1 = 1.34; fx = foc.x; fy = foc.y - 170 * foc.s; }
   else if (holdType === 'I') { z0 = 1.1; z1 = 1.22; }
   else if (holdType === 'B') { z1 = 1.05; }
   else if (holdType === 'O') { z1 = 1.08; }
-  const z = z0 + (z1 - z0) * clamp01(t / Math.max(D, 0.1));
-  // keep the frame covered at the smallest zoom of this move
+  const u = clamp01((gt - hold.start) / Math.max(D, 0.1));
+  const z = z0 + (z1 - z0) * u;
   fx = Math.max(960 / z0, Math.min(1920 - 960 / z0, fx));
   fy = Math.max(540 / z0, Math.min(1080 - 540 / z0, fy));
   const camX = 960 - fx * z, camY = 540 - fy * z;
 
-  // ----- line content
-  const ents = entriesOf(hold.lines, ai);
-  const assets = (act.new_assets ?? []).filter((a) => !ASSET_PLACES.has(a) && !a.startsWith('orb'));
-  const orbAsset = (act.new_assets ?? []).find((a) => a.startsWith('orb'));
-  const layers: React.ReactNode[] = [];
-  let back: React.ReactNode = null;
-  let front: React.ReactNode = null;
-  let figs: React.ReactNode = null;
-  let extras: React.ReactNode = null;
-  let orb: React.ReactNode = null;
-
+  const ents = ENTS[lineId];
+  let content: React.ReactNode;
+  let overlay: React.ReactNode = null;
   if (type === 'I') {
-    back = <ThemeBackdrop theme={theme} t={f} id={`hd${hid}`} />;
-    const n = assets.length;
-    if (n) {
-      const w = Math.min(860, 1800 / n - 40);
-      front = assets.map((a, i) => <Missing key={a} name={a} x={960 + (i - (n - 1) / 2) * (w + 40)} y={540} w={w} h={520} />);
-    } else {
-      front = <Fire x={960} y={800} s={2.2} t={f} />;
-    }
-    front = <g>
-      <rect width={1920} height={1080} fill="#000" opacity={0.25} />
-      {front}
-    </g>;
+    const pic = propName ? propFor(propName, lineId, lt, ldur) : null;
+    content = pic ?? <g><ThemeBackdrop theme={theme} t={f} id={`hd${sid}`} /><Fire x={960} y={800} s={2.2} t={f} /></g>;
   } else {
-    if (pk.kind === 'missing') {
-      back = <g>
-        <ThemeBackdrop theme={theme} t={f} id={`hd${hid}`} />
-        <Missing name={`place: ${pk.name}`} x={960} y={540} w={1800} h={1000} o={0.35} />
-      </g>;
-    } else if (pk.kind === 'insert') {
-      back = <ThemeBackdrop theme={theme} t={f} id={`hd${hid}`} />;
-    } else {
-      const P = pk.kind === 'sabha' ? LankaSabha : pk.kind === 'camp' ? ShoreCamp : pk.kind === 'dusk' ? SeaDusk : RamaCouncil;
-      back = <P theme={theme} t={f} hold={dFr} id={`hd${hid}`} layer="back" />;
-      front = <P theme={theme} t={f} hold={dFr} id={`hd${hid}`} layer="front" />;
-    }
-    const consumed = new Set<string>();
-    ents.forEach((e) => { consumed.add(e.name); if (MISSING_POSE[e.pose]) consumed.add(MISSING_POSE[e.pose]); });
-    const leftover = (act.new_assets ?? []).filter((a) => !consumed.has(a) && !ASSET_PLACES.has(a) && !a.startsWith('orb'));
-    const kindForFig: Kind = pk.kind === 'missing' || pk.kind === 'insert' ? 'sabha' : pk.kind;
-    figs = <Entries ents={ents} kind={kindForFig} f={f} dark={type === 'S'} lineIdx={ai} />;
-    const fs0 = ents.length ? slotFor(kindForFig, ents[0].name, 0) : {x: 960, y: 540, s: 1};
-    extras = leftover.map((a, i) => <Missing key={a} name={a} x={fs0.x + 200 + i * 240} y={fs0.y - 330 * fs0.s} w={220} h={150} />);
+    const isOrbDove = type === 'O' && (pk === 'dovetree' || orbAssets.includes('orbDove'));
+    const backPlace = type === 'O' && pk === 'dovetree'
+      ? <ThemeBackdrop theme={theme} t={f} id={`hd${sid}`} />
+      : pk === 'insert' ? <ThemeBackdrop theme={theme} t={f} id={`hd${sid}`} />
+      : React.createElement(PLACE_COMP[pk], {theme, t: f, hold: dFr, id: `hd${sid}`, layer: 'back'});
+    const frontPlace = pk === 'insert' || (type === 'O' && pk === 'dovetree') ? null
+      : React.createElement(PLACE_COMP[pk], {theme, t: f, hold: dFr, id: `hd${sid}`, layer: 'front'});
+    const figs = isOrbDove ? null : <Entries lineId={lineId} ents={ents} kind={pk === 'insert' ? 'sabha' : pk} f={f} lt={lt} dur={ldur} dark={type === 'S'} lineIdx={ai} />;
+
+    let orb: React.ReactNode = null;
+    let inset: React.ReactNode = null;
     if (type === 'O') {
-      const oc = ORB[hold.lines[ai]] ?? {x: 1400, y: 420, r: 220};
-      orb = <Orb x={oc.x} y={oc.y} r={oc.r} open={clamp01(iv(gt, [actLine.start, actLine.start + 1.0], [0, 1]))} t={f} id={`od${hid}`}>
-        {orbAsset ? <Missing name={orbAsset} x={0} y={0} w={oc.r * 1.5} h={oc.r * 1.5} /> : <Fire x={0} y={oc.r * 0.4} s={0.9} t={f} />}
+      const oc = ORB[lineId] ?? {x: 1400, y: 420, r: 220};
+      const big = oc.r >= 900;
+      const k = big ? 1 : oc.r / 380;
+      const cx = big ? 960 : 865, cy = big ? 540 : 670;
+      let oc2: React.ReactNode = <Fire x={0} y={oc.r * 0.4} s={0.9} t={f} />;
+      if (isOrbDove) {
+        oc2 = <g transform={`scale(${k}) translate(${-cx} ${-cy})`}>
+          <DoveTree theme={theme} t={f} hold={dFr} id={`od${sid}`} />
+          <Entries lineId={lineId} ents={ents} kind="dovetree" f={f} lt={lt} dur={ldur} dark={false} lineIdx={ai} />
+        </g>;
+      } else if (lineId === '02.05') {
+        // Hanuman's tail over Lanka: burning rooftops inside the memory orb
+        oc2 = <g transform={`scale(${oc.r / 380}) translate(-960 -620)`}>
+          <Lanka t={f} x={960} y={690} s={0.9} />
+          <Fire x={760} y={800} s={1.1} t={f} />
+          <Fire x={1180} y={780} s={1.0} t={f} ph={1.3} />
+          <g transform="translate(1000 820)"><Figure c={CAST.hanuman.c} p="proud" t={f} strings={false} /></g>
+        </g>;
+      } else if (orbAssets.includes('orbGrove')) {
+        const k2 = oc.r / 380;
+        oc2 = <g transform={`scale(${k2}) translate(-960 -700)`}><Nikumbhila theme={theme} t={f} hold={dFr} id={`od${sid}`} /></g>;
+      } else if (orbAssets.includes('orbPenance')) {
+        const k2 = oc.r / 300;
+        oc2 = <g transform={`scale(${k2}) translate(-960 -760)`}>
+          <g transform="translate(960 860)"><Figure c={CAST.ravanaYoung.c} p="sitFloor" t={f} strings={false} /></g>
+          <Fire x={960} y={900} s={0.8} t={f} />
+        </g>;
+      } else if (propName || lineId === '14.06' || lineId === '14.07') {
+        const pname = propName ?? 'handsThread';
+        oc2 = <g transform={`scale(${oc.r / 480}) translate(-960 -540)`}>{propFor(pname, lineId, lt, ldur)}</g>;
+      }
+      orb = <Orb x={oc.x} y={oc.y} r={oc.r} open={clamp01(iv(gt, [actLine.start, actLine.start + 1.0], [0, 1]))} t={f} id={`od${sid}`}>{oc2}</Orb>;
+    } else if (propName) {
+      // small object shown as an inset next to the figures (e.g. the kalash)
+      inset = <Orb x={1640} y={300} r={150} open={1} t={f} id={`in${sid}`}>
+        <g transform="scale(0.31) translate(-960 -540)">{propFor(propName, lineId, lt, ldur)}</g>
       </Orb>;
     }
+    content = <>
+      {backPlace}
+      {figs}
+      {frontPlace}
+      {orb}
+      {inset}
+    </>;
+    if (type === 'B') overlay = <g><rect x={0} y={0} width={960} height={1080} fill="#000" opacity={0.55} /><line x1={960} y1={0} x2={960} y2={1080} stroke={GOLD} strokeWidth={4} /></g>;
   }
-
   const spot = type === 'C' ? 0.6 : type === 'S' ? 0.35 : 0;
   const chantDim = actLine.chant ? 0.5 : 0;
 
@@ -323,27 +419,19 @@ const HoldScene: React.FC<{hold: Hold; first: boolean}> = ({hold, first}) => {
     <AbsoluteFill style={{opacity: fade}}>
       <svg width={1920} height={1080} viewBox="0 0 1920 1080">
         <g transform={`translate(${camX} ${camY}) scale(${z})`}>
-          {back}
-          {figs}
-          {extras}
-          {front}
-          {orb}
-          {type === 'B' && <g>
-            <rect x={0} y={0} width={960} height={1080} fill="#000" opacity={0.55} />
-            <line x1={960} y1={0} x2={960} y2={1080} stroke={GOLD} strokeWidth={4} />
-          </g>}
+          {content}
+          {overlay}
         </g>
         {spot > 0 && <rect width={1920} height={1080} fill="url(#lz-spot)" opacity={spot} />}
         {chantDim > 0 && <rect width={1920} height={1080} fill="#000" opacity={chantDim} />}
         <rect width={1920} height={1080} fill="url(#lz-vig)" opacity={0.7} />
         <rect width={1920} height={1080} filter="url(#lz-paper)" opacity={0.45} />
       </svg>
-      {layers}
     </AbsoluteFill>
   );
 };
 
-// ---------------------------------------------------------------- global text layer (shloka cards, captions, on-screen text)
+// ---------------------------------------------------------------- shloka card (HTML, global text layer)
 const ChantCard: React.FC<{ln: Line; t: number; reveal: number[]; meaningAt: number; o: number}> = ({ln, t, reveal, meaningAt, o}) => {
   const verses = ln.say.split(/(?<=[।॥])\s*/).map((s) => s.trim()).filter(Boolean);
   const total = verses.join(' ').split(/\s+/).length;
@@ -376,17 +464,15 @@ const ChantCard: React.FC<{ln: Line; t: number; reveal: number[]; meaningAt: num
 const FilmOverlay: React.FC = () => {
   const f = useCurrentFrame();
   const t = f / FPS;
-  const inStory = t < STORY_END;
-  if (!inStory) return null;
+  if (!(t < STORY_END)) return null;
   const cur = LINES.find((l) => t >= l.start - 0.1 && t < (l.next ?? l.end) + 0.2);
   const chant = LINES.find((l) => l.chant && t >= l.start - 0.4 && t < l.end + 0.6);
-  // subtitles (English) for speech lines
   let subO = 0;
   if (cur && !cur.chant) subO = iv(t, [cur.start - 0.1, cur.start + 0.15, (cur.next ?? cur.end) - 0.05, (cur.next ?? cur.end) + 0.2], [0, 1, 1, 0]);
-  // on-screen text (Devanagari / English labels), 2.6 s per part
-  const withText = LINES.filter((l) => l.start <= t && !l.chant && SHOTS[l.id].on_screen_text && !/^-$|^none$/.test(SHOTS[l.id].on_screen_text.trim()));
+  const withText = LINES.filter((l) => l.start <= t && !l.chant && isOnScreenText(SHOTS[l.id].on_screen_text));
   const tl = withText[withText.length - 1];
-  let txt: string | null = null; let txtO = 0;
+  let txt: string | null = null;
+  let txtO = 0;
   if (tl) {
     const parts = SHOTS[tl.id].on_screen_text.split(/\s+\+\s+/);
     const local = t - tl.start;
@@ -424,13 +510,13 @@ export const VibhishanaFilm: React.FC = () => (
         </filter>
       </defs>
     </svg>
-    {HOLDS.map((h, i) => {
-      const from = FR(h.start);
-      const last = i === HOLDS.length - 1;
-      const to = last ? VIB_FRAMES : Math.min(VIB_FRAMES, FR(h.end) + OVER);
+    {SEGS.map((s, i) => {
+      const from = FR(s.start);
+      const last = i === SEGS.length - 1;
+      const to = last ? VIB_FRAMES : Math.min(VIB_FRAMES, FR(s.end) + OVER);
       return (
-        <Sequence key={h.id + i} from={from} durationInFrames={Math.max(1, to - from)}>
-          <HoldScene hold={h} first={i === 0} />
+        <Sequence key={`${s.lines[0]}-${i}`} from={from} durationInFrames={Math.max(1, to - from)}>
+          <SegScene seg={s} first={i === 0} />
         </Sequence>
       );
     })}
