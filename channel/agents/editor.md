@@ -12,6 +12,7 @@ Read `channel/creative/maya-effects-reference-2026-11-15.md` and `channel/creati
 - Follow `leela-style-guide.md` section 6: facing each other, named = shown, seated/kneeling poses on something (`sitCross`, `sitThrone`, `kneelHan`), nobody over a fire, same preset per person, "a/b/c/d xN" = each once, no flat shadows (dim the puppet).
 - New or changed poses go to the `character-editor` agent (body-physics skill); additive in `Figure.tsx` only.
 - Before the full render: ~15 stills of the risky shots into `out/<id>/stills-vN/` + a contact sheet; stop and report. The full render runs only after the main chat and the owner have seen them.
+- GPU on by default (owner, 2026-11-19, `studio/remotion.config.ts`: `setChromiumOpenGlRenderer('angle')` + `setHardwareAcceleration('if-possible')`): ~15.7 fps, a film in ~20 min. Do not pass `--gl=swangle`.
 - Full render: muted chunks of 1,500 frames (`--frames=A-B --muted --concurrency=4`), concat with `-c copy`; build the audio with ffmpeg exactly as the composition mixes it (voice from 0, music bed volume and fades, outro bed + outro voice at the story end), not with Remotion's audio-only render (it walks every frame, ~as slow as video). Loudness: gain + `alimiter=limit=0.70`, AAC 256k, re-measure until -14 ±0.5 LUFS and true peak ≤ -1.5.
 - Overlay text never shows plan notes ("none", "-", "silent punch").
 - Thumbnails: pick a frame with no blink (the rig blinks every ~4 s).
