@@ -37,6 +37,8 @@ export type Char = {
   tilak?: 'u' | 'line' | 'tripundra' | 'dot' | 'none';
   snake?: boolean; crescent?: boolean; garland?: string;
   hairy?: boolean; // Lomasha
+  nose?: 'hook' | 'broad'; jaw?: 'square' | 'narrow'; // human face variants (default = old look)
+  snout?: 'long' | 'short'; mane?: 'tall' | 'low'; browRidge?: boolean; // vanara face variants
   size?: number; // overall scale
 };
 
@@ -294,8 +296,8 @@ const HumanHead: React.FC<{c: Char; mood: Mood; blink: number; talk: number; tea
   const kid = c.face === 'child';
   const demon = c.face === 'demon';
   // profile outline: forehead, nose, lips, chin, jaw
-  const nose = fem || kid ? 'L 47 -8 Q 58 8 54 14 Q 50 18 48 19' : 'L 47 -6 L 61 13 Q 63 18 55 20 L 51 21';
-  const chin = kid ? 'Q 50 36 44 44 Q 30 56 6 54' : fem ? 'Q 50 34 46 42 Q 34 54 10 54' : 'Q 52 36 48 44 Q 36 58 10 58';
+  const nose = fem || kid ? 'L 47 -8 Q 58 8 54 14 Q 50 18 48 19' : c.nose === 'hook' ? 'L 47 -6 Q 62 4 63 15 Q 62 23 52 22' : c.nose === 'broad' ? 'L 47 -6 L 59 10 Q 67 19 56 23 L 50 21' : 'L 47 -6 L 61 13 Q 63 18 55 20 L 51 21';
+  const chin = c.jaw === 'square' ? 'Q 56 36 54 46 L 40 60 L 10 60' : c.jaw === 'narrow' ? 'Q 48 36 42 46 Q 30 57 10 57' : kid ? 'Q 50 36 44 44 Q 30 56 6 54' : fem ? 'Q 50 34 46 42 Q 34 54 10 54' : 'Q 52 36 48 44 Q 36 58 10 58';
   const d = `M -44 -18 Q -46 -60 0 -62 Q 40 -60 46 -22 ${nose} Q 54 24 50 28 ${chin} Q -30 56 -42 22 Z`;
   return (
     <g>
@@ -357,13 +359,16 @@ const AnimalHead: React.FC<{c: Char; mood: Mood; blink: number; talk: number}> =
     );
   }
   // monkey (vanara): rounded skull, mane fringe, pale face mask, short muzzle
+  const ml = c.mane === 'tall' ? 98 : c.mane === 'low' ? 64 : 78;
+  const sn = c.snout === 'long' ? 12 : c.snout === 'short' ? -8 : 0;
   return (
     <g>
-      {Array.from({length: 11}, (_, i) => { const a = -160 + i * 20; return <path key={i} transform={`rotate(${a})`} d="M -9 -52 L 0 -78 L 9 -52 Z" fill={c.hc} stroke={INK} strokeWidth={2.5} />; })}
+      {Array.from({length: 11}, (_, i) => { const a = -160 + i * 20; return <path key={i} transform={`rotate(${a})`} d={`M -9 -52 L 0 -${ml} L 9 -52 Z`} fill={c.hc} stroke={INK} strokeWidth={2.5} />; })}
       <path d="M -44 -14 Q -46 -60 0 -62 Q 42 -60 46 -20 Q 50 0 44 10 Q 40 40 20 54 Q -24 60 -42 22 Z" fill={c.skin} stroke={INK} strokeWidth={SW} />
-      <path d="M 2 -36 Q 40 -40 48 -12 L 64 6 Q 72 20 62 32 Q 52 46 30 44 Q 8 40 4 18 Q -4 -10 2 -36 Z" fill={mz} stroke={INK} strokeWidth={3} />
-      <ellipse cx={64} cy={10} rx={4} ry={3} fill={INK} />
-      <path d={`M 40 32 Q 52 ${36 + talk * 9} 62 30`} fill={talk > 0.15 ? '#7a1a14' : 'none'} stroke={INK} strokeWidth={3} strokeLinecap="round" />
+      <path d={`M 2 -36 Q 40 -40 48 -12 L ${64 + sn} 6 Q ${72 + sn} 20 ${62 + sn} 32 Q 52 46 30 44 Q 8 40 4 18 Q -4 -10 2 -36 Z`} fill={mz} stroke={INK} strokeWidth={3} />
+      <ellipse cx={64 + sn} cy={10} rx={4} ry={3} fill={INK} />
+      {c.browRidge && <path d="M 8 -24 Q 28 -34 52 -20 L 50 -12 Q 28 -22 8 -14 Z" fill={c.skinD} stroke={INK} strokeWidth={2.5} />}
+      <path d={`M 40 32 Q ${52 + sn / 2} ${36 + talk * 9} ${62 + sn} 30`} fill={talk > 0.15 ? '#7a1a14' : 'none'} stroke={INK} strokeWidth={3} strokeLinecap="round" />
       <path d="M -10 -10 Q -24 0 -10 14" fill={mz} stroke={INK} strokeWidth={3} />
       <circle cx={-12} cy={28} r={8} fill={GOLD} stroke={INK} strokeWidth={2.5} />
       {c.tilak !== 'none' && <path d="M 24 -40 L 26 -22" stroke={RED} strokeWidth={4} strokeLinecap="round" />}

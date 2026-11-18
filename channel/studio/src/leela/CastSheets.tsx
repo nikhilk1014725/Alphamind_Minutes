@@ -16,18 +16,19 @@ const Throne: React.FC = () => (
   </g>
 );
 
-export const LeelaCastSheets: React.FC<{sheet?: number; one?: string}> = ({sheet = 1, one}) => {
+export const LeelaCastSheets: React.FC<{sheet?: number; one?: string; sil?: boolean}> = ({sheet = 1, one, sil}) => {
   const f = useCurrentFrame();
   const ids = one ? [one] : SHEETS[sheet - 1] ?? [];
   const n = ids.length;
   const slot = 1920 / n;
   const sc = one ? 1.15 : Math.min(0.78, slot / 340);
   return (
-    <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 42%, #b07a44 0%, #6a4426 50%, #24140a 100%)'}}>
+    <AbsoluteFill style={{background: sil ? '#fff' : 'radial-gradient(ellipse at 50% 42%, #b07a44 0%, #6a4426 50%, #24140a 100%)'}}>
       <svg viewBox="0 0 1920 1080" width={1920} height={1080}>
         <Defs />
-        <rect x={0} y={960} width={1920} height={120} fill="#2a170b" />
-        <line x1={0} x2={1920} y1={960} y2={960} stroke="#b88a4a" strokeWidth={3} />
+        <filter id="lz-sil"><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0" /></filter>
+        {!sil && <rect x={0} y={960} width={1920} height={120} fill="#2a170b" />}
+        {!sil && <line x1={0} x2={1920} y1={960} y2={960} stroke="#b88a4a" strokeWidth={3} />}
         {ids.map((id, i) => {
           const e = CAST[id];
           if (!e) return null;
@@ -35,10 +36,10 @@ export const LeelaCastSheets: React.FC<{sheet?: number; one?: string}> = ({sheet
           return (
             <g key={id}>
               {e.p === 'sit' && <g transform={`translate(${x} 960) scale(${sc})`}><Throne /></g>}
-              <g filter="url(#lz-back)" transform={`translate(${x} 960) scale(${sc})`}>
+              <g filter={sil ? 'url(#lz-sil)' : 'url(#lz-back)'} transform={`translate(${x} 960) scale(${sc})`}>
                 <Figure c={e.c} p={e.p} t={f} mood={e.mood} />
               </g>
-              <text x={x} y={1030} textAnchor="middle" fontFamily="Baskerville, Georgia, serif" fontSize={one ? 44 : 30} fill="#f6d68a">{e.c.name}</text>
+              {!sil && <text x={x} y={1030} textAnchor="middle" fontFamily="Baskerville, Georgia, serif" fontSize={one ? 44 : 30} fill="#f6d68a">{e.c.name}</text>}
             </g>
           );
         })}

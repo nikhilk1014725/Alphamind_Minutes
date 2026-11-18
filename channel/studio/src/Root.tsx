@@ -33,6 +33,7 @@ import {LeelaThemeSheet} from './leela/ThemeSheet';
 import {LeelaTeaserV2} from './leela/TeaserV2';
 import {LeelaIntro, LeelaOutro, LeelaShortOutro} from './leela/Bookends';
 import {LeelaTeaserV3, teaserFrames} from './leela/TeaserV3';
+import {LeelaPlace, LeelaPlacesSheet} from './leela/PlacesSheet';
 
 export const FPS = 30;
 
@@ -44,6 +45,8 @@ export const RemotionRoot: React.FC = () => (
   <Composition id="LeelaCast" component={LeelaCastSheet} width={1920} height={1080} fps={FPS} durationInFrames={60} />
   <Composition id="LeelaCreatures" component={LeelaCreatureSheet} width={1920} height={1080} fps={FPS} durationInFrames={60} defaultProps={{sheet: 1}} />
   <Composition id="LeelaCastSheets" component={LeelaCastSheets} width={1920} height={1080} fps={FPS} durationInFrames={60} defaultProps={{sheet: 1}} />
+  <Composition id="LeelaPlace" component={LeelaPlace} width={1920} height={1080} fps={FPS} durationInFrames={240} defaultProps={{place: 'sabha' as const, theme: 'talk' as const}} />
+  <Composition id="LeelaPlacesSheet" component={LeelaPlacesSheet} width={1280} height={1440} fps={FPS} durationInFrames={240} />
   <Composition id="LeelaThemes" component={LeelaThemeSheet} width={1920} height={1080} fps={FPS} durationInFrames={60} />
   <Composition id="LeelaIntro" component={LeelaIntro} width={1920} height={1080} fps={FPS} durationInFrames={120} defaultProps={{theme: 'talk' as const, audio: true}} />
   <Composition id="LeelaOutro" component={LeelaOutro} width={1920} height={1080} fps={FPS} durationInFrames={450} defaultProps={{theme: 'talk' as const, nextEn: "Ravana's Last Lesson", nextHi: 'रावण की आख़िरी सीख', audio: true}} />

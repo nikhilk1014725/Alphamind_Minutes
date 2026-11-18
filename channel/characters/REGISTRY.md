@@ -94,3 +94,15 @@ All rows below: **draft** (owner has not said yes). Code: `studio/src/leela/Figu
 | 6 | vasishtha, vishvamitra, narada, lomasha, drona, hiranyakashipu |
 | 7 | krishna, arjuna, karna, bhishma, draupadi, duryodhana, yudhishthira |
 | creatures | `studio/src/leela/Creatures.tsx`: Garuda (bird form, 2026-11-18), Shesha (7 hoods), Vasuki (new: rise / rope pose), Airavata, Ashva, Kamadhenu, Golden deer, Nandi, Lion, Crow, Jatayu — stills `drafts/leela/creatures-1.png`, `creatures-2.png`, `creatures-4.png` (Garuda, Shesha, Vasuki big) |
+
+## Leela rig v2: Vibhishana film missing cast (2026-11-18). Status for all rows: `draft` (owner has not said yes)
+Presets added at the end of the Lanka block and the vanara block in `studio/src/leela/Cast.tsx` (`CAST.<id>`). Sheet 8 in `SHEETS` shows all seven (`LeelaCastSheets`, `sheet: 8`). Face variants (2026-11-18, second pass): new optional `Char` fields in `leela/Figure.tsx` (`nose`, `jaw`, `snout`, `mane`, `browRidge`; default = old look) give each of the seven its own head shape. Stills per character: `front.png`, `face-closeup.png`, `small-250px.png`, `silhouette-250px.png`. Contact sheet: `drafts/vibhishana-film-cast-sheet.png`; silhouettes: `drafts/vibhishana-film-cast-silhouettes.png`.
+| Name | Kind | Status | Code (file : name) | Still(s) | Used in |
+|---|---|---|---|---|---|
+| Anala | rakshasa minister of Vibhishana: wheat-olive skin, top-knot, short beard, teal shawl, cream dhoti, hands folded | draft | leela/Cast.tsx : `CAST.anala` | drafts/anala/ | Vibhishana film (remake) |
+| Panasa | rakshasa minister: stout, deep-brown skin, bald with gold band, moustache, ochre dhoti, maroon sash, blessing hand | draft | leela/Cast.tsx : `CAST.panasa` | drafts/panasa/ | Vibhishana film (remake) |
+| Sampati (rakshasa minister, NOT the vulture) | elder minister: grey-olive skin, long grey hair and beard, tripundra, robe, staff | draft | leela/Cast.tsx : `CAST.sampati` | drafts/sampati/ | Vibhishana film (remake) |
+| Pramati | rakshasa minister: lean, dark olive skin, long black hair, moustache, blue dhoti, holds a scroll | draft | leela/Cast.tsx : `CAST.pramati` | drafts/pramati/ | Vibhishana film (remake) |
+| Sharabha | vanara commander: lean, pale straw fur with white face, spiked grey mane, teal dhoti, silver-blue armour, tree branch | draft | leela/Cast.tsx : `CAST.sharabha` | drafts/sharabha/ | Vibhishana film (remake) |
+| Mainda | vanara commander: dark brown fur, tan face, black mane, maroon dhoti, gold armour, stone with "राम" | draft | leela/Cast.tsx : `CAST.mainda` | drafts/mainda/ | Vibhishana film (remake) |
+| Prahasta | Ravana's commander: stout, slate-blue skin, demon face, short beard and moustache, iron armour, spear and shield | draft | leela/Cast.tsx : `CAST.prahasta` | drafts/prahasta/ | Vibhishana film (remake), Ravana's end |
