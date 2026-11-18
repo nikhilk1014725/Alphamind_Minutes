@@ -19,6 +19,13 @@ Where you sit: script (`draft.md`, with a `see` picture note per line and a pict
 - **Sag-point shot** (40 to 60 percent): the biggest visual surprise, planned first. **Mirror shots:** for each viewer-directed (calm) line the face looks toward camera with open eyes, or the picture becomes an everyday object (a dining table, a doorway, a phone): 5 to 8 per film.
 - **Motifs:** every seed and the refrain has ONE recurring picture; a payoff repeats its plant's framing exactly. **End image rhymes with frame 0.**
 
+## Staging rules (owner, 2026-11-18, PRINCIPLES 47-51)
+- Plan who faces whom: left of centre faces right, right of centre faces left.
+- Every line that names a person puts that person on screen (figure, fallen body, or orb). Never a fire-only or prop-only shot on a named line; fire only on fire/lamp lines.
+- Write sitters as `sitCross` (ground, on a mat), `sitThrone` (throne) or `sit` + the seat; kneelers `kneelHan`; nobody beside the fire closer than its edge; vary poses in a group.
+- Cast lines name each person once ("anala/panasa/sampati/pramati", never "x4" copies); keep travelling groups the same people.
+- No flat-silhouette shots: write "dim" (full puppet, low light) instead.
+
 ## Method (brainstorm, then converge; no questions to the owner)
 Invoke the `superpowers:brainstorming` skill first, adapted: no design doc, no commit, no questions. Then:
 A. One idea and one **persistent object or image** that carries the whole film (give 3 candidates, pick one).

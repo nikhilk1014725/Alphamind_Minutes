@@ -57,6 +57,7 @@ Owner agreed the plan in `channel/creative/maya-effects-reference-2026-11-15.md`
 - **Voice: Gemini Knox only**, tone per line from `channel/agents/voice-playbook.md`; no Cruz. **Shorts under 100 s**, 9:16.
 - **Look: the Leela standard below** (the soft style and its effects layer are retired for new work). Never copy another channel's characters, puppets or music.
 - **The scripter prompt was rewritten 2026-11-15** (`agents/scripter.md`, and `agents/visual-director.md` for the pictures) from the storytelling-skills repo + Maya study: chant cold open, chapter ladder, a picture note per line. Scripter writes films and Shorts (rewritten 2026-11-18 from the Maya study); the main chat reads each draft cold before the visual plan. **Next film: Ravan's end** (promised in the Vibhishana outro, line 13.11.2, `ideas/epic-stories.md` R15). The Vibhishana film (R13) is done.
+- State of work on 2026-11-18 (later): Vibhishana Leela remake (#50, `film-r-vibhishana-leela`) v3 owner-approved, in `ready/` with thumbnail B and English .srt; NOT published (owner decides publish and what to do with the live #49).
 - State of work on 2026-11-18: Vibhishana film #49 live since 2026-11-17 on YouTube (https://youtu.be/8LCWQSZSguA) and Facebook (https://www.facebook.com/reel/2209071093819503/); file in `uploaded/`; it was built in the OLD look (soft style, v2 cast). Any remake or new film follows the Leela standard below. Indrajit Short 1 posted 16 Nov; Shorts 2 and 3 go out 18 and 20 Nov 19:00 IST.
 - **Script chain (2026-11-18):** scripter writes ONE draft (`draft.md` + `script.json`, `agents/scripter.md`), `tools/leela_script_check.py` checks it, script-auditor reads it cold (`verdict.md`), scripter revises once, main chat reads it cold, owner says yes, then voice → visual director → editor → `audit.py`.
 
@@ -79,3 +80,10 @@ Owner: "Maya Effects ke visuals aur videos ko base line mano, uske upar naye top
 - **Frame 0 = characters + title in every Short only** (Instagram uses the first frame as the cover; it must show what the Short is about). **Films open normally** (the shloka opening as scripted, e.g. dark stage + lamp); no forced character frame 0 (owner, 2026-11-18).
 - **Loudness -14 LUFS** on every final file.
 - Reference sample: `channel/creative/maya-study-2026-11-18/teaser-v3-film.mp4` and `teaser-v3-short.mp4` (code `studio/src/leela/TeaserV3.tsx`).
+
+## Staging + body physics (owner, 2026-11-18, from the Vibhishana Leela fix pass) — PRINCIPLES 47-53
+- Characters face each other (left faces right, right faces left). A line that names a person shows that person; fire only on fire/lamp lines.
+- People sit on something: `sitCross` (ground), `sitThrone` (throne), `kneelHan` (kneel); nobody floats or sits over a fire; vary poses in a group. Same person = same preset all film; "a/b/c/d xN" = each once. No flat-colour silhouettes.
+- New poses: `character-editor` agent with the `body-physics` skill (`.claude/agents/character-editor.md`, `.claude/skills/body-physics/SKILL.md`), additive in `Figure.tsx`, audited.
+- Voice pace: after the build run `channel/tools/voice_speed.py <id> 1.1` (speech 1.1x, chants 1.0x, target 138-146 wpm, no Gemini request).
+- Stills of the risky shots before every full render; render muted chunks, build the audio with ffmpeg (Remotion's audio-only render is as slow as video). Two renders in parallel only when the owner says so. Loudness on the final AAC: -14 ±0.5 LUFS, true peak ≤ -1.5 (gain + alimiter 0.70).

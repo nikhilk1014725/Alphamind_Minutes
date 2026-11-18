@@ -113,3 +113,12 @@ Audits run as sonnet 5.5 at MEDIUM effort, one audit at a time (never two audito
 
 ## Leela videos (owner, 2026-11-18; replaces the Epic Miniature section)
 New films and Shorts are built in the Leela standard (PRINCIPLES 38-45). In the frame review also check: frame 0 of a Short shows the main characters large plus the title (films open normally, PRINCIPLES 43); a shloka line is spoken (audit.py "no-shloka") with its Devanagari card and English meaning; every scene's background matches its mood theme; characters stand naturally (no stiff straight-legged figures) and are lit; no intro; the voiced Leela outro (or Shorts outro) is the last thing; loudness about -14 LUFS (`ffmpeg -af ebur128`). The old shared `EndCard` / WISDOM chip rule is for old videos only.
+
+## Staging checks (owner, 2026-11-18, PRINCIPLES 47-53), by eye on a 1-frame-per-~25-s contact sheet plus the named lines
+- Facing: in every multi-figure shot, left faces right and right faces left. Fail per shot.
+- Named = shown: every line naming a person shows that person. List misses by line id.
+- Sitting: no floating chair pose, nobody over a fire, no two neighbours in the same pose.
+- Consistency: same person same look; no group of identical copies where named people should be.
+- No flat one-colour silhouettes.
+- Pace: words/min 138-146 after `voice_speed.py`; no static hold over 6 s.
+- Loudness on the final AAC: -14 ±0.5 LUFS, true peak ≤ -1.5 dBTP.

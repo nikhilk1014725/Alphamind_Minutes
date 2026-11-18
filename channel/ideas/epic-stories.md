@@ -32,7 +32,7 @@ Goal: cover every old epic story we can tell well. The lane is the Ramayana, the
 | R10 | Kishkindha | Hanuman meets Ram; the search for Sita begins | not started | 1 video | |
 | R11 | Sundara | Hanuman's leap across the sea | not started | 1 video | |
 | R12 | Sundara | Hanuman in Ashok Vatika; Lanka burns | not started | 1 video | |
-| R13 | Yuddha | Vibhishan joins Ram; the bridge (setu) | PUBLISHED 2026-11-17 (film #49 "Why Vibhishana Left His Brother", 11:54; YouTube https://youtu.be/8LCWQSZSguA, Facebook https://www.facebook.com/reel/2209071093819503/). Bridge (setu) part not covered | 1 video | Kept the Indrajit film's promise (lines 14.15, 14.16). Pilot of the Maya-style format with the v2 cast. No Shorts made from it yet. |
+| R13 | Yuddha | Vibhishan joins Ram; the bridge (setu) | PUBLISHED 2026-11-17 (film #49 "Why Vibhishana Left His Brother", 11:54; YouTube https://youtu.be/8LCWQSZSguA, Facebook https://www.facebook.com/reel/2209071093819503/). Bridge (setu) part not covered; Leela remake #50 "What Ravana Said to Vibhishana Before He Left" (10:32) owner-approved 2026-11-18, in ready/, NOT published | 1 video | Kept the Indrajit film's promise (lines 14.15, 14.16). Pilot of the Maya-style format with the v2 cast. No Shorts made from it yet. |
 | R14 | Yuddha | Lakshman's injury; the Sanjeevani mountain | not started | 1 video | |
 | R15 | Yuddha | Ravan's end | PROMISED, not started | 1 video | NEXT FILM. The Vibhishana film (published 2026-11-17) ends on the public promise "उसका आख़िरी दिन, अगली कहानी में।" / "His last day, in the next story." (line 13.11.2). Film angle: how did Ravana really fall? |
 | R16 | Yuddha | Sita's fire test (agni pariksha) | in build | 1 video | queued as 30-sita-agni-pariksha (owner approved 2026-11-03) |

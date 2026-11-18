@@ -13,7 +13,7 @@ Code: `channel/studio/src/leela/`. Stills: `channel/characters/drafts/leela/v2/`
 ## 2. Natural (human) stance — rig v2 (`Figure.tsx`)
 - Weight on the back leg, front knee softly bent, hips and shoulders tilted against each other, elbows never locked straight, head slightly tilted.
 - Idle life from `t`: breathing, a slow weight-shift sway, blink every ~4 s, hair and tail swing.
-- Poses: `stand`, `bless` (abhaya hand), `fold` (namaste), `point`, `hold` (weapon), `bow` (archer), `proud` (hands on hips), `angry`, `think`, `flute`, `veena`, `cradle` (baby), `sit` (throne), `walk` (loop).
+- Poses: `stand`, `bless` (abhaya hand), `fold` (namaste), `point`, `hold` (weapon), `bow` (archer), `proud` (hands on hips), `angry`, `think`, `flute`, `veena`, `cradle` (baby), `sit` (chair pose: only on a drawn seat whose top meets the hips), `walk` (loop). Added 2026-11-18 with `body-physics` audits: `sitCross` (sukhasana on a mat or the ground), `sitThrone` (throne, hips on the cushion, two readable legs), `kneelHan` (one-knee kneel; the old two-knee `kneel` is out of ankle limits, do not use), `lungeMace` (combat lunge with gada).
 - Moods (face): `calm`, `smile`, `angry`, `sad`, `wonder`; `talk` (0..1) opens the mouth while the character speaks.
 - Held items stay upright in the world whatever the arm does (bow, gada, trishul, spear, staff, sword, flute, veena, chakra, conch, lotus, vajra, mala, kamandalu, branch, paduka, stone, damaru, book, baby).
 
@@ -54,3 +54,11 @@ Code: `studio/src/leela/Bookends.tsx`. Sample: `channel/creative/maya-study-2026
 - **Film outro (~15 s, `LeelaOutro`, placed over the last scene with `bg={false}`)**: curtains close; left gold frame = YouTube end-screen "next video" element ("अगली कथा: <title>"); right emblem = subscribe element; four medallions Like / Share / Subscribe / Comment pop and light up as Knox says each word; a small Hanuman blesses the viewers. Set the YouTube end screen to these two boxes.
 - **Shorts outro (4.5 s, `LeelaShortOutro`, 9:16)**: curtains close on the emblem, Like / Share / Subscribe light up with Knox line 03, "पूरी कथा चैनल पर".
 - Voice for the "last time" / "next time" lines and the outro: `voice-playbook.md` section 6.
+
+## 6. Staging rules (owner, 2026-11-18, PRINCIPLES 47-53)
+- **Facing:** left of centre faces right, right of centre faces left, middle faces its nearest neighbour, a lone figure faces whom it speaks to (slot logic mirrors the figure around its own x; lying/pranam/creatures are not mirrored).
+- **Named = shown:** a line that names a person shows that person (figure, fallen body, or orb/inset). Fire only on fire/lamp lines.
+- **Seated right:** `sitCross` on the ground, `sitThrone` on a throne, `sit` only on a drawn seat, `kneelHan` for kneeling; nobody over a fire; no two neighbours in a group in the same pose.
+- **Consistency:** one person = one preset all film; "a/b/c/d xN" = each named person once; travelling groups stay the same people.
+- **No flat shadows:** dread shots dim the full puppet (~70%), never a one-colour fill.
+- **Physics:** every new pose passes the `body-physics` skill (`.claude/skills/body-physics/SKILL.md`), built by the `character-editor` agent, additive in `Figure.tsx`. Reference builds: `PhysicsSampleVib.tsx` (lunge + throne), `PhysicsSampleRama.tsx` (sitCross), audits in `channel/characters/drafts/vibhishana/` and `drafts/rama/`.

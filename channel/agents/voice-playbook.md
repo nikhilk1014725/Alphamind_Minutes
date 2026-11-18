@@ -75,6 +75,7 @@ Build (PRINCIPLES rule 36, never piece-per-line):
 1. `python3 channel/tools/build_voice.py channel/scripts/<id>.json --engine gemini` (one request per tag; cached by text+style, re-runs are free).
 2. `ALIGN=1 python3 channel/tools/build_voice.py channel/scripts/<id>.json --engine gemini` (Whisper line times, no request).
 3. `python3 channel/tools/voice_continuous.py <id> <id> channel/scripts/<id>.json` (cuts only at tag changes).
+4. `python3 channel/tools/voice_speed.py <id> 1.1` (owner, 2026-11-18: Knox at 129 wpm sounded slow and boring; speech 1.1x, chants 1.0x, timeline remapped, 1x backup kept, no Gemini request). Then `make_srt.py` again.
 
 ## 5. Check after every voice build
 
@@ -86,7 +87,7 @@ Run `uv run --project ~/.claude-tools/voice-analyze ~/.claude-tools/voice-analyz
 | Range in first 30 s | ≥ 9 | 5.3 |
 | Soft lines | 12-18% | 20% |
 | Long pauses > 1 s | ≤ 3 per film | 7 |
-| Words/min | 125-135 | 124 |
+| Words/min (after `voice_speed.py`) | 138-146 (owner 2026-11-18; Knox raw ≈ 129) | 124 |
 
 **Lesson from the first test (teaser, 2026-11-18):** "almost a whisper" made Knox actually whisper (only 11 of 162 pitch frames voiced on a soft line). Soft must say "fully voiced, NOT a whisper". Write the character style per film: who speaks and how.
 
