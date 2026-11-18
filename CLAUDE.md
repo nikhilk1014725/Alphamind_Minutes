@@ -35,10 +35,6 @@ Both skills' word rules are English, so on Hindi/Hinglish text their scores are 
 - Keep it simple and short, verdict first. File names, commands and model names stay as they are.
 - This is about talking to the owner. Audience-facing text follows the 2026-11-12 restructure rule below (Hindi narration, English subtitles, Devanagari allowed in titles and descriptions of new videos). Code and agent rule files stay in English.
 
-## Epic stories look (updated 2026-11-18)
-The old Epic Miniature engine (`studio/src/epic/mini/`, rule 19, owner 2026-11-05) is superseded: every epic film and Short uses the soft style (`studio/src/soft/`) with the v2 cast and the effects layer (sections below). Never copy another channel's characters, poses or watermark.
-
-
 ## Restructure to epic films + Shorts (owner, 2026-11-12) — wins over older lines in this file
 Owner agreed the plan in `channel/pipeline/restructure-checkpoints-2026-11-12.md` (CP0 to CP10). New hard rules: `channel/PRINCIPLES.md` rules 20 to 27.
 - Indian epic stories only. One story = one 8 to 12 min film (posted on YouTube and Facebook) + 2 or 3 Shorts under 100 s (85 to 98 s) (the publisher posts them on YouTube, Instagram, Facebook).
@@ -51,25 +47,33 @@ Owner agreed the plan in `channel/pipeline/restructure-checkpoints-2026-11-12.md
 
 ## Story and visual direction (owner, 2026-11-14: "best of the best in every thing")
 - Skills copied from github.com/yaxeen/storytelling-skills (MIT, credit in `.claude/skills/STORYTELLING-SKILLS-LICENSE`): `storytelling-hooks`, `long-form-youtube`, `titles-and-thumbnails`, `retention-audit`, `channel-formula`. Dropped as not useful: carousel-narratives, email-hooks, wireframe-writer, wireframe-reviewer.
-- Our rules built on them: `channel/agents/story-playbook.md` (scripting and storytelling), `channel/agents/visual-direction-playbook.md` (visual direction), `channel/agents/viral-style-guide.md` (hard checks). Scripter, script-auditor, visual-director and editor follow them; the soft style (`studio/src/soft/`) is final.
+- Our rules built on them: `channel/agents/story-playbook.md` (scripting and storytelling), `channel/agents/visual-direction-playbook.md` (visual direction), `channel/agents/viral-style-guide.md` (hard checks). Scripter, script-auditor, visual-director and editor follow them; the look is the Leela standard below.
 - Packaging first: title + thumbnail pair is locked before the script. After a publish, run retention-audit with the Studio retention graph and update the channel formula.
 
 
 ## Maya-style films (owner, 2026-11-15) — read before any new film or Short; wins over older lines
 Owner agreed the plan in `channel/creative/maya-effects-reference-2026-11-15.md` (target: Maya Effects' Kakbhushundi video). Hard rules: `channel/PRINCIPLES.md` rules 28 to 35 (35 = scripts that work for young AND elder viewers, and backgrounds full of traditional design elements). In short:
 - **Film opens with a real chant** (a person or a licensed recording; never fake it with TTS; ask the owner if none), then a mid-action hook; **every chapter ends with the question the next chapter answers** (handoff lines listed in the script); `story-playbook.md` section 12.
-- **Voice: Gemini Knox only**, dramatic for peaks and calm for quiet/viewer lines; no Cruz. **Shorts under 100 s**, 9:16.
-- **Look: soft style stays, plus the opt-in effects layer** (`studio/src/soft/Fx.tsx`, `ShlokaCard.tsx`, `FX-README.md`): glow, stars, paper clouds, embers, vignette, keyword highlight, shloka card with word-gloss; vary per chapter (`visual-direction-playbook.md` section 10). Never copy another channel's characters, puppets or music.
+- **Voice: Gemini Knox only**, tone per line from `channel/agents/voice-playbook.md`; no Cruz. **Shorts under 100 s**, 9:16.
+- **Look: the Leela standard below** (the soft style and its effects layer are retired for new work). Never copy another channel's characters, puppets or music.
 - **The scripter prompt was rewritten 2026-11-15** (`agents/scripter.md`, and `agents/visual-director.md` for the pictures) from the storytelling-skills repo + Maya study: chant cold open, chapter ladder, a picture note per line. Scripter writes films and Shorts; the main chat reads each draft cold (retention checklist) before the visual plan. **Next film: Ravan's end** (promised in the Vibhishana outro, line 13.11.2, `ideas/epic-stories.md` R15). The Vibhishana film (R13) is done.
 - State of work on 2026-11-18: Vibhishana film #49 live since 2026-11-17 on YouTube (https://youtu.be/8LCWQSZSguA) and Facebook (https://www.facebook.com/reel/2209071093819503/); file in `uploaded/`; built with the v2 cast and sets, music mix, English subtitles, thumbnail; opening chant is still Knox TTS (rule 29 open). No Shorts from it yet. Indrajit Short 1 posted 16 Nov; Shorts 2 and 3 go out 18 and 20 Nov 19:00 IST.
 
 ## Character library (owner, 2026-11-16)
-All characters and creatures live in ONE place: `channel/characters/` (`README.md` has the rules, `REGISTRY.md` is the table with status, code file and stills; drafts in `drafts/<name>/`, owner-approved finals in `approved/<name>/`; code in `channel/studio/src/soft/`). Every agent reads `REGISTRY.md` before drawing a character, saves its stills in `drafts/`, updates its registry row, and never redraws an `approved` character without the owner's yes. Only the owner's words move a character to `approved`.
+All characters and creatures live in ONE place: `channel/characters/` (`README.md` has the rules, `REGISTRY.md` is the table with status, code file and stills; drafts in `drafts/<name>/`, owner-approved finals in `approved/<name>/`; code in `channel/studio/src/leela/`, older looks in `soft/`). Every agent reads `REGISTRY.md` before drawing a character, saves its stills in `drafts/`, updates its registry row, and never redraws an `approved` character without the owner's yes. Only the owner's words move a character to `approved`.
 Quality bar for new characters (limbs, animal heads, faces, costume, small-size and silhouette checks, the no-outline sheet): `channel/characters/README.md`, section "Quality bar for new characters". Every character agent follows it (owner, 2026-11-16).
 
 
 ## Voice check before every Gemini voice (owner, 2026-11-16)
 Before any Gemini voice request, and again before the owner hears the result, follow `channel/PRINCIPLES.md` rule 36: one script line = one whole sentence, keep each reading whole, join with `channel/tools/voice_continuous.py` (cuts only at voice-style changes; line times come from `tools/align_cuts.py`), then check the cut count and line speeds. Never rebuild a film voice piece-per-line.
 
-## Only new characters (owner, 2026-11-16)
-"naye characters hi use kro! purane nahi!" Every video uses only the v2 cast (`studio/src/soft/cast/V2Cast.tsx`, Vibhishana v2, `stage/v2-adapter.tsx`), drawn lit, never as black silhouettes. A missing character is built in v2 first, never taken from the old puppets. `channel/PRINCIPLES.md` rule 37. Put this rule in every sub-agent brief that draws or builds shots.
+## Leela standard (owner, 2026-11-18) — wins over every older line about look, cast, voice tones and video order
+Owner: "Maya Effects ke visuals aur videos ko base line mano, uske upar naye topics banao"; "jo aaj banaya aur discuss kiya, project mein likho, standard banao, purane rules hata sakte ho". Hard rules: `channel/PRINCIPLES.md` 38 to 44. Detail: `channel/agents/leela-style-guide.md` (look, cast, themes, outro) and `channel/agents/voice-playbook.md` (which line gets which tone). Study behind it: `channel/creative/maya-study-2026-11-18/` (REPORT.md, voice-analysis.md, 31 transcripts).
+- **Look**: Leela puppet theatre (`channel/studio/src/leela/`): jointed puppets with brass pins and strings, warm back-glow, light rays, dust, vignette, paper grain; slow 6-10 s camera holds. Drawn fresh, never copied.
+- **Cast**: 45 people/gods/vanaras on rig v2 (`Figure.tsx` + presets in `Cast.tsx`, natural human stance) and 11 creatures in `Creatures.tsx` (Garuda as a bird, Shesha, Vasuki, Airavata, Ashva, Kamadhenu, golden deer, Nandi, lion, crow, Jatayu). All `draft` in `channel/characters/REGISTRY.md` until the owner says yes. A missing character = a new preset on the same rig. The old soft/v2/Epic Miniature casts are retired for new work.
+- **Mood themes**: every scene has `"theme"` (`war` dark-dramatic, `love` soft, `talk` discussion, `divine`, `grief`, `forest`, `night`) and the background follows it.
+- **Voice**: every line has a tone tag (calm, soft, dramatic, character, chant, outro). Soft = low and fully voiced, never a whisper. Check each build with `uv run --project ~/.claude-tools/voice-analyze ~/.claude-tools/voice-analyze/analyze.py <wav>`.
+- **Order of every film**: hook → "pichhli katha" line → story → "agli katha" line → voiced outro (~15 s: curtains close, Knox asks like / share / subscribe / comment, next-video frame + subscribe emblem for the YouTube end screen). **No intro** (owner dropped it). Shorts: no "last time" line, last line "पूरी कथा चैनल पर", then the 4.5 s voiced Shorts outro.
+- **Frame 0 = characters + title** in every Short and film (Instagram uses the first frame as the cover).
+- **Loudness -14 LUFS** on every final file.
+- Reference sample: `channel/creative/maya-study-2026-11-18/teaser-v3-film.mp4` and `teaser-v3-short.mp4` (code `studio/src/leela/TeaserV3.tsx`).

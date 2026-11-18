@@ -1,0 +1,47 @@
+{
+ "id": "leela-outro",
+ "title": "Shared Leela outro voice (used in every video)",
+ "topic": "epic",
+ "features": {},
+ "voice_engine": "gemini",
+ "pops": [],
+ "duration": 18.748,
+ "lines": [
+  {
+   "id": "01",
+   "scene": "outro",
+   "say": "अगर ये कथा आपके दिल को छू गई, तो लाइक कीजिए, और जिसे ये कहानी सुनानी हो, उसके साथ शेयर कीजिए।",
+   "cap": "If this story touched your heart, like it, and share it with someone who should hear it.",
+   "gv": "en-us-knox~outro",
+   "pause_after": 0.5,
+   "i": 0,
+   "start": 0.35,
+   "end": 7.324,
+   "next": 7.824
+  },
+  {
+   "id": "02",
+   "scene": "outro",
+   "say": "ऐसी ही कथाओं के लिए अल्फ़ामाइंड मिनट्स को सब्सक्राइब कीजिए, और कमेंट में लिखिए, अगली कथा किसकी हो।",
+   "cap": "Subscribe to AlphaMind Minutes for more stories, and tell us in the comments whose story comes next.",
+   "gv": "en-us-knox~outro",
+   "pause_after": 0.6,
+   "i": 1,
+   "start": 7.824,
+   "end": 13.839,
+   "next": 14.439
+  },
+  {
+   "id": "03",
+   "scene": "short-outro",
+   "say": "लाइक, शेयर और सब्सक्राइब कीजिए, पूरी कथा चैनल पर है।",
+   "cap": "Like, share and subscribe. The full story is on the channel.",
+   "gv": "en-us-knox~outro",
+   "pause_after": 0.4,
+   "i": 2,
+   "start": 14.439,
+   "end": 17.848,
+   "next": 18.748
+  }
+ ]
+}

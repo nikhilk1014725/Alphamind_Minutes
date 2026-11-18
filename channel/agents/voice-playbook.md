@@ -92,16 +92,15 @@ Run `uv run --project ~/.claude-tools/voice-analyze ~/.claude-tools/voice-analyz
 
 Also check by ear: every tag change, the first 30 s, and every peak → soft drop. If a soft line sounds like calm, or dramatic sounds like shouting, change that tag's style text and rebuild only that group (the others stay cached).
 
-## 6. Every film's order: hook → intro → last time → story → next time → outro (owner, 2026-11-18)
+## 6. Every film's order: hook → last time → story → next time → voiced outro (owner, 2026-11-18; intro dropped by the owner)
 | Part | Length | What is said | Tag |
 |---|---|---|---|
 | Hook (`"part": "hook"`) | 5-10 s | chant (if any) + the shocking claim + one question | `~chant`, `~dramatic` |
-| Intro | 4 s | no voice: the shared Leela intro (`LeelaIntro`, bells + drone) | — |
 | Last time (`"part": "prev"`) | 1-2 sentences, ≤ 12 s | "पिछली कथा में हमने देखा…" + one line that links it to today's story | calm (warm, like reminding a friend) |
 | Story | 8-12 min | chapters as in sections 2-3 | as above |
 | Next time (`"part": "next"`) | 2 sentences, ≤ 12 s | "अगली कथा में…" + the next story's hook as a question | first sentence `~dramatic`, last `~soft` |
-| Outro | 10 s | no voice: the shared Leela outro (`LeelaOutro`) with the next video's title in the frame (YouTube end screen sits on top) | — |
+| Outro | ~15 s | shared Knox outro voice (`studio/public/leela-outro/voice.wav`, lines 01-02, built once from `scripts/leela-outro.json`, never regenerated): "…लाइक कीजिए… शेयर कीजिए… सब्सक्राइब कीजिए, और कमेंट में लिखिए अगली कथा किसकी हो"; icons light up on each word | `~outro` |
 
 - The "last time" line names the previous video in our channel order (`ideas/epic-stories.md`); the very first video of a series says "आज से शुरू होती है…" instead.
 - The "next time" line must promise something the next video really opens with (same as its hook).
-- Shorts: no intro and no "last time". The last line is "पूरी कथा चैनल पर…" (`~soft`), then the 3 s `LeelaShortOutro`.
+- Shorts: no "last time" line. The last story line points to the full film, then the 4.5 s `LeelaShortOutro` with the shared Knox line 03 "लाइक, शेयर और सब्सक्राइब कीजिए, पूरी कथा चैनल पर है".

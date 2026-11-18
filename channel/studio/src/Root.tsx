@@ -32,6 +32,7 @@ import {LeelaCastSheets} from './leela/CastSheets';
 import {LeelaThemeSheet} from './leela/ThemeSheet';
 import {LeelaTeaserV2} from './leela/TeaserV2';
 import {LeelaIntro, LeelaOutro, LeelaShortOutro} from './leela/Bookends';
+import {LeelaTeaserV3, teaserFrames} from './leela/TeaserV3';
 
 export const FPS = 30;
 
@@ -45,8 +46,10 @@ export const RemotionRoot: React.FC = () => (
   <Composition id="LeelaCastSheets" component={LeelaCastSheets} width={1920} height={1080} fps={FPS} durationInFrames={60} defaultProps={{sheet: 1}} />
   <Composition id="LeelaThemes" component={LeelaThemeSheet} width={1920} height={1080} fps={FPS} durationInFrames={60} />
   <Composition id="LeelaIntro" component={LeelaIntro} width={1920} height={1080} fps={FPS} durationInFrames={120} defaultProps={{theme: 'talk' as const, audio: true}} />
-  <Composition id="LeelaOutro" component={LeelaOutro} width={1920} height={1080} fps={FPS} durationInFrames={300} defaultProps={{theme: 'talk' as const, nextEn: "Ravana's Last Lesson", nextHi: 'रावण की आख़िरी सीख', audio: true}} />
-  <Composition id="LeelaShortOutro" component={LeelaShortOutro} width={1080} height={1920} fps={FPS} durationInFrames={90} defaultProps={{audio: true}} />
+  <Composition id="LeelaOutro" component={LeelaOutro} width={1920} height={1080} fps={FPS} durationInFrames={450} defaultProps={{theme: 'talk' as const, nextEn: "Ravana's Last Lesson", nextHi: 'रावण की आख़िरी सीख', audio: true}} />
+  <Composition id="LeelaShortOutro" component={LeelaShortOutro} width={1080} height={1920} fps={FPS} durationInFrames={135} defaultProps={{audio: true}} />
+  <Composition id="LeelaTeaserV3" component={LeelaTeaserV3} width={1920} height={1080} fps={FPS} durationInFrames={teaserFrames('film')} defaultProps={{format: 'film' as const}} />
+  <Composition id="LeelaTeaserV3Short" component={LeelaTeaserV3} width={1080} height={1920} fps={FPS} durationInFrames={teaserFrames('short')} defaultProps={{format: 'short' as const}} />
   <Composition id="LeelaTeaserV2" component={LeelaTeaserV2} width={1920} height={1080} fps={FPS} durationInFrames={1068} />
   <Composition id="LeelaTeaser" component={LeelaTeaser} width={1920} height={1080} fps={FPS} durationInFrames={1068} />
   <Composition

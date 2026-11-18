@@ -1,0 +1,17 @@
+{
+ "id": "leela-outro",
+ "kind": "film",
+ "title": "Shared Leela outro voice (used in every video)",
+ "topic": "epic",
+ "music": "brand/music/cinematic.wav",
+ "voice": {"engine": "gemini", "name": "en-us-knox", "fallback": "hi-IN-MadhurNeural"},
+ "note": "Built once, reused in every film (lines 01-02) and every Short (line 03). Owner 2026-11-18. Never regenerate unless the owner asks.",
+ "lines": [
+  {"id": "01", "scene": "outro", "say": "अगर ये कथा आपके दिल को छू गई, तो लाइक कीजिए, और जिसे ये कहानी सुनानी हो, उसके साथ शेयर कीजिए।", "cap": "If this story touched your heart, like it, and share it with someone who should hear it.", "gv": "en-us-knox~outro", "pause_after": 0.5},
+  {"id": "02", "scene": "outro", "say": "ऐसी ही कथाओं के लिए अल्फ़ामाइंड मिनट्स को सब्सक्राइब कीजिए, और कमेंट में लिखिए, अगली कथा किसकी हो।", "cap": "Subscribe to AlphaMind Minutes for more stories, and tell us in the comments whose story comes next.", "gv": "en-us-knox~outro", "pause_after": 0.6},
+  {"id": "03", "scene": "short-outro", "say": "लाइक, शेयर और सब्सक्राइब कीजिए, पूरी कथा चैनल पर है।", "cap": "Like, share and subscribe. The full story is on the channel.", "gv": "en-us-knox~outro", "pause_after": 0.4}
+ ],
+ "gstyles": {
+  "en-us-knox~outro": "A warm, friendly Hindi storyteller saying goodbye to his listeners after a story, smiling, grateful and inviting, like asking friends to come back tomorrow. Clear, unhurried, with a gentle rise and fall and light emphasis on like, share and subscribe. Speak in Hindi."
+ }
+}

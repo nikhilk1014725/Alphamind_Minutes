@@ -242,10 +242,10 @@ export const Stage: React.FC<{open: number; t: number; brand?: number}> = ({open
 };
 
 // English subtitle, small-caps serif, key word in gold.
-export const Sub: React.FC<{text: string; key2?: string; o: number}> = ({text, key2, o}) => {
+export const Sub: React.FC<{text: string; key2?: string; o: number; bottom?: number; size?: number; pad?: number}> = ({text, key2, o, bottom = 74, size = 46, pad = 0}) => {
   const parts = key2 ? text.split(new RegExp(`(${key2})`, 'i')) : [text];
   return (
-    <div style={{position: 'absolute', left: 0, right: 0, bottom: 74, textAlign: 'center', opacity: o, fontFamily: 'Baskerville, Georgia, serif', fontVariant: 'small-caps', fontSize: 46, letterSpacing: 1.5, color: '#fbf1dc', textShadow: '0 2px 8px rgba(0,0,0,0.9), 0 0 2px #000'}}>
+    <div style={{position: 'absolute', left: pad, right: pad, bottom, textAlign: 'center', opacity: o, fontFamily: 'Baskerville, Georgia, serif', fontVariant: 'small-caps', fontSize: size, letterSpacing: 1.5, color: '#fbf1dc', textShadow: '0 2px 8px rgba(0,0,0,0.9), 0 0 2px #000'}}>
       {parts.map((p, i) => <span key={i} style={key2 && p.toLowerCase() === key2.toLowerCase() ? {color: '#ffc95a'} : undefined}>{p}</span>)}
     </div>
   );

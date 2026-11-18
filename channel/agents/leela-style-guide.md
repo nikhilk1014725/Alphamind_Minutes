@@ -46,10 +46,11 @@ Rules:
 3. Match the voice: `war` scenes carry most `dramatic` lines; `grief` and `love` carry `soft` lines; `talk` is mostly `calm` (see `voice-playbook.md`).
 4. Close-ups on emotional lines darken the edges (spotlight) whatever the theme.
 
-## 5. Intro and outro (same in every video, owner 2026-11-18)
-Code: `studio/src/leela/Bookends.tsx`. Previews: `channel/creative/leela-bookends/` (`intro-4s.mp4`, `outro-10s.mp4`, `short-outro-3s.mp4`). Sounds: `studio/public/leela/` (bells + tanpura-style drone made by us, outro bed uses `brand/music/cinematic.wav`).
-- **Emblem**: the brand "AM" ring redrawn as a gold lotus mandala (`Emblem`), with the line "कथाएँ जो याद रह जाएँ".
-- **Intro (4 s, `LeelaIntro`)**: closed curtains, emblem and name glow in with two diyas and bells, curtains open onto the story's first scene (`theme` prop = first scene's theme). Placed **after** the hook, never at 0:00.
-- **Outro (10 s, `LeelaOutro`)**: curtains close; left gold frame = YouTube end-screen "next video" element (title in `nextHi` / `nextEn`), right emblem + SUBSCRIBE = subscribe element. Set the end screen in YouTube Studio to these two boxes.
-- **Shorts (3 s, `LeelaShortOutro`, 9:16)**: curtains close on the emblem and "पूरी कथा चैनल पर". No intro in Shorts.
-- Voice for the "last time" / "next time" lines: `voice-playbook.md` section 6.
+## 5. Outro and frame 0 (same in every video, owner 2026-11-18). No intro.
+Code: `studio/src/leela/Bookends.tsx`. Sample: `channel/creative/maya-study-2026-11-18/teaser-v3-film.mp4` / `teaser-v3-short.mp4` (`TeaserV3.tsx`). Sounds: `studio/public/leela/` (bells + drone made by us), shared outro voice `studio/public/leela-outro/`.
+- **No intro**: the owner dropped it ("intro sahi nahi lag raha"). `LeelaIntro` stays in the code, unused.
+- **Frame 0**: the main characters, large, plus the title plate (Hindi + English). Instagram shows frame 0 as the cover. No curtain, black or empty sky at frame 0.
+- **Emblem**: the brand "AM" ring redrawn as a gold lotus mandala (`Emblem`).
+- **Film outro (~15 s, `LeelaOutro`, placed over the last scene with `bg={false}`)**: curtains close; left gold frame = YouTube end-screen "next video" element ("अगली कथा: <title>"); right emblem = subscribe element; four medallions Like / Share / Subscribe / Comment pop and light up as Knox says each word; a small Hanuman blesses the viewers. Set the YouTube end screen to these two boxes.
+- **Shorts outro (4.5 s, `LeelaShortOutro`, 9:16)**: curtains close on the emblem, Like / Share / Subscribe light up with Knox line 03, "पूरी कथा चैनल पर".
+- Voice for the "last time" / "next time" lines and the outro: `voice-playbook.md` section 6.
