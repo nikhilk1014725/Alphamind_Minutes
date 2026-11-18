@@ -1,0 +1,312 @@
+{
+ "id": "test-short-jatayu",
+ "kind": "short",
+ "title": "An old vulture tore off 10 of Ravana's arms, and he still lost it all",
+ "topic": "epic",
+ "music": "brand/music/cinematic.wav",
+ "voice": {
+  "engine": "gemini",
+  "name": "en-us-knox",
+  "fallback": "hi-IN-MadhurNeural"
+ },
+ "chapters": [
+  {
+   "t": "0:00",
+   "en": "Ten arms torn",
+   "hi": "दस भुजाएँ नोच डालीं"
+  },
+  {
+   "t": "0:08",
+   "en": "The old friend wakes",
+   "hi": "सोया हुआ पुराना मित्र"
+  },
+  {
+   "t": "0:23",
+   "en": "The challenge",
+   "hi": "ललकार"
+  },
+  {
+   "t": "0:43",
+   "en": "The arms grow back",
+   "hi": "भुजाएँ फिर उग आईं"
+  },
+  {
+   "t": "1:06",
+   "en": "Rama's two hands",
+   "hi": "राम के दो हाथ"
+  }
+ ],
+ "lines": [
+  {
+   "id": "01.00a",
+   "part": "hook",
+   "scene": "ch01",
+   "theme": "war",
+   "say": "एक बूढ़े गिद्ध ने रावण की दस भुजाएँ नोच डालीं।",
+   "cap": "An old vulture tore off ten of Ravana's arms.",
+   "gv": "en-us-knox~dramatic",
+   "chant": false,
+   "pause_after": 0.2,
+   "see": "Frame 0: Jatayu locked with Ravana in the sky, title plate. Macro insert: beak tearing at the ten left arms, a counter lights 1 to 10."
+  },
+  {
+   "id": "01.00b",
+   "part": "hook",
+   "scene": "ch01",
+   "theme": "war",
+   "say": "पर कीमत उसे पूरी चुकानी पड़ी।",
+   "cap": "But he paid the full price for it.",
+   "gv": "en-us-knox~dramatic",
+   "chant": false,
+   "pause_after": 0.5,
+   "see": "Hold on Jatayu's face; the torn arms drift away as sparks; one feather falls."
+  },
+  {
+   "id": "02.01",
+   "part": "story",
+   "scene": "ch02",
+   "theme": "forest",
+   "say": "पंचवटी के पेड़ पर सोया था साठ हज़ार साल का जटायु, दशरथ का मित्र।",
+   "cap": "In Panchavati, on a tree, slept Jatayu, sixty thousand years old, King Dasharatha's friend.",
+   "gv": "en-us-knox",
+   "chant": false,
+   "pause_after": 0.2,
+   "see": "Place wide: Panchavati forest and huts at dawn, old vulture asleep on a high branch. Memory orb: young Dasharatha beside Jatayu. Sun and moon arc for the sixty thousand years."
+  },
+  {
+   "id": "02.02",
+   "part": "story",
+   "scene": "ch02",
+   "theme": "forest",
+   "say": "तभी सीता की पुकार गूँजी।",
+   "cap": "Then Sita's cry rang out.",
+   "gv": "en-us-knox",
+   "chant": false,
+   "pause_after": 0.2,
+   "see": "Shockwave rings from the cry across the forest; Jatayu's shadow stirs."
+  },
+  {
+   "id": "02.03",
+   "part": "story",
+   "scene": "ch02",
+   "theme": "forest",
+   "say": "उसने आँखें खोलीं।",
+   "cap": "He opened his eyes.",
+   "gv": "en-us-knox",
+   "chant": false,
+   "pause_after": 0.2,
+   "see": "Close-up of the old eye snapping open; light flares in the pupil."
+  },
+  {
+   "id": "02.04",
+   "part": "story",
+   "scene": "ch02",
+   "theme": "forest",
+   "say": "आकाश में रावण का रथ, और रथ में रोती सीता।",
+   "cap": "In the sky was Ravana's chariot, and in it, Sita, weeping.",
+   "gv": "en-us-knox",
+   "chant": false,
+   "pause_after": 0.2,
+   "see": "Vision wide: donkey-faced beasts drawing the chariot across the sky; push in on Sita's face."
+  },
+  {
+   "id": "03.05",
+   "part": "story",
+   "scene": "ch03",
+   "theme": "war",
+   "say": "राम दूर थे, इसलिए जटायु ने ख़ुद ललकारा।",
+   "cap": "Rama was far away, so Jatayu made the challenge himself.",
+   "gv": "en-us-knox",
+   "chant": false,
+   "pause_after": 0.2,
+   "see": "Dream orb: Rama and Lakshmana tiny in the far forest chasing the deer; Jatayu rises, wings spread, to face the chariot."
+  },
+  {
+   "id": "03.06",
+   "part": "story",
+   "scene": "ch03",
+   "theme": "war",
+   "say": "वृद्धोऽहं त्वं युवा धन्वी सरथः कवची शरी। न चाप्यादाय कुशली वैदेहीं मे गमिष्यसि॥",
+   "cap": "Valmiki Ramayana, Aranya Kanda 50.21 (Gita Press numbering): \"I am old, you are young, with bow, chariot, armour and arrows. Even so, you will not leave safely with Vaidehi.\"",
+   "gv": "en-us-knox~chant",
+   "chant": true,
+   "pause_after": 0.5,
+   "see": "Floating Devanagari words around Jatayu; shloka card with the English meaning; ring of gold light."
+  },
+  {
+   "id": "03.07",
+   "part": "story",
+   "scene": "ch03",
+   "theme": "war",
+   "say": "“मैं बूढ़ा हूँ, तू जवान, फिर भी तू बचकर नहीं जाएगा”।",
+   "cap": "\"I am old, you are young, and still you will not get away.\"",
+   "gv": "en-us-knox~character",
+   "chant": false,
+   "pause_after": 0.2,
+   "see": "Two-shot: Jatayu on the branch points a wing at the chariot, beak moves; Ravana laughs."
+  },
+  {
+   "id": "04.08",
+   "part": "story",
+   "scene": "ch04",
+   "theme": "war",
+   "say": "पंजों से धनुष टूटा, रथ चूर हुआ, सारथी गिरा।",
+   "cap": "His claws snapped the bow, the chariot was crushed, the charioteer fell.",
+   "gv": "en-us-knox",
+   "chant": false,
+   "pause_after": 0.2,
+   "see": "Macro insert: claws snapping the bow; wide: chariot pieces drift down, the charioteer falls."
+  },
+  {
+   "id": "04.09",
+   "part": "story",
+   "scene": "ch04",
+   "theme": "war",
+   "say": "रावण सीता को लिए धरती पर आ गिरा।",
+   "cap": "Ravana crashed to the ground, still holding Sita.",
+   "gv": "en-us-knox",
+   "chant": false,
+   "pause_after": 0.2,
+   "see": "Wide: Ravana hits the ground holding Sita, dust, screen shake."
+  },
+  {
+   "id": "04.10",
+   "part": "story",
+   "scene": "ch04",
+   "theme": "war",
+   "say": "फिर उसकी दस बाईं भुजाएँ नोच लीं।",
+   "cap": "Then he tore off the ten left arms.",
+   "gv": "en-us-knox",
+   "chant": false,
+   "pause_after": 0.2,
+   "see": "Macro insert: beak tears the arms one by one; the counter from the hook runs 1 to 10."
+  },
+  {
+   "id": "04.11",
+   "part": "story",
+   "scene": "ch04",
+   "theme": "war",
+   "say": "पर भुजाएँ फिर उग आईं, बाँबी से निकलते साँपों की तरह।",
+   "cap": "But the arms grew back, like snakes out of an anthill.",
+   "gv": "en-us-knox~dramatic",
+   "chant": false,
+   "pause_after": 0.2,
+   "see": "Number made visible: ten new arms rise like snakes from a small anthill diorama; the counter resets to zero and climbs again."
+  },
+  {
+   "id": "04.12",
+   "part": "story",
+   "scene": "ch04",
+   "theme": "war",
+   "say": "तलवार उठी।",
+   "cap": "The sword rose.",
+   "gv": "en-us-knox",
+   "chant": false,
+   "pause_after": 0.2,
+   "see": "Sword drawn, one flash across the screen."
+  },
+  {
+   "id": "04.13",
+   "part": "story",
+   "scene": "ch04",
+   "theme": "war",
+   "say": "पंख, पैर और बग़ल, सब कट गए।",
+   "cap": "Wings, feet and flank, all cut away.",
+   "gv": "en-us-knox~dramatic",
+   "chant": false,
+   "pause_after": 0.2,
+   "see": "Shockwave ring, screen shake; Jatayu's wings fall as two gold shapes."
+  },
+  {
+   "id": "04.14",
+   "part": "story",
+   "scene": "ch04",
+   "theme": "grief",
+   "say": "बूढ़ा गिद्ध धरती पर गिरा।",
+   "cap": "The old vulture fell to the earth.",
+   "gv": "en-us-knox~soft",
+   "chant": false,
+   "pause_after": 0.5,
+   "see": "Slow and still: Jatayu lies on the ground, dust floats, music drops, low light."
+  },
+  {
+   "id": "05.15",
+   "part": "story",
+   "scene": "ch05",
+   "theme": "grief",
+   "say": "राम जब पहुँचे, उसकी साँस चल रही थी।",
+   "cap": "When Rama arrived, he was still breathing.",
+   "gv": "en-us-knox",
+   "chant": false,
+   "pause_after": 0.2,
+   "see": "Wide: Rama and Lakshmana run through the forest; push in on Jatayu's chest rising."
+  },
+  {
+   "id": "05.16",
+   "part": "story",
+   "scene": "ch05",
+   "theme": "grief",
+   "say": "उसने रुक-रुककर बताया, रावण दक्षिण गया है।",
+   "cap": "Haltingly he told them: Ravana has gone south.",
+   "gv": "en-us-knox~soft",
+   "chant": false,
+   "pause_after": 0.2,
+   "see": "Two-shot: Rama kneels by Jatayu; a small vision orb shows the chariot flying south."
+  },
+  {
+   "id": "05.17",
+   "part": "story",
+   "scene": "ch05",
+   "theme": "grief",
+   "say": "राम ने हाथ जोड़कर कहा, “बोलिए, और बोलिए”।",
+   "cap": "Rama folded his hands: \"Speak, speak more.\"",
+   "gv": "en-us-knox~soft",
+   "chant": false,
+   "pause_after": 0.2,
+   "see": "Close-up of Rama's folded hands and wet eyes; Jatayu's beak opens."
+  },
+  {
+   "id": "05.18",
+   "part": "story",
+   "scene": "ch05",
+   "theme": "grief",
+   "say": "पर गिद्ध की साँस वहीं रुक गई।",
+   "cap": "But the vulture's breath stopped right there.",
+   "gv": "en-us-knox~soft",
+   "chant": false,
+   "pause_after": 0.8,
+   "see": "Hold on Jatayu's closed eye; one feather drifts down; silence."
+  },
+  {
+   "id": "05.19",
+   "part": "close",
+   "scene": "ch05",
+   "theme": "love",
+   "say": "राम ने उन्हें पिता दशरथ के बराबर पूज्य कहा।",
+   "cap": "Rama called him as worthy of honour as his father Dasharatha.",
+   "gv": "en-us-knox",
+   "chant": false,
+   "pause_after": 0.2,
+   "see": "Memory orb: Dasharatha and Jatayu as friends; Rama lays his hand on the bird's head."
+  },
+  {
+   "id": "05.20",
+   "part": "close",
+   "scene": "ch05",
+   "theme": "love",
+   "say": "रावण की भुजाएँ लौट आईं, पर जटायु की चिता को राम के दो हाथ मिले।",
+   "cap": "Ravana's arms grew back, but Jatayu's pyre was lit by Rama's two hands.",
+   "gv": "en-us-knox~dramatic",
+   "chant": false,
+   "pause_after": 0.2,
+   "see": "Final image: the pyre glows, Rama's two hands hold the flame; ten faint arms in the sky above fade away."
+  }
+ ],
+ "gstyles": {
+  "en-us-knox": "A warm Hindi storyteller telling a sacred old story to a family at night. Steady, clear and intimate, with a gentle natural rise and fall in every sentence, like a grandparent who loves this story. Never flat, never theatrical. Speak in Hindi.",
+  "en-us-knox~soft": "Soft, low and slow, close to the listener, with a warm, fully voiced tone (NOT a whisper): the voice drops lower and quieter, heavy with feeling, for grief, silence, a gentle god or a last breath. Unhurried, with the end of each sentence sinking down. Speak in Hindi.",
+  "en-us-knox~dramatic": "A gripping storyteller at the most exciting moment: strong, vivid and alive, with a wide rise and fall in pitch and clear emphasis on the key word. Awe and urgency, never shouting. Questions are said firmly and level, because the teller knows the answer. Speak in Hindi.",
+  "en-us-knox~character": "Act the quoted words of Jatayu, an old vulture-king, hoarse but fearless, calling down from a tree branch to a younger enemy: firm, defiant, a little breathless, clearly different from the narrator, with strong stress on 'बूढ़ा' and 'जवान' and a wide rise and fall. Not too fast. Speak in Hindi.",
+  "en-us-knox~chant": "Recite this Sanskrit verse in correct classical Sanskrit pronunciation, slowly, in a resonant devotional chanting tone, like a pandit reciting a shloka at the start of a prayer, with a steady rising and falling cadence."
+ }
+}

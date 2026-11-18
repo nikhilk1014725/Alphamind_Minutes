@@ -12,7 +12,9 @@ TAGS = {"en-us-knox", "en-us-knox~soft", "en-us-knox~dramatic", "en-us-knox~char
 THEMES = {"war", "love", "talk", "divine", "grief", "forest", "night"}
 PARTS = {"hook", "prev", "story", "close", "next"}
 HYPE = ["शॉकिंग", "धमाका", "जबरदस्त", "कमाल", "अविश्वसनीय", "वायरल"]
-WPM = 130
+WPM = 124  # Knox measured pace (Vibhishana film, 2026-11-18)
+CHANT_SEC_PER_WORD = 0.8
+OUTRO_SEC = {"film": 15.0, "short": 4.5}
 
 
 def words(s):
@@ -172,9 +174,18 @@ def main(path):
     if viewer > 2:
         add("warn", f"{viewer} lines talk to the viewer (max 2)")
     spoken = sum(words(l["say"]) for l in L)
-    est = spoken / WPM * 60 + sum(l.get("pause_after", 0.3) for l in L)
+    narr = sum(words(l["say"]) for l in L if not l.get("chant"))
+    chantw = sum(words(l["say"]) for l in L if l.get("chant"))
+    est = narr / WPM * 60 + chantw * CHANT_SEC_PER_WORD + sum(l.get("pause_after", 0.3) for l in L) + (0 if teaser else OUTRO_SEC.get(kind, 0))
+    if kind == "short" and not teaser:
+        if est > 98:
+            add("BLOCKER", f"estimated runtime {est:.0f} s incl. shloka, pauses and the 4.5 s outro (Shorts 85-98 s; Knox 124 wpm). Cut words before any voice request")
+        elif est < 85:
+            add("warn", f"estimated runtime {est:.0f} s (Shorts 85-98 s)")
+    if kind == "film" and not teaser and not 480 <= est <= 780:
+        add("warn", f"estimated runtime {est/60:.1f} min (films 8-12 min plus the outro)")
     b = sum(1 for o in out if o[0] == "BLOCKER")
-    print(f"{path}: {len(L)} lines, ~{spoken} words, ~{est/60:.1f} min, {b} blockers, {len(out) - b} warnings")
+    print(f"{path}: {len(L)} lines, ~{spoken} words, ~{est:.0f} s incl. shloka, pauses and outro, {b} blockers, {len(out) - b} warnings")
     for sev, lid, msg in sorted(out, key=lambda o: o[0] != "BLOCKER"):
         print(f"  {sev:7} {lid or '-':10} {msg}")
     return 1 if b else 0
