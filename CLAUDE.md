@@ -18,12 +18,12 @@ python3 channel/tools/review_inbox.py
 Two skills live in `.claude/skills/` (from github.com/Jakeschincariol/youtube-agent-skill, only these two kept):
 - **`yt-package`**: lints a title (and thumbnail words) with `title.py`. Used by the scripter (draft titles), the manager (3 title candidates per slot) and `growth-playbook.md` section 2. Its 3-word thumbnail limit does **not** apply here: `PRINCIPLES.md` rule 12 does.
 - **`yt-viral`**: ranks competitor videos by multiple over each channel's own median with `swipe.py`. Optional second look in the Research agent (`agents/research.md`, step 3). Needs 4 or more videos per channel; public data only.
-Both skills' word rules are English, so on Hinglish text their scores are a rough guide only. Neither publishes anything. Everything the audience reads stays Roman Hinglish.
+Both skills' word rules are English, so on Hindi/Hinglish text their scores are a rough guide only. Neither publishes anything. Audience text follows the 2026-11-12 rule below.
 
 ## Instagram tools (2026-11-02, from github.com/Jakeschincariol/instagram-agent-skill, MIT)
 - **`ig-caption`**: `python3 .claude/skills/ig-caption/caption.py <caption.txt>` lints an Instagram caption (125-character feed cut, hashtag cap of 5, one ask). English-tuned; tag count and cut point are reliable. Hashtag rule change is pending owner decision: see `channel/creative/ig-skill-review-2026-11-02.md`.
 - **`ig-hooks`**: `hooks.json` (26 hook formulas), `hookscore.py` (reject-only: catches weak hooks, cannot pick winners), `beats.py` (timed beat sheet). English-tuned, rough guide on Hinglish.
-- Neither posts anything. Everything the audience reads stays Roman Hinglish.
+- Neither posts anything. Audience text follows the 2026-11-12 rule below.
 
 ## Manager files must offer options (owner rule, 2026-11-01)
 - Every manager, creative or research file ends with a **Decisions** section. Each decision has 2 to 4 pick-one options (Approve / Reject / Change / Later) and a free-text suggestion slot. A file that only informs still offers "Mark reviewed / Keep open".
@@ -33,15 +33,15 @@ Both skills' word rules are English, so on Hinglish text their scores are a roug
 ## Talk to the owner in Hinglish (owner rule, 2026-11-04)
 - Every agent (main chat and sub-agents) speaks to the owner in Roman Hinglish: replies, summaries, questions, reports, checklist pages and manager files the owner reads.
 - Keep it simple and short, verdict first. File names, commands and model names stay as they are.
-- This is about talking to the owner. The audience-facing rule is unchanged: all on-screen and metadata text is Roman Hinglish (never Devanagari). Code and agent rule files stay in English.
+- This is about talking to the owner. Audience-facing text follows the 2026-11-12 restructure rule below (Hindi narration, English subtitles, Devanagari allowed in titles and descriptions of new videos). Code and agent rule files stay in English.
 
-## Epic stories use the Epic Miniature look (owner, 2026-11-05)
-Every epic-story video (Ramayan, Mahabharat, Puranas, Veda or Upanishad stories) is built with the Epic Miniature engine in `channel/studio/src/epic/mini/` (composition `EpicMini`, README inside), with our own characters whose faces show feeling. The editor uses it for all such videos; the old card builds are not used for them. Rules: `channel/PRINCIPLES.md` rule 19 and `channel/agents/visual-director.md` section "Epic stories". Video 29 (Surpanakha) is the model. Never copy another channel's characters, poses or watermark.
+## Epic stories look (updated 2026-11-18)
+The old Epic Miniature engine (`studio/src/epic/mini/`, rule 19, owner 2026-11-05) is superseded: every epic film and Short uses the soft style (`studio/src/soft/`) with the v2 cast and the effects layer (sections below). Never copy another channel's characters, poses or watermark.
 
 
 ## Restructure to epic films + Shorts (owner, 2026-11-12) — wins over older lines in this file
 Owner agreed the plan in `channel/pipeline/restructure-checkpoints-2026-11-12.md` (CP0 to CP10). New hard rules: `channel/PRINCIPLES.md` rules 20 to 27.
-- Indian epic stories only. One story = one 8 to 12 min film (the owner posts it on YouTube and Facebook) + 2 or 3 Shorts of 85 to 140 s (the publisher posts them on YouTube, Instagram, Facebook).
+- Indian epic stories only. One story = one 8 to 12 min film (posted on YouTube and Facebook) + 2 or 3 Shorts under 100 s (85 to 98 s) (the publisher posts them on YouTube, Instagram, Facebook).
 - Hindi narration, English subtitles. For NEW videos Devanagari is allowed in titles, descriptions, chapters and place labels (title: `English | देवनागरी`). The old "Roman Hinglish only, never Devanagari" rule applies to older videos only. Talking to the owner stays Roman Hinglish.
 - YouTube audience answer: No, it's not Made for Kids. Films need a 1280x720 thumbnail.
 - Non-epic videos are archived (`channel/pipeline/archive-note-2026-11-12.md`). `pipeline.py add` refuses non-epic lanes.
@@ -62,7 +62,6 @@ Owner agreed the plan in `channel/creative/maya-effects-reference-2026-11-15.md`
 - **Look: soft style stays, plus the opt-in effects layer** (`studio/src/soft/Fx.tsx`, `ShlokaCard.tsx`, `FX-README.md`): glow, stars, paper clouds, embers, vignette, keyword highlight, shloka card with word-gloss; vary per chapter (`visual-direction-playbook.md` section 10). Never copy another channel's characters, puppets or music.
 - **The scripter prompt was rewritten 2026-11-15** (`agents/scripter.md`, and `agents/visual-director.md` for the pictures) from the storytelling-skills repo + Maya study: chant cold open, chapter ladder, a picture note per line. Scripter writes films and Shorts; the main chat reads each draft cold (retention checklist) before the visual plan. **Next film: Ravan's end** (promised in the Vibhishana outro, line 13.11.2, `ideas/epic-stories.md` R15). The Vibhishana film (R13) is done.
 - State of work on 2026-11-18: Vibhishana film #49 live since 2026-11-17 on YouTube (https://youtu.be/8LCWQSZSguA) and Facebook (https://www.facebook.com/reel/2209071093819503/); file in `uploaded/`; built with the v2 cast and sets, music mix, English subtitles, thumbnail; opening chant is still Knox TTS (rule 29 open). No Shorts from it yet. Indrajit Short 1 posted 16 Nov; Shorts 2 and 3 go out 18 and 20 Nov 19:00 IST.
-- State of work on 2026-11-15: Indrajit film live (YouTube + Facebook); its 3 Shorts are scheduled on YouTube and Facebook (16, 18, 20 Nov 19:00 IST) and Instagram has 3 auto-post tasks; plan in `channel/pipeline/publish-schedule-indrajit-2026-11-15.md`; checkpoint `channel/pipeline/checkpoint-2026-11-14-indrajit-shorts.md`.
 
 ## Character library (owner, 2026-11-16)
 All characters and creatures live in ONE place: `channel/characters/` (`README.md` has the rules, `REGISTRY.md` is the table with status, code file and stills; drafts in `drafts/<name>/`, owner-approved finals in `approved/<name>/`; code in `channel/studio/src/soft/`). Every agent reads `REGISTRY.md` before drawing a character, saves its stills in `drafts/`, updates its registry row, and never redraws an `approved` character without the owner's yes. Only the owner's words move a character to `approved`.
