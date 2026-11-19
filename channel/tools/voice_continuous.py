@@ -16,7 +16,10 @@ import array, json, math, pathlib, sys, wave
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PUB = ROOT / "studio" / "public"
+import os
 LEAD, RUN_GAP, TAIL, FADE = 0.35, 0.55, 0.8, 0.015
+RUN_GAP = float(os.environ.get("RUN_GAP", RUN_GAP))   # Shorts: RUN_GAP=0.25 saves ~0.3 s per style change (owner 2026-11-19, length cut)
+TAIL = float(os.environ.get("TAIL", TAIL))
 
 
 def load(p):
