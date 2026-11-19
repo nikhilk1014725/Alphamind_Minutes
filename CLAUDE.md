@@ -40,6 +40,7 @@ Owner agreed the plan in `channel/pipeline/restructure-checkpoints-2026-11-12.md
 - Indian epic stories only. One story = one 8 to 12 min film (posted on YouTube and Facebook) + 2 or 3 Shorts under 100 s (85 to 98 s) (the publisher posts them on YouTube, Instagram, Facebook).
 - Hindi narration, English subtitles. For NEW videos Devanagari is allowed in titles, descriptions, chapters and place labels (title: `English | देवनागरी`). The old "Roman Hinglish only, never Devanagari" rule applies to older videos only. Talking to the owner stays Roman Hinglish.
 - YouTube audience answer: No, it's not Made for Kids. Films need a 1280x720 thumbnail.
+- **Where each video goes (owner, 2026-11-19):** long films (8-12 min) go only to YouTube and Facebook (Instagram Reels are about 3 min max). Every Short (85-98 s) goes to all three: YouTube, Instagram and Facebook. Films and Shorts are never deleted or replaced to make room for a new one: old and new stay side by side.
 - Non-epic videos are archived (`channel/pipeline/archive-note-2026-11-12.md`). `pipeline.py add` refuses non-epic lanes.
 - Scheduled manager and upload jobs are PAUSED by the owner (2026-11-12) until the new format is ready; resume them one by one with the owner's yes.
 - Git: this folder is a git repo (remote `Alphamind_Minutes`, private). Commit before each restructure step.
