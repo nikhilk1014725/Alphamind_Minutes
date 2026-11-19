@@ -378,6 +378,7 @@ Titles and descriptions are filled as each video is built. Status lines say what
   विभीषण ने भाई को छोड़ा, या भाई का अधर्म? नीचे लिखिए।
   Did Vibhishana leave his brother, or his brother's wrong? Tell us below.
 - Platforms: YouTube and Facebook only (long film, owner 2026-11-19). Not Instagram.
+- Status 2026-11-19: PUBLISHED on YouTube as Public, https://youtu.be/DRtiBhANBPM (checks: copyright and community guidelines no issues; Made for Kids No; AI question Yes). Facebook: uploaded by the owner into the Page composer (Facebook shows it as reel flow); caption set; live status NOT yet verified by the agent.
 - Hashtags (YouTube): #Ramayan #IndianMythology #Hindi #Vibhishana
 - Hashtags (Facebook): #ramayan #vibhishana #hindi
 - Captions: subs/film-r-vibhishana-leela.en.srt (179 cues, tools/make_srt.py from the v3 timeline, 2026-11-18)
