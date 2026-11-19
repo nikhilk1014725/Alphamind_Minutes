@@ -105,10 +105,17 @@ def number_of(title):
     if best is not None:
         return best
     for path in sorted(glob.glob(os.path.join(CH, "metadata", "week[0-9]*.md"))):
+        cur = None
         for line in open(path, encoding="utf-8"):
             m = re.match(r"##\s+(\d+)\s*[—–-]\s*(?:\w{3}\s*[—–-]\s*)?(.+)$", line)
-            if m and norm(m.group(2)) == want:
-                return int(m.group(1))
+            if m:
+                cur = int(m.group(1))
+                if norm(m.group(2)) == want:
+                    return cur
+            # owner's file rename (2026-11-19): a section's "- File: ready/<name>" line also names the video
+            f = re.match(r"-\s*File:\s*ready/(\S+\.mp4)", line)
+            if f and cur is not None and norm(f.group(1)) == want:
+                return cur
     return None
 
 
@@ -124,10 +131,18 @@ def holds():
     return {str(k) for k, v in h.items() if today < v}
 
 
-def queue():
-    """[(number, file_name)] for every file waiting in ready/, lowest number first. Unnumbered files go last."""
+def kind_of(name):
+    """'short' for a Short (file name ends -s1, -s2, -s3 ...), else 'long' (a film). Owner, 2026-11-19: separate sequences."""
+    return "short" if re.search(r"-s\d+\.mp4$", os.path.basename(name), re.I) else "long"
+
+
+def queue(kind=None):
+    """[(number, file_name)] for every file waiting in ready/, lowest number first. Unnumbered files go last.
+    kind='long' or 'short' gives only that sequence (owner, 2026-11-19: long films and Shorts each keep their own order)."""
     q = [(number_of(f), f) for f in ready_files()]
     q = [x for x in q if str(x[0]) not in holds()]
+    if kind:
+        q = [x for x in q if kind_of(x[1]) == kind]
     return sorted(q, key=lambda x: (x[0] is None, x[0] or 0, x[1]))
 
 
@@ -163,7 +178,7 @@ def check_order(title):
     if n is None:
         return [f"cannot find the #NN of '{title}' (no render in out/weekNN and no metadata heading)"]
     batch = batch_titles()
-    ahead = [(k, f) for k, f in queue() if k is not None and k < n and norm(f) != norm(title)
+    ahead = [(k, f) for k, f in queue(kind_of(title)) if k is not None and k < n and norm(f) != norm(title)
              and not (norm(title) in batch and norm(f) in batch)]
     return [f"#{k:02d} '{norm(f)}' is still waiting in ready/ and goes first" for k, f in ahead]
 
@@ -260,10 +275,12 @@ def main():
             print("batch written:", ", ".join(sorted(batch_titles())))
         return 1 if probs else 0
     if args == ["queue"]:
-        for i, (k, f) in enumerate(queue()):
-            probs = check(f)
-            tag = "NEXT" if i == 0 else f"then {i}"
-            print(f"{tag:7} #{k:02d} {f}" if k is not None else f"{tag:7} #?? {f}", "   BLOCKED: " + probs[0] if probs else "")
+        for kind in ("long", "short"):
+            print("-- " + ("long films (YouTube + Facebook)" if kind == "long" else "Shorts (YouTube + Instagram + Facebook)") + ": own sequence (owner, 2026-11-19)")
+            for i, (k, f) in enumerate(queue(kind)):
+                probs = check(f)
+                tag = "NEXT" if i == 0 else f"then {i}"
+                print(f"{tag:7} #{k:02d} {f}" if k is not None else f"{tag:7} #?? {f}", "   BLOCKED: " + probs[0] if probs else "")
         return 0
     if len(args) == 2 and args[0] == "order":
         probs = check_order(args[1])

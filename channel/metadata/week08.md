@@ -347,7 +347,7 @@ Titles and descriptions are filled as each video is built. Status lines say what
 
 ## 50 — What Ravana Said to Vibhishana Before He Left (Vibhishana Leela film)
 - File: ready/film-r-vibhishana-leela.mp4 (from channel/out/film-r-vibhishana-leela/film-r-vibhishana-leela-v3.mp4), script channel/scripts/drafts/film-r-vibhishana-leela/script.json, kind film, Leela standard remake of #49, voice Gemini Knox (5 style readings, continuous build; speech sped 1.1x, chants unchanged, 2026-11-18), length 10:32, 1920x1080 30 fps, -14.4 LUFS, true peak -1.9 dBTP.
-- Title: Who Was the Stain on the House? | कुल का कलंक कौन?  (name chosen by the editor from the script's main point, owner asked 2026-11-19; the first name was What Ravana Said to Vibhishana Before He Left)
+- Title: Who Was the Stain on the Lanka? | लंका का कलंक कौन?  (name chosen by the editor from the script's main point, owner asked 2026-11-19; the first name was What Ravana Said to Vibhishana Before He Left)
 - Description:
   जिसे भरी सभा में कुल का कलंक कहा गया, उसी ने रावण की चिता क्यों जलाई?
   Called a stain on his house in open court, why did Vibhishana light Ravana's pyre?
