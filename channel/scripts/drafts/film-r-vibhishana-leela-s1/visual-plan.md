@@ -227,3 +227,6 @@ Still after the main eight: S25 split layout and S26 face to camera (front-facin
    - (b) Script ka `cinematic.wav` bed, cues bina beds ke.
    - (c) Change: free text.
    - Owner: ____
+
+## Owner answers (2026-11-19, in chat: "Haan, defaults chalao")
+1 (a) tally notches · 2 (a) standing bless · 3 (a) cloud-bank bases · 4 (c) decide after stills · 5 260 px (owner rule) · 6 (a) make_film_audio beds
