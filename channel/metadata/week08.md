@@ -387,3 +387,33 @@ Titles and descriptions are filled as each video is built. Status lines say what
 - Thumbnail: thumbs/film-r-vibhishana-leela.png 1280x720 (variant B: split frame, Ravana's angry face vs Vibhishana's calm face, name plates रावण / विभीषण, text कलंक कौन?; composition VibLeelaThumbB in src/leela/VibLeelaThumb.tsx; owner picked B in chat 2026-11-18: "B lo")
 - Pinned comment: link to the Indrajit film.
 - Status: READY. Owner approved the film in chat 2026-11-18 ("Film approve"). Copied to ready/ 2026-11-18. v3 (owner fix pass: characters face each other, named characters shown, sitCross/sitThrone poses, same 4 companions, voice 1.1x) approved by the owner in chat 2026-11-18 ("Film approve") and replaced the v2 copy in ready/. NOT published. Open before publishing: owner's call on how this remake relates to the live #49 (new upload vs leave #49 as is); publish only on the owner's words. Not in this build: SFX (make_film_audio.py), word-synced shloka highlight.
+
+## 51 — Ravana called Vibhishana a stain (Vibhishana Leela Short 1)
+- File: ready/film-r-vibhishana-leela-s1.mp4 (from channel/studio/out/film-r-vibhishana-leela-s1/film-r-vibhishana-leela-s1.mp4), script channel/scripts/drafts/film-r-vibhishana-leela-s1/script.json, kind short, Leela standard, composition VibS1Short (src/leela/shorts/VibS1.tsx), voice Gemini Knox (4 style readings + film chant reused, continuous build, speech 1.1x), length 97.6 s, 1080x1920 30 fps, GPU render (ANGLE + VideoToolbox), -14.1 LUFS, true peak -2.6 dBFS. Music beds + 21 sfx (scripts/audio-cues-film-r-vibhishana-leela-s1.json). audit.py not run (it only reads the old scripts/week*/ layout); 14 stills checked by main chat and the owner instead.
+- Title: Ravana called Vibhishana a stain. He called Ravana father. | कलंक कहा, पिता माना
+- Description:
+  रावण ने विभीषण को कलंक कहा, पर उसने रावण को पिता माना। 🪔
+  Ravana called Vibhishana a stain on the family. Vibhishana still counted him as his father.
+
+  लंका की भरी सभा में विभीषण तीसरी बार भाई से सीता को लौटाने की विनती करता है। रावण वो शब्द कहता है जो कोई परिवार नहीं कहता, और विभीषण का हाथ गदा पर कस जाता है। उस गदा का क्या हुआ, यही कथा है।
+  In Lanka's full court, for the third time, Vibhishana asks his brother to give Sita back. Ravana answers with the cruellest word a family can say, and Vibhishana's hand closes on a mace. What he does with it is the story.
+
+  लीला कठपुतली रंगमंच के रूप में, AlphaMind Minutes की प्रस्तुति। हिंदी कथा, अंग्रेज़ी सबटाइटल।
+  Told as Leela puppet theatre by AlphaMind Minutes. Hindi narration, English subtitles.
+
+  Source: Valmiki Ramayana, Yuddha Kanda 6.16 (Ravana's words, Vibhishana's answer). Verse: सकृदेव प्रपन्नाय तवास्मीति च याचते। अभयं सर्वभूतेभ्यो ददाम्येतद्व्रतं मम॥ Whoever comes to me even once and says "I am yours", I give him safety from all beings (6.18.33 on valmikiramayan.net; 6.18.32 in other editions). Script, narration and pictures are our own.
+
+  Full film: Who Was the Stain on the Lanka? | लंका का कलंक कौन? https://youtu.be/DRtiBhANBPM
+
+  अगर आप विभीषण की जगह होते, तो A) चुप रहते या B) सच कहकर निकल जाते? 👇
+  If you were Vibhishana: A) stay silent, or B) speak the truth and walk out? Tell us in the comments.
+  #Ramayan #Vibhishana #Ravan #IndianEpics #Shorts
+- Hashtags (YouTube): #Ramayan #Vibhishana #Ravan #IndianEpics #Shorts
+- Hashtags (Instagram, Facebook): #ramayan #vibhishana #hindi
+- Hidden tags: vibhishana, ravan, ramayan short, ramayan story in hindi, vibhishana ravan, lanka court, विभीषण, रावण, रामायण कथा
+- Captions: subs/film-r-vibhishana-leela-s1.en.srt (24 cues, tools/make_srt.py)
+- Platforms: YouTube, Instagram, Facebook (Short, owner 2026-11-19). Public on the day it is posted.
+- Audience: No, it's not Made for Kids
+- AI-use question: No (owner rule)
+- Pinned comment: link to the full film https://youtu.be/DRtiBhANBPM
+- Status: READY. Owner approved the Short in chat 2026-11-19 ("Approve ready/ mai daalo"). Copied to ready/ 2026-11-19. NOT published; post only on the owner's words. Known gaps (owner accepted): S17/S22 no head turn, S26 profile not face-to-camera (rig has no head yaw).
