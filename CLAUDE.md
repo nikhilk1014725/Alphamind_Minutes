@@ -43,6 +43,7 @@ Owner agreed the plan in `channel/pipeline/restructure-checkpoints-2026-11-12.md
 - **Where each video goes (owner, 2026-11-19):** long films (8-12 min) go only to YouTube and Facebook (Instagram Reels are about 3 min max). Every Short (85-98 s) goes to all three: YouTube, Instagram and Facebook. Films and Shorts are never deleted or replaced to make room for a new one: old and new stay side by side.
 - Non-epic videos are archived (`channel/pipeline/archive-note-2026-11-12.md`). `pipeline.py add` refuses non-epic lanes.
 - Scheduled manager and upload jobs are PAUSED by the owner (2026-11-12) until the new format is ready; resume them one by one with the owner's yes.
+- Upload rule (owner, 2026-11-19): every upload goes Public directly on the day it is posted (no Private-first step). Long films: YouTube + Facebook. Shorts: YouTube + Instagram + Facebook.
 - Git: this folder is a git repo (remote `Alphamind_Minutes`, private). Commit before each restructure step.
 
 

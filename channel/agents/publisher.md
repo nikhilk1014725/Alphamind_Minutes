@@ -29,7 +29,7 @@ You publish audited Shorts to **YouTube** (@AlphaMindMinutes), **Instagram** (@a
    - The file to upload is the copy in `.../ready/`. **No md5 comparison with `out/` (owner, 2026-11-02: rule removed, never block an upload on it).**
    - The video is in `.../AlphaMind - Shorts/ready/`.
    - **A thumbnail exists:** `channel/thumbs/<id>.png` (PRINCIPLES.md rule 12; `audit.json` has no `thumbnail` blocker). No thumbnail: stop and say so.
-   - **YouTube only: no video goes Public or Scheduled without its captioned thumbnail set and verified in Studio** (3.1 step 10, 3.3). A Private upload without one is allowed; it just may not be published.
+   - **YouTube thumbnail:** owner 2026-11-19 says uploads go Public directly; the thumbnail step still runs when the phone check allows it (PRINCIPLES 12 pause on thumbnails, 2026-11-01).
    - **Toolkit-feature check (2026-10-31):** if the video's `timeline.json` has a non-empty `features` block (`sfx`, `frame0`, `camera`, `ink`, `words`), also pass section 1A before anything goes Public or Scheduled. A Private upload is still allowed without it.
 3a. **Upload order (owner, 2026-10-31, PRINCIPLES rule 15).** Videos go up in the order they were made, lowest `#NN` first. Run `python3 channel/tools/ready_guard.py queue` before every upload and take only the line marked NEXT. If NEXT is BLOCKED (for example no metadata), stop and tell the owner; do not skip to the next number. A hook denies `file_upload` of an out-of-order video.
 3. **Language:** everything the audience reads is **Roman Hinglish**, never Devanagari: titles, descriptions, captions, hashtags, tags, bio. Check every field before saving (owner, 2026-10-30).
@@ -65,7 +65,7 @@ Record the result in the day's log line (5A): flags on, verdict, pop-scan note (
 
 ## 3. YouTube, per task
 
-### 3.1 Upload one Short (Private first)
+### 3.1 Upload one Short (Public directly, owner 2026-11-19)
 1. `navigate` the MCP tab to the Studio upload URL (section 0), wait ~4 s. If you see a sign-in page: stop, ask the owner.
 2. `find` "file input for video upload" -> `file_upload` the file from `channel/out/` (not the Movies copy; same bytes).
 3. Wait ~6 s: Studio shows "Saved as private" and a Details form.
@@ -77,12 +77,12 @@ Record the result in the day's log line (5A): flags on, verdict, pop-scan note (
 9. **Language:** open "Video language", `find` the "Hindi" option, click it.
 10. **Thumbnail (owner rule, 2026-10-30, PRINCIPLES.md 12):** in the Details step, `find` the thumbnail "Upload file" input and `file_upload` `channel/thumbs/<id>.png` (under 2 MB). Confirm the preview shows the headline. If Studio asks for phone verification or says custom thumbnails are unavailable: cancel it, never verify, leave the video Private and report "thumbnail blocked: owner must verify the phone once". Leave: playlist none, comments as Studio sets for Made for Kids, recording date/location empty.
 11. Click `Next` through Video elements and Checks (via `#next-button` in JavaScript, wait ~1.5 s each). Expect "Checks complete. No issues found."
-12. Visibility step: **select Private**, then Save/Done. Report to the owner: video, what is filled, the Studio link. Stop here unless the owner has already said to publish this video.
+12. Visibility step: **select Public** (owner 2026-11-19: all uploads go Public directly, no Private step), then Save/Done. Report to the owner: video, what is filled, the Studio link.
 
 ### 3.2 Publish or schedule (only with the owner's yes for this video)
 - **Public now:** on the Visibility step select **Public**, screenshot to confirm, then click `#done-button` (label "Publish").
 - **Schedule:** open the Schedule box, set the date and **7:00 PM IST** (or the owner's time), then Schedule. YouTube supports scheduling (confirmed by use of the Studio flow; not yet exercised on this channel).
-- Default when the owner gave no timing: leave Private and ask.
+- Default when the owner gave no timing: Public now (owner 2026-11-19).
 - **Thumbnail gate:** before clicking Publish or Schedule, confirm the custom thumbnail is attached (the Details step shows it, not just a video frame). No thumbnail: stop, keep Private, tell the owner.
 
 ### 3.3 Verify

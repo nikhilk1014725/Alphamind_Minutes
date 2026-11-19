@@ -8,7 +8,7 @@ These are not suggestions. The editor builds to them, the auditor blocks a video
 4. **Never invent a number on a card.** Every number must be in the script or its `facts` field.
 5. **Every finished video is copied to `/Users/nikhilkumar/Movies/AlphaMind - Shorts/ready/` by title** (no week number, no version). When it has been posted on **both YouTube and Instagram**, it is moved to `.../AlphaMind - Shorts/uploaded/`. A video posted on only one platform stays in `ready/`.
 6. **Facts match the source.** Opinions are worded as opinions ("unka kehna hai"), not as facts.
-7. **Nothing goes public or scheduled without the owner's yes for that video.** Upload is Private first.
+7. **Uploads go out Public directly (owner, 2026-11-19).** Every upload is Public on the day it is posted; the owner's chat instruction to upload is the yes for that video. No Private-first step. Thumbnails and end screens are added after upload when the owner asks.
 8. **One heavy command at a time** on the 16 GB Mac (render, ffmpeg, voice build).
 9. **A new owner rule is added here, to `audit.py` and to `agents/auditor.md` the same day,** then `audit.py --all` is re-run. A rule that is only written down is not enforced.
 10. **Publishing decisions live in `agents/publisher.md`** (YouTube and Instagram, per task: upload, metadata, crop, verification, scheduling, folders). The publisher follows that file; a new decision about posting goes into it the same day.
