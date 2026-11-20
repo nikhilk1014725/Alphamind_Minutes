@@ -417,3 +417,34 @@ Titles and descriptions are filled as each video is built. Status lines say what
 - AI-use question: No (owner rule)
 - Pinned comment: link to the full film https://youtu.be/DRtiBhANBPM
 - Status: READY. Owner approved the Short in chat 2026-11-19 ("Approve ready/ mai daalo"). Copied to ready/ 2026-11-19. NOT published; post only on the owner's words. Known gaps (owner accepted): S17/S22 no head turn, S26 profile not face-to-camera (rig has no head yaw).
+
+## 52 — A dove offered his flesh to the man who took his mate (Vibhishana Leela Short 2)
+- File: ready/film-r-vibhishana-leela-s2.mp4 (from channel/studio/out/film-r-vibhishana-leela-s2/film-r-vibhishana-leela-s2.mp4), script channel/scripts/drafts/film-r-vibhishana-leela-s2/script.json, kind short, Leela standard, composition VibS2Short (src/leela/shorts/VibS2.tsx), voice Gemini Knox (4 style readings + film chant reused, continuous build, speech 1.0x), length 92.5 s, 1080x1920 30 fps, GPU render (ANGLE + VideoToolbox), -14.1 LUFS, true peak -1.6 dBFS. Music beds + 19 sfx (scripts/audio-cues-film-r-vibhishana-leela-s2.json). audit.py not run (it only reads the old scripts/week*/ layout); 14 stills checked by main chat and the owner instead.
+- Title: A dove offered his flesh to the man who took his mate. | शत्रु को भी शरण
+- Description:
+  जिसने साथिन छीनी, कबूतर ने उसी को अपना माँस दे दिया। 🕊️
+  A dove offered his own flesh to the man who took his mate. Rama told this same story for Ravana's brother.
+
+  समुद्र किनारे रावण का भाई विभीषण आसमान में रुका है, और सुग्रीव उसे मार डालने की बात कहता है। राम किसी योजना से जवाब नहीं देते। वो कबूतर और शिकारी की एक पुरानी कथा सुनाते हैं, और फिर एक ऐसा आदेश देते हैं जिससे पूरा शिविर सन्न रह जाता है। कबूतर ने क्या किया, और राम ने क्या कहा, यही कथा है।
+  On the sea shore, Ravana's brother hangs in the sky above Rama's camp and Sugriva shouts for his death. Rama does not answer with a plan. He answers with the old story of a dove and a hunter, and then with one order that silences the camp. What the dove did, and what Rama said next, is the story.
+
+  लीला कठपुतली रंगमंच के रूप में, AlphaMind Minutes की प्रस्तुति। हिंदी कथा, अंग्रेज़ी सबटाइटल।
+  Told as Leela puppet theatre by AlphaMind Minutes. Hindi narration, English subtitles.
+
+  Source: Valmiki Ramayana, Yuddha Kanda 6.17-6.18. Verse: सकृदेव प्रपन्नाय तवास्मीति च याचते। अभयं सर्वभूतेभ्यो ददाम्येतद्व्रतं मम॥ Whoever comes to me even once and says "I am yours", I give him safety from all beings. This is my vow (6.18.33). Parable details also in Mahabharata Shanti Parva 143-146. Script, narration and pictures are our own.
+
+  Full film: Who Was the Stain on the Lanka? | लंका का कलंक कौन? https://youtu.be/DRtiBhANBPM
+
+  अगर आपकी पत्नी को ले जाने वाले का भाई शरण माँगे, तो आप: A) शरण देंगे या B) लौटा देंगे? 👇
+  If the brother of the man who took your wife asked you for shelter: A) would you give it, or B) turn him away? Tell us in the comments.
+  #shorts #Rama #Ramayana #Vibhishana #IndianEpics
+- Hashtags (YouTube): #shorts #Rama #Ramayana #Vibhishana #IndianEpics
+- Hashtags (Instagram, Facebook): #reels #ramayan #vibhishana #hindi
+- Hidden tags: vibhishana, rama, dove and hunter, kapota lubdhaka, ramayan short, ramayan story in hindi, vibhishana sharan, sharanagat, विभीषण, राम, कबूतर और शिकारी, रामायण कथा
+- Captions: subs/film-r-vibhishana-leela-s2.en.srt (20 cues, tools/make_srt.py)
+- Platforms: YouTube, Instagram, Facebook (Short, owner 2026-11-20). Public on the day it is posted.
+- Audience: No, it's not Made for Kids
+- AI-use question: No (owner rule)
+- Pinned comment: link to the full film https://youtu.be/DRtiBhANBPM and A or B question
+- Status: READY. Owner approved the Short in chat 2026-11-20 ("haa s2 ready kr do!"). Copied to ready/ 2026-11-20. NOT published; post only on the owner's words.
+
