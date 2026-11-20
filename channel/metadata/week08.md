@@ -278,6 +278,7 @@ Titles and descriptions are filled as each video is built. Status lines say what
 - Posted by: publisher on YouTube, Instagram, Facebook, one per slot over 1 to 3 days after the film, ONLY after the owner's yes (PRINCIPLES 24).
 - Status: scheduled 2026-11-15 (owner's chat request): YouTube Public 18 Nov 2026 19:00 IST, Facebook Page reel 18 Nov 2026 19:00 IST. Instagram NOT scheduled (web composer has no scheduling; owner decision pending). File in ready/. Not yet moved to uploaded/.
 - Instagram: FAILED 2026-11-18 19:00 IST (scheduled task ig-post-indrajit-short2): Claude in Chrome extension not connected (Edge open, 0 browsers linked after 3 tries). Nothing uploaded, bigfile server never started. Reel still to post.
+- Instagram: posted 2026-11-20 (manual, owner asked in chat "dono abhi chada do"), 34 posts on profile (was 33), big-file route via Edge; Reel shared, Original crop, cover frame 0, AI label off. Reel URL not captured. Earlier FAILED line above is superseded.
 
 
 ## 48 — What Did Lakshman Put on the Arrow? (Short 3)
@@ -306,6 +307,7 @@ Titles and descriptions are filled as each video is built. Status lines say what
 - AI-use question: No (owner rule)
 - Posted by: publisher on YouTube, Instagram, Facebook, one per slot over 1 to 3 days after the film, ONLY after the owner's yes (PRINCIPLES 24).
 - Status: scheduled 2026-11-15 (owner's chat request): YouTube Public 20 Nov 2026 19:00 IST, Facebook Page reel 20 Nov 2026 19:00 IST. Instagram NOT scheduled (web composer has no scheduling; owner decision pending). File in ready/. Not yet moved to uploaded/.
+- Instagram: posted 2026-11-20 by hand (owner: "tum khud upload kro"), Reel shared, Original crop, cover frame 0, AI label off, caption 3 tags. Scheduled task ig-post-indrajit-short3 (20 Nov 19:00) set to enabled false to avoid a double post. Reel URL not captured; check profile count (35 expected).
 
 ## 49 — Why Vibhishana Left His Brother (Vibhishana film)
 - File: ready/film-r-vibhishana.mp4 (from channel/out/film-r-vibhishana-g4-final.mp4), script channel/scripts/film-r-vibhishana-g3.json, kind film, voice Gemini Knox (calm + dramatic + chant style; continuous build, take g4, owner-locked 2026-11-16), music + sfx mixed (tools/make_film_audio.py, cues scripts/audio-cues-film-r-vibhishana-g4.json, -16.1 LUFS, peak -0.4 dBFS), length 11:54, 1920x1080, v2 cast and v2 sets (PRINCIPLES rules 35, 37).
@@ -447,4 +449,34 @@ Titles and descriptions are filled as each video is built. Status lines say what
 - AI-use question: No (owner rule)
 - Pinned comment: link to the full film https://youtu.be/DRtiBhANBPM and A or B question
 - Status: READY. Owner approved the Short in chat 2026-11-20 ("haa s2 ready kr do!"). Copied to ready/ 2026-11-20. NOT published; post only on the owner's words.
+
+## 53 — Ravana's killer ordered his last rites (Vibhishana Leela Short 3)
+- File: ready/film-r-vibhishana-leela-s3.mp4 (from channel/studio/out/film-r-vibhishana-leela-s3/film-r-vibhishana-leela-s3.mp4), script channel/scripts/drafts/film-r-vibhishana-leela-s3/script.json, kind short, Leela standard, composition VibS3Short (src/leela/shorts/VibS3.tsx), voice Gemini Knox (3 style readings + film chant reused, continuous build, speech 1.1x), length 98.1 s, 1080x1920 30 fps, GPU render (ANGLE + VideoToolbox), -14.3 LUFS, true peak -1.6 dBFS. Music beds + sfx (scripts/audio-cues-film-r-vibhishana-leela-s3.json). 19 stills checked and approved by the owner.
+- Title: Ravana's killer ordered his last rites. | जिसने छोड़ा, उसी ने जलाई चिता
+- Description:
+  राम ने रावण को मारा, फिर कहा, इसका अंतिम संस्कार करो। पर चिता को आग उसी भाई ने दी, जो उसे छोड़ गया था। 🪔
+  Rama killed Ravana, then said: perform his last rites. But the one who lit the pyre was the very brother who had left him.
+
+  रणभूमि में दस सिरों वाला राजा धूल में पड़ा है, और वही विभीषण जिसने लंका छोड़ी थी, अपने भाई के ठंडे हाथ पर हाथ रखकर रोता है। राम कोई विजय का उत्सव नहीं मनाते। वो एक ऐसा श्लोक पढ़ते हैं जो दो दुश्मनों के बीच की दीवार हमेशा के लिए गिरा देता है: "मरणान्तानि वैराणि" — मृत्यु के साथ बैर समाप्त हो जाता है।
+  On the battlefield, the ten-headed king lies in the dust, and the very Vibhishana who left Lanka weeps with his hand on his brother's cold hand. Rama does not celebrate victory. He speaks a verse that breaks every wall between enemies forever: "Enmity ends with death; he is mine as much as yours."
+
+  लीला कठपुतली रंगमंच के रूप में, AlphaMind Minutes की प्रस्तुति। हिंदी कथा, अंग्रेज़ी सबटाइटल।
+  Told as Leela puppet theatre by AlphaMind Minutes. Hindi narration, English subtitles.
+
+  Source: Valmiki Ramayana, Yuddha Kanda 6.109-6.111. Verse: मरणान्तानि वैराणि निर्वृत्तं नः प्रयोजनम्। क्रियतामस्य संस्कारो ममाप्येष यथा तव॥ Enmity ends at death; our purpose is done. Perform his last rites; he is mine as much as yours (6.109.25). Script, narration and pictures are our own.
+
+  Full film: Who Was the Stain on the Lanka? | लंका का कलंक कौन? https://youtu.be/DRtiBhANBPM
+
+  अगर आपका सबसे बड़ा दुश्मन मर जाए, तो आप: A) जश्न मनाएँगे या B) सम्मान से अंतिम विदाई देंगे? 👇
+  If your greatest enemy fell, would you: A) celebrate, or B) give them an honourable farewell? Tell us in the comments.
+  #shorts #Ramayana #Rama #Vibhishana #Ravana
+- Hashtags (YouTube): #shorts #Ramayana #Rama #Vibhishana #Ravana
+- Hashtags (Instagram, Facebook): #reels #ramayan #vibhishana #ravan
+- Hidden tags: vibhishana, ravana, rama, maranantani vairani, ravana last rites, ravana antim sanskar, ramayan short, ramayan story in hindi, chita, lanka, विभीषण, रावण, राम, रामायण कथा, अंतिम संस्कार
+- Captions: subs/film-r-vibhishana-leela-s3.en.srt (24 cues, tools/make_srt.py)
+- Platforms: YouTube, Instagram, Facebook (Short, owner 2026-11-20). Public on the day it is posted.
+- Audience: No, it's not Made for Kids
+- AI-use question: No (owner rule)
+- Pinned comment: link to the full film https://youtu.be/DRtiBhANBPM and A or B question
+- Status: READY. Owner approved in chat 2026-11-20 ("Haan, render karo"). Copied to ready/ 2026-11-20. NOT published; post only on the owner's words.
 
