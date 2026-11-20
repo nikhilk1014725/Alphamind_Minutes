@@ -390,3 +390,7 @@ All required poses and assets already exist in the codebase. No new `character-e
 
 ### Recommended defaults summary for owner approval:
 1 (a) Vertical split with thin gold line · 2 (a) Seated `sitCross` abhaya palm · 3 (a) Single Ashoka tree on indigo dusk · 4 (a) 260 px subtitle height · 5 (a) Layered audio beds (`make_film_audio.py`) with 1.2 s real silence.
+
+## Owner answers (2026-11-20, in chat: "Defaults chalao")
+1 (a) vertical split with thin gold line · 2 (a) seated `sitCross` abhaya palm · 3 (a) single Ashoka tree on indigo dusk · 4 (a) 260 px subtitle height · 5 (a) layered audio beds (`make_film_audio.py`) with 1.2 s real silence
+
