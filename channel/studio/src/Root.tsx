@@ -42,6 +42,7 @@ import {PhysicsSampleVib, PHYS_SAMPLE_FRAMES} from './leela/PhysicsSampleVib';
 import {VibLeelaThumbA, VibLeelaThumbB} from './leela/VibLeelaThumb';
 import {PhysicsSampleRama, PHYS_RAMA_FRAMES} from './leela/PhysicsSampleRama';
 import {VibhishanaFilm, VIB_FRAMES} from './leela/films/VibhishanaFilm';
+import {RavanaFilm, RAV_FRAMES} from './leela/films/RavanaFilm';
 import {VibS1Short, VIB_S1_FRAMES} from './leela/shorts/VibS1';
 import {VibS2Short, VIB_S2_FRAMES} from './leela/shorts/VibS2';
 import {VibS3Short, VIB_S3_FRAMES} from './leela/shorts/VibS3';
@@ -78,6 +79,8 @@ export const RemotionRoot: React.FC = () => (
   <Composition id="LeelaTeaserV3" component={LeelaTeaserV3} width={1920} height={1080} fps={FPS} durationInFrames={teaserFrames('film')} defaultProps={{format: 'film' as const}} />
   <Composition id="LeelaTeaserV3Short" component={LeelaTeaserV3} width={1080} height={1920} fps={FPS} durationInFrames={teaserFrames('short')} defaultProps={{format: 'short' as const}} />
   <Composition id="FilmVibhishanaLeela" component={VibhishanaFilm} width={1920} height={1080} fps={FPS} durationInFrames={VIB_FRAMES} />
+  <Composition id="film-r-ravana-end" component={RavanaFilm} width={1920} height={1080} fps={FPS} durationInFrames={RAV_FRAMES} />
+  <Composition id="FilmRavanaEnd" component={RavanaFilm} width={1920} height={1080} fps={FPS} durationInFrames={RAV_FRAMES} />
   <Composition id="VibS1Short" component={VibS1Short} width={1080} height={1920} fps={FPS} durationInFrames={VIB_S1_FRAMES} />
   <Composition id="VibS2Short" component={VibS2Short} width={1080} height={1920} fps={FPS} durationInFrames={VIB_S2_FRAMES} />
   <Composition id="VibS3Short" component={VibS3Short} width={1080} height={1920} fps={FPS} durationInFrames={VIB_S3_FRAMES} />
@@ -152,16 +155,26 @@ export const RemotionRoot: React.FC = () => (
   <Composition id="EpicFilm" component={FilmVideo} width={1920} height={1080} fps={FPS} durationInFrames={300}
     defaultProps={{id: '', format: 'film' as const, timeline: null as FilmTimeline | null, mute: false}}
     calculateMetadata={async ({props}) => {
-      const res = await fetch(staticFile(`${props.id}/timeline.json`));
-      const timeline: FilmTimeline = await res.json();
-      return {durationInFrames: Math.ceil(timeline.duration * FPS), props: {...props, timeline}};
+      if (!props.id) return {durationInFrames: 300, props};
+      try {
+        const res = await fetch(staticFile(`${props.id}/timeline.json`));
+        const timeline: FilmTimeline = await res.json();
+        return {durationInFrames: Math.ceil((timeline?.duration ?? 10) * FPS), props: {...props, timeline}};
+      } catch {
+        return {durationInFrames: 300, props};
+      }
     }} />
   <Composition id="EpicFilmShort" component={FilmVideo} width={1080} height={1920} fps={FPS} durationInFrames={300}
     defaultProps={{id: '', format: 'short' as const, timeline: null as FilmTimeline | null, mute: false}}
     calculateMetadata={async ({props}) => {
-      const res = await fetch(staticFile(`${props.id}/timeline.json`));
-      const timeline: FilmTimeline = await res.json();
-      return {durationInFrames: Math.ceil(timeline.duration * FPS), props: {...props, timeline}};
+      if (!props.id) return {durationInFrames: 300, props};
+      try {
+        const res = await fetch(staticFile(`${props.id}/timeline.json`));
+        const timeline: FilmTimeline = await res.json();
+        return {durationInFrames: Math.ceil((timeline?.duration ?? 10) * FPS), props: {...props, timeline}};
+      } catch {
+        return {durationInFrames: 300, props};
+      }
     }} />
   {/* Debug contact sheet of the Indrajit Shorts shots (stills only; frame = page). */}
   <Composition id="ShortsSheet" component={ShortsSheet} width={1080} height={1920} fps={FPS} durationInFrames={5}

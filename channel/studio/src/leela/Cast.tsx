@@ -92,6 +92,11 @@ export const CAST: Record<string, Entry> = {
   lankaCitizenF: {p: 'fold', mood: 'sad', c: ch({id: 'lankaCitizenF', name: 'Lanka citizen (woman)', body: 'female', skin: '#b8704a', skinD: '#8c5034', lower: 'saree', lc: '#e4ddc8', lcD: '#bdb498', trim: '#7a7a6a', upper: 'blouse', uc: '#bdb498', face: 'female', hair: 'braid', hc: '#1d1410', crown: 'none', tilak: 'none'})},
   // young Ravana at tapasya: ONE head, no crown, matted hair, cross-legged on the floor, hands folded
   ravanaYoung: {p: 'sitFloor', mood: 'calm', c: ch({id: 'ravanaYoung', name: 'Ravana (young, tapasya)', body: 'lean', jaw: 'square', skin: '#c4553a', skinD: '#963a28', hair: 'jata', hc: '#2a1812', lower: 'valkala', lc: '#a07a4a', lcD: '#7a5a30', trim: '#7a5a30', crown: 'none', tilak: 'tripundra', gem: '#3fb37a', itemL: 'mala'})},
+  // ---- Ravana film additions (Topic R15)
+  sushena: {p: 'kneel', mood: 'calm', c: ch({id: 'sushena', name: 'Sushena', body: 'male', skin: '#c99a4a', skinD: '#9c7430', muzzle: '#efd6a6', face: 'monkey', hc: GREY, beard: 'short', lower: 'dhoti', lc: '#7a5a30', lcD: '#5a4020', trim: '#2f8a5a', crown: 'band', gem: '#2f8a5a', tail: true, shawl: '#5a7a40'})},
+  matali: {p: 'fold', mood: 'calm', c: ch({id: 'matali', name: 'Matali', ...FAIR, lc: '#f5c542', lcD: '#cf9a22', trim: '#2f8a5a', crown: 'cone', shawl: '#2f8a5a', gem: '#3a6aa8'})},
+  agastya: {p: 'bless', mood: 'calm', c: ch({id: 'agastya', name: 'Agastya', body: 'old', ...DUSK, lower: 'robe', lc: '#d8641e', lcD: '#a8480e', trim: '#8a1f2a', hair: 'jata', hc: WHITE, beard: 'long', tilak: 'tripundra', itemL: 'kamandalu', shawl: '#e8a456'})},
+  sarathi: {p: 'fold', mood: 'calm', c: ch({id: 'sarathi', name: 'Sarathi', ...BRONZE, face: 'demon', hair: 'short', hc: HAIR, moustache: true, upper: 'kavach', uc: '#8a6a2a', lc: '#3a2a1a', lcD: '#241a10', trim: '#c2372b', crown: 'band', gem: '#c2372b'})},
 };
 
 export const SHEETS: string[][] = [
@@ -105,6 +110,7 @@ export const SHEETS: string[][] = [
   ['prahasta', 'mainda', 'anala', 'sharabha', 'panasa', 'sampati', 'pramati'],
   ['courtier1', 'courtier2', 'courtier3', 'pandit1', 'pandit2', 'hunter', 'ravanaYoung'],
   ['lankaCitizenM', 'lankaCitizenF'],
+  ['sushena', 'matali', 'agastya', 'sarathi'],
 ];
 
 // 8 different Lanka citizens for the pyre crowd (i = 0..n): alternates man / woman, varies skin, cloth, hair and build.

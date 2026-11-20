@@ -619,27 +619,54 @@ export const CrownRock: React.FC<{t: number; id?: string}> = ({t, id = 'cr'}) =>
 );
 
 // ---------------------------------------------------------------- 12. crownDust
-export const CrownDust: React.FC<{t: number; id?: string}> = ({t, id = 'cd'}) => (
-  <Insert id={id} t={t} c0="#4a5068" c1="#0c0a14" glow={[900, 760, 560, 0.55]} dust={44}>
-    <rect x={0} y={800} width={W} height={280} fill="#3a2e28" />
-    <path d="M -100 880 Q 300 820 700 860 Q 1100 800 1500 850 Q 1800 820 2100 870 L 2100 1100 L -100 1100 Z" fill="#5a4636" stroke="#8a6a48" strokeWidth={3} />
-    {Array.from({length: 200}, (_, i) => <circle key={i} cx={random(`dx${i}`) * W} cy={860 + random(`dy${i}`) * 220} r={1.5 + random(`dr${i}`) * 3} fill="#a88a68" opacity={0.5} />)}
-    <ellipse cx={780} cy={900} rx={380} ry={50} fill="#000" opacity={0.35} />
-    <path d="M 420 930 Q 600 840 780 860 Q 980 840 1140 930 Z" fill="#6a5240" stroke="#8a6a48" strokeWidth={3} />
-    <Crown x={780} y={850} s={1.75} rot={17} rays={10} w={150} gem="#c2372b" dim={0.18} />
-    <path d="M 560 900 Q 700 870 860 900 Q 1000 880 1100 920 L 1100 940 L 560 940 Z" fill="#6a5240" opacity={0.9} />
-    {/* one arrow standing in the dust */}
-    <g transform="translate(1320 930)">
-      <ellipse cx={0} cy={4} rx={50} ry={10} fill="#000" opacity={0.4} />
-      <line x1={0} y1={0} x2={0} y2={-560} stroke={INK} strokeWidth={20} strokeLinecap="round" />
-      <line x1={0} y1={0} x2={0} y2={-560} stroke="#8a5a2a" strokeWidth={12} strokeLinecap="round" />
-      {[0, 1, 2].map((i) => <path key={i} d={`M 0 ${-560 + i * 34} l ${-30} ${-44} l 12 56 Z M 0 ${-560 + i * 34} l 30 -44 l -12 56 Z`} fill={i % 2 ? GOLD : RED} stroke={INK} strokeWidth={3} strokeLinejoin="round" />)}
-      <path d="M -12 -30 Q 0 -60 12 -30 Z" fill="#6a5240" />
-      <circle cy={-570} r={11} fill={GOLD} stroke={INK} strokeWidth={3} />
-    </g>
-    {Array.from({length: 7}, (_, i) => { const u = (t * 0.1 + i / 7) % 1; return <ellipse key={i} cx={-200 + u * 2400} cy={880 + (i % 3) * 40} rx={260} ry={26} fill="#b89a78" opacity={0.18} filter="url(#lz-soft)" />; })}
-  </Insert>
+// Ravana's authentic tiered gold court crown (Principle 55, Figure.tsx)
+export const RavanaCrownShape: React.FC<{s?: number; rot?: number; gem?: string; dim?: number}> = ({s = 1, rot = 0, gem = '#3fb37a', dim = 0}) => (
+  <g transform={`rotate(${rot}) scale(${s * 1.0} ${s * 1.12})`}>
+    <path d="M -46 -40 L -40 -80 L -26 -96 L -20 -132 L -8 -150 L 0 -186 L 10 -150 L 22 -132 L 28 -96 L 42 -80 L 48 -40 Q 0 -60 -46 -40 Z" fill={GOLD} stroke={INK} strokeWidth={4} strokeLinejoin="round" />
+    {[-80, -110, -140].map((y, i) => <path key={i} d={`M ${-36 + i * 10} ${y} Q 4 ${y - 10} ${38 - i * 10} ${y}`} fill="none" stroke={GOLD_D} strokeWidth={4} />)}
+    <circle cx={2} cy={-66} r={9} fill={gem} stroke={INK} strokeWidth={2.5} />
+    {[-30, -16, 18, 32].map((x, i) => <circle key={i} cx={x} cy={-56 - (i === 1 || i === 2 ? 4 : 0)} r={3.2} fill={RED} stroke={INK} strokeWidth={1} />)}
+    <path d="M 0 -186 Q 14 -200 4 -212" fill="none" stroke={GOLD} strokeWidth={4} />
+    {dim > 0 && <path d="M -46 -40 L -40 -80 L -26 -96 L -20 -132 L -8 -150 L 0 -186 L 10 -150 L 22 -132 L 28 -96 L 42 -80 L 48 -40 Q 0 -60 -46 -40 Z" fill="#2a1a12" opacity={dim} />}
+  </g>
 );
+
+export const CrownDust: React.FC<{t: number; id?: string; petal?: boolean; petalProgress?: number}> = ({t, id = 'cd', petal = false, petalProgress = 0}) => {
+  const pProg = petal ? clamp(petalProgress, 0, 1) : 0;
+  const px = lerp(1040, 895, ease(pProg)) + Math.sin(t * 3.5) * 8 * (1 - pProg);
+  const py = lerp(320, 770, ease(pProg));
+  const prot = lerp(-40, 18, ease(pProg)) + Math.sin(t * 4) * 12 * (1 - pProg);
+  return (
+    <Insert id={id} t={t} c0="#4a5068" c1="#0c0a14" glow={[900, 760, 560, 0.55]} dust={44}>
+      <rect x={0} y={800} width={W} height={280} fill="#3a2e28" />
+      <path d="M -100 880 Q 300 820 700 860 Q 1100 800 1500 850 Q 1800 820 2100 870 L 2100 1100 L -100 1100 Z" fill="#5a4636" stroke="#8a6a48" strokeWidth={3} />
+      {Array.from({length: 200}, (_, i) => <circle key={i} cx={random(`dx${i}`) * W} cy={860 + random(`dy${i}`) * 220} r={1.5 + random(`dr${i}`) * 3} fill="#a88a68" opacity={0.5} />)}
+      <ellipse cx={860} cy={910} rx={380} ry={50} fill="#000" opacity={0.35} />
+      <path d="M 520 940 Q 700 850 880 870 Q 1080 850 1240 940 Z" fill="#6a5240" stroke="#8a6a48" strokeWidth={3} />
+      <g transform="translate(860 920)">
+        <RavanaCrownShape s={2.2} rot={32} gem="#3fb37a" dim={0.12} />
+      </g>
+      <path d="M 640 900 Q 780 870 940 900 Q 1080 880 1180 920 L 1180 950 L 640 950 Z" fill="#6a5240" opacity={0.92} />
+      {/* one arrow standing in the dust */}
+      <g transform="translate(1360 930)">
+        <ellipse cx={0} cy={4} rx={50} ry={10} fill="#000" opacity={0.4} />
+        <line x1={0} y1={0} x2={0} y2={-560} stroke={INK} strokeWidth={20} strokeLinecap="round" />
+        <line x1={0} y1={0} x2={0} y2={-560} stroke="#8a5a2a" strokeWidth={12} strokeLinecap="round" />
+        {[0, 1, 2].map((i) => <path key={i} d={`M 0 ${-560 + i * 34} l ${-30} ${-44} l 12 56 Z M 0 ${-560 + i * 34} l 30 -44 l -12 56 Z`} fill={i % 2 ? GOLD : RED} stroke={INK} strokeWidth={3} strokeLinejoin="round" />)}
+        <circle cy={-570} r={11} fill={GOLD} stroke={INK} strokeWidth={3} />
+      </g>
+      {pProg > 0 && (
+        <g transform={`translate(${px} ${py}) rotate(${prot})`}>
+          <ellipse cx={0} cy={0} rx={22} ry={11} fill="#e62e43" stroke={INK} strokeWidth={2.5} />
+          <path d="M -22 0 Q 0 -14 22 0 Q 0 14 -22 0 Z" fill="#d91e36" />
+          <path d="M -16 0 Q 0 -6 16 0" fill="none" stroke="#ff8594" strokeWidth={1.8} />
+          <ellipse cx={-4} cy={-2} rx={6} ry={2} fill="#ffb3ba" opacity={0.7} />
+        </g>
+      )}
+      {Array.from({length: 7}, (_, i) => { const u = (t * 0.1 + i / 7) % 1; return <ellipse key={i} cx={-200 + u * 2400} cy={880 + (i % 3) * 40} rx={260} ry={26} fill="#b89a78" opacity={0.18} filter="url(#lz-soft)" />; })}
+    </Insert>
+  );
+};
 
 // ---------------------------------------------------------------- 13. cageNet (dove from Creatures.tsx `dove` comes in via `dove`; placeholder until then)
 const PlaceholderDove: React.FC<{t: number}> = ({t}) => (
@@ -754,6 +781,417 @@ export const Kalash: React.FC<{t: number; id?: string}> = ({t, id = 'kl'}) => {
   );
 };
 
+// ---------------------------------------------------------------- 15. BrahmastraArrow (Topic R15)
+export const BrahmastraArrow: React.FC<{t: number; id?: string}> = ({t, id = 'ba'}) => {
+  const pulse = 0.9 + 0.1 * Math.sin(t * 8);
+  return (
+    <Insert id={id} t={t} c0="#2c1a4d" c1="#06020c" glow={[960, 540, 600, 0.7]} dust={50}>
+      <defs>
+        <radialGradient id={`${id}-flame`} cx="85%" cy="50%" r="50%">
+          <stop offset="0%" stopColor="#ffffff" />
+          <stop offset="35%" stopColor="#fff3b0" />
+          <stop offset="70%" stopColor="#ff8a3d" stopOpacity={0.8} />
+          <stop offset="100%" stopColor="#ff2200" stopOpacity={0} />
+        </radialGradient>
+        <filter id={`${id}-glow`}>
+          <feGaussianBlur stdDeviation="12" result="blur" />
+          <feComposite in="SourceGraphic" in2="blur" operator="over" />
+        </filter>
+      </defs>
+      {/* Background celestial energy rays */}
+      {Array.from({length: 12}, (_, i) => {
+        const a = (i / 12) * Math.PI * 2 + t * 0.2;
+        return (
+          <line key={i} x1={960} y1={540} x2={960 + Math.cos(a) * 1100} y2={540 + Math.sin(a) * 700} stroke="#f2c14e" strokeWidth={2} opacity={0.25 + 0.15 * Math.sin(t * 5 + i)} />
+        );
+      })}
+      {/* Arrow shaft (angled across frame from bottom-left to top-right) */}
+      <g transform="translate(960 540) rotate(-18)">
+        {/* Divine swan fletching with miniature whirlwinds */}
+        <g transform="translate(-620 0)">
+          <path d="M -80 -8 L 0 -54 L 60 -12 L 0 -12 Z" fill="#ffffff" stroke={INK} strokeWidth={4} />
+          <path d="M -80 8 L 0 54 L 60 12 L 0 12 Z" fill="#ffffff" stroke={INK} strokeWidth={4} />
+          <path d="M -70 -6 L -10 -42 L 40 -10 Z" fill="#f6f0db" />
+          <path d="M -70 6 L -10 42 L 40 10 Z" fill="#f6f0db" />
+          {/* Swirling wind vortexes inside feathers */}
+          {[-24, 24].map((sign, k) => (
+            <path key={k} d={`M -30 ${sign} Q -10 ${sign * 1.8} 10 ${sign} Q 30 ${sign * 0.4} 10 ${sign * 0.2}`} fill="none" stroke="#7ad9ff" strokeWidth={3} opacity={0.8} />
+          ))}
+          <circle cx={-90} cy={0} r={14} fill={GOLD} stroke={INK} strokeWidth={4} />
+        </g>
+        {/* Shaft of polished obsidian and gold */}
+        <line x1={-600} y1={0} x2={460} y2={0} stroke={INK} strokeWidth={24} strokeLinecap="round" />
+        <line x1={-596} y1={0} x2={456} y2={0} stroke="#1f1a24" strokeWidth={16} strokeLinecap="round" />
+        <line x1={-596} y1={-3} x2={456} y2={-3} stroke={GOLD} strokeWidth={4} strokeLinecap="round" opacity={0.9} />
+        {/* Vedic runes etched along shaft */}
+        {[-440, -320, -200, -80, 40, 160, 280, 400].map((x, i) => (
+          <g key={i} transform={`translate(${x} 0)`}>
+            <circle cx={0} cy={0} r={9} fill={GOLD_D} stroke={GOLD} strokeWidth={2} />
+            <text x={0} y={5} textAnchor="middle" fontSize={13} fill="#ffffff" fontWeight="bold" fontFamily="serif">ॐ</text>
+          </g>
+        ))}
+        {/* Diamond point / arrowhead */}
+        <g transform="translate(460 0)">
+          {/* Blazing flame aura */}
+          <polygon points="0,-40 160,0 0,40 -20,0" fill={`url(#${id}-flame)`} filter={`url(#${id}-glow)`} transform={`scale(${pulse * 1.5})`} />
+          <polygon points="0,-28 120,0 0,28 -12,0" fill="#ffffff" stroke={INK} strokeWidth={4} strokeLinejoin="round" />
+          <polygon points="10,-18 90,0 10,18 0,0" fill="#c4f0ff" />
+          <line x1={-10} y1={0} x2={110} y2={0} stroke="#ffffff" strokeWidth={4} />
+          {/* Diamond sparkles */}
+          <circle cx={120} cy={0} r={8} fill="#ffffff" />
+          <line x1={120} y1={-20} x2={120} y2={20} stroke="#ffffff" strokeWidth={3} />
+          <line x1={100} y1={0} x2={140} y2={0} stroke="#ffffff" strokeWidth={3} />
+        </g>
+      </g>
+    </Insert>
+  );
+};
+
+// ---------------------------------------------------------------- 16. ShaktiSpear (Topic R15)
+export const ShaktiSpear: React.FC<{t: number; id?: string}> = ({t, id = 'ss'}) => {
+  const arc = Math.sin(t * 14);
+  return (
+    <Insert id={id} t={t} c0="#38133b" c1="#0c0412" glow={[960, 540, 620, 0.7]} dust={40}>
+      <defs>
+        <filter id={`${id}-lightning`}>
+          <feGaussianBlur stdDeviation="8" result="blur" />
+          <feComposite in="SourceGraphic" in2="blur" operator="over" />
+        </filter>
+      </defs>
+      {/* Crackling purple/gold lightning bolts around spear */}
+      {Array.from({length: 6}, (_, i) => {
+        const y = 380 + i * 60 + Math.sin(t * 10 + i) * 20;
+        const x1 = 400 + (i % 2) * 100, x2 = 1450 - (i % 3) * 80;
+        return (
+          <path key={i} d={`M ${x1} ${y} Q ${(x1 + x2) / 2 + arc * 40} ${y + (i % 2 ? -50 : 50)} ${x2} ${y + 20}`} fill="none" stroke={i % 2 ? '#d045ff' : '#ffd043'} strokeWidth={3.5} filter={`url(#${id}-lightning)`} opacity={0.8} />
+        );
+      })}
+      {/* Spear assembly */}
+      <g transform="translate(960 540) rotate(-14)">
+        {/* Shaft */}
+        <line x1={-680} y1={0} x2={420} y2={0} stroke={INK} strokeWidth={22} strokeLinecap="round" />
+        <line x1={-676} y1={0} x2={416} y2={0} stroke="#4a2512" strokeWidth={16} strokeLinecap="round" />
+        {/* Gold collars and grips */}
+        {[-500, -280, -60, 160, 380].map((x, i) => (
+          <g key={i} transform={`translate(${x} 0)`}>
+            <rect x={-20} y={-14} width={40} height={28} rx={6} fill={GOLD} stroke={INK} strokeWidth={3} />
+            <line x1={-12} y1={-14} x2={-12} y2={14} stroke={RED} strokeWidth={3} />
+            <line x1={12} y1={-14} x2={12} y2={14} stroke={RED} strokeWidth={3} />
+          </g>
+        ))}
+        {/* 8 brass bells at the spear collar */}
+        <g transform="translate(400 0)">
+          {[-38, -26, -14, -4, 4, 14, 26, 38].map((offset, i) => (
+            <g key={i} transform={`translate(0 ${offset}) rotate(${Math.sin(t * 12 + i) * 15})`}>
+              <circle cx={-8} cy={0} r={7} fill={GOLD} stroke={INK} strokeWidth={2} />
+              <circle cx={-8} cy={5} r={2.5} fill={INK} />
+            </g>
+          ))}
+        </g>
+        {/* Barbed lethal head of Mayasura's Shakti */}
+        <g transform="translate(440 0)">
+          <path d="M 0 -34 L 140 -20 L 260 0 L 140 20 L 0 34 L 30 14 L 30 -14 Z" fill={GOLD_D} stroke={INK} strokeWidth={5} strokeLinejoin="round" />
+          <path d="M 10 -24 L 130 -12 L 240 0 L 130 12 L 10 24 L 34 10 L 34 -10 Z" fill="#e8b948" />
+          <line x1={20} y1={0} x2={240} y2={0} stroke="#990000" strokeWidth={4} />
+          {/* Barbed side hooks */}
+          <path d="M 60 -18 L 40 -46 L 90 -24 Z" fill={GOLD} stroke={INK} strokeWidth={3} strokeLinejoin="round" />
+          <path d="M 60 18 L 40 46 L 90 24 Z" fill={GOLD} stroke={INK} strokeWidth={3} strokeLinejoin="round" />
+          {/* Energy core */}
+          <ellipse cx={120} cy={0} rx={40} ry={10} fill="#ff44aa" filter={`url(#${id}-lightning)`} opacity={0.8} />
+        </g>
+      </g>
+    </Insert>
+  );
+};
+
+// ---------------------------------------------------------------- 17. IndraChariot & RavanaChariot (Topic R15)
+export const IndraChariot: React.FC<{t: number; id?: string; s?: number; x?: number; y?: number}> = ({t, id = 'ic', s = 1, x = 0, y = 0}) => {
+  const wheelRot = (t * 180) % 360;
+  return (
+    <g id={id} transform={`translate(${x} ${y}) scale(${s})`}>
+      {/* 2 Divine Green-Gold Horses in foreground */}
+      <g transform="translate(340 180)">
+        {[-30, 20].map((dx, hIdx) => (
+          <g key={hIdx} transform={`translate(${dx} ${hIdx * 16})`}>
+            {/* Horse body */}
+            <ellipse cx={0} cy={0} rx={110} ry={60} fill="#3b7a57" stroke={INK} strokeWidth={5} />
+            <ellipse cx={-20} cy={-10} rx={80} ry={44} fill="#569c73" />
+            {/* Neck & Head */}
+            <path d="M 60 -20 Q 110 -80 150 -120 Q 170 -130 190 -100 Q 160 -60 120 10 Z" fill="#3b7a57" stroke={INK} strokeWidth={5} strokeLinejoin="round" />
+            {/* Golden mane */}
+            <path d="M 80 -40 Q 120 -110 140 -124" stroke={GOLD} strokeWidth={12} strokeLinecap="round" />
+            {/* Golden harness & plumes */}
+            <circle cx={170} cy={-110} r={6} fill={GOLD} stroke={INK} strokeWidth={2} />
+            <path d="M 170 -110 L 130 10" stroke={GOLD} strokeWidth={3} />
+            {/* Hooves with fire sparks */}
+            <rect x={-80} y={40} width={22} height={80} rx={10} fill="#2f6346" stroke={INK} strokeWidth={4} />
+            <rect x={-20} y={40} width={22} height={85} rx={10} fill="#3b7a57" stroke={INK} strokeWidth={4} />
+            <rect x={60} y={40} width={22} height={80} rx={10} fill="#2f6346" stroke={INK} strokeWidth={4} />
+            <rect x={100} y={40} width={22} height={85} rx={10} fill="#3b7a57" stroke={INK} strokeWidth={4} />
+            <circle cx={-69} cy={125} r={8} fill={GOLD} />
+            <circle cx={-9} cy={130} r={8} fill={GOLD} />
+            <circle cx={71} cy={125} r={8} fill={GOLD} />
+            <circle cx={111} cy={130} r={8} fill={GOLD} />
+          </g>
+        ))}
+      </g>
+      {/* Chariot Chassis & Driving Bench */}
+      <g transform="translate(-120 120)">
+        {/* Chassis bottom rail */}
+        <path d="M -160 80 L 180 80 L 220 -20 L 140 -20 L 120 40 L -140 40 Z" fill={GOLD_D} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+        <path d="M -150 70 L 170 70 L 200 0 L 130 0 L 110 50 L -130 50 Z" fill={GOLD} />
+        {/* Protective decorative side rail / canopy */}
+        <path d="M -140 40 L -140 -120 Q -40 -180 60 -120 L 120 -20" fill="none" stroke={GOLD} strokeWidth={10} strokeLinecap="round" />
+        <path d="M -140 40 L -140 -120 Q -40 -180 60 -120 L 120 -20" fill="none" stroke={INK} strokeWidth={4} strokeLinecap="round" />
+        {/* Lotus carving on side */}
+        <circle cx={-20} cy={-20} r={28} fill="#f44336" stroke={INK} strokeWidth={3} />
+        <circle cx={-20} cy={-20} r={16} fill={GOLD} />
+        {/* Golden Sun-Disk Emblem on prow */}
+        <g transform="translate(190 20)">
+          <circle cx={0} cy={0} r={32} fill={GOLD} stroke={INK} strokeWidth={4} />
+          <circle cx={0} cy={0} r={20} fill="#ff8a00" />
+          {Array.from({length: 8}, (_, k) => {
+            const ra = (k / 8) * Math.PI * 2;
+            return <line key={k} x1={0} y1={0} x2={Math.cos(ra) * 38} y2={Math.sin(ra) * 38} stroke={GOLD} strokeWidth={4} />;
+          })}
+        </g>
+        {/* Driving Bench for Matali */}
+        <rect x={-80} y={0} width={90} height={20} rx={6} fill="#8b0000" stroke={INK} strokeWidth={3} />
+      </g>
+      {/* Ruby-rimmed Divine Wheel with Lightning Spokes */}
+      <g transform={`translate(-120 230) rotate(${wheelRot})`}>
+        <circle cx={0} cy={0} r={105} fill="#000" opacity={0.2} />
+        <circle cx={0} cy={0} r={95} fill="none" stroke={RED} strokeWidth={18} />
+        <circle cx={0} cy={0} r={95} fill="none" stroke={INK} strokeWidth={4} />
+        <circle cx={0} cy={0} r={86} fill="none" stroke={GOLD} strokeWidth={4} />
+        {/* Lightning spokes */}
+        {Array.from({length: 8}, (_, k) => {
+          const a = (k / 8) * Math.PI * 2;
+          const x2 = Math.cos(a) * 85, y2 = Math.sin(a) * 85;
+          return (
+            <line key={k} x1={0} y1={0} x2={x2} y2={y2} stroke={GOLD} strokeWidth={6} strokeLinecap="round" />
+          );
+        })}
+        <circle cx={0} cy={0} r={24} fill={GOLD_D} stroke={INK} strokeWidth={4} />
+        <circle cx={0} cy={0} r={12} fill="#ffeb3b" />
+      </g>
+    </g>
+  );
+};
+
+export const RavanaChariot: React.FC<{t: number; id?: string; s?: number; x?: number; y?: number}> = ({t, id = 'rc', s = 1, x = 0, y = 0}) => {
+  const wheelRot = -(t * 160) % 360;
+  return (
+    <g id={id} transform={`translate(${x} ${y}) scale(${s})`}>
+      {/* Colossal 8-wheeled dark iron battle chariot */}
+      <g transform="translate(0 60)">
+        {/* Demon flagstaff with black standard and golden veena & skull */}
+        <line x1={-180} y1={80} x2={-180} y2={-280} stroke={INK} strokeWidth={12} strokeLinecap="round" />
+        <path d="M -180 -270 L -40 -230 L -180 -190 Z" fill="#15121e" stroke={INK} strokeWidth={4} strokeLinejoin="round" />
+        {/* Golden veena & skull symbol on flag */}
+        <circle cx={-120} cy={-230} r={16} fill={GOLD} stroke={INK} strokeWidth={2} />
+        <circle cx={-120} cy={-230} r={8} fill="#ffffff" />
+        {/* High Bronze & Iron fighting platform */}
+        <polygon points="-240,60 220,60 160,-100 -200,-100" fill="#2c2a33" stroke={INK} strokeWidth={7} strokeLinejoin="round" />
+        <polygon points="-220,50 200,50 150,-90 -180,-90" fill="#3f3b48" />
+        {/* Bronze gargoyle demon heads along side rail */}
+        {[-140, -40, 60, 160].map((gx, i) => (
+          <g key={i} transform={`translate(${gx} -70)`}>
+            <polygon points="-16,-16 16,-16 20,16 -20,16" fill="#8a5a2a" stroke={INK} strokeWidth={3} />
+            <circle cx={-6} cy={-4} r={3} fill="#ff1744" />
+            <circle cx={6} cy={-4} r={3} fill="#ff1744" />
+            <polygon points="-10,8 0,16 10,8" fill="#ffffff" stroke={INK} strokeWidth={1} />
+          </g>
+        ))}
+        {/* Prow with menacing iron ram */}
+        <path d="M 220 60 L 320 0 L 200 -40 Z" fill="#1b1922" stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+        <polygon points="260,0 360,-10 270,-30" fill="#a82424" stroke={INK} strokeWidth={3} />
+      </g>
+      {/* 4 visible massive spiked dark iron wheels */}
+      {[-160, -40, 80, 200].map((wx, i) => (
+        <g key={i} transform={`translate(${wx} 190) rotate(${wheelRot + i * 25})`}>
+          <circle cx={0} cy={0} r={65} fill="#000" opacity={0.3} />
+          <circle cx={0} cy={0} r={58} fill="#1a1820" stroke={INK} strokeWidth={6} />
+          <circle cx={0} cy={0} r={50} fill="#2f2b38" stroke="#8a5a2a" strokeWidth={3} />
+          {/* Spikes on rim */}
+          {Array.from({length: 8}, (_, k) => {
+            const sa = (k / 8) * Math.PI * 2;
+            return (
+              <polygon key={k} points={`${Math.cos(sa) * 58},${Math.sin(sa) * 58} ${Math.cos(sa + 0.1) * 72},${Math.sin(sa + 0.1) * 72} ${Math.cos(sa + 0.2) * 58},${Math.sin(sa + 0.2) * 58}`} fill="#453d4f" stroke={INK} strokeWidth={2} />
+            );
+          })}
+          {/* Iron spokes */}
+          {Array.from({length: 6}, (_, k) => {
+            const a = (k / 6) * Math.PI * 2;
+            return <line key={k} x1={0} y1={0} x2={Math.cos(a) * 48} y2={Math.sin(a) * 48} stroke="#8a5a2a" strokeWidth={5} />;
+          })}
+          <circle cx={0} cy={0} r={18} fill="#111" stroke={INK} strokeWidth={3} />
+          <circle cx={0} cy={0} r={8} fill="#d9534f" />
+        </g>
+      ))}
+    </g>
+  );
+};
+
+// ---------------------------------------------------------------- 18. FloatingStone (Topic R15)
+export const FloatingStone: React.FC<{t: number; id?: string}> = ({t, id = 'fs'}) => {
+  const bob = Math.sin(t * 1.8) * 12;
+  const rot = Math.sin(t * 1.2) * 2;
+  return (
+    <Insert id={id} t={t} c0="#102542" c1="#040b17" glow={[960, 420, 600, 0.4]} dust={30}>
+      {/* Night ocean horizon and waves */}
+      <rect x={0} y={640} width={W} height={440} fill="#09182b" />
+      {/* Ocean waves rolling */}
+      {Array.from({length: 8}, (_, i) => {
+        const wy = 680 + i * 48;
+        const waveShift = Math.sin(t * 1.5 + i) * 60;
+        return (
+          <path key={i} d={`M -100 ${wy} Q ${400 + waveShift} ${wy - 24} ${960 + waveShift} ${wy} Q ${1500 + waveShift} ${wy + 24} 2020 ${wy}`} fill="none" stroke="#1d426d" strokeWidth={14} opacity={0.7} />
+        );
+      })}
+      {/* Floating Sandstone Boulder */}
+      <g transform={`translate(960 ${720 + bob}) rotate(${rot})`}>
+        {/* Water shadow */}
+        <ellipse cx={0} cy={60} rx={280} ry={40} fill="#020813" opacity={0.6} />
+        {/* Sandstone Rock Body */}
+        <path d="M -240 20 Q -260 -90 -160 -150 Q -30 -190 120 -160 Q 250 -120 240 20 Q 210 110 50 120 Q -150 120 -240 20 Z" fill="#c49a6c" stroke={INK} strokeWidth={7} strokeLinejoin="round" />
+        <path d="M -220 10 Q -240 -80 -150 -130 Q -30 -170 110 -140 Q 220 -110 210 10 Q 180 90 40 100 Q -140 100 -220 10 Z" fill="#d8b284" />
+        {/* Weathered rock cracks */}
+        <path d="M -160 -40 Q -100 -10 -80 60 M 30 -90 Q 70 -30 110 40 M -40 -120 Q -20 -70 -10 10" fill="none" stroke="#8a633c" strokeWidth={4} strokeLinecap="round" />
+        {/* Sacred carved Devanagari 'राम' in glowing gold */}
+        <g transform="translate(0 -15) scale(2.2)">
+          <text x={0} y={15} textAnchor="middle" fill="#ffe066" stroke={INK} strokeWidth={3} fontFamily="'Shobhika', 'Devanagari MT', serif" fontWeight="bold" fontSize={64} style={{filter: 'drop-shadow(0 0 16px #ffb703)'}}>
+            राम
+          </text>
+        </g>
+        {/* Sea foam spray around boulder */}
+        <path d="M -260 50 Q -180 30 -120 60 Q 0 40 120 65 Q 200 45 260 55" fill="none" stroke="#e0f7fa" strokeWidth={10} strokeLinecap="round" opacity={0.85} />
+        <path d="M -240 64 Q -160 48 -100 72 Q 20 54 140 76 Q 220 58 250 68" fill="none" stroke="#ffffff" strokeWidth={5} strokeLinecap="round" />
+      </g>
+    </Insert>
+  );
+};
+
+// ---------------------------------------------------------------- 19. SanjeevaniPaste (Topic R15)
+export const SanjeevaniPaste: React.FC<{t: number; id?: string}> = ({t, id = 'sp'}) => {
+  const glow = 0.8 + 0.2 * Math.sin(t * 3);
+  return (
+    <Insert id={id} t={t} c0="#1b382b" c1="#05120b" glow={[960, 560, 560, 0.6]} dust={36}>
+      <defs>
+        <radialGradient id={`${id}-paste`} cx="50%" cy="40%" r="50%">
+          <stop offset="0%" stopColor="#70ff8b" />
+          <stop offset="60%" stopColor="#2db854" />
+          <stop offset="100%" stopColor="#106328" />
+        </radialGradient>
+      </defs>
+      {/* Wooden surface */}
+      <rect x={0} y={760} width={W} height={320} fill="#3e2723" />
+      <line x1={0} y1={760} x2={W} y2={760} stroke="#5d4037" strokeWidth={6} />
+      {/* Terracotta Earthen Bowl */}
+      <g transform="translate(960 720)">
+        <ellipse cx={0} cy={120} rx={260} ry={40} fill="#000" opacity={0.4} />
+        {/* Bowl outer shell */}
+        <path d="M -220 0 Q -240 140 0 150 Q 240 140 220 0 Z" fill="#b25d38" stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+        <ellipse cx={0} cy={0} rx={220} ry={60} fill="#8d4220" stroke={INK} strokeWidth={5} />
+        {/* Glowing emerald green herbal paste */}
+        <ellipse cx={0} cy={10} rx={190} ry={48} fill={`url(#${id}-paste)`} stroke="#1b5e20" strokeWidth={3} />
+        {/* Luminescence ripples */}
+        <ellipse cx={0} cy={10} rx={140} ry={32} fill="#99ffaa" opacity={glow * 0.5} />
+        {/* Rising healing sparks */}
+        {Array.from({length: 8}, (_, i) => {
+          const sy = -30 - ((t * 60 + i * 40) % 240);
+          const sx = Math.sin(i * 1.7) * 120;
+          return <circle key={i} cx={sx} cy={sy} r={4} fill="#a7ffeb" opacity={0.8} />;
+        })}
+      </g>
+      {/* Fresh Sanjeevani leaves scattered */}
+      {[-240, 260].map((lx, i) => (
+        <g key={i} transform={`translate(${960 + lx} 780) rotate(${i ? 25 : -30})`}>
+          <path d="M 0 0 Q 30 -30 60 0 Q 30 30 0 0 Z" fill="#2e7d32" stroke={INK} strokeWidth={3} />
+          <line x1={0} y1={0} x2={55} y2={0} stroke="#a5d6a7" strokeWidth={2} />
+        </g>
+      ))}
+    </Insert>
+  );
+};
+
+// ---------------------------------------------------------------- 20. SeveredHeadsPile (Topic R15)
+export const SeveredHeadsPile: React.FC<{t: number; id?: string}> = ({t, id = 'shp'}) => (
+  <Insert id={id} t={t} c0="#422129" c1="#120609" glow={[960, 680, 640, 0.5]} dust={50}>
+    {/* Ground with gravel */}
+    <rect x={0} y={720} width={W} height={360} fill="#2c211e" />
+    {/* Pile of crowned heads in sand */}
+    <g transform="translate(960 780)">
+      {/* Puffs of black sorcery smoke */}
+      {Array.from({length: 5}, (_, i) => {
+        const smY = -80 - ((t * 40 + i * 50) % 200);
+        const smX = -180 + i * 90;
+        return <circle key={i} cx={smX} cy={smY} r={32 + (i % 3) * 12} fill="#1f1024" opacity={0.65} filter="url(#lz-soft)" />;
+      })}
+      {/* Severed crowned heads piled up */}
+      {[-280, -140, 0, 140, 260, -70, 80].map((hx, i) => {
+        const hy = i < 5 ? 40 : -40;
+        const hrot = -30 + i * 15;
+        return (
+          <g key={i} transform={`translate(${hx} ${hy}) rotate(${hrot}) scale(0.9)`}>
+            {/* Crowned head silhouette / detail */}
+            <ellipse cx={0} cy={0} rx={42} ry={52} fill="#b8452f" stroke={INK} strokeWidth={4} />
+            {/* Crown */}
+            <g transform="translate(0 -36) scale(0.65)">
+              <RavanaCrownShape s={1} rot={0} gem="#3fb37a" />
+            </g>
+            {/* Closed eyes and fangs */}
+            <path d="M -24 4 Q -14 12 -4 4" fill="none" stroke={INK} strokeWidth={3} />
+            <path d="M 4 4 Q 14 12 24 4" fill="none" stroke={INK} strokeWidth={3} />
+          </g>
+        );
+      })}
+    </g>
+  </Insert>
+);
+
+// ---------------------------------------------------------------- 21. GemNecklace (Topic R15)
+export const GemNecklace: React.FC<{t: number; id?: string}> = ({t, id = 'gn'}) => (
+  <Insert id={id} t={t} c0="#4a2e18" c1="#0f0703" glow={[960, 540, 500, 0.6]} dust={32}>
+    <g transform="translate(960 540) rotate(-10)">
+      {/* Sparkling ruby and gold necklace */}
+      <path d="M -260 -120 Q 0 200 260 -120" fill="none" stroke={INK} strokeWidth={12} strokeLinecap="round" />
+      <path d="M -260 -120 Q 0 200 260 -120" fill="none" stroke={GOLD} strokeWidth={8} strokeLinecap="round" />
+      {/* Ruby and pearl beads */}
+      {Array.from({length: 19}, (_, i) => {
+        const u = i / 18;
+        const bx = -260 + u * 520;
+        const by = -120 + Math.sin(u * Math.PI) * 260;
+        const isRuby = i % 2 === 0;
+        return (
+          <g key={i} transform={`translate(${bx} ${by})`}>
+            <circle cx={0} cy={0} r={isRuby ? 16 : 10} fill={isRuby ? '#d91e36' : '#fff9db'} stroke={INK} strokeWidth={3} />
+            {isRuby && <circle cx={-3} cy={-4} r={4} fill="#ffffff" opacity={0.7} />}
+          </g>
+        );
+      })}
+    </g>
+  </Insert>
+);
+
+// ---------------------------------------------------------------- 22. LotusPetal (Topic R15)
+export const LotusPetal: React.FC<{t: number; id?: string; progress?: number}> = ({t, id = 'lp', progress = 0}) => {
+  const pProg = clamp(progress, 0, 1);
+  const px = 960 + Math.sin(t * 2.5) * 40 * (1 - pProg);
+  const py = lerp(200, 540, ease(pProg));
+  const prot = lerp(-30, 15, ease(pProg)) + Math.sin(t * 3) * 10 * (1 - pProg);
+  return (
+    <Insert id={id} t={t} c0="#381c28" c1="#0f060a" glow={[960, 540, 500, 0.5]} dust={30}>
+      <g transform={`translate(${px} ${py}) rotate(${prot}) scale(2.8)`}>
+        <ellipse cx={0} cy={0} rx={22} ry={11} fill="#e62e43" stroke={INK} strokeWidth={2.5} />
+        <path d="M -22 0 Q 0 -14 22 0 Q 0 14 -22 0 Z" fill="#d91e36" />
+        <path d="M -16 0 Q 0 -6 16 0" fill="none" stroke="#ff8594" strokeWidth={1.8} />
+        <ellipse cx={-4} cy={-2} rx={6} ry={2} fill="#ffb3ba" opacity={0.7} />
+      </g>
+    </Insert>
+  );
+};
+
 // ---------------------------------------------------------------- registry for stills and the contact sheet
 export type PropVariant = {t: number; r: (t: number, id: string) => React.ReactNode};
 export const PROP_VARIANTS: Record<string, PropVariant> = {
@@ -777,6 +1215,13 @@ export const PROP_VARIANTS: Record<string, PropVariant> = {
   crownDust: {t: 1.0, r: (t, id) => <CrownDust t={t} id={id} />},
   cageNet: {t: 1.0, r: (t, id) => <CageNet t={t} id={id} />},
   kalash: {t: 1.0, r: (t, id) => <Kalash t={t} id={id} />},
+  brahmastraArrow: {t: 1.0, r: (t, id) => <BrahmastraArrow t={t} id={id} />},
+  shaktiSpear: {t: 1.0, r: (t, id) => <ShaktiSpear t={t} id={id} />},
+  floatingStone: {t: 1.0, r: (t, id) => <FloatingStone t={t} id={id} />},
+  sanjeevaniPaste: {t: 1.0, r: (t, id) => <SanjeevaniPaste t={t} id={id} />},
+  severedHeadsPile: {t: 1.0, r: (t, id) => <SeveredHeadsPile t={t} id={id} />},
+  gemNecklace: {t: 1.0, r: (t, id) => <GemNecklace t={t} id={id} />},
+  lotusPetal: {t: 1.0, r: (t, id) => <LotusPetal t={t} id={id} />},
 };
 // Order and labels of the contact sheet (4 x 5).
 export const PROP_SHEET: string[] = [
@@ -785,4 +1230,5 @@ export const PROP_SHEET: string[] = [
   'mapTable-trace', 'mapSand', 'lotusDrop', 'lotusDrop-fall',
   'dryCloud', 'ladduThali', 'shadowNoose', 'eyeArrows',
   'crownRock', 'crownDust', 'cageNet', 'kalash',
+  'brahmastraArrow', 'shaktiSpear', 'floatingStone', 'sanjeevaniPaste',
 ];
