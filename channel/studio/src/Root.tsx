@@ -44,6 +44,7 @@ import {PhysicsSampleRama, PHYS_RAMA_FRAMES} from './leela/PhysicsSampleRama';
 import {VibhishanaFilm, VIB_FRAMES} from './leela/films/VibhishanaFilm';
 import {VibS1Short, VIB_S1_FRAMES} from './leela/shorts/VibS1';
 import {VibS2Short, VIB_S2_FRAMES} from './leela/shorts/VibS2';
+import {VibS3Short, VIB_S3_FRAMES} from './leela/shorts/VibS3';
 
 export const FPS = 30;
 
@@ -79,6 +80,7 @@ export const RemotionRoot: React.FC = () => (
   <Composition id="FilmVibhishanaLeela" component={VibhishanaFilm} width={1920} height={1080} fps={FPS} durationInFrames={VIB_FRAMES} />
   <Composition id="VibS1Short" component={VibS1Short} width={1080} height={1920} fps={FPS} durationInFrames={VIB_S1_FRAMES} />
   <Composition id="VibS2Short" component={VibS2Short} width={1080} height={1920} fps={FPS} durationInFrames={VIB_S2_FRAMES} />
+  <Composition id="VibS3Short" component={VibS3Short} width={1080} height={1920} fps={FPS} durationInFrames={VIB_S3_FRAMES} />
   <Composition id="LeelaTeaserV2" component={LeelaTeaserV2} width={1920} height={1080} fps={FPS} durationInFrames={1068} />
   <Composition id="LeelaTeaser" component={LeelaTeaser} width={1920} height={1080} fps={FPS} durationInFrames={1068} />
   <Composition
