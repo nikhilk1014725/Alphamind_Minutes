@@ -89,3 +89,11 @@ Owner: "Maya Effects ke visuals aur videos ko base line mano, uske upar naye top
 - New poses: `character-editor` agent with the `body-physics` skill (`.claude/agents/character-editor.md`, `.claude/skills/body-physics/SKILL.md`), additive in `Figure.tsx`, audited.
 - Voice pace: after the build run `channel/tools/voice_speed.py <id> 1.1` (speech 1.1x, chants 1.0x, target 138-146 wpm, no Gemini request).
 - Stills of the risky shots before every full render; render muted chunks, build the audio with ffmpeg (Remotion's audio-only render is as slow as video). Two renders in parallel only when the owner says so. GPU render is the default (owner, 2026-11-19; `remotion.config.ts`: ANGLE + VideoToolbox, ~3x faster than before, a film in ~20 min). Loudness on the final AAC: -14 ±0.5 LUFS, true peak ≤ -1.5 (gain + alimiter 0.70).
+
+## Delegate changes to the original subagent (owner rule, 2026-11-20)
+When the owner asks to change, fix or adjust already completed work (visuals, poses, props, script, voice, plan), DO NOT do the changes yourself in the main coordinator chat. Always dispatch the task to the subagent who originally created that work:
+- Visuals, composition, poses, props, card layouts -> `editor`
+- Script, story, lines, shlokas -> `scripter`
+- Camera, shot structure, visual plan -> `visual-director`
+- Rigs and new physical poses -> `character-editor`
+Why: The subagent already has full context, file awareness, and specialized playbook instructions. Editing directly in the coordinator wastes tokens, requires re-reading dozens of files from scratch, and risks missing stylistic context.
