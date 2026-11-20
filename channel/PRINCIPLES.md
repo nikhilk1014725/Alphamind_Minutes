@@ -72,3 +72,12 @@ These rules apply to every NEW video (kinds `film` and `epicshort` in `pipeline.
     - Shot plan, camera framing, visual ideas -> `visual-director` subagent.
     - Rig additions or physical poses -> `character-editor` subagent.
     The original subagent already holds the design context, files, and specific playbook instructions. Delegating saves tokens, avoids coordinator confusion, and keeps execution fast and consistent.
+55. **Asset canon and continuity across films and shorts (owner, 2026-11-20).** Props, weapons, costumes, and character items (such as crowns, ornaments, sacred threads) must strictly maintain continuity between master films and all derived shorts. Never use generic or improvised placeholder graphics when a canonical design exists in the codebase (e.g. Ravana's authentic tiered court crown with emerald gem `#3fb37a` and spire from `Figure.tsx`). All standalone or dropped props must be scaled to realistic human body proportions (e.g., `s=0.78-0.80`) and positioned naturally relative to the ground and figures.
+56. **Audio loudness calibration & AAC True-Peak rule (owner/engineering, 2026-11-20).** Target loudness on every final film and Short: **-14.0 LUFS (±0.5)**, True Peak **≤ -1.5 dBFS**.
+    - FFmpeg's `alimiter` defaults to auto-makeup gain (`asc=1`). Applying positive gain with `alimiter` without precise controls causes massive overshoot (-11.3 LUFS).
+    - AAC lossy encoding introduces inter-sample reconstruction peaks of +1.5 to +2.0 dBFS over raw PCM peaks.
+    - Calibrate muxing using fine negative gain + strict limiter (e.g., `volume=-0.8dB,alimiter=limit=0.67,apad=whole_dur=<dur>`), and always verify with `ffmpeg -filter:a ebur128=peak=true -f null -`.
+57. **Chunked GPU rendering and release discipline (2026-11-20).**
+    - For compositions > 60 s (~1800+ frames), render muted chunks of 1500 frames on GPU (`concurrency=4`, ANGLE + VideoToolbox), then concatenate via ffmpeg `-c copy`. This avoids Chromium memory crashes and finishes full 98s renders in ~2 minutes.
+    - Remotion renders and copying to `/Users/nikhilkumar/Movies/AlphaMind - Shorts/ready/` require sandbox bypass on macOS.
+    - Always run `python3 channel/tools/ready_guard.py <id>` before declaring ready. NEVER auto-publish; store in `ready/` and wait for explicit owner approval.

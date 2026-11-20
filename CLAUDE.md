@@ -97,3 +97,17 @@ When the owner asks to change, fix or adjust already completed work (visuals, po
 - Camera, shot structure, visual plan -> `visual-director`
 - Rigs and new physical poses -> `character-editor`
 Why: The subagent already has full context, file awareness, and specialized playbook instructions. Editing directly in the coordinator wastes tokens, requires re-reading dozens of files from scratch, and risks missing stylistic context.
+
+## Asset canon and continuity across films and shorts (owner rule, 2026-11-20)
+Props, weapons, costumes, and character items (like crowns, jewellery, sacred threads) must strictly maintain continuity between master films and all derived shorts. Never use generic or improvised placeholder graphics when a canonical design exists in the codebase (e.g. Ravana's authentic tiered court crown with emerald gem `#3fb37a` and spire from `Figure.tsx`). All standalone or dropped props must be scaled to realistic human body proportions (e.g., `s=0.78-0.80`) and positioned naturally relative to the ground and figures.
+
+## Audio loudness calibration & AAC True-Peak rule (2026-11-20)
+Target: **-14.0 LUFS (±0.5)**, True Peak **≤ -1.5 dBFS**.
+- FFmpeg's `alimiter` defaults to auto-makeup gain (`asc=1`). Blindly applying positive gain pushes audio to -11.3 LUFS (+2.7 dB overshoot).
+- AAC lossy encoding introduces inter-sample reconstruction peaks of +1.5 to +2.0 dBFS over raw PCM.
+- Golden mux calibration: calibrate using fine negative gain + strict limiter (e.g., `volume=-0.8dB,alimiter=limit=0.67,apad=whole_dur=<dur>`), and always verify with `ffmpeg -filter:a ebur128=peak=true -f null -`.
+
+## Chunked GPU rendering and operational stability (2026-11-20)
+- For long Remotion vertical compositions (60s+ / 1800+ frames), render muted chunks of 1500 frames on GPU (`concurrency=4`, ANGLE + VideoToolbox), then concatenate via ffmpeg `-c copy`. This avoids Chromium memory crashes and finishes full 98s renders in ~2 minutes.
+- Remotion renders and copying to `/Users/nikhilkumar/Movies/AlphaMind - Shorts/ready/` require sandbox bypass on macOS.
+- Always run `python3 channel/tools/ready_guard.py <id>` before declaring ready. NEVER auto-publish; store in `ready/` and wait for explicit owner approval.
