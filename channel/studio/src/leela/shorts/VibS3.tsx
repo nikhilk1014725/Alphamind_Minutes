@@ -6,7 +6,7 @@
 // Rig, places, props and sitting/kneeling poses are reused strictly.
 import React from 'react';
 import {AbsoluteFill, Audio, Sequence, interpolate, staticFile, useCurrentFrame} from 'remotion';
-import {Figure, GOLD, GOLD_D, INK, RED, ItemArt, pose as basePose} from '../Figure';
+import {Figure, GOLD, GOLD_D, INK, RED, Dots, ItemArt, pose as basePose} from '../Figure';
 import type {Char, Mood, PoseData, PoseName} from '../Figure';
 import {CAST, crowdCitizen} from '../Cast';
 import {Defs, Dust, Fire, Orb} from '../Set';
@@ -98,37 +98,56 @@ const CloudBase: React.FC<{x: number; y: number; s: number}> = ({x, y, s}) => (
   </g>
 );
 
-// Royal 10-headed crown with crests and gems (base at y = 0, centred on x = 0)
-const Crown: React.FC<{x: number; y: number; s?: number; rot?: number; rays?: number; w?: number; gem?: string; dim?: number}> = ({
+// Ravana's exact court crown from Figure.tsx (c.crown === 'ravana'), scaled to his body
+const Crown: React.FC<{
+  x: number;
+  y: number;
+  s?: number;
+  rot?: number;
+  rays?: number;
+  w?: number;
+  gem?: string;
+  dim?: number;
+}> = ({
   x,
   y,
-  s = 1,
+  s = 0.82,
   rot = 0,
-  rays = 10,
-  w = 110,
-  gem = '#c2372b',
+  gem = '#3fb37a', // Ravana's emerald gem from court (Cast.tsx)
   dim = 0,
 }) => (
   <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${s})`}>
-    {Array.from({length: rays}, (_, i) => {
-      const px = rays === 1 ? 0 : -w * 0.84 + (i * w * 1.68) / (rays - 1);
-      const hh = 56 + 86 * (1 - Math.pow(Math.abs(px / w), 1.6));
-      return (
-        <g key={i}>
-          <path d={`M ${px - 26} -44 L ${px} ${-44 - hh} L ${px + 26} -44 Z`} fill={GOLD} stroke={INK} strokeWidth={4} strokeLinejoin="round" />
-          <circle cx={px} cy={-44 - hh - 8} r={9} fill="#f6efe0" stroke={INK} strokeWidth={3} />
-          <path d={`M ${px} ${-44 - hh * 0.78} L ${px} ${-52}`} stroke={GOLD_D} strokeWidth={4} />
-        </g>
-      );
-    })}
-    <path d={`M ${-w} 0 Q 0 26 ${w} 0 L ${w * 0.95} -58 Q 0 -34 ${-w * 0.95} -58 Z`} fill={GOLD} stroke={INK} strokeWidth={5} strokeLinejoin="round" />
-    <path d={`M ${-w * 0.9} -22 Q 0 4 ${w * 0.9} -22`} fill="none" stroke={GOLD_D} strokeWidth={5} strokeDasharray="2 12" strokeLinecap="round" />
-    {[-0.62, -0.31, 0.31, 0.62].map((k) => (
-      <circle key={k} cx={w * k} cy={-22 + Math.abs(k) * 8} r={8} fill={RED} stroke={INK} strokeWidth={2.5} />
-    ))}
-    <ellipse cx={0} cy={-26} rx={19} ry={22} fill={gem} stroke={INK} strokeWidth={4} />
-    <ellipse cx={-5} cy={-33} rx={5} ry={7} fill="#fff" opacity={0.6} />
-    {dim > 0 && <path d={`M ${-w} 0 Q 0 26 ${w} 0 L ${w * 0.95} -58 Q 0 -34 ${-w * 0.95} -58 Z`} fill="#3a2a1a" opacity={dim} />}
+    {/* Ground contact shadow */}
+    <ellipse cx={0} cy={6} rx={44} ry={10} fill="#000" opacity={0.32} />
+    {/* Exact court crown geometry from Figure.tsx (CrownArt for c.crown === 'ravana') */}
+    <g transform="translate(0 40) scale(1 1.12)">
+      <path
+        d="M -46 -40 L -40 -80 L -26 -96 L -20 -132 L -8 -150 L 0 -186 L 10 -150 L 22 -132 L 28 -96 L 42 -80 L 48 -40 Q 0 -60 -46 -40 Z"
+        fill={GOLD}
+        stroke={INK}
+        strokeWidth={4}
+        strokeLinejoin="round"
+      />
+      {[-80, -110, -140].map((ry, i) => (
+        <path
+          key={ry}
+          d={`M ${-36 + i * 10} ${ry} Q 4 ${ry - 10} ${38 - i * 10} ${ry}`}
+          fill="none"
+          stroke={GOLD_D}
+          strokeWidth={4}
+        />
+      ))}
+      <circle cx={2} cy={-66} r={9} fill={gem} stroke={INK} strokeWidth={2.5} />
+      <Dots pts={[[-30, -56], [-16, -60], [18, -60], [32, -56]]} r={3} c={RED} />
+      <path d="M 0 -186 Q 14 -200 4 -212" fill="none" stroke={GOLD} strokeWidth={4} />
+      {dim > 0 && (
+        <path
+          d="M -46 -40 L -40 -80 L -26 -96 L -20 -132 L -8 -150 L 0 -186 L 10 -150 L 22 -132 L 28 -96 L 42 -80 L 48 -40 Q 0 -60 -46 -40 Z"
+          fill="#3a2a1a"
+          opacity={dim}
+        />
+      )}
+    </g>
   </g>
 );
 
@@ -304,8 +323,8 @@ const SHOTS: Shot[] = [
         <BowGround x={1260} y={1140} s={0.9} />
         {/* Prone Ravana lying low along bottom, head left */}
         <Fig c={RAVANA_NOCROWN} p="lie" x={960} y={1420} s={0.88} t={c.f} ground="shadow" />
-        {/* Golden crown rolled in dust near feet, well away from face */}
-        <Crown x={1160} y={1440} s={0.82} rot={-15} rays={10} gem="#c2372b" dim={0.2} />
+        {/* Ravana's exact court crown rolled in dust near feet, well away from face */}
+        <Crown x={1240} y={1450} s={0.78} rot={-18} dim={0.15} />
       </Stage>
     ),
   },
@@ -566,7 +585,7 @@ const SHOTS: Shot[] = [
     world: (c) => (
       <Stage kind="rana" theme="grief" ctx={c} id="s10">
         <Fig c={RAVANA_NOCROWN} p="lie" x={960} y={940} s={0.95} t={c.f} ground="shadow" />
-        <Crown x={1160} y={950} s={0.88} rot={-15} rays={10} gem="#c2372b" dim={0.2} />
+        <Crown x={1260} y={960} s={0.8} rot={-18} dim={0.15} />
       </Stage>
     ),
     screen: (c) => <TopCard hi="रणभूमि में" en="On the battlefield" o={iv(c.lt, [0.3, 0.7, 3.1, 3.4], [0, 1, 1, 0])} />,
@@ -593,7 +612,7 @@ const SHOTS: Shot[] = [
       return (
         <Stage kind="rana" theme="grief" ctx={c} id="s11">
           <Fig c={RAVANA_NOCROWN} p="lie" x={1050} y={940} s={0.9} t={c.f} ground="shadow" />
-          <Crown x={1220} y={950} s={0.85} rot={-15} rays={10} gem="#c2372b" dim={0.2} />
+          <Crown x={1330} y={960} s={0.8} rot={-18} dim={0.15} />
           <Fig c={VIB} p={poseName} x={vx} y={950} s={0.88} t={c.f} mood="sad" ground="shadow" />
         </Stage>
       );
@@ -614,7 +633,7 @@ const SHOTS: Shot[] = [
       <Stage kind="rana" theme="grief" ctx={c} id="s12">
         <Fig c={VIB} p={kneelHan('bow')} x={740} y={950} s={0.88} t={c.f} ground="shadow" mood="sad" />
         <Fig c={RAVANA_NOCROWN} p="lie" x={980} y={940} s={0.92} t={c.f} ground="shadow" />
-        <Crown x={1180} y={950} s={0.85} rot={-15} rays={10} gem="#c2372b" dim={0.2} />
+        <Crown x={1270} y={960} s={0.8} rot={-18} dim={0.15} />
         {/* Rama standing far right at respectful distance */}
         <Fig c={RAMA} p="stand" x={1480} y={920} s={0.65} t={c.f} flip ground="shadow" mood="calm" />
         <BowGround x={1520} y={920} s={0.65} />
@@ -828,7 +847,7 @@ const SHOTS: Shot[] = [
       <Stage kind="chita" theme="grief" ctx={c} id="s19" lit={0}>
         {/* Prone body on pyre bed */}
         <Fig c={RAVANA_NOCROWN} p="lie" x={CHITA_BODY.x} y={CHITA_BODY.y} s={0.88} t={c.f} />
-        <Crown x={CHITA_BODY.x} y={CHITA_BODY.y - 20} s={0.78} rot={-4} rays={10} gem="#c2372b" />
+        <Crown x={CHITA_BODY.x + 160} y={CHITA_BODY.y + 10} s={0.78} rot={-10} dim={0.1} />
         <Fig c={VIB} p={kneelHan('fold')} x={620} y={880} s={0.82} t={c.f} ground="shadow" mood="sad" />
         {/* Rama far at right edge, apart from pyre */}
         <Fig c={RAMA} p="stand" x={1680} y={880} s={0.65} t={c.f} flip ground="shadow" mood="calm" />
