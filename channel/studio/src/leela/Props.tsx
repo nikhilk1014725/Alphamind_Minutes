@@ -6,6 +6,7 @@ import React from 'react';
 import {random} from 'remotion';
 import {INK, GOLD, GOLD_D, RED} from './Figure';
 import {Cloud, Dust} from './Set';
+import {AshvaFigure} from '../soft/cast/Ashva.draft';
 
 const W = 1920, H = 1080;
 const SKIN = '#c98a58', SKIN_D = '#9c653a';
@@ -970,106 +971,40 @@ export const ShaktiSpear: React.FC<{t: number; id?: string}> = ({t, id = 'ss'}) 
 // ---------------------------------------------------------------- 17. IndraChariot & RavanaChariot (Topic R15)
 export const IndraChariot: React.FC<{t: number; id?: string; s?: number; x?: number; y?: number}> = ({t, id = 'ic', s = 1, x = 0, y = 0}) => {
   const wheelRot = (t * 180) % 360;
-  const gallop = Math.sin(t * 12);
-  const maneWave = Math.sin(t * 8) * 8;
+  const gallop = Math.sin(t * 10);
   return (
     <g id={id} transform={`translate(${x} ${y}) scale(${s})`} style={{filter: 'drop-shadow(0 0 24px rgba(255, 215, 100, 0.75)) drop-shadow(0 0 8px rgba(242, 193, 78, 0.45))'}}>
-      {/* 2 Divine Green-Gold Galloping Horses (Foreground & Background) */}
-      <g transform="translate(320 170)">
-        {[-38, 24].map((dx, hIdx) => {
-          const dy = hIdx * 20 + (hIdx === 1 ? gallop * 6 : -gallop * 6);
-          const colBody = hIdx === 0 ? '#275239' : '#377350';
-          const colDk = hIdx === 0 ? '#1b3b28' : '#275239';
-          const colLt = hIdx === 0 ? '#377350' : '#4d996d';
-          return (
-            <g key={hIdx} transform={`translate(${dx} ${dy})`}>
-              {/* Flowing Tail */}
-              <path
-                d="M -90 -10 C -150 -10 -190 20 -210 70 C -180 50 -140 20 -80 15 Z"
-                fill={GOLD_D}
-                stroke={INK}
-                strokeWidth={3}
-              />
-              <path
-                d="M -85 -4 C -140 -4 -175 22 -195 62"
-                fill="none"
-                stroke={GOLD}
-                strokeWidth={4}
-                strokeLinecap="round"
-              />
-              {/* Hindquarters & Coiled Leg (contoured anatomy) */}
-              <path
-                d="M -20 -10 Q -95 -20 -95 40 Q -90 90 -60 130 L -46 126 Q -72 85 -70 50 Q -65 20 -20 18 Z"
-                fill={colBody}
-                stroke={INK}
-                strokeWidth={4.5}
-                strokeLinejoin="round"
-              />
-              {/* Back Leg Pastern & Golden Hoof */}
-              <path d="M -60 130 L -50 175 L -34 175 L -46 126 Z" fill={colDk} stroke={INK} strokeWidth={3.5} />
-              <path d="M -54 175 L -30 175 L -36 195 L -62 195 Z" fill={GOLD} stroke={INK} strokeWidth={3} />
-              {/* Main Muscular Torso / Barrel */}
-              <ellipse cx="10" cy="15" rx="100" ry="54" fill={colBody} stroke={INK} strokeWidth={5} />
-              <path d="M -60 -10 Q 10 -24 70 -6 Q 40 46 -30 50 Z" fill={colLt} opacity={0.65} />
-              {/* Forequarter Chest & Shoulder */}
-              <path
-                d="M 60 -10 Q 110 -10 120 40 Q 110 90 70 120 L 58 114 Q 90 80 85 45 Q 80 15 45 10 Z"
-                fill={colBody}
-                stroke={INK}
-                strokeWidth={4.5}
-                strokeLinejoin="round"
-              />
-              {/* Galloping Foreleg (Reaching Forward) */}
-              <path d="M 100 40 L 150 110 L 138 116 L 90 55 Z" fill={colDk} stroke={INK} strokeWidth={3.5} />
-              <path d="M 150 110 L 195 160 L 180 166 L 138 116 Z" fill={colBody} stroke={INK} strokeWidth={3.5} />
-              <path d="M 195 160 L 215 160 L 208 178 L 182 178 Z" fill={GOLD} stroke={INK} strokeWidth={3} />
-              {/* Golden Hoof Spark Trail */}
-              <circle cx={202} cy={188} r={5} fill={GOLD} opacity={0.8} />
-              <circle cx={-44} cy={204} r={4} fill={GOLD} opacity={0.7} />
-              {/* Arched Neck & Sculpted Head */}
-              <path
-                d="M 60 -10 Q 90 -80 130 -140 Q 155 -165 185 -145 Q 185 -125 165 -105 L 185 -95 Q 180 -70 145 -65 L 125 15 Z"
-                fill={colBody}
-                stroke={INK}
-                strokeWidth={5}
-                strokeLinejoin="round"
-              />
-              {/* Jaw & Muzzle Highlights */}
-              <ellipse cx="160" cy="-115" rx="22" ry="16" fill={colLt} opacity={0.7} />
-              {/* Alert Ears */}
-              <path d="M 135 -145 L 145 -180 L 158 -150 Z" fill={colBody} stroke={INK} strokeWidth={3} />
-              <path d="M 148 -142 L 158 -176 L 168 -148 Z" fill={colDk} stroke={INK} strokeWidth={3} />
-              {/* Golden Royal Chamara / Feather Plume */}
-              <path
-                d="M 150 -155 Q 165 -215 200 -220 Q 175 -190 162 -155 Z"
-                fill={GOLD}
-                stroke={INK}
-                strokeWidth={2.5}
-              />
-              <circle cx="152" cy="-155" r={5} fill={RED} />
-              {/* Flowing Layered Golden Mane */}
-              <path
-                d={`M 75 -35 Q 110 -90 135 -135 Q ${120 + maneWave} -100 85 -55 Z`}
-                fill={GOLD}
-                stroke={INK}
-                strokeWidth={3}
-              />
-              <path
-                d={`M 90 -55 Q 125 -110 145 -145 Q ${135 + maneWave} -115 100 -75 Z`}
-                fill={GOLD_D}
-                stroke={INK}
-                strokeWidth={2.5}
-              />
-              {/* Ornate Golden Harness & Ruby Medallions */}
-              <path d="M 175 -100 L 135 -135 L 75 10" fill="none" stroke={GOLD} strokeWidth={4} />
-              <circle cx="135" cy="-135" r={7} fill={RED} stroke={GOLD} strokeWidth={2} />
-              <circle cx="105" cy="-70" r={6} fill={GOLD} />
-              <circle cx="80" cy="-15" r={7} fill={RED} stroke={GOLD} strokeWidth={2} />
-              {/* Harness Reins Running to Chariot */}
-              <path d="M 165 -100 Q 60 -70 -140 -20" fill="none" stroke={GOLD_D} strokeWidth={3.5} />
-            </g>
-          );
-        })}
+      {/* 2 Divine White Ashva Steeds (AshvaFigure Character Draft - Uchchaihshravas Breed) */}
+      <g style={{filter: 'drop-shadow(0 0 16px rgba(255, 225, 150, 0.55))'}}>
+        {/* Background Steed (Offset forward & up, slightly shaded for 3D depth) */}
+        <g transform={`translate(560 ${-110 - gallop * 4}) scale(-0.49 0.49)`} opacity={0.88} style={{filter: 'brightness(0.92)'}}>
+          <AshvaFigure outline />
+        </g>
+
+        {/* Foreground Steed (Hero White Ashva with Gold Plume & Red/Gold Jhool) */}
+        <g transform={`translate(490 ${-95 + gallop * 4}) scale(-0.52 0.52)`}>
+          <AshvaFigure outline />
+        </g>
+
+        {/* Harness Trace Pole linking Chariot Plinth to Steeds */}
+        <line x1="110" y1="175" x2="330" y2="195" stroke={GOLD_D} strokeWidth={6} strokeLinecap="round" />
+        <line x1="110" y1="175" x2="330" y2="195" stroke={GOLD} strokeWidth={3} strokeLinecap="round" />
+
+        {/* Golden Chariot Reins to Horse Bits with Graceful Drape */}
+        <path
+          d="M 60 120 Q 220 170 396 108"
+          fill="none"
+          stroke={GOLD_D}
+          strokeWidth={3.5}
+          strokeLinecap="round"
+        />
+        <path
+          d="M 60 115 Q 260 160 472 81"
+          fill="none"
+          stroke={GOLD}
+          strokeWidth={2.8}
+          strokeLinecap="round"
+        />
       </g>
 
       {/* Multi-Tiered Golden Temple Ratha Chassis (देव-रथ) */}

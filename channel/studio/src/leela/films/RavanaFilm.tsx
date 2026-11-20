@@ -165,7 +165,7 @@ const RANA_SLOTS: Record<string, Slot> = {
   angada: {x: 260, y: 920, s: 0.88},
   sushena: {x: 640, y: 920, s: 0.86},
   matali: {x: 640, y: 920, s: 0.86},
-  agastya: {x: 1200, y: 880, s: 0.84},
+  agastya: {x: 1200, y: 940, s: 0.82},
   sarathi: {x: 1260, y: 890, s: 0.86},
   vibhishana: {x: 720, y: 920, s: 0.86},
   mandodari: {x: 720, y: 920, s: 0.86},
@@ -448,8 +448,10 @@ const InsetWin: React.FC<{lineId: string; f: number; open: number; id: string}> 
   const r = d.r ?? 160;
   const n = d.figs.length;
   const fs = (n === 1 ? 0.44 : 0.34) * (r / 160);
+  // When characters are on the right (like Ravana in 11.04 / 14.01), position orb on the left
+  const orbX = (lineId === '11.04' || lineId === '14.01' || lineId.startsWith('11.') || lineId.startsWith('14.')) ? 340 : 1620;
   return (
-    <Orb x={1620} y={300} r={r} open={open} t={f} id={id}>
+    <Orb x={orbX} y={280} r={r} open={open} t={f} id={id}>
       <g>
         {d.figs.map(([name, pose], i) => {
           const dx = n === 1 ? 0 : (i - (n - 1) / 2) * (r * 0.7);
@@ -754,7 +756,7 @@ const SegScene: React.FC<{seg: Seg; first: boolean}> = ({seg, first}) => {
       chariots = (
         <g transform={`translate(960 ${cy}) scale(1.05)`}>
           <IndraChariot t={f} s={1.0} x={0} y={0} />
-          <g transform="translate(-45 150) scale(0.88)">
+          <g transform="translate(-45 150) scale(0.80)">
             <Figure c={CAST.matali.c} p="bless" t={f} mood="calm" strings={false} />
           </g>
         </g>
@@ -864,9 +866,11 @@ const ChantCard: React.FC<{ln: Line; t: number; o: number}> = ({ln, t, o}) => {
       {/* Upper Third: Sanskrit Devanagari Floating Verses */}
       <div style={{
         position: 'absolute',
-        top: 80,
-        left: 60,
-        right: 60,
+        top: 75,
+        left: 0,
+        right: 0,
+        maxWidth: 1100,
+        margin: '0 auto',
         textAlign: 'center',
       }}>
         {ref && (
@@ -1059,27 +1063,40 @@ const FilmOverlay: React.FC = () => {
         </div>
       )}
       {txt && txtO > 0 && (
-        <div style={{position: 'absolute', left: 0, right: 0, top: 70, textAlign: 'center', opacity: txtO}}>
+        <div style={{
+          position: 'absolute',
+          left: 96,
+          top: 56,
+          textAlign: 'left',
+          opacity: txtO,
+        }}>
           <div style={{
             fontFamily: "'Shobhika', 'Devanagari MT', serif",
-            fontSize: 58,
+            fontSize: 46,
             color: '#f6d68a',
-            textShadow: '0 2px 12px #000',
+            textShadow: '0 2px 12px rgba(0,0,0,0.95)',
           }}>
             {tp[0]}
           </div>
           {tp[1] && (
             <div style={{
               fontFamily: 'Baskerville, Georgia, serif',
-              fontSize: 28,
+              fontSize: 24,
               letterSpacing: 2,
               color: '#fbf1dc',
               fontVariant: 'small-caps',
               textShadow: '0 2px 8px #000',
+              marginTop: 2,
             }}>
               {tp[1]}
             </div>
           )}
+          <div style={{
+            width: 140,
+            height: 2,
+            background: 'linear-gradient(90deg, #f6d68a, transparent)',
+            marginTop: 8,
+          }} />
         </div>
       )}
     </AbsoluteFill>
