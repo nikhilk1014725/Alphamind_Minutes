@@ -12,7 +12,7 @@ import {Lanka, Fire, Flag, Spear, Dust, Hills} from './Set';
 
 const W = 1920, H = 1080;
 
-export type PlaceProps = {theme: ThemeId; t: number; pan?: number; hold?: number; id?: string; layer?: 'all' | 'back' | 'front'};
+export type PlaceProps = {theme: ThemeId; t: number; pan?: number; hold?: number; id?: string; layer?: 'all' | 'back' | 'front'; fire?: boolean};
 
 // ---------- fixed spots the editor can use to stand characters ----------
 export const SABHA_SEAT = {x: 960, y: 716};           // Ravana's throne: feet on the dais top
@@ -1099,19 +1099,23 @@ export const DoveTree: React.FC<PlaceProps> = (props) => {
             <Bell c={c} x={940} y={500} len={60} ph={1} brass={sep('#c9953a', 0.2)} s={0.7} />
             <path d="M 700 700 Q 790 780 880 700" fill="none" stroke="#e8861a" strokeWidth={10} strokeDasharray="1 11" strokeLinecap="round" />
           </L>
-          <L d={0.6} pan={pan}>
-            {/* the little fire (embers, low) and a diya on the platform */}
-            <ellipse cx={DOVE_FIRE.x} cy={DOVE_FIRE.y + 6} rx={70} ry={18} fill="#3a2a1a" stroke={INK} strokeWidth={3} />
-            {Array.from({length: 9}, (_, k) => { const a = k / 9 * Math.PI * 2; return <ellipse key={k} cx={DOVE_FIRE.x + Math.cos(a) * 64} cy={DOVE_FIRE.y + 6 + Math.sin(a) * 16} rx={10} ry={6} fill="#8a7a66" stroke={INK} strokeWidth={2} />; })}
-            <Fire x={DOVE_FIRE.x} y={DOVE_FIRE.y + 4} s={0.9} t={t} ph={1} />
-            <g transform="translate(1010 900)"><path d="M -16 0 Q 0 14 16 0 Z" fill="#b5652a" stroke={INK} strokeWidth={2.5} /><Fire x={0} y={-2} s={0.38} t={t} ph={3} /></g>
-          </L>
-          <g style={{mixBlendMode: 'screen'}}>
-            <L d={0.6} pan={pan}>
-              <Pool c={c} x={DOVE_FIRE.x} y={DOVE_FIRE.y} r={380} ry={150} ph={1} k={1.1} />
-              <Pool c={c} x={1010} y={890} r={90} ph={3} />
-            </L>
-          </g>
+          {props.fire !== false && (
+            <>
+              <L d={0.6} pan={pan}>
+                {/* the little fire (embers, low) and a diya on the platform */}
+                <ellipse cx={DOVE_FIRE.x} cy={DOVE_FIRE.y + 6} rx={70} ry={18} fill="#3a2a1a" stroke={INK} strokeWidth={3} />
+                {Array.from({length: 9}, (_, k) => { const a = k / 9 * Math.PI * 2; return <ellipse key={k} cx={DOVE_FIRE.x + Math.cos(a) * 64} cy={DOVE_FIRE.y + 6 + Math.sin(a) * 16} rx={10} ry={6} fill="#8a7a66" stroke={INK} strokeWidth={2} />; })}
+                <Fire x={DOVE_FIRE.x} y={DOVE_FIRE.y + 4} s={0.9} t={t} ph={1} />
+                <g transform="translate(1010 900)"><path d="M -16 0 Q 0 14 16 0 Z" fill="#b5652a" stroke={INK} strokeWidth={2.5} /><Fire x={0} y={-2} s={0.38} t={t} ph={3} /></g>
+              </L>
+              <g style={{mixBlendMode: 'screen'}}>
+                <L d={0.6} pan={pan}>
+                  <Pool c={c} x={DOVE_FIRE.x} y={DOVE_FIRE.y} r={380} ry={150} ph={1} k={1.1} />
+                  <Pool c={c} x={1010} y={890} r={90} ph={3} />
+                </L>
+              </g>
+            </>
+          )}
           <Rain t={t} n={70} col="#e8e0d0" o={0.28} />
         </g>
       )}
