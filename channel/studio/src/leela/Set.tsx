@@ -49,6 +49,13 @@ export const Defs: React.FC = () => (
       <stop offset="100%" stopColor="#120804" stopOpacity={0.9} />
     </radialGradient>
     <filter id="lz-soft"><feGaussianBlur stdDeviation="3" /></filter>
+    <filter id="lz-bokeh"><feGaussianBlur stdDeviation="6" /></filter>
+    <filter id="lz-bokeh-lg"><feGaussianBlur stdDeviation="14" /></filter>
+    <linearGradient id="lz-godray" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stopColor="#ffea9f" stopOpacity="0.22" />
+      <stop offset="60%" stopColor="#ffb347" stopOpacity="0.08" />
+      <stop offset="100%" stopColor="#000000" stopOpacity="0" />
+    </linearGradient>
   </defs>
 );
 
@@ -164,17 +171,105 @@ export const Ground: React.FC<{y: number}> = ({y}) => (
   </g>
 );
 
-export const Dust: React.FC<{t: number; n?: number}> = ({t, n = 70}) => (
-  <g>
+export const Dust: React.FC<{t: number; n?: number}> = ({t, n = 85}) => (
+  <g pointerEvents="none">
     {Array.from({length: n}, (_, i) => {
-      const x = (random(`dx${i}`) * W + t * (0.3 + random(`dv${i}`) * 0.6)) % W;
-      const y = (random(`dy${i}`) * H - t * (0.2 + random(`dw${i}`) * 0.5) + H * 4) % H;
-      const r = 1.5 + random(`dr${i}`) * 4;
-      const o = 0.25 + 0.45 * (0.5 + 0.5 * Math.sin(t / 20 + i));
-      return <circle key={i} cx={x} cy={y} r={r} fill="#fff1cf" opacity={o * (r > 4 ? 0.5 : 1)} filter={r > 4.2 ? 'url(#lz-soft)' : undefined} />;
+      const isLarge = i % 7 === 0;
+      const isMed = i % 3 === 0 && !isLarge;
+      const r = isLarge ? 14 + random(`dlr${i}`) * 14 : isMed ? 6 + random(`dmr${i}`) * 6 : 2 + random(`dr${i}`) * 3.5;
+      const vx = isLarge ? 0.2 : isMed ? 0.4 : 0.7;
+      const vy = isLarge ? 0.15 : isMed ? 0.28 : 0.5;
+      const swayX = Math.sin(t * 0.04 + i * 1.3) * (isLarge ? 35 : 18);
+      const x = ((random(`dx${i}`) * W + t * vx + swayX) % (W + 200)) - 100;
+      const y = ((random(`dy${i}`) * H - t * vy + H * 4) % (H + 120)) - 60;
+      const o = (0.2 + 0.5 * (0.5 + 0.5 * Math.sin(t / 18 + i))) * (isLarge ? 0.28 : isMed ? 0.55 : 0.85);
+      const col = isLarge ? '#ffe8b5' : isMed ? '#fff4d6' : '#ffd54f';
+      return (
+        <circle
+          key={i}
+          cx={x}
+          cy={y}
+          r={r}
+          fill={col}
+          opacity={o}
+          filter={isLarge ? 'url(#lz-bokeh-lg)' : isMed ? 'url(#lz-bokeh)' : undefined}
+        />
+      );
     })}
   </g>
 );
+
+// Hanging temple bronze oil lamps on delicate chains
+export const HangingDeepas: React.FC<{t: number}> = ({t}) => {
+  const deepas = [
+    {x: 120, chain: 140, s: 0.9, ph: 0},
+    {x: 280, chain: 90, s: 0.75, ph: 1.2},
+    {x: 1640, chain: 100, s: 0.8, ph: 2.1},
+    {x: 1800, chain: 150, s: 0.95, ph: 0.7},
+  ];
+  return (
+    <g pointerEvents="none">
+      {deepas.map((d, i) => {
+        const sway = Math.sin(t * 0.05 + d.ph) * 1.5;
+        const fl = 0.88 + 0.12 * Math.sin(t * 0.4 + i * 2);
+        return (
+          <g key={i} transform={`translate(${d.x} 0) rotate(${sway}) scale(${d.s})`}>
+            {/* Delicate bronze chain from ceiling */}
+            <line x1={0} y1={0} x2={0} y2={d.chain} stroke="#9e6d38" strokeWidth={2.4} strokeDasharray="3 4" />
+            <g transform={`translate(0 ${d.chain})`}>
+              {/* Flame aura glow */}
+              <circle cx={0} cy={-16} r={28 * fl} fill="url(#lz-glow)" opacity={0.85} />
+              {/* Bronze Lamp Body */}
+              <path d="M -22 0 Q 0 20 22 0 Q 14 -12 0 -12 Q -14 -12 -22 0 Z" fill="#7a471c" stroke={INK} strokeWidth={2.5} />
+              <rect x={-8} y={-16} width={16} height={6} rx={2} fill={GOLD} />
+              {/* Flickering Flame */}
+              <path d={`M 0 -12 Q -7 -22 0 ${-32 * fl} Q 7 -22 0 -12 Z`} fill="#ffc107" />
+              <path d={`M 0 -12 Q -3 -20 0 ${-26 * fl} Q 3 -20 0 -12 Z`} fill="#ffffff" />
+            </g>
+          </g>
+        );
+      })}
+    </g>
+  );
+};
+
+// Hanging celestial shadow-stars on delicate vertical threads
+export const HangingStars: React.FC<{t: number; opacity?: number}> = ({t, opacity = 0.8}) => {
+  const stars = [
+    {x: 180, len: 160, r: 12, ph: 0.3},
+    {x: 420, len: 220, r: 9, ph: 1.5},
+    {x: 740, len: 140, r: 11, ph: 2.4},
+    {x: 1180, len: 190, r: 13, ph: 0.9},
+    {x: 1480, len: 130, r: 8, ph: 3.1},
+    {x: 1720, len: 210, r: 12, ph: 1.8},
+  ];
+  return (
+    <g opacity={opacity} pointerEvents="none">
+      {stars.map((s, i) => {
+        const sway = Math.sin(t * 0.04 + s.ph) * 2;
+        const tw = 0.8 + 0.2 * Math.sin(t * 0.15 + i);
+        return (
+          <g key={i} transform={`translate(${s.x} 0) rotate(${sway})`}>
+            <line x1={0} y1={0} x2={0} y2={s.len} stroke="#ffe082" strokeWidth={1} opacity={0.35} />
+            <g transform={`translate(0 ${s.len}) scale(${tw})`}>
+              <circle r={s.r * 1.8} fill="#ffe082" opacity={0.25} />
+              <polygon
+                points={Array.from({length: 8}, (_, k) => {
+                  const a = (k / 8) * Math.PI * 2;
+                  const rad = k % 2 === 0 ? s.r : s.r * 0.42;
+                  return `${Math.cos(a) * rad},${Math.sin(a) * rad}`;
+                }).join(' ')}
+                fill="#fff3b0"
+                stroke={INK}
+                strokeWidth={1.2}
+              />
+            </g>
+          </g>
+        );
+      })}
+    </g>
+  );
+};
 
 // Proscenium stage with curtains. open: 0 closed .. 1 fully open.
 export const Stage: React.FC<{open: number; t: number; brand?: number}> = ({open, t, brand = 0}) => {

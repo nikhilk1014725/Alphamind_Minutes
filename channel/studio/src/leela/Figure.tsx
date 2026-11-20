@@ -129,7 +129,11 @@ export const pose = (name: PoseName, t = 0): P => {
 
 // ---------------------------------------------------------------- small helpers
 export const Pin: React.FC<{x?: number; y?: number; r?: number}> = ({x = 0, y = 0, r = 6}) => (
-  <g><circle cx={x} cy={y} r={r} fill={GOLD} stroke={INK} strokeWidth={2} /><circle cx={x} cy={y} r={r * 0.35} fill={GOLD_D} /></g>
+  <g>
+    <circle cx={x} cy={y} r={r} fill={GOLD} stroke={INK} strokeWidth={2} />
+    <circle cx={x} cy={y} r={r * 0.55} fill={GOLD_D} />
+    <circle cx={x - r * 0.25} cy={y - r * 0.25} r={r * 0.2} fill="#ffffff" opacity={0.8} />
+  </g>
 );
 export const Dots: React.FC<{pts: [number, number][]; r?: number; c?: string}> = ({pts, r = 3, c = GOLD}) => (
   <g>{pts.map(([x, y], i) => <circle key={i} cx={x} cy={y} r={r} fill={c} />)}</g>
@@ -592,7 +596,7 @@ const Leg: React.FC<{x: number; hip: number; kn: number; foot: number; c: Char; 
   );
 };
 
-const Arm: React.FC<{x: number; y: number; sh: number; el: number; wr: number; hand: P['handL']; c: Char; front: boolean; item?: Item; t: number; s: number; base?: number}> = ({x, y, sh, el, wr, hand, c, front, item, t, s, base = 0}) => {
+const Arm: React.FC<{x: number; y: number; sh: number; el: number; wr: number; hand: P['handL']; c: Char; front: boolean; item?: Item; t: number; s: number; base?: number; rods?: boolean}> = ({x, y, sh, el, wr, hand, c, front, item, t, s, base = 0, rods = true}) => {
   const up = -(base + sh + el + wr);
   const sk = front ? c.skin : c.skinD;
   const thin = c.body === 'female' || c.body === 'child' || c.body === 'lean';
@@ -608,6 +612,12 @@ const Arm: React.FC<{x: number; y: number; sh: number; el: number; wr: number; h
           {item && item !== 'none' && !['chakra', 'lotus', 'conch', 'stone', 'paduka', 'book'].includes(item) && <g transform={`translate(0 14) rotate(${up}) translate(0 -14)`}><ItemArt it={item} t={t} /></g>}
           <Hand k={hand} fill={sk} dark={c.skinD} />
           {item && ['chakra', 'lotus', 'conch', 'stone', 'paduka', 'book'].includes(item) && <g transform={`translate(0 30) rotate(${up})`}><ItemArt it={item} t={t} /></g>}
+          {rods && front && (
+            <g opacity={0.52} pointerEvents="none" transform={`rotate(${up + 90})`}>
+              <line x1={0} y1={12} x2={0} y2={420} stroke="#180e08" strokeWidth={2.4} strokeLinecap="round" />
+              <circle cx={0} cy={12} r={3.8} fill="#cda84b" stroke="#180e08" strokeWidth={1.2} />
+            </g>
+          )}
         </g>
         <Pin y={L2} r={4.5} />
       </g>
@@ -705,7 +715,7 @@ const Tail: React.FC<{c: Char; t: number}> = ({c, t}) => {
 };
 
 // ---------------------------------------------------------------- full figure
-export const Figure: React.FC<{c: Char; p?: P | PoseName; t?: number; mood?: Mood; talk?: number; strings?: boolean; eyes?: number; tear?: number}> = ({c, p = 'stand', t = 0, mood = 'calm', talk = 0, strings = true, eyes = 1, tear = 0}) => {
+export const Figure: React.FC<{c: Char; p?: P | PoseName; t?: number; mood?: Mood; talk?: number; strings?: boolean; rods?: boolean; glow?: boolean; eyes?: number; tear?: number}> = ({c, p = 'stand', t = 0, mood = 'calm', talk = 0, strings = false, rods = true, glow = true, eyes = 1, tear = 0}) => {
   const P0 = typeof p === 'string' ? pose(p, t) : p;
   const s = c.body === 'child' ? 0.68 : 1;
   // idle: breathing, tiny weight-shift sway, blink every ~4 s
@@ -730,7 +740,17 @@ export const Figure: React.FC<{c: Char; p?: P | PoseName; t?: number; mood?: Moo
   const sp = c.headSpread ?? 40;
   const headScale = c.body === 'child' ? 1.0 : 1.14;
   return (
-    <g transform={[c.size ? `scale(${c.size})` : '', c.shiver ? `translate(${(Math.sin(t * 1.9) * 2.2).toFixed(2)} ${(Math.sin(t * 2.7) * 1.2).toFixed(2)})` : ''].join(' ').trim() || undefined}>
+    <g
+      transform={[c.size ? `scale(${c.size})` : '', c.shiver ? `translate(${(Math.sin(t * 1.9) * 2.2).toFixed(2)} ${(Math.sin(t * 2.7) * 1.2).toFixed(2)})` : ''].join(' ').trim() || undefined}
+      style={glow ? {filter: 'drop-shadow(0 0 16px rgba(255, 210, 110, 0.55)) drop-shadow(0 0 5px rgba(242, 193, 78, 0.35))'} : undefined}
+    >
+      {rods && P0.rot === undefined && (
+        <g opacity={0.55} pointerEvents="none">
+          <line x1={P0.ox ?? 0} y1={hipY + torsoTop - 24} x2={P0.ox ?? 0} y2={hipY + 360} stroke="#180e08" strokeWidth={3.4} strokeLinecap="round" />
+          <circle cx={P0.ox ?? 0} cy={hipY + torsoTop + 24} r={4.5} fill="#cda84b" stroke="#180e08" strokeWidth={1.5} />
+          <circle cx={P0.ox ?? 0} cy={hipY} r={5.5} fill="#cda84b" stroke="#180e08" strokeWidth={1.5} />
+        </g>
+      )}
       {strings && P0.rot === undefined && (
         <g stroke="#f6e3b8" strokeWidth={1.3} opacity={0.4}>
           <line x1={4} y1={hipY - 420} x2={4} y2={-1700} />

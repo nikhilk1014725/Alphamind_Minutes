@@ -8,7 +8,7 @@ import {Figure, GOLD, GOLD_D, RED, INK, pose as basePose} from '../Figure';
 import type {Mood, PoseName, PoseData} from '../Figure';
 import {CAST, crowdCitizen} from '../Cast';
 import type {Entry as CastEntry} from '../Cast';
-import {Defs, Fire, Dust, Sub, Orb, Lanka} from '../Set';
+import {Defs, Fire, Dust, Sub, Orb, Lanka, HangingDeepas, HangingStars} from '../Set';
 import {
   Ranbhoomi, Chita, LankaSabha, SeaDusk, ShoreCamp, RamaCouncil,
   RANA_FALLEN, RANA_VIBHISHANA, RANA_RAMA, CHITA_PYRE, CHITA_BODY, CHITA_VIBHISHANA, CHITA_MOURNERS,
@@ -359,6 +359,80 @@ function Entries({lineId, ents, kind, f, lt, dur, dark, lineIdx}: {
         {q.ground && <g transform={`translate(${q.x} ${q.y})`}><Mat s={q.s} kind={q.ground} /></g>}
         <g transform={`translate(${q.x} ${q.y}) scale(${q.flip ? -q.s : q.s} ${q.s})`}>
           <Figure c={q.ch.c} p={q.pose} t={f} mood={q.mood} talk={talkAmt} strings={false} />
+          {/* Brahmastra Chest Impact for line 12.08 / 12.09 */}
+          {(lineId === '12.08' || lineId === '12.09') && q.name === 'ravana' && (
+            <g transform="translate(0 -150)">
+              {/* Arrow shaft piercing straight through chest */}
+              <g transform="rotate(4)">
+                {/* Arrow entering from left, exiting through right back */}
+                <line x1={-380} y1={0} x2={220} y2={0} stroke={INK} strokeWidth={16} strokeLinecap="round" />
+                <line x1={-376} y1={0} x2={216} y2={0} stroke="#17121c" strokeWidth={10} strokeLinecap="round" />
+                <line x1={-376} y1={-2} x2={216} y2={-2} stroke={GOLD} strokeWidth={3} strokeLinecap="round" />
+                {/* Exiting glowing arrowhead */}
+                <polygon points="210,-18 280,0 210,18 225,0" fill="#ffffff" stroke={INK} strokeWidth={3} />
+                <polygon points="215,-10 260,0 215,10" fill="#c4f0ff" />
+                {/* Tail fletching on the left */}
+                <g transform="translate(-360 0)">
+                  <path d="M -50 -8 L 0 -40 L 40 -10 Z" fill="#ffffff" stroke={INK} strokeWidth={2.5} />
+                  <path d="M -50 8 L 0 40 L 40 10 Z" fill="#ffffff" stroke={INK} strokeWidth={2.5} />
+                  <line x1={-45} y1={-8} x2={35} y2={-8} stroke={GOLD} strokeWidth={2.5} />
+                  <line x1={-45} y1={8} x2={35} y2={8} stroke={GOLD} strokeWidth={2.5} />
+                </g>
+              </g>
+
+              {/* Incandescent Radiant Golden Flash Explosion at Chest Impact Point */}
+              <circle r={140} fill="url(#lz-glow)" opacity={0.95} />
+              <circle r={60} fill="#ffffff" opacity={0.95} />
+              <circle r={35} fill="#fff7cc" />
+
+              {/* 16 Radiating Golden Energy Flare Rays */}
+              {Array.from({length: 16}, (_, k) => {
+                const a = (k / 16) * Math.PI * 2;
+                const len = k % 2 === 0 ? 190 : 120;
+                return (
+                  <line
+                    key={`ray_${k}`}
+                    x1={0}
+                    y1={0}
+                    x2={Math.cos(a) * len}
+                    y2={Math.sin(a) * len}
+                    stroke={k % 2 === 0 ? '#ffffff' : GOLD}
+                    strokeWidth={k % 2 === 0 ? 4.5 : 2.5}
+                    strokeLinecap="round"
+                    opacity={0.9}
+                  />
+                );
+              })}
+
+              {/* Impact Shockwave Rings */}
+              <ellipse rx={220} ry={75} fill="none" stroke="#ffe082" strokeWidth={5} opacity={0.8} />
+              <ellipse rx={160} ry={50} fill="none" stroke="#ffffff" strokeWidth={3} opacity={0.9} />
+
+              {/* Flying Shattered Golden Armor Shards & Crimson Sparks */}
+              {[-60, -40, -20, 20, 45, 65].map((sx, i) => (
+                <polygon
+                  key={`shard_${i}`}
+                  points={`${sx},-20 ${sx + 15},-35 ${sx + 8},-12`}
+                  fill={GOLD}
+                  stroke={INK}
+                  strokeWidth={1.5}
+                />
+              ))}
+              {Array.from({length: 14}, (_, k) => {
+                const sa = (k / 14) * Math.PI * 2;
+                const dist = 70 + (k % 5) * 25;
+                return (
+                  <circle
+                    key={`spk_${k}`}
+                    cx={Math.cos(sa) * dist}
+                    cy={Math.sin(sa) * dist}
+                    r={k % 2 === 0 ? 4 : 2.5}
+                    fill={k % 3 === 0 ? '#ff1744' : '#ffd54f'}
+                  />
+                );
+              })}
+            </g>
+          )}
         </g>
       </g>
     );
@@ -655,16 +729,34 @@ const SegScene: React.FC<{seg: Seg; first: boolean}> = ({seg, first}) => {
     if (pk === 'duel') {
       chariots = (
         <g>
+          {/* Indra's Chariot with Rama and Matali */}
           <IndraChariot t={f} s={0.92} x={420} y={640} />
+          <g transform="translate(370 650) scale(0.85)">
+            <Figure c={CAST.matali.c} p="hold" t={f} mood="calm" strings={false} />
+          </g>
+          <g transform="translate(240 600) scale(0.92)">
+            <Figure c={CAST.rama.c} p="hold" t={f} mood="angry" strings={false} />
+          </g>
+
+          {/* Ravana's Chariot with Sarathi and Ravana */}
           <RavanaChariot t={f} s={0.92} x={1500} y={640} />
+          <g transform="translate(1420 635) scale(-0.85 0.85)">
+            <Figure c={CAST.sarathi.c} p="hold" t={f} mood="angry" strings={false} />
+          </g>
+          <g transform="translate(1580 540) scale(-0.95 0.95)">
+            <Figure c={CAST.ravana.c} p="proud" t={f} mood="angry" strings={false} />
+          </g>
         </g>
       );
     } else if (lineId === '06.06' || lineId === '06.06a') {
       const uDesc = clamp01(lt / Math.max(ldur, 0.1));
-      const cy = lerp(-140, 560, ease(uDesc));
+      const cy = lerp(320, 560, ease(uDesc));
       chariots = (
         <g transform={`translate(960 ${cy}) scale(1.05)`}>
           <IndraChariot t={f} s={1.0} x={0} y={0} />
+          <g transform="translate(-45 150) scale(0.88)">
+            <Figure c={CAST.matali.c} p="bless" t={f} mood="calm" strings={false} />
+          </g>
         </g>
       );
     } else if (lineId === '07.06' || lineId === '07.07') {
@@ -673,6 +765,16 @@ const SegScene: React.FC<{seg: Seg; first: boolean}> = ({seg, first}) => {
       chariots = (
         <g transform={`translate(${cx} 680) scale(-1.0 1.0)`}>
           <RavanaChariot t={f} s={1.0} x={0} y={0} />
+          {/* Sarathi on front driver perch */}
+          <g transform="translate(130 35) scale(0.85)">
+            <Figure c={CAST.sarathi.c} p="hold" t={f} mood="angry" strings={false} />
+          </g>
+          {/* Ravana commanding high battledeck, spaced far behind Sarathi, sword held skyward */}
+          <g transform="translate(-140 -50) scale(0.95)">
+            <Figure c={CAST.ravana.c} p="proud" t={f} mood="angry" strings={false} />
+          </g>
+          {/* Front chariot fortified railing over their lower legs */}
+          <rect x={-200} y={-10} width={380} height={42} rx={6} fill="#18151f" stroke={INK} strokeWidth={4} opacity={0.92} />
         </g>
       );
     }
@@ -701,7 +803,7 @@ const SegScene: React.FC<{seg: Seg; first: boolean}> = ({seg, first}) => {
   }
 
   const spot = type === 'C' ? 0.45 : type === 'S' ? 0.35 : 0;
-  const chantDim = actLine.chant ? 0.45 : 0;
+  const chantDim = actLine.chant ? 0.1 : 0;
 
   return (
     <AbsoluteFill style={{opacity: fade}}>
@@ -723,6 +825,14 @@ const SegScene: React.FC<{seg: Seg; first: boolean}> = ({seg, first}) => {
         )}
         {spot > 0 && <rect width={1920} height={1080} fill="url(#lz-spot)" opacity={spot} />}
         {chantDim > 0 && <rect width={1920} height={1080} fill="#000" opacity={chantDim} />}
+        {/* Volumetric diagonal light rays cutting across the frame */}
+        <polygon points="140,0 480,0 1380,1080 720,1080" fill="url(#lz-godray)" opacity={0.65} pointerEvents="none" />
+        {/* Proscenium hanging lamps framing the upper wings */}
+        <HangingDeepas t={f} />
+        {/* Night / grief sky hanging stars */}
+        {(theme === 'night' || theme === 'grief' || theme === 'war') && (
+          <HangingStars t={f} opacity={theme === 'night' ? 0.85 : 0.45} />
+        )}
         <rect width={1920} height={1080} fill="url(#lz-vig)" opacity={0.68} />
         <rect width={1920} height={1080} filter="url(#lz-paper)" opacity={0.42} />
       </svg>
@@ -730,7 +840,7 @@ const SegScene: React.FC<{seg: Seg; first: boolean}> = ({seg, first}) => {
   );
 };
 
-// ---------------------------------------------------------------- ChantCard (HTML Text Layer)
+// ---------------------------------------------------------------- ChantCard (Floating Devanagari & Shloka Layer - NO BOX)
 const ChantCard: React.FC<{ln: Line; t: number; o: number}> = ({ln, t, o}) => {
   const verses = ln.say.split(/(?<=[।॥])\s*/).map((s) => s.trim()).filter(Boolean);
   const total = verses.join(' ').split(/\s+/).length;
@@ -739,35 +849,35 @@ const ChantCard: React.FC<{ln: Line; t: number; o: number}> = ({ln, t, o}) => {
   let w = 0;
   const cut = ln.cap.indexOf(' — ');
   const ref = cut >= 0 ? ln.cap.slice(0, cut) : '';
-  const meaning = cut >= 0 ? ln.cap.slice(cut + 3) : ln.cap;
+  const meaning = cut >= 0 ? ln.cap.slice(cut + 3).replace(/^['"]|['"]$/g, '') : ln.cap;
 
   return (
     <div style={{
       position: 'absolute',
       left: 0,
       right: 0,
-      top: '50%',
-      transform: 'translateY(-50%)',
-      textAlign: 'center',
+      top: 0,
+      bottom: 0,
       opacity: o,
       pointerEvents: 'none',
     }}>
+      {/* Upper Third: Sanskrit Devanagari Floating Verses */}
       <div style={{
-        display: 'inline-block',
-        maxWidth: 1540,
-        padding: '38px 64px',
-        background: 'rgba(18, 8, 6, 0.76)',
-        border: '3px solid rgba(242, 193, 78, 0.92)',
-        borderRadius: 26,
-        boxShadow: '0 0 40px rgba(0,0,0,0.8)',
+        position: 'absolute',
+        top: 80,
+        left: 60,
+        right: 60,
+        textAlign: 'center',
       }}>
         {ref && (
           <div style={{
             fontFamily: 'Baskerville, Georgia, serif',
+            fontVariant: 'small-caps',
             letterSpacing: 4,
-            fontSize: 26,
-            color: '#f0d9a0',
-            marginBottom: 16,
+            fontSize: 24,
+            color: '#e5c158',
+            marginBottom: 14,
+            textShadow: '0 2px 8px rgba(0,0,0,0.95), 0 0 12px rgba(229,193,88,0.4)',
           }}>
             {ref}
           </div>
@@ -775,8 +885,8 @@ const ChantCard: React.FC<{ln: Line; t: number; o: number}> = ({ln, t, o}) => {
         {verses.map((v, vi) => (
           <div key={vi} style={{
             fontFamily: "'Shobhika', 'Devanagari MT', serif",
-            fontSize: 64,
-            lineHeight: 1.38,
+            fontSize: 56,
+            lineHeight: 1.35,
             marginBottom: 8,
           }}>
             {v.split(/\s+/).map((word, wi) => {
@@ -786,9 +896,11 @@ const ChantCard: React.FC<{ln: Line; t: number; o: number}> = ({ln, t, o}) => {
                 <span
                   key={wi}
                   style={{
-                    color: on ? '#ffe08a' : '#7a5a30',
-                    textShadow: on ? '0 0 18px rgba(255,200,90,0.85)' : 'none',
-                    marginRight: 14,
+                    color: on ? '#ffffff' : 'rgba(255, 223, 122, 0.75)',
+                    textShadow: on
+                      ? '0 0 28px #ffe082, 0 0 50px #ffb300, 0 2px 6px #000'
+                      : '0 0 18px rgba(255, 210, 110, 0.4), 0 2px 4px #000',
+                    marginRight: 16,
                   }}
                 >
                   {word}
@@ -797,19 +909,96 @@ const ChantCard: React.FC<{ln: Line; t: number; o: number}> = ({ln, t, o}) => {
             })}
           </div>
         ))}
-        <div style={{
-          fontFamily: 'Baskerville, Georgia, serif',
-          fontSize: 32,
-          color: '#fbf1dc',
-          marginTop: 20,
-          lineHeight: 1.35,
-        }}>
-          {meaning}
-        </div>
+      </div>
+
+      {/* Bottom of Screen: English Sentence Translation */}
+      <div style={{
+        position: 'absolute',
+        bottom: 64,
+        left: 100,
+        right: 100,
+        textAlign: 'center',
+        fontFamily: 'Baskerville, Georgia, serif',
+        fontVariant: 'small-caps',
+        fontSize: 38,
+        letterSpacing: 1.5,
+        color: '#fbf1dc',
+        lineHeight: 1.35,
+        textShadow: '0 2px 12px rgba(0,0,0,0.95), 0 0 4px #000',
+      }}>
+        {meaning}
       </div>
     </div>
   );
 };
+
+// ---------------------------------------------------------------- Subtitle Keyword Highlighting
+const HIGHLIGHT_MAP: Array<{re: RegExp; col: string}> = [
+  // Cyan/teal highlight for divine weapons, celestial entities, cosmic motifs (#4dd0e1)
+  {re: /\b(Brahmastra|Shakti|arrow|arrows|celestial|Indra|Brahma|divine|immortality|amrita|nectar|boon|curse|Aditya Hridaya|Agastya|Matali)\b/i, col: '#4dd0e1'},
+  // Radiant gold highlight for heroes, royalty, moral climax, fire, dust (#ffd54f)
+  {re: /\b(Ravana|Rama|Lakshmana|Hanuman|Vibhishana|Kumbhakarna|Indrajit|golden crown|crown|battlefield|ashes|dust|pyre|fire|three worlds|emperor|heart|navel|lifeless|brother|destiny|ocean|bridge|lotus petal|lotus)\b/i, col: '#ffd54f'},
+];
+
+function highlightCaption(text: string): React.ReactNode {
+  for (const {re, col} of HIGHLIGHT_MAP) {
+    const m = text.match(re);
+    if (m && m.index !== undefined) {
+      const before = text.slice(0, m.index);
+      const match = m[0];
+      const after = text.slice(m.index + match.length);
+      const isCyan = col === '#4dd0e1';
+      return (
+        <>
+          {before}
+          <span style={{
+            color: col,
+            fontWeight: 700,
+            textShadow: isCyan
+              ? '0 0 16px rgba(77, 208, 225, 0.85), 0 2px 6px #000'
+              : '0 0 16px rgba(255, 213, 79, 0.85), 0 2px 6px #000',
+          }}>
+            {match}
+          </span>
+          {after}
+        </>
+      );
+    }
+  }
+
+  // Fallback: highlight the most prominent word (length >= 5)
+  const words = text.split(/\s+/);
+  let bestIdx = -1, bestLen = 0;
+  words.forEach((w, i) => {
+    const clean = w.replace(/[^a-zA-Z]/g, '');
+    if (clean.length > bestLen && !/^(the|and|for|with|from|this|that|into|upon|their|about)$/i.test(clean)) {
+      bestLen = clean.length;
+      bestIdx = i;
+    }
+  });
+
+  if (bestIdx >= 0) {
+    return words.map((w, i) => {
+      if (i === bestIdx) {
+        return (
+          <React.Fragment key={i}>
+            <span style={{
+              color: '#ffd54f',
+              fontWeight: 700,
+              textShadow: '0 0 16px rgba(255, 213, 79, 0.85), 0 2px 6px #000',
+            }}>
+              {w}
+            </span>
+            {' '}
+          </React.Fragment>
+        );
+      }
+      return <React.Fragment key={i}>{w} </React.Fragment>;
+    });
+  }
+
+  return text;
+}
 
 // ---------------------------------------------------------------- Film Overlay (Subtitles & Headers)
 const FilmOverlay: React.FC = () => {
@@ -852,7 +1041,22 @@ const FilmOverlay: React.FC = () => {
         />
       )}
       {cur && !cur.chant && subO > 0 && (
-        <Sub text={cur.cap} o={subO} bottom={74} size={46} />
+        <div style={{
+          position: 'absolute',
+          left: 100,
+          right: 100,
+          bottom: 68,
+          textAlign: 'center',
+          opacity: subO,
+          fontFamily: 'Baskerville, Georgia, serif',
+          fontVariant: 'small-caps',
+          fontSize: 44,
+          letterSpacing: 1.5,
+          color: '#fbf1dc',
+          textShadow: '0 2px 10px rgba(0,0,0,0.95), 0 0 3px #000',
+        }}>
+          {highlightCaption(cur.cap)}
+        </div>
       )}
       {txt && txtO > 0 && (
         <div style={{position: 'absolute', left: 0, right: 0, top: 70, textAlign: 'center', opacity: txtO}}>

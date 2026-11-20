@@ -1290,6 +1290,67 @@ const BrokenWheel: React.FC<{x: number; y: number; s: number; a: number; col: st
   </g>
 );
 
+// Traditional Indian shadow-puppet tree (Tholu Bommalata / Maya Effects Kalpavriksha motif)
+const ShadowTree: React.FC<{x: number; y: number; s?: number; col?: string; gold?: string}> = ({x, y, s = 1, col = '#22150e', gold = GOLD}) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`} pointerEvents="none">
+    {/* Stylized Curving Leather-Puppet Trunk */}
+    <path
+      d="M -18 0 Q -32 -120 -14 -240 Q 6 -340 -8 -430 Q 14 -340 28 -240 Q 14 -120 18 0 Z"
+      fill={col}
+      stroke={INK}
+      strokeWidth={4.5}
+      strokeLinejoin="round"
+    />
+    {/* Decorative Perforated Gold Rivet / Dot Spine along Trunk */}
+    {Array.from({length: 10}, (_, i) => {
+      const u = (i + 1) / 11;
+      const ty = -u * 410;
+      const tx = Math.sin(u * Math.PI * 2) * 10;
+      return <circle key={i} cx={tx} cy={ty} r={3.4} fill={gold} stroke={INK} strokeWidth={1} />;
+    })}
+    {/* Gracefully Branching Arms */}
+    <path d="M -16 -250 Q -65 -280 -115 -320 Q -60 -295 -8 -270" fill="none" stroke={col} strokeWidth={9} strokeLinecap="round" />
+    <path d="M 20 -280 Q 75 -310 130 -350 Q 70 -325 12 -300" fill="none" stroke={col} strokeWidth={8} strokeLinecap="round" />
+    <path d="M -8 -360 Q -42 -400 -75 -450 Q -32 -415 2 -380" fill="none" stroke={col} strokeWidth={6} strokeLinecap="round" />
+    <path d="M 6 -370 Q 45 -410 85 -460 Q 36 -425 0 -390" fill="none" stroke={col} strokeWidth={6} strokeLinecap="round" />
+
+    {/* Clusters of Scalloped Circular Leaf Medallions (Tholu Bommalata Motif) */}
+    {[
+      {cx: -8, cy: -450, r: 58, col: '#1e3826'},
+      {cx: -85, cy: -430, r: 48, col: '#2d4f37'},
+      {cx: 70, cy: -440, r: 50, col: '#2d4f37'},
+      {cx: -125, cy: -330, r: 44, col: '#1e3826'},
+      {cx: 135, cy: -360, r: 46, col: '#1e3826'},
+      {cx: -50, cy: -360, r: 40, col: '#3a6346'},
+      {cx: 50, cy: -370, r: 40, col: '#3a6346'},
+      {cx: 0, cy: -370, r: 36, col: '#4d805c'},
+    ].map((m, i) => (
+      <g key={i} transform={`translate(${m.cx} ${m.cy})`}>
+        {/* Scalloped outer medallion */}
+        <circle r={m.r} fill={m.col} stroke={INK} strokeWidth={3.5} />
+        <circle r={m.r * 0.82} fill="none" stroke={gold} strokeWidth={2} strokeDasharray="3 6" />
+        {/* Central flower rosette */}
+        <circle r={m.r * 0.28} fill={gold} stroke={INK} strokeWidth={1.5} />
+        {Array.from({length: 8}, (_, k) => {
+          const a = (k / 8) * Math.PI * 2;
+          return (
+            <line
+              key={k}
+              x1={Math.cos(a) * (m.r * 0.3)}
+              y1={Math.sin(a) * (m.r * 0.3)}
+              x2={Math.cos(a) * (m.r * 0.72)}
+              y2={Math.sin(a) * (m.r * 0.72)}
+              stroke={gold}
+              strokeWidth={1.8}
+            />
+          );
+        })}
+        <circle r={3} fill="#ffffff" />
+      </g>
+    ))}
+  </g>
+);
+
 export const Ranbhoomi: React.FC<PlaceProps> = (props) => {
   const c = ctx(props, 'rana');
   const {T, id, t, pan, dark} = c;
@@ -1339,27 +1400,15 @@ export const Ranbhoomi: React.FC<PlaceProps> = (props) => {
             {Array.from({length: 16}, (_, i) => { const x0 = random(`ck${i}`) * W, y0 = hy + 30 + random(`cl${i}`) * 80; return <path key={i} d={`M ${x0} ${y0} l ${(x0 - sunX) * 0.18} 90 l ${(random(`cm${i}`) - 0.5) * 80} 110 l ${(x0 - sunX) * 0.2} 160`} fill="none" stroke={INK} strokeWidth={2.4 + i % 3} opacity={0.5} strokeLinecap="round" />; })}
             {Array.from({length: 8}, (_, i) => { const x = random(`am${i}`) * W, y = hy + 80 + random(`an${i}`) * 300; return <ellipse key={i} cx={x} cy={y} rx={160 + random(`ao${i}`) * 140} ry={14 + random(`ap${i}`) * 10} fill={ash} opacity={0.32} />; })}
           </L>
-          {/* broken carved gateway (torana) standing alone */}
+          {/* Authentic traditional Indian shadow-puppet trees framing the wings */}
           <L d={0.55} pan={pan}>
-            <g transform={`translate(430 ${hy + 160})`}>
-              <rect x={-120} y={-250} width={40} height={250} fill={mix('#3a2a20', T.hill[0], 0.3)} stroke={INK} strokeWidth={4} />
-              <rect x={80} y={-170} width={40} height={170} fill={mix('#3a2a20', T.hill[0], 0.3)} stroke={INK} strokeWidth={4} />
-              <path d="M -126 -250 Q -60 -310 6 -270 L -30 -240 L 0 -230 Z" fill={mix('#3a2a20', T.hill[0], 0.3)} stroke={INK} strokeWidth={4} />
-              <path d="M -100 -230 L -100 -40" stroke={gold} strokeWidth={2.4} strokeDasharray="2 8" strokeLinecap="round" />
-              {Array.from({length: 5}, (_, k) => <circle key={k} cx={-100} cy={-210 + k * 40} r={6} fill={gold} />)}
-              <path d="M 100 -150 L 100 -30" stroke={gold} strokeWidth={2.4} strokeDasharray="2 8" strokeLinecap="round" />
-              <path d="M 20 0 l 22 -12 l 30 8 l 26 -6 l -20 14 Z" fill={mix('#3a2a20', T.hill[0], 0.2)} stroke={INK} strokeWidth={3} />
-            </g>
+            <ShadowTree x={220} y={hy + 180} s={0.92} col={mix('#24150e', T.hill[0], 0.35)} gold={gold} />
+            <ShadowTree x={1740} y={hy + 170} s={0.76} col={mix('#24150e', T.hill[0], 0.35)} gold={gold} />
           </L>
-          {/* debris: wheels, broken chariot, spears, shields, fallen banners, arrows */}
+          {/* debris: wheels, spears, shields, fallen banners, arrows */}
           <L d={0.7} pan={pan}>
             <BrokenWheel x={640} y={hy + 250} s={1.0} a={-12} col={wood} />
             <BrokenWheel x={1560} y={hy + 230} s={0.9} a={18} col={wood} />
-            <g transform={`translate(1000 ${hy + 220})`}>
-              <path d="M -150 0 L 150 0 L 120 -70 L -90 -78 Z" fill={woodD} stroke={INK} strokeWidth={5} transform="rotate(8)" />
-              <path d="M -90 -78 L 0 -100 L 90 -72" fill="none" stroke={gold} strokeWidth={4} strokeDasharray="2 8" transform="rotate(8)" />
-              <line x1={150} y1={-6} x2={330} y2={-62} stroke={INK} strokeWidth={14} strokeLinecap="round" /><line x1={150} y1={-6} x2={330} y2={-62} stroke={wood} strokeWidth={8} strokeLinecap="round" />
-            </g>
             {[{x: 300, y: hy + 300, a: -64}, {x: 1280, y: hy + 340, a: 70}, {x: 1750, y: hy + 300, a: -30}].map((k, i) => <Spear key={i} x={k.x} y={k.y} a={k.a} s={0.9} />)}
             {[{x: 760, y: hy + 330}, {x: 1420, y: hy + 300}].map((k, i) => <g key={i} transform={`translate(${k.x} ${k.y}) scale(1 0.34)`}><circle r={54} fill={mix('#6a2a1a', T.hill[0], 0.3)} stroke={INK} strokeWidth={5} /><circle r={16} fill={GOLD_D} stroke={INK} strokeWidth={3.5} /><circle r={40} fill="none" stroke={gold} strokeWidth={2.4} strokeDasharray="2 7" /></g>)}
             {/* fallen banners on the ground */}
