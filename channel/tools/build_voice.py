@@ -253,6 +253,18 @@ def gemini_groups(spec, lines, out, tmp, default_voice, default_style):
     """Several Gemini voices in one film (owner 2026-11-14: Cruz narrates, Knox speaks the lines to the viewer).
     A line may carry "gv": the voice id. ONE request per voice (spec["gstyles"][voice] = its style). Smallest group first,
     so a bad key or a daily cap shows up on the cheap call. Returns (wav list in line order, {voice: report})."""
+    if os.environ.get("SINGLE_KNOX"):
+        v = default_voice.split("~")[0]
+        style = (
+            "Speak the entire story in ONE single consistent male voice (Knox) from start to finish—never switch speakers or pitch into a different person. "
+            "Vary emotion naturally by context: warm and steady for narration, intense and urgent for dramatic peaks, soft and low for grief, "
+            "expressive for quoted dialogue, and slow devotional cadence for Sanskrit shlokas. Speak in Hindi."
+        )
+        d = tmp / "grp_single"
+        d.mkdir()
+        os.environ.pop("SPLIT_CUTS", None)
+        s, r = gemini_tries(spec, lines, v, style, out, d, tag=f"_{v}_single")
+        return s, {v: r}
     groups = {}
     for i, l in enumerate(lines):
         groups.setdefault(l.get("gv") or default_voice, []).append(i)

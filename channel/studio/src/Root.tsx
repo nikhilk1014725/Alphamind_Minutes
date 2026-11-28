@@ -40,26 +40,12 @@ import {LeelaVibPoses, LeelaVibCrowd, LeelaVibCreature} from './leela/VibCastShe
 import {PoseLungeMace} from './leela/PoseLungeMace';
 import {PhysicsSampleVib, PHYS_SAMPLE_FRAMES} from './leela/PhysicsSampleVib';
 import {VibLeelaThumbA, VibLeelaThumbB} from './leela/VibLeelaThumb';
-import {RavLeelaThumbA, RavLeelaThumbB} from './leela/RavLeelaThumb';
-import {RamSetuThumbA, RamSetuThumbB} from './leela/RamSetuThumb';
-import {KumbhThumb} from './leela/KumbhThumb';
 import {PhysicsSampleRama, PHYS_RAMA_FRAMES} from './leela/PhysicsSampleRama';
 import {VibhishanaFilm, VIB_FRAMES} from './leela/films/VibhishanaFilm';
 import {RavanaFilm, RAV_FRAMES} from './leela/films/RavanaFilm';
-import {RamSetuFilm, RAM_SETU_FRAMES} from './leela/films/RamSetuFilm';
-import {KumbhakarnaFilm, KUMBH_FRAMES} from './leela/films/KumbhakarnaFilm';
 import {VibS1Short, VIB_S1_FRAMES} from './leela/shorts/VibS1';
 import {VibS2Short, VIB_S2_FRAMES} from './leela/shorts/VibS2';
 import {VibS3Short, VIB_S3_FRAMES} from './leela/shorts/VibS3';
-import {RavS1Short, RAV_S1_FRAMES} from './leela/shorts/RavS1';
-import {RavS2Short, RAV_S2_FRAMES} from './leela/shorts/RavS2';
-import {AnatomyLab} from './leela/anatomy/AnatomyLab';   // anatomy tools stills (2026-11-21)
-import {Puppet3DLab} from './leela/three/Puppet3DLab';   // 3D Leela puppet test (2026-11-21)
-import {MotionSheet} from './leela/motion/MotionSheet';   // movement poses, original rig (2026-11-21)
-import {MotionDemo, MotionDemoSheet, MOTION_DEMO_FRAMES} from './leela/motion/MotionDemo';
-import {ActorTest, ACTOR_TEST_FRAMES} from './leela/motion/ActorTest';   // <Actor> motion tool test (2026-11-21)
-import {GroundCompare} from './leela/motion/GroundCompare';   // before/after grounding sheet (2026-11-21)   // body-movement demo video (2026-11-21)
-import {CinemaFilm, TimelineData, StoryboardData} from './cinema/CinemaFilm';
 
 export const FPS = 30;
 
@@ -79,16 +65,6 @@ export const RemotionRoot: React.FC = () => (
   <Composition id="PhysicsSampleVib" component={PhysicsSampleVib} width={1920} height={1080} fps={FPS} durationInFrames={PHYS_SAMPLE_FRAMES} />
   <Composition id="VibLeelaThumbA" component={VibLeelaThumbA} width={1280} height={720} fps={FPS} durationInFrames={1} />
   <Composition id="VibLeelaThumbB" component={VibLeelaThumbB} width={1280} height={720} fps={FPS} durationInFrames={1} />
-  <Composition id="RavLeelaThumbA" component={RavLeelaThumbA} width={1280} height={720} fps={FPS} durationInFrames={1} />
-  <Composition id="RavLeelaThumbB" component={RavLeelaThumbB} width={1280} height={720} fps={FPS} durationInFrames={1} />
-  <Composition id="RamSetuThumbA" component={RamSetuThumbA} width={1280} height={720} fps={FPS} durationInFrames={1} />
-  <Composition id="RamSetuThumbB" component={RamSetuThumbB} width={1280} height={720} fps={FPS} durationInFrames={1} />
-  {/* 2026-11-28 live thumbnail swap (owner D1/D4/D5): channel/thumbs/live-2026-11-28/ */}
-  <Composition id="LiveKumbhakarna" component={KumbhThumb} width={1280} height={720} fps={FPS} durationInFrames={1} />
-  <Composition id="LiveRavanaB" component={RavLeelaThumbB} width={1280} height={720} fps={FPS} durationInFrames={1} defaultProps={{text: 'सिर फिर उगे!', sub: null, badge: 1.3}} />
-  <Composition id="LiveRamSetuA" component={RamSetuThumbA} width={1280} height={720} fps={FPS} durationInFrames={1} defaultProps={{text: 'तीन दिन की विनती', sub: null, textY: 345, textSize: 230, badge: 1.25}} />
-  <Composition id="LiveLankaTest2" component={VibLeelaThumbB} width={1280} height={720} fps={FPS} durationInFrames={1} defaultProps={{text: 'भाई या धर्म?', badge: 1.3}} />
-  <Composition id="LiveLankaTest3" component={VibLeelaThumbA} width={1280} height={720} fps={FPS} durationInFrames={1} defaultProps={{text: 'तू कलंक है!', sub: null, textY: 300, textSize: 290}} />
   <Composition id="PhysicsSampleRama" component={PhysicsSampleRama} width={1920} height={1080} fps={FPS} durationInFrames={PHYS_RAMA_FRAMES} defaultProps={{debug: false}} />
   <Composition id="PoseLungeMaceDebug" component={PoseLungeMace} width={1920} height={1080} fps={FPS} durationInFrames={1} defaultProps={{debug: true}} />
   <Composition id="LeelaProp" component={LeelaProp} width={1920} height={1080} fps={FPS} durationInFrames={150} defaultProps={{name: 'handsThread'}} />
@@ -105,16 +81,9 @@ export const RemotionRoot: React.FC = () => (
   <Composition id="FilmVibhishanaLeela" component={VibhishanaFilm} width={1920} height={1080} fps={FPS} durationInFrames={VIB_FRAMES} />
   <Composition id="film-r-ravana-end" component={RavanaFilm} width={1920} height={1080} fps={FPS} durationInFrames={RAV_FRAMES} />
   <Composition id="FilmRavanaEnd" component={RavanaFilm} width={1920} height={1080} fps={FPS} durationInFrames={RAV_FRAMES} />
-  <Composition id="film-r-ram-setu" component={RamSetuFilm} width={1920} height={1080} fps={FPS} durationInFrames={RAM_SETU_FRAMES} />
-  <Composition id="RamSetuFilm" component={RamSetuFilm} width={1920} height={1080} fps={FPS} durationInFrames={RAM_SETU_FRAMES} />
-  <Composition id="film-r-kumbhakarna" component={KumbhakarnaFilm} width={1920} height={1080} fps={FPS} durationInFrames={KUMBH_FRAMES} />
   <Composition id="VibS1Short" component={VibS1Short} width={1080} height={1920} fps={FPS} durationInFrames={VIB_S1_FRAMES} />
   <Composition id="VibS2Short" component={VibS2Short} width={1080} height={1920} fps={FPS} durationInFrames={VIB_S2_FRAMES} />
   <Composition id="VibS3Short" component={VibS3Short} width={1080} height={1920} fps={FPS} durationInFrames={VIB_S3_FRAMES} />
-  <Composition id="RavS1Short" component={RavS1Short} width={1080} height={1920} fps={FPS} durationInFrames={RAV_S1_FRAMES} />
-  <Composition id="film-r-ravana-end-s1" component={RavS1Short} width={1080} height={1920} fps={FPS} durationInFrames={RAV_S1_FRAMES} />
-  <Composition id="RavS2Short" component={RavS2Short} width={1080} height={1920} fps={FPS} durationInFrames={RAV_S2_FRAMES} />
-  <Composition id="film-r-ravana-end-s2" component={RavS2Short} width={1080} height={1920} fps={FPS} durationInFrames={RAV_S2_FRAMES} />
   <Composition id="LeelaTeaserV2" component={LeelaTeaserV2} width={1920} height={1080} fps={FPS} durationInFrames={1068} />
   <Composition id="LeelaTeaser" component={LeelaTeaser} width={1920} height={1080} fps={FPS} durationInFrames={1068} />
   <Composition
@@ -255,59 +224,6 @@ export const RemotionRoot: React.FC = () => (
   <Composition id="MiniLineup" component={Lineup} width={1080} height={1920} fps={FPS} durationInFrames={60} defaultProps={{mode: 0}} />
   {/* Preview of every toolkit piece (camera, faces, physics, effects, sound). Studio only. */}
   <Composition id="KitDemo" component={KitDemo} width={1080} height={1920} fps={FPS} durationInFrames={300} />
-  {/* Anatomy lab (2026-11-21): stills for the body model, gait and pose audit. props: mode = proportions | compare | walk | poses | fail, skel = true for the joint overlay */}
-  <Composition id="AnatomyLab" component={AnatomyLab} width={1920} height={1080} fps={FPS} durationInFrames={1} defaultProps={{mode: 'proportions', skel: true} as any} />
-  {/* 3D Leela puppet lab (2026-11-21): props who, pose, yaw, pitch, compare, spin */}
-  <Composition id="Puppet3DLab" component={Puppet3DLab} width={1920} height={1080} fps={FPS} durationInFrames={120} defaultProps={{who: 'rama', pose: 'bless', yaw: 22, pitch: 4, compare: true, spin: false} as any} />
-  <Composition id="MotionSheet" component={MotionSheet} width={1920} height={1080} fps={FPS} durationInFrames={1} defaultProps={{cols: 5} as any} />
-  <Composition id="MotionDemo" component={MotionDemo} width={1920} height={1080} fps={FPS} durationInFrames={MOTION_DEMO_FRAMES()} />
-  <Composition id="MotionDemoSheet" component={MotionDemoSheet} width={1920} height={1080} fps={FPS} durationInFrames={1} />
-  <Composition id="ActorTest" component={ActorTest} width={1920} height={1080} fps={FPS} durationInFrames={ACTOR_TEST_FRAMES} />
-  <Composition id="GroundCompare" component={GroundCompare} width={1920} height={1080} fps={FPS} durationInFrames={1} />
-  <Composition
-    id="CinemaFilm"
-    component={CinemaFilm as any}
-    width={1920}
-    height={1080}
-    fps={FPS}
-    durationInFrames={300}
-    defaultProps={{id: 'film-r-ravana-curses', audio: false, timeline: {duration: 10, lines: []} as TimelineData, storyboard: {id: 'film-r-ravana-curses', aspect: '16:9', plates: [], shots: []} as StoryboardData}}
-    calculateMetadata={async ({props}) => {
-      const vid = (props as {id: string}).id;
-      const [tlRes, sbRes] = await Promise.all([
-        fetch(staticFile(`${vid}/timeline.json`)),
-        fetch(staticFile(`${vid}/storyboard.json`)),
-      ]);
-      const timeline: TimelineData = await tlRes.json();
-      const storyboard: StoryboardData = await sbRes.json();
-      return {
-        durationInFrames: Math.max(1, Math.ceil(timeline.duration * FPS)),
-        props: {...props, timeline, storyboard},
-      };
-    }}
-  />
-  <Composition
-    id="CinemaShort"
-    component={CinemaFilm as any}
-    width={1080}
-    height={1920}
-    fps={FPS}
-    durationInFrames={300}
-    defaultProps={{id: 'short-r-ravana-1', audio: false, timeline: {duration: 10, lines: []} as TimelineData, storyboard: {id: 'short-r-ravana-1', aspect: '9:16', plates: [], shots: []} as StoryboardData}}
-    calculateMetadata={async ({props}) => {
-      const vid = (props as {id: string}).id;
-      const [tlRes, sbRes] = await Promise.all([
-        fetch(staticFile(`${vid}/timeline.json`)),
-        fetch(staticFile(`${vid}/storyboard.json`)),
-      ]);
-      const timeline: TimelineData = await tlRes.json();
-      const storyboard: StoryboardData = await sbRes.json();
-      return {
-        durationInFrames: Math.max(1, Math.ceil(timeline.duration * FPS)),
-        props: {...props, timeline, storyboard},
-      };
-    }}
-  />
   <Composition id="Thumb" component={Thumb} width={1080} height={1920} fps={FPS} durationInFrames={100}
     defaultProps={{headline: ['TEST'], kicker: 'TEST', show: {kind: 'none'}, accent: '#FFD400'} as ThumbProps} />
   </>

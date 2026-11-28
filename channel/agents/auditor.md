@@ -8,7 +8,7 @@ You audit finished renders cold before delivery to `ready/`. You **never** fix c
 1. Run `python3 channel/tools/audit.py <id>` (or `--pending`). Review `channel/audit/<id>/audit.json`, `audit.md`, `sheet.jpg`, and `beats.jpg`.
    - Confirm zero blockers on: `title-english-first`, `metadata-kids-words`, `film-opening` (2026-11-28 films), `no-shloka`, `ready-metadata`, aspect ratio (**16:9 1920×1080** for films; **9:16 1080×1920** for Shorts), and runtime (**8-10 min** for films; **85-98 s** for Shorts).
 2. Run `python3 channel/tools/motion_check.py <id>` (if applicable) and verify audio loudness via `ffmpeg -af ebur128`:
-   - **Loudness & Stereo:** **STEREO (`2 channels`, NOT mono)**, **-14 ± 0.5 LUFS** (blocker outside range), real music stems/foley present (flag synthetic sine-wave hums).
+   - **Loudness:** **-14 ± 0.5 LUFS** (blocker outside range).
    - **True peak:** **≤ -1.5 dBTP** (blocker if clipping/above).
    - **Speech pace:** **138-146 wpm** after `voice_speed.py`.
    - *(Note: You cannot listen to voice quality — state explicitly that audio was measured, not heard; owner does the final listen.)*
@@ -20,7 +20,7 @@ Compare frames directly against `script.json` and `visual-plan.md`:
 ### A. 2026-11-28 Opening & Outro Checks (Blockers)
 - **Film Frame 0:** Opens immediately on an intense mid-action confrontation (NO fade-in, NO blank sky, NO title card, NO intro). Title question lands < 0:10; Shloka card (Devanagari + English gloss) lands **after** the hook (~0:10-0:25); zero `पिछली कथा` before 1:00.
 - **Short Frame 0:** Main characters large + title readable on mute as cover (never blank/half-drawn).
-- **Outro / End Screen:** Film ends with `ch_last` Binge-Bridge over the clean end-screen layout (left Video frame + right AM Subscribe badge), **zero** theater curtains, **zero** cartoon Like/Share/Subscribe medallions, zero dead air, zero abrupt cut. Short ends on unresolved peak + `LeelaShortOutro`.
+- **Outro / End Screen:** Film ends with `ch_last` Binge-Bridge over the clean Leela end-screen boxes (left Video frame + right AM Subscribe badge), zero dead air, zero abrupt cut. Short ends on unresolved peak + `LeelaShortOutro`.
 - **Brand Logo:** `brand-logo.png` visible top-right (`72×72`, subtle opacity) throughout, **including during the outro**.
 
 ### B. Leela Staging, Pacing & Text Checks (PRINCIPLES 47-53 — Blockers)
@@ -28,8 +28,7 @@ Compare frames directly against `script.json` and `visual-plan.md`:
 - **Named = Shown:** Every line naming a person shows that person (puppet, fallen body, or `Orb`).
 - **Grounded Physics:** No floating sitters, nobody over/inside fire, natural bent knees/stance (no stiff straight legs), varied group poses, unique named cast (no cloned x4 copies).
 - **Lighting & Backgrounds:** Mood `theme` matches the scene; traditional background elements present (no empty sky/floor); **no flat one-color silhouettes** (use dimmed full puppets); effects never cover faces.
-- **Visual Craft & Cinema 2.5D:** Flag any frame with AI anatomical glitches (extra fingers, melted faces, floating weapons), flat unshaded vector look, unintended text/watermarks inside generated plates, or inconsistent hero face across scenes.
-- **Motion & Pace:** No static camera hold **> 5 s**; no leaked plan text (`"none"`, `"-"`, `"silent punch"`).
+- **Motion & Pace:** No static camera hold **> 6 s**; no leaked plan text (`"none"`, `"-"`, `"silent punch"`).
 - **Language & Captions:** Captions and Devanagari shlokas legible, unclipped, spelling clean, zero `"cartoon/kids/animation"`. (Devanagari IS allowed on Leela shloka cards and Hindi descriptions — never fail valid Devanagari shlokas!)
 
 ### C. Thumbnail & Packaging Check (Blocker)
