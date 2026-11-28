@@ -31,14 +31,14 @@ You move videos strictly one verified gate at a time through `channel/pipeline/s
 |---|---|---|---|---|---|
 | `scripter` | `subagent_type: scripter` | `sonnet` | `xhigh` | no | `scripts/drafts/<id>/draft.md` + `script.json` (`leela_script_check.py` 0 blockers) |
 | `script-auditor` | `subagent_type: script-auditor` (fresh) | `sonnet` | `xhigh` | no | `scripts/drafts/<id>/verdict.md` (PASS + 0 Hard-Fail Gates; on FIX scripter revises once) |
-| `visual-director` | `subagent_type: visual-director` (fresh) | `sonnet` | `xhigh` | no | `scripts/drafts/<id>/visual-plan.md` (+ `scripts/visuals/<id>/visual-plan.json` if `audit.py` requires) |
-| `editor:voice` | `editor` (follow `editor.md`) | `haiku` | `high` | **YES** | `build_voice.py` (reuse Knox cache; never regenerate cached audio) |
-| `editor:build` | `editor` (follow `editor.md`) | `haiku` | `high` | no | Leela scenes (`<Actor>`), `motion_check.py` 0 blockers, ~15 stills to `out/<id>/stills-vN/` for owner visual check |
-| `editor:render` | `editor` (follow `editor.md`) | `haiku` | `high` | **YES** | Sequential 1,500-frame chunks (`--concurrency=6 --gl=angle`), ffmpeg mix (-14 ±0.5 LUFS) |
-| `editor:thumbnail` | `editor` (follow `editor.md`) | `haiku` | `high` | no | High-contrast face-off `thumbs/<id>.png` (zero blink, Hinglish text) |
+| `visual-director` | `subagent_type: visual-director` (fresh) | `sonnet` | `xhigh` | no | `scripts/drafts/<id>/storyboard.json` + `audio_cues.json` + `visual-plan.md` |
+| `editor:voice` | `subagent_type: editor` (follow `editor.md`) | `sonnet` | `high` | **YES** | `build_voice.py` (dry Knox + Vāgdhenu chants; reuse cache) |
+| `editor:build` | `subagent_type: editor` (follow `editor.md`) | `sonnet` | `high` | no | Stage 1: 5 Look-Dev plates (`make_art.py`) + `lookdev-sheet.jpg` (STOP for owner approval); Stage 2: full `plates/` |
+| `editor:render` | `subagent_type: editor` (follow `editor.md`) | `sonnet` | `high` | **YES** | `CinemaFilm.tsx` sequential 1,500-frame chunks (`--concurrency=6 --gl=angle`), `mix_cinema_audio.py` (STEREO -14 ±0.5 LUFS + `me_stem.wav`) |
+| `editor:thumbnail` | `subagent_type: editor` (follow `editor.md`) | `sonnet` | `high` | no | Painted Cinema face-off `thumbs/<id>.png` (zero blink, Hinglish text) |
 | `video-audit` | Fresh auditor (`agents/auditor.md`) | `sonnet` | `medium` | **YES** | `audit/<id>/audit.json` PASS/FAIL + frame review |
-| `editor:fix` | `editor` | `haiku` | `high` | maybe | Fix only items named in `audit.json`; `pipeline.py bump-round <id>` (3rd FAIL = `stuck`) |
-| `editor:copy-to-ready` | `editor` | `haiku` | `high` | no | Copy final render + thumbnail to `ready/` |
+| `editor:fix` | `subagent_type: editor` | `sonnet` | `high` | maybe | Fix only items named in `audit.json`; `pipeline.py bump-round <id>` (3rd FAIL = `stuck`) |
+| `editor:copy-to-ready` | `subagent_type: editor` | `sonnet` | `high` | no | Copy final render + thumbnail to `ready/` |
 | `publisher:*` / `finish` | Publisher run / `daily-upload-job` only | `haiku` | `medium` | no | Follow `agents/publisher.md`; set Related Video on Shorts; move to `uploaded/` once scheduled/posted |
 
 ## Parallelism & 16 GB Mac Safety Rules

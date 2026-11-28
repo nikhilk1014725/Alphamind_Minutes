@@ -2,7 +2,7 @@
 """Build the voice track + timeline for one Short from its script JSON.
 
 Each line is spoken separately (its own pace), then joined with natural pauses
-and cleaned up (EQ, gentle compression, a touch of room, loudness -16 LUFS).
+and cleaned up (EQ, gentle compression, dry presence, loudness -14 LUFS).
 Speaking line-by-line gives exact start/end times for every line, which drive
 scene cuts, on-screen examples and captions in the Remotion studio.
 
@@ -48,8 +48,7 @@ CLEANUP = ",".join([
     "equalizer=f=250:t=q:w=1:g=-2",        # less boxy
     "equalizer=f=3500:t=q:w=1.2:g=3",      # presence, clearer consonants
     "acompressor=threshold=-20dB:ratio=3:attack=5:release=80",
-    "aecho=0.85:0.5:28|46:0.10|0.06",      # small room, removes the dry 'robot' feel
-    "loudnorm=I=-16:TP=-1.5:LRA=7",
+    "loudnorm=I=-14:TP=-1.5:LRA=7",
 ])
 
 
@@ -162,35 +161,47 @@ def gemini_voice_for(spec, voice_arg):
 def speak_gemini(text, voice, style, out_wav):
     """One line -> 24 kHz mono WAV. Never prints the key."""
     key = gemini_key()
-    body = json.dumps({
-        "model": "gemini-3.8-flash-tts",
-        "input": [{"type": "user_input", "content": [{
-            "type": "text", "text": text,
-            "annotations": [{"type": "speech_metadata", "style": style or GEMINI_STYLE}]}]}],
-        "response_format": {"type": "audio"},
-        "generation_config": {"speech_config": [{"voice": voice or "en-us-knox"}]},
-    }).encode()
-    req = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/interactions", data=body,
-                                 headers={"x-goog-api-key": key, "Content-Type": "application/json"})
+    models_to_try = [os.environ.get("GEMINI_MODEL", "gemini-3.8-flash-tts")]
+    if "gemini-3.8-flash-lite-tts" not in models_to_try:
+        models_to_try.append("gemini-3.8-flash-lite-tts")
+
     data = None
-    for attempt in range(8):
-        try:
-            with urllib.request.urlopen(req, timeout=int(os.environ.get('GEMINI_TIMEOUT', '900'))) as r:
-                data = json.load(r)
+    last_err = None
+    for model in models_to_try:
+        body = json.dumps({
+            "model": model,
+            "input": [{"type": "user_input", "content": [{
+                "type": "text", "text": text,
+                "annotations": [{"type": "speech_metadata", "style": style or GEMINI_STYLE}]}]}],
+            "response_format": {"type": "audio"},
+            "generation_config": {"speech_config": [{"voice": voice or "en-us-knox"}]},
+        }).encode()
+        req = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/interactions", data=body,
+                                     headers={"x-goog-api-key": key, "Content-Type": "application/json"})
+        for attempt in range(8):
+            try:
+                with urllib.request.urlopen(req, timeout=int(os.environ.get('GEMINI_TIMEOUT', '900'))) as r:
+                    data = json.load(r)
+                last_err = None
+                break
+            except urllib.error.HTTPError as e:
+                msg = e.read().decode("utf-8", "ignore")[:300].replace(key, "<key>")
+                last_err = e
+                if e.code == 429 and "per day" in msg:
+                    print(f"  Model {model} hit daily rate limit, trying next model...", flush=True)
+                    break
+                if e.code == 429 and attempt < 7:
+                    m = re.search(r"retry in (\d+)", msg)
+                    wait = int(m.group(1)) + 2 if m else 25
+                    print(f"  rate limit, waiting {wait}s (attempt {attempt + 1}/8)", flush=True)
+                    time.sleep(wait)
+                    continue
+                sys.exit(f"Gemini TTS error {e.code}: {msg}")
+        if data is not None:
             break
-        except urllib.error.HTTPError as e:
-            msg = e.read().decode("utf-8", "ignore")[:300].replace(key, "<key>")
-            if e.code == 429 and "per day" in msg:
-                sys.exit("Gemini free-tier DAILY limit reached (10 requests per day for gemini-3.8-flash-tts, seen "
-                         "2026-10-31; a video needs about 8). Wait for the reset (the message says how long), "
-                         "or upgrade the tier. Details: " + msg)
-            if e.code == 429 and attempt < 7:      # free tier: 3 requests per minute (seen 2026-10-31)
-                m = re.search(r"retry in (\d+)", msg)
-                wait = int(m.group(1)) + 2 if m else 25
-                print(f"  rate limit, waiting {wait}s (attempt {attempt + 1}/8)", flush=True)
-                time.sleep(wait)
-                continue
-            sys.exit(f"Gemini TTS error {e.code}: {msg}")
+
+    if data is None and last_err is not None:
+        sys.exit(f"Gemini TTS all models exhausted. Last error: {last_err}")
     time.sleep(GEMINI_GAP)                          # stay under the free-tier limit; set GEMINI_GAP=0 on a paid key
     blocks =[c for s in data.get("steps", []) if s.get("type") == "model_output"
               for c in s.get("content", []) if c.get("type") == "audio"]
