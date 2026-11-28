@@ -1,0 +1,1110 @@
+{
+ "meta": {
+  "id": "Iv9Kv4DYPj0",
+  "kind": "long",
+  "title": "Shiva Tandava Stotram: Ravana's Hymn Under Mount Kailash",
+  "views": 9194,
+  "upload_date": "20260215",
+  "duration": 334.0,
+  "chapters": [],
+  "cuts_total": 57,
+  "cuts_per_min": 10.2,
+  "beats_total": 70,
+  "beats_per_min": 12.6,
+  "beats": [
+   2.5,
+   7.0,
+   14.5,
+   19.5,
+   29.5,
+   40.5,
+   45.5,
+   50.5,
+   52.0,
+   54.0,
+   55.5,
+   58.5,
+   66.0,
+   71.5,
+   75.5,
+   77.0,
+   78.0,
+   85.0,
+   86.5,
+   90.0,
+   92.0,
+   105.0,
+   108.5,
+   113.5,
+   119.0,
+   125.5,
+   131.5,
+   139.0,
+   142.5,
+   145.5,
+   158.5,
+   168.0,
+   169.5,
+   172.0,
+   176.0,
+   178.0,
+   181.0,
+   185.5,
+   188.5,
+   190.0,
+   192.0,
+   193.0,
+   197.0,
+   206.5,
+   209.5,
+   214.5,
+   218.0,
+   221.5,
+   226.5,
+   231.0,
+   236.0,
+   237.5,
+   239.0,
+   241.0,
+   244.0,
+   250.0,
+   252.5,
+   255.0,
+   256.5,
+   258.5,
+   274.5,
+   282.5,
+   290.0,
+   292.5,
+   294.5,
+   309.5,
+   316.5,
+   321.5,
+   327.5,
+   333.0
+  ],
+  "summary": {
+   "file": "/private/tmp/claude-501/-Users-nikhilkumar-Library-Application-Support-Claude-scratch-workspaces-9e0e7b1a-6e70-44ff-a70c-20ac104db4c3-86c9af51-5308-47be-9245-e1a23b2d5068-scratch-2026-11-28-7f2217/edb0bec3-9299-4dcd-9f68-ba9d883f82c6/scratchpad/wav/Iv9Kv4DYPj0.wav",
+   "sentences": 37,
+   "speech_seconds": 285.4,
+   "voice_f0_median_hz": 147.8,
+   "voice_guess": "low/male-range",
+   "pitch_range_st_median": 3.22,
+   "pitch_range_st_whole_file_p10_p90": 9.03,
+   "words_per_min": 61.7,
+   "pause_median_s": 0.0,
+   "pause_long_count_over_1s": 3,
+   "loudness_spread_db_p10_p90": 9.8,
+   "share": {
+    "energy": {
+     "soft": 0.27,
+     "normal": 0.38,
+     "intense": 0.35
+    },
+    "melody": {
+     "flat": 0.35,
+     "normal": 0.19,
+     "dramatic": 0.35
+    },
+    "pace": {
+     "slow": 0.41,
+     "calm": 0.22,
+     "rushed": 0.38
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 11.99,
+   "text": "झाल झाल",
+   "energy": "soft",
+   "melody": "dramatic",
+   "pace": "slow",
+   "f0": 216.48,
+   "pause_before": 0,
+   "cuts_in": [
+    2.52,
+    6.8
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.6,
+   "beats_in": [
+    2.5,
+    7.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00004.jpg",
+    "t00012.jpg",
+    "t00022.jpg"
+   ]
+  },
+  {
+   "n": 2,
+   "start": 11.99,
+   "end": 23.98,
+   "text": "झाल झाल",
+   "energy": "soft",
+   "melody": "dramatic",
+   "pace": "slow",
+   "f0": 147.35,
+   "pause_before": 0,
+   "cuts_in": [
+    14.35,
+    19.35
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 12.7,
+   "beats_in": [
+    14.5,
+    19.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00028.jpg",
+    "t00036.jpg",
+    "t00046.jpg"
+   ]
+  },
+  {
+   "n": 3,
+   "start": 23.98,
+   "end": 36.0,
+   "text": "झाल झाल",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 73.39,
+   "pause_before": 0,
+   "cuts_in": [
+    29.37,
+    31.97
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 14.1,
+   "beats_in": [
+    29.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00052.jpg",
+    "t00060.jpg",
+    "t00070.jpg"
+   ]
+  },
+  {
+   "n": 4,
+   "start": 36.0,
+   "end": 47.99,
+   "text": "झाल झाल",
+   "energy": "soft",
+   "melody": "dramatic",
+   "pace": "slow",
+   "f0": 148.66,
+   "pause_before": 0,
+   "cuts_in": [
+    40.4,
+    45.4
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 12.1,
+   "beats_in": [
+    40.5,
+    45.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00076.jpg",
+    "t00084.jpg",
+    "t00094.jpg"
+   ]
+  },
+  {
+   "n": 5,
+   "start": 47.99,
+   "end": 59.98,
+   "text": "झाल झाल",
+   "energy": "soft",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 145.4,
+   "pause_before": 0,
+   "cuts_in": [
+    50.42,
+    55.37,
+    58.27
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 25.0,
+   "beats_in": [
+    50.5,
+    52.0,
+    54.0,
+    55.5,
+    58.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00100.jpg",
+    "t00108.jpg",
+    "t00118.jpg"
+   ]
+  },
+  {
+   "n": 6,
+   "start": 60.0,
+   "end": 67.37,
+   "text": "लम लम लम लम लम लम लम जाता विगलाज्यल प्रभाः पवित अले गलेवलं व्यालं",
+   "energy": "soft",
+   "melody": "dramatic",
+   "pace": "rushed",
+   "f0": 146.68,
+   "pause_before": 0.02,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 16.6,
+   "beats_in": [
+    66.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00123.jpg",
+    "t00128.jpg",
+    "t00133.jpg"
+   ]
+  },
+  {
+   "n": 7,
+   "start": 67.37,
+   "end": 74.74,
+   "text": "वितं भूज्यांगतों गमलिकं लम लम लम लम लम लम लम लम लम लम लम",
+   "energy": "soft",
+   "melody": "dramatic",
+   "pace": "rushed",
+   "f0": 147.14,
+   "pause_before": 0,
+   "cuts_in": [
+    68.27,
+    68.85,
+    69.62,
+    71.27
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 28.7,
+   "beats_in": [
+    71.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00137.jpg",
+    "t00143.jpg",
+    "t00148.jpg"
+   ]
+  },
+  {
+   "n": 8,
+   "start": 74.74,
+   "end": 82.11,
+   "text": "लम लम लम लम लम लम लम लम लम लम लम लम लम लम",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "rushed",
+   "f0": 293.54,
+   "pause_before": 0,
+   "cuts_in": [
+    75.67,
+    77.77,
+    81.63
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 29.0,
+   "beats_in": [
+    75.5,
+    77.0,
+    78.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00152.jpg",
+    "t00157.jpg",
+    "t00163.jpg"
+   ]
+  },
+  {
+   "n": 9,
+   "start": 82.11,
+   "end": 89.47,
+   "text": "लम लम लम लम लम लम लम लम लम लम लम लम लम लम",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "rushed",
+   "f0": 146.75,
+   "pause_before": 0,
+   "cuts_in": [
+    83.05
+   ],
+   "cuts_after": [],
+   "cut_near_start": true,
+   "motion": 27.4,
+   "beats_in": [
+    85.0,
+    86.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00167.jpg",
+    "t00172.jpg",
+    "t00178.jpg"
+   ]
+  },
+  {
+   "n": 10,
+   "start": 89.47,
+   "end": 96.88,
+   "text": "लम जाता गता हा संब्राम रमानिलिंपा निर्जारी विलोला वीचिवा लारी वीरा जमा",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "rushed",
+   "f0": 147.54,
+   "pause_before": 0,
+   "cuts_in": [
+    89.98,
+    91.85,
+    96.53
+   ],
+   "cuts_after": [],
+   "cut_near_start": true,
+   "motion": 24.6,
+   "beats_in": [
+    90.0,
+    92.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00182.jpg",
+    "t00187.jpg",
+    "t00192.jpg"
+   ]
+  },
+  {
+   "n": 11,
+   "start": 96.88,
+   "end": 104.38,
+   "text": "मुरिंदा गता गता गच्वाला लाला तापता वाके किशोरा चंडरा शेकारे राती प्रतिक्ष्यान",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "rushed",
+   "f0": 146.42,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": true,
+   "motion": 4.4,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00197.jpg",
+    "t00202.jpg",
+    "t00207.jpg"
+   ]
+  },
+  {
+   "n": 12,
+   "start": 104.38,
+   "end": 111.49,
+   "text": "मामा कर दो, कर दो, कर दो, कर दो, कर दो, कर दो, कर दो, कर दो,",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "rushed",
+   "f0": 154.41,
+   "pause_before": 0,
+   "cuts_in": [
+    104.83,
+    108.53
+   ],
+   "cuts_after": [],
+   "cut_near_start": true,
+   "motion": 16.3,
+   "beats_in": [
+    105.0,
+    108.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00211.jpg",
+    "t00216.jpg",
+    "t00222.jpg"
+   ]
+  },
+  {
+   "n": 13,
+   "start": 111.49,
+   "end": 118.78,
+   "text": "कर दो, कर दो, कर दो, कर दो, कर दो, कर दो, कर दो, कर दो, कर दो,",
+   "energy": "normal",
+   "melody": "?",
+   "pace": "rushed",
+   "f0": null,
+   "pause_before": 0,
+   "cuts_in": [
+    114.47
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 12.6,
+   "beats_in": [
+    113.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00226.jpg",
+    "t00231.jpg",
+    "t00236.jpg"
+   ]
+  },
+  {
+   "n": 14,
+   "start": 118.78,
+   "end": 126.08,
+   "text": "कर दो, कर दो, कर दो, कर दो, कर दो, कर दो, कर दो, कर दो, कर दो,",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 294.55,
+   "pause_before": 0,
+   "cuts_in": [
+    118.8,
+    121.03,
+    125.57
+   ],
+   "cuts_after": [],
+   "cut_near_start": true,
+   "motion": 23.2,
+   "beats_in": [
+    119.0,
+    125.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00240.jpg",
+    "t00245.jpg",
+    "t00251.jpg"
+   ]
+  },
+  {
+   "n": 15,
+   "start": 126.08,
+   "end": 133.38,
+   "text": "कर दो, कर दो, कर दो, कर दो, कर दो, कर दो, कर दो, कर दो, कर दो,",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 293.07,
+   "pause_before": 0,
+   "cuts_in": [
+    131.6
+   ],
+   "cuts_after": [],
+   "cut_near_start": true,
+   "motion": 13.5,
+   "beats_in": [
+    131.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00255.jpg",
+    "t00260.jpg",
+    "t00266.jpg"
+   ]
+  },
+  {
+   "n": 16,
+   "start": 133.38,
+   "end": 140.45,
+   "text": "कर दो, कर � मानो विनो दमे तू वस्तुन्नी जाता भूजांगा",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "rushed",
+   "f0": 193.82,
+   "pause_before": 0,
+   "cuts_in": [
+    139.17
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 12.1,
+   "beats_in": [
+    139.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00269.jpg",
+    "t00274.jpg",
+    "t00280.jpg"
+   ]
+  },
+  {
+   "n": 17,
+   "start": 140.45,
+   "end": 148.23,
+   "text": "पिंगालास पुरत्पना मानी प्रभाद कादंबा कुंकुमा द्रवाद प्रालिप्तडिक",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 231.96,
+   "pause_before": 0,
+   "cuts_in": [
+    142.32,
+    145.7
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 22.2,
+   "beats_in": [
+    142.5,
+    145.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00284.jpg",
+    "t00289.jpg",
+    "t00295.jpg"
+   ]
+  },
+  {
+   "n": 18,
+   "start": 148.23,
+   "end": 155.38,
+   "text": "वादू मुखे मादंधा सिंदूरस पुरार्त्वा गुतारिया मे",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 298.02,
+   "pause_before": 0,
+   "cuts_in": [
+    150.7
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 15.1,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00299.jpg",
+    "t00304.jpg",
+    "t00310.jpg"
+   ]
+  },
+  {
+   "n": 19,
+   "start": 155.38,
+   "end": 162.42,
+   "text": "दूले मानो विनो दमा भूताम भूताम",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 311.73,
+   "pause_before": 0,
+   "cuts_in": [
+    158.6
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 15.5,
+   "beats_in": [
+    158.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00313.jpg",
+    "t00318.jpg",
+    "t00324.jpg"
+   ]
+  },
+  {
+   "n": 20,
+   "start": 162.42,
+   "end": 168.42,
+   "text": "भूताव भूताव तूताव तारिया शिवा!",
+   "energy": "soft",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 310.24,
+   "pause_before": 0,
+   "cuts_in": [
+    168.1
+   ],
+   "cuts_after": [
+    171.78
+   ],
+   "cut_near_start": false,
+   "motion": 17.8,
+   "beats_in": [
+    168.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00327.jpg",
+    "t00331.jpg",
+    "t00336.jpg"
+   ]
+  },
+  {
+   "n": 21,
+   "start": 186.42,
+   "end": 190.92,
+   "text": "SHIVA!",
+   "energy": "normal",
+   "melody": "?",
+   "pace": "slow",
+   "f0": null,
+   "pause_before": 18.0,
+   "cuts_in": [
+    189.9
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 19.0,
+   "beats_in": [
+    188.5,
+    190.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00375.jpg",
+    "t00378.jpg",
+    "t00381.jpg"
+   ]
+  },
+  {
+   "n": 22,
+   "start": 190.92,
+   "end": 195.42,
+   "text": "SHIVA!",
+   "energy": "intense",
+   "melody": "?",
+   "pace": "slow",
+   "f0": null,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 13.3,
+   "beats_in": [
+    192.0,
+    193.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00384.jpg",
+    "t00387.jpg",
+    "t00390.jpg"
+   ]
+  },
+  {
+   "n": 23,
+   "start": 195.42,
+   "end": 200.42,
+   "text": "RUY!",
+   "energy": "intense",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 306.14,
+   "pause_before": 0,
+   "cuts_in": [
+    195.5
+   ],
+   "cuts_after": [],
+   "cut_near_start": true,
+   "motion": 27.3,
+   "beats_in": [
+    197.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00393.jpg",
+    "t00396.jpg",
+    "t00400.jpg"
+   ]
+  },
+  {
+   "n": 24,
+   "start": 200.42,
+   "end": 207.92,
+   "text": "जाता भुजांगा पिंगा लास्पुरत्पना",
+   "energy": "intense",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 310.95,
+   "pause_before": 0,
+   "cuts_in": [
+    201.7,
+    203.17,
+    206.5
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 23.9,
+   "beats_in": [
+    206.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00404.jpg",
+    "t00409.jpg",
+    "t00415.jpg"
+   ]
+  },
+  {
+   "n": 25,
+   "start": 207.92,
+   "end": 215.42,
+   "text": "मानी प्रभा अना लावा",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "slow",
+   "f0": 130.43,
+   "pause_before": 0,
+   "cuts_in": [
+    209.53,
+    214.55
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.5,
+   "beats_in": [
+    209.5,
+    214.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00419.jpg",
+    "t00424.jpg",
+    "t00430.jpg"
+   ]
+  },
+  {
+   "n": 26,
+   "start": 215.42,
+   "end": 222.53,
+   "text": "कादंबा कुंकुमा द्रवा प्रालिपा दिग्वदूंगे अना लावा अना प्रभुला दिला",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 128.18,
+   "pause_before": 0,
+   "cuts_in": [
+    221.3
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 13.4,
+   "beats_in": [
+    218.0,
+    221.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00433.jpg",
+    "t00438.jpg",
+    "t00444.jpg"
+   ]
+  },
+  {
+   "n": 27,
+   "start": 222.53,
+   "end": 229.55,
+   "text": "पंगा जा प्रभां जाका इमा प्रभा वालाम प्राचान्दाली रूखी प्राबद्धाकंदारम्स्माराची दंपूराची दंपावाची",
+   "energy": "intense",
+   "melody": "flat",
+   "pace": "rushed",
+   "f0": 74.69,
+   "pause_before": 0,
+   "cuts_in": [
+    226.37
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.5,
+   "beats_in": [
+    226.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00448.jpg",
+    "t00453.jpg",
+    "t00458.jpg"
+   ]
+  },
+  {
+   "n": 28,
+   "start": 229.55,
+   "end": 237.12,
+   "text": "दंपाची दंपाची दंपाची दंपाची दंपाची दंपाची दंपाची दंपाची दंपाची दंपाची दंपाची दंपाची दंपाची दंपाची दंपाची दंपा मेलिं पाना",
+   "energy": "intense",
+   "melody": "flat",
+   "pace": "rushed",
+   "f0": 73.55,
+   "pause_before": 0,
+   "cuts_in": [
+    230.8,
+    235.83
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.3,
+   "beats_in": [
+    231.0,
+    236.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00462.jpg",
+    "t00467.jpg",
+    "t00473.jpg"
+   ]
+  },
+  {
+   "n": 29,
+   "start": 237.12,
+   "end": 244.86,
+   "text": "थाना गारिका दंबा मोली मली का निगुंभा निर्भारक्षा",
+   "energy": "intense",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 126.35,
+   "pause_before": 0,
+   "cuts_in": [
+    241.3
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 17.1,
+   "beats_in": [
+    237.5,
+    239.0,
+    241.0,
+    244.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00477.jpg",
+    "t00482.jpg",
+    "t00488.jpg"
+   ]
+  },
+  {
+   "n": 30,
+   "start": 244.86,
+   "end": 252.6,
+   "text": "राद्मा भुष्ने का मानो हारा तानो तुनो मानो",
+   "energy": "intense",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 75.0,
+   "pause_before": 0,
+   "cuts_in": [
+    251.38
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 19.4,
+   "beats_in": [
+    250.0,
+    252.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00493.jpg",
+    "t00498.jpg",
+    "t00504.jpg"
+   ]
+  },
+  {
+   "n": 31,
+   "start": 252.6,
+   "end": 260.34,
+   "text": "मुदाम दीनो तीरीमा महार निशंपारिशा एंपारं पादक्ता दंका",
+   "energy": "intense",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 73.6,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 12.8,
+   "beats_in": [
+    255.0,
+    256.5,
+    258.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00508.jpg",
+    "t00513.jpg",
+    "t00519.jpg"
+   ]
+  },
+  {
+   "n": 32,
+   "start": 260.34,
+   "end": 269.47,
+   "text": "जात्विशंचाया प्राचंदावा दावना प्राभुष्ना प्रा ओमनमा शिवाया,",
+   "energy": "intense",
+   "melody": "dramatic",
+   "pace": "slow",
+   "f0": 155.11,
+   "pause_before": 0,
+   "cuts_in": [
+    261.45,
+    264.13,
+    268.77
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 28.2,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00524.jpg",
+    "t00530.jpg",
+    "t00537.jpg"
+   ]
+  },
+  {
+   "n": 33,
+   "start": 269.47,
+   "end": 273.76,
+   "text": "ओमनमा शिवाया.",
+   "energy": "soft",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 152.73,
+   "pause_before": 0,
+   "cuts_in": [
+    273.02
+   ],
+   "cuts_after": [
+    283.05,
+    291.1,
+    292.98,
+    294.78
+   ],
+   "cut_near_start": false,
+   "motion": 22.8,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00541.jpg",
+    "t00544.jpg",
+    "t00547.jpg"
+   ]
+  },
+  {
+   "n": 34,
+   "start": 295.18,
+   "end": 304.15,
+   "text": "नप शिवाया, ओमनमा",
+   "energy": "intense",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 131.1,
+   "pause_before": 21.42,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": true,
+   "motion": 24.7,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00594.jpg",
+    "t00600.jpg",
+    "t00607.jpg"
+   ]
+  },
+  {
+   "n": 35,
+   "start": 304.15,
+   "end": 313.12,
+   "text": "शिवाया, ओमनमा शिवाया,",
+   "energy": "intense",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 73.6,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 20.5,
+   "beats_in": [
+    309.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00611.jpg",
+    "t00618.jpg",
+    "t00625.jpg"
+   ]
+  },
+  {
+   "n": 36,
+   "start": 313.12,
+   "end": 319.1,
+   "text": "ओमनमा शिवाया.",
+   "energy": "intense",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 131.22,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 17.7,
+   "beats_in": [
+    316.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00629.jpg",
+    "t00633.jpg",
+    "t00637.jpg"
+   ]
+  },
+  {
+   "n": 37,
+   "start": 325.18,
+   "end": 330.96,
+   "text": "ओमनमा शिवाया, ओमनमा शिवाया, ओमनमा शिवाया.",
+   "energy": "intense",
+   "melody": "?",
+   "pace": "calm",
+   "f0": null,
+   "pause_before": 6.08,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 20.3,
+   "beats_in": [
+    327.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00653.jpg",
+    "t00657.jpg",
+    "t00661.jpg"
+   ]
+  }
+ ]
+}

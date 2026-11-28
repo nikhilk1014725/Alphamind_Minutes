@@ -1,0 +1,84 @@
+{
+ "i60jgkHo4D0": {
+  "seconds": 240.0,
+  "beats_2fps": 49,
+  "sharp_changes_10fps": 37,
+  "sharp_not_seen_at_2fps": 1,
+  "short_revert_events": 3,
+  "short_times": [
+   108.5,
+   119.4,
+   204.6
+  ],
+  "missed_times": [
+   204.6
+  ]
+ },
+ "ekgQ1ic1xn4": {
+  "seconds": 240.0,
+  "beats_2fps": 55,
+  "sharp_changes_10fps": 42,
+  "sharp_not_seen_at_2fps": 0,
+  "short_revert_events": 0,
+  "short_times": [],
+  "missed_times": []
+ },
+ "T4RDqy23f9U": {
+  "seconds": 90.0,
+  "beats_2fps": 30,
+  "sharp_changes_10fps": 18,
+  "sharp_not_seen_at_2fps": 1,
+  "short_revert_events": 0,
+  "short_times": [],
+  "missed_times": [
+   12.4
+  ]
+ },
+ "ksD1Gqz0ApQ": {
+  "seconds": 90.0,
+  "beats_2fps": 28,
+  "sharp_changes_10fps": 23,
+  "sharp_not_seen_at_2fps": 1,
+  "short_revert_events": 0,
+  "short_times": [],
+  "missed_times": [
+   47.8
+  ]
+ },
+ "bc1MtloRh8o": {
+  "seconds": 110.0,
+  "beats_2fps": 39,
+  "sharp_changes_10fps": 35,
+  "sharp_not_seen_at_2fps": 2,
+  "short_revert_events": 0,
+  "short_times": [],
+  "missed_times": [
+   29.3,
+   81.4
+  ]
+ },
+ "fJ5p31PrJwQ": {
+  "seconds": 170.0,
+  "beats_2fps": 51,
+  "sharp_changes_10fps": 49,
+  "sharp_not_seen_at_2fps": 6,
+  "short_revert_events": 7,
+  "short_times": [
+   98.7,
+   99.3,
+   99.7,
+   100.1,
+   100.5,
+   100.8,
+   101.1
+  ],
+  "missed_times": [
+   23.8,
+   40.3,
+   99.3,
+   99.7,
+   100.1,
+   102.2
+  ]
+ }
+}

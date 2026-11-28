@@ -1,0 +1,549 @@
+{
+ "meta": {
+  "id": "0IHU5uRB08o",
+  "kind": "shorts",
+  "title": "Snakes Bound Rama. Garuda Saved Him, Then Doubted Him.",
+  "views": 111491,
+  "upload_date": "20261111",
+  "duration": 142.0,
+  "chapters": [],
+  "cuts_total": 1,
+  "cuts_per_min": 0.4,
+  "beats_total": 15,
+  "beats_per_min": 6.3,
+  "beats": [
+   3.0,
+   4.0,
+   6.5,
+   10.5,
+   14.5,
+   17.0,
+   37.0,
+   39.5,
+   46.5,
+   55.0,
+   102.5,
+   105.0,
+   112.5,
+   118.5,
+   141.5
+  ],
+  "summary": {
+   "file": "/Users/nikhilkumar/Movies/AlphaMind - Shorts/research/maya-effects/shorts/0IHU5uRB08o.mp4",
+   "sentences": 21,
+   "speech_seconds": 138.1,
+   "voice_f0_median_hz": 111.3,
+   "voice_guess": "low/male-range",
+   "pitch_range_st_median": 11.1,
+   "pitch_range_st_whole_file_p10_p90": 11.73,
+   "words_per_min": 132.6,
+   "pause_median_s": 0.0,
+   "pause_long_count_over_1s": 0,
+   "loudness_spread_db_p10_p90": 1.9,
+   "share": {
+    "energy": {
+     "soft": 0.1,
+     "normal": 0.9,
+     "intense": 0.0
+    },
+    "melody": {
+     "flat": 0.38,
+     "normal": 0.29,
+     "dramatic": 0.33
+    },
+    "pace": {
+     "slow": 0.1,
+     "calm": 0.76,
+     "rushed": 0.14
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "n": 1,
+   "start": 0.58,
+   "end": 8.03,
+   "text": "लंका का रणक्षेत्र, मेघनाद अपने मायावी रत से बान बरसा रहा था और हर बान लगते",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 115.89,
+   "pause_before": 0.58,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.6,
+   "beats_in": [
+    3.0,
+    4.0,
+    6.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00004.jpg",
+    "t00009.jpg",
+    "t00015.jpg"
+   ]
+  },
+  {
+   "n": 2,
+   "start": 8.03,
+   "end": 15.31,
+   "text": "ही सांप बन जाता था देखते ही देखते श्रीराम नागपाश में बन गए तब नारद ने",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 110.07,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.8,
+   "beats_in": [
+    10.5,
+    14.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00019.jpg",
+    "t00024.jpg",
+    "t00029.jpg"
+   ]
+  },
+  {
+   "n": 3,
+   "start": 15.31,
+   "end": 22.39,
+   "text": "गरुड को भेजा और गरुड सांपों का पूरा जुंड चट कर गए पर लोटते हुए गरुड",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 132.35,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.2,
+   "beats_in": [
+    17.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00033.jpg",
+    "t00038.jpg",
+    "t00044.jpg"
+   ]
+  },
+  {
+   "n": 4,
+   "start": 22.39,
+   "end": 29.48,
+   "text": "के मन को एक और सांप ने डस लिया संदेह का सांप एक मामूली राक्षस भगवान को",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 101.94,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.5,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00047.jpg",
+    "t00052.jpg",
+    "t00058.jpg"
+   ]
+  },
+  {
+   "n": 5,
+   "start": 29.48,
+   "end": 36.74,
+   "text": "बान दे तो वो भगवान कैसे बेचैन गरुड नारद के पास गए नारद ने ब्रह्मा के पास भेजा",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 125.53,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.0,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00062.jpg",
+    "t00067.jpg",
+    "t00072.jpg"
+   ]
+  },
+  {
+   "n": 6,
+   "start": 36.74,
+   "end": 44.07,
+   "text": "और ब्रह्मा ने शिव के पास शिव बोले उत्तर में एक नीला परवत है वहां एक कववा",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 118.36,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.7,
+   "beats_in": [
+    37.0,
+    39.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00076.jpg",
+    "t00081.jpg",
+    "t00087.jpg"
+   ]
+  },
+  {
+   "n": 7,
+   "start": 44.07,
+   "end": 51.31,
+   "text": "रहता है काक भुशुंडी उसके पास जाओ भक्षियों का राजा एक कववे से सीखेगा शिव मुस्कुराए",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 121.14,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.5,
+   "beats_in": [
+    46.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00091.jpg",
+    "t00096.jpg",
+    "t00101.jpg"
+   ]
+  },
+  {
+   "n": 8,
+   "start": 51.31,
+   "end": 58.41,
+   "text": "पक्षी की भाषा पक्षी ही समझता है पर असल में प्रभु गरुड का अभिमान मिटाना",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 115.23,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.9,
+   "beats_in": [
+    55.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00105.jpg",
+    "t00110.jpg",
+    "t00116.jpg"
+   ]
+  },
+  {
+   "n": 9,
+   "start": 58.41,
+   "end": 65.63,
+   "text": "चाहते थे सुमेरु से भी दूर नील परवत चार सुनहरी चोटियां और हर चोटी",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 92.42,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.1,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00119.jpg",
+    "t00125.jpg",
+    "t00130.jpg"
+   ]
+  },
+  {
+   "n": 10,
+   "start": 65.63,
+   "end": 72.99,
+   "text": "पर एक विशाल पेड बरगद, पीपल, पाकड और आम और बरगद के नीचे वो कववा, हरी",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 98.5,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.1,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00134.jpg",
+    "t00139.jpg",
+    "t00145.jpg"
+   ]
+  },
+  {
+   "n": 11,
+   "start": 72.99,
+   "end": 80.16,
+   "text": "की कथा सुनाता है दूर दूर से पक्षी सुनने आते हैं शिव खुद बताते हैं कि वो एक बार",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 125.24,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.1,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00149.jpg",
+    "t00154.jpg",
+    "t00159.jpg"
+   ]
+  },
+  {
+   "n": 12,
+   "start": 80.16,
+   "end": 87.34,
+   "text": "हस बनकर यहां कथा सुनने आये थे एक कववे से परवत को देखते ही गरुड के मन का मोह",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 99.88,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.5,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00163.jpg",
+    "t00168.jpg",
+    "t00173.jpg"
+   ]
+  },
+  {
+   "n": 13,
+   "start": 87.34,
+   "end": 94.48,
+   "text": "चटने लगा उन्होंने उस बुढ़े कववे से पूछा, तुम्हें ये कववे का शरीर क्यों मिला और राम की कथा कहां",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "rushed",
+   "f0": 171.11,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.0,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00177.jpg",
+    "t00182.jpg",
+    "t00188.jpg"
+   ]
+  },
+  {
+   "n": 14,
+   "start": 94.48,
+   "end": 95.19,
+   "text": "से पाई?",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "rushed",
+   "f0": 244.3,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.6,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00190.jpg",
+    "t00190.jpg",
+    "t00191.jpg"
+   ]
+  },
+  {
+   "n": 15,
+   "start": 95.19,
+   "end": 102.37,
+   "text": "कववे के पास जवाब था जब श्रीराम बालक थे, प्रभू मुझे पकड़ने दोड़े मैं",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 106.45,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.4,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00193.jpg",
+    "t00198.jpg",
+    "t00204.jpg"
+   ]
+  },
+  {
+   "n": 16,
+   "start": 102.37,
+   "end": 109.71,
+   "text": "भागा ब्रह्म लोक तक, ब्रह्मांड के सातो आवरणों के पार पर वो हाथ हर जगह बस",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 154.56,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.5,
+   "beats_in": [
+    102.5,
+    105.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00207.jpg",
+    "t00213.jpg",
+    "t00218.jpg"
+   ]
+  },
+  {
+   "n": 17,
+   "start": 109.71,
+   "end": 116.89,
+   "text": "दो उंगली पीछे था मैंने आखे मूदी, खोली तो फिर अयोध्या में था प्रभू हसे और मैं",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 107.34,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 16.3,
+   "beats_in": [
+    112.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00222.jpg",
+    "t00227.jpg",
+    "t00233.jpg"
+   ]
+  },
+  {
+   "n": 18,
+   "start": 116.89,
+   "end": 124.13,
+   "text": "उनके मूँ में चला गया और वहां मैंने जो देखा, उस पर मुझे खुद यकीन नहीं",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 103.13,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.2,
+   "beats_in": [
+    118.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00236.jpg",
+    "t00242.jpg",
+    "t00247.jpg"
+   ]
+  },
+  {
+   "n": 19,
+   "start": 124.13,
+   "end": 131.42,
+   "text": "हुआ एक नहीं, अंगिनत प्रभू श्री राम के मूँ",
+   "energy": "soft",
+   "melody": "dramatic",
+   "pace": "slow",
+   "f0": 139.42,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.7,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00251.jpg",
+    "t00256.jpg",
+    "t00262.jpg"
+   ]
+  },
+  {
+   "n": 20,
+   "start": 131.42,
+   "end": 135.62,
+   "text": "में कवे ने क्या देखा?",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 193.22,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 1.5,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00265.jpg",
+    "t00268.jpg",
+    "t00271.jpg"
+   ]
+  },
+  {
+   "n": 21,
+   "start": 136.12,
+   "end": 139.2,
+   "text": "वो पूरी कहानी जानने के लिए यहां क्लिक करें",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 126.15,
+   "pause_before": 0.5,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 0.5,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00274.jpg",
+    "t00276.jpg",
+    "t00278.jpg"
+   ]
+  }
+ ]
+}

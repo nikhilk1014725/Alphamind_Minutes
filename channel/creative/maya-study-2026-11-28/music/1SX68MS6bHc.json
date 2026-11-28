@@ -1,0 +1,87 @@
+{
+ "id": "1SX68MS6bHc",
+ "seconds": 167.9,
+ "bed_share": 0.15,
+ "music_db_under_voice": -38.1,
+ "duck_db": 7.9,
+ "music_before_first_word_s": 0.0,
+ "music_after_last_word_s": 0.4,
+ "silence_share": 0.074,
+ "tempo_bpm": 125,
+ "brightness_hz": 1140,
+ "hits": 3,
+ "hits_per_min": 1.1,
+ "hits_on_picture_beat": 0.33,
+ "picture_beats_with_hit": 0.02,
+ "hits_on_line_start": 0.0,
+ "hit_times": [
+  23.6,
+  43.4,
+  89.4
+ ],
+ "tag_share": {
+  "Music": 0.52,
+  "Cello": 0.13,
+  "Violin, fiddle": 0.11,
+  "Speech": 0.1,
+  "Piano": 0.06,
+  "Horse": 0.05,
+  "Synthesizer": 0.02,
+  "Brass instrument": 0.02,
+  "Whoosh, swoosh, swish": 0.01,
+  "Silence": 0.01
+ },
+ "tag_times": {
+  "Violin, fiddle": [
+   4.0,
+   18.0,
+   28.0,
+   76.0,
+   94.0,
+   96.0,
+   112.0,
+   126.0,
+   160.0
+  ],
+  "Cello": [
+   4.0,
+   18.0,
+   28.0,
+   32.0,
+   40.0,
+   76.0,
+   96.0,
+   112.0,
+   126.0,
+   154.0,
+   160.0
+  ],
+  "Piano": [
+   80.0,
+   94.0,
+   106.0,
+   126.0,
+   146.0
+  ],
+  "Synthesizer": [
+   80.0,
+   106.0
+  ],
+  "Brass instrument": [
+   98.0,
+   100.0
+  ],
+  "Whoosh, swoosh, swish": [
+   138.0
+  ],
+  "Horse": [
+   16.0,
+   30.0,
+   36.0,
+   60.0
+  ],
+  "Silence": [
+   148.0
+  ]
+ }
+}

@@ -106,3 +106,6 @@ Study: `channel/creative/maya-effects-reference-2026-11-15.md`.
 - **Payoff rhymes with the opening** (answer the opening question; close on the same image or sound).
 - **Description:** hook (Hindi + English), summary, "Verses chanted in the film" with exact references, named sources, one viewer question, chapters named as story beats.
 
+
+## 13. Maya 51-video re-study (owner, 2026-11-28) — wins over sections above where they differ
+Use `channel/agents/maya-script-bible.md` section F and `channel/agents/scripter.md` section "Maya 51-video re-study": write for the picture (one showable thing per line), clean stops for picture changes, Shorts built on deeds not talk, one home picture and one repeated symbol, a surprising link mid-Short, a surprise every 2-4 minutes in films, no series episodes or trailer endings. Evidence: `channel/creative/maya-study-2026-11-28/`.

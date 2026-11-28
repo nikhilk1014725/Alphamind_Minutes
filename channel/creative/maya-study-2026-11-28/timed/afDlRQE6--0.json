@@ -1,0 +1,779 @@
+{
+ "meta": {
+  "id": "afDlRQE6--0",
+  "kind": "shorts",
+  "title": "Shiva-Shakti, Episode 05. Shiva warned her not to go. Sati went anyway, and found no share for him.",
+  "views": 67609,
+  "upload_date": "20261123",
+  "duration": 123.0,
+  "chapters": [],
+  "cuts_total": 0,
+  "cuts_per_min": 0.0,
+  "beats_total": 46,
+  "beats_per_min": 22.4,
+  "beats": [
+   2.5,
+   4.5,
+   6.0,
+   7.5,
+   12.5,
+   14.5,
+   16.0,
+   19.5,
+   23.0,
+   25.0,
+   27.0,
+   29.0,
+   30.5,
+   33.0,
+   35.0,
+   38.5,
+   41.0,
+   42.0,
+   45.0,
+   46.0,
+   47.0,
+   49.0,
+   51.0,
+   53.0,
+   60.0,
+   62.5,
+   64.5,
+   67.5,
+   69.5,
+   72.0,
+   73.0,
+   77.5,
+   79.5,
+   85.0,
+   87.0,
+   90.5,
+   94.0,
+   97.0,
+   99.0,
+   101.5,
+   105.0,
+   106.5,
+   109.0,
+   110.5,
+   112.0,
+   113.5
+  ],
+  "summary": {
+   "file": "/Users/nikhilkumar/Movies/AlphaMind - Shorts/research/maya-effects/shorts/afDlRQE6--0.mp4",
+   "sentences": 28,
+   "speech_seconds": 119.3,
+   "voice_f0_median_hz": 107.7,
+   "voice_guess": "low/male-range",
+   "pitch_range_st_median": 9.29,
+   "pitch_range_st_whole_file_p10_p90": 12.18,
+   "words_per_min": 134.2,
+   "pause_median_s": 0.0,
+   "pause_long_count_over_1s": 0,
+   "loudness_spread_db_p10_p90": 3.9,
+   "share": {
+    "energy": {
+     "soft": 0.18,
+     "normal": 0.71,
+     "intense": 0.11
+    },
+    "melody": {
+     "flat": 0.29,
+     "normal": 0.43,
+     "dramatic": 0.29
+    },
+    "pace": {
+     "slow": 0.18,
+     "calm": 0.79,
+     "rushed": 0.04
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 2.45,
+   "text": "शिव ने सती को रोका था।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 123.35,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.8,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00001.jpg",
+    "t00003.jpg",
+    "t00005.jpg"
+   ]
+  },
+  {
+   "n": 2,
+   "start": 2.45,
+   "end": 7.76,
+   "text": "बिना बुलाए जाओगी तो ऐसा अपमान मिलेगा जो मृत्यू से भी बुरा है।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 132.39,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.5,
+   "beats_in": [
+    2.5,
+    4.5,
+    6.0,
+    7.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00007.jpg",
+    "t00011.jpg",
+    "t00015.jpg"
+   ]
+  },
+  {
+   "n": 3,
+   "start": 7.76,
+   "end": 15.69,
+   "text": "कंखल में दक्ष का महायग्य शुरू हो चुका",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "slow",
+   "f0": 133.53,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.4,
+   "beats_in": [
+    12.5,
+    14.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00018.jpg",
+    "t00024.jpg",
+    "t00030.jpg"
+   ]
+  },
+  {
+   "n": 4,
+   "start": 15.69,
+   "end": 16.68,
+   "text": "था।",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 73.43,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 16.1,
+   "beats_in": [
+    16.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00032.jpg",
+    "t00033.jpg",
+    "t00034.jpg"
+   ]
+  },
+  {
+   "n": 5,
+   "start": 16.68,
+   "end": 22.74,
+   "text": "विश्व कर्मा ने अतितियों के महल बनाए और दिक्पाल द्वार पर पहरा दे रहे थे।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 106.08,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.5,
+   "beats_in": [
+    19.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00036.jpg",
+    "t00040.jpg",
+    "t00045.jpg"
+   ]
+  },
+  {
+   "n": 6,
+   "start": 22.74,
+   "end": 29.12,
+   "text": "तभी रिशीद दधीची उठे जहां शिव नहीं वो यग्य यग्य ही नहीं।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 110.5,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.0,
+   "beats_in": [
+    23.0,
+    25.0,
+    27.0,
+    29.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00048.jpg",
+    "t00052.jpg",
+    "t00057.jpg"
+   ]
+  },
+  {
+   "n": 7,
+   "start": 29.12,
+   "end": 33.0,
+   "text": "दक्ष हासे शिव का यहां क्या काम।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 144.57,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.7,
+   "beats_in": [
+    30.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00060.jpg",
+    "t00063.jpg",
+    "t00066.jpg"
+   ]
+  },
+  {
+   "n": 8,
+   "start": 33.0,
+   "end": 35.56,
+   "text": "दधीची अकेले चल दिये।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 97.17,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.0,
+   "beats_in": [
+    33.0,
+    35.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00067.jpg",
+    "t00069.jpg",
+    "t00071.jpg"
+   ]
+  },
+  {
+   "n": 9,
+   "start": 35.56,
+   "end": 41.32,
+   "text": "जाते जाते बोले दक्ष यही यग्य तुम्हारा नाश करेगा।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 94.42,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.5,
+   "beats_in": [
+    38.5,
+    41.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00073.jpg",
+    "t00077.jpg",
+    "t00082.jpg"
+   ]
+  },
+  {
+   "n": 10,
+   "start": 41.32,
+   "end": 48.32,
+   "text": "उधर गंध मादन परवत पर सती ने देखा चंद्रमा रोहिणी के साथ बड़ी जल्दी में कहीं जा रहे हैं।",
+   "energy": "intense",
+   "melody": "dramatic",
+   "pace": "rushed",
+   "f0": 130.81,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 12.5,
+   "beats_in": [
+    42.0,
+    45.0,
+    46.0,
+    47.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00085.jpg",
+    "t00090.jpg",
+    "t00095.jpg"
+   ]
+  },
+  {
+   "n": 11,
+   "start": 48.32,
+   "end": 53.32,
+   "text": "सकी विजया ने पूछा और चंद्रमा बोले दक्ष के यग्य में।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 104.41,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.0,
+   "beats_in": [
+    49.0,
+    51.0,
+    53.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00099.jpg",
+    "t00102.jpg",
+    "t00106.jpg"
+   ]
+  },
+  {
+   "n": 12,
+   "start": 53.32,
+   "end": 55.2,
+   "text": "सती का मन टूप गया।",
+   "energy": "soft",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 92.59,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.3,
+   "beats_in": [],
+   "beat_at_start": true,
+   "frames3": [
+    "t00108.jpg",
+    "t00109.jpg",
+    "t00110.jpg"
+   ]
+  },
+  {
+   "n": 13,
+   "start": 55.2,
+   "end": 59.32,
+   "text": "पिता ने सब को बुलाया बस अपनी बेटी को भूल गये।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 128.53,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.4,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00112.jpg",
+    "t00115.jpg",
+    "t00118.jpg"
+   ]
+  },
+  {
+   "n": 14,
+   "start": 59.32,
+   "end": 61.54,
+   "text": "वो शिव के पास गई।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 107.23,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.3,
+   "beats_in": [
+    60.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00120.jpg",
+    "t00121.jpg",
+    "t00123.jpg"
+   ]
+  },
+  {
+   "n": 15,
+   "start": 61.54,
+   "end": 63.32,
+   "text": "चलिए हम भी चले।",
+   "energy": "soft",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 89.0,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.6,
+   "beats_in": [
+    62.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00124.jpg",
+    "t00125.jpg",
+    "t00127.jpg"
+   ]
+  },
+  {
+   "n": 16,
+   "start": 63.32,
+   "end": 68.65,
+   "text": "शिव बोले दक्ष तुम्हारे पिता हैं पर मेरे घोर विरोधी।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 93.99,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.4,
+   "beats_in": [
+    64.5,
+    67.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00129.jpg",
+    "t00132.jpg",
+    "t00137.jpg"
+   ]
+  },
+  {
+   "n": 17,
+   "start": 68.65,
+   "end": 71.32,
+   "text": "न मैं जाओंगा न तुम।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 89.84,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.3,
+   "beats_in": [
+    69.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00139.jpg",
+    "t00140.jpg",
+    "t00142.jpg"
+   ]
+  },
+  {
+   "n": 18,
+   "start": 71.32,
+   "end": 72.92,
+   "text": "पर सती अड़ गई।",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 159.23,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.4,
+   "beats_in": [
+    72.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00144.jpg",
+    "t00145.jpg",
+    "t00146.jpg"
+   ]
+  },
+  {
+   "n": 19,
+   "start": 72.92,
+   "end": 77.32,
+   "text": "मैं देखना चाहती हूं मेरे पिता के मन में क्या है।",
+   "energy": "intense",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 155.8,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.3,
+   "beats_in": [
+    73.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00148.jpg",
+    "t00151.jpg",
+    "t00154.jpg"
+   ]
+  },
+  {
+   "n": 20,
+   "start": 77.32,
+   "end": 79.59,
+   "text": "शिव ने और नहीं रोका।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 100.76,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.1,
+   "beats_in": [
+    77.5,
+    79.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00156.jpg",
+    "t00157.jpg",
+    "t00159.jpg"
+   ]
+  },
+  {
+   "n": 21,
+   "start": 79.59,
+   "end": 82.32,
+   "text": "अगर जरूरी समझती हो तो जाओ।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 105.45,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 1.9,
+   "beats_in": [],
+   "beat_at_start": true,
+   "frames3": [
+    "t00160.jpg",
+    "t00162.jpg",
+    "t00164.jpg"
+   ]
+  },
+  {
+   "n": 22,
+   "start": 82.32,
+   "end": 86.32,
+   "text": "और फिर उन्होंने सती को रानी की तरह विदा किया।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 109.04,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.8,
+   "beats_in": [
+    85.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00166.jpg",
+    "t00169.jpg",
+    "t00172.jpg"
+   ]
+  },
+  {
+   "n": 23,
+   "start": 86.32,
+   "end": 93.32,
+   "text": "नंदी की सवारी, राजच्छत्र, चवर और साथ में साथ हजार गण।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 103.07,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.4,
+   "beats_in": [
+    87.0,
+    90.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00175.jpg",
+    "t00180.jpg",
+    "t00185.jpg"
+   ]
+  },
+  {
+   "n": 24,
+   "start": 93.32,
+   "end": 98.32,
+   "text": "यग्यशाला के द्वार पर सती नंदी से उत्री और अकेली भीतर गई।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 99.14,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.7,
+   "beats_in": [
+    94.0,
+    97.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00189.jpg",
+    "t00192.jpg",
+    "t00196.jpg"
+   ]
+  },
+  {
+   "n": 25,
+   "start": 98.32,
+   "end": 104.32,
+   "text": "मा और बेहनों ने गले लगाया, पर दक्ष ने उनकी ओर देखा तक नहीं।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 91.31,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.0,
+   "beats_in": [
+    99.0,
+    101.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00199.jpg",
+    "t00203.jpg",
+    "t00208.jpg"
+   ]
+  },
+  {
+   "n": 26,
+   "start": 104.32,
+   "end": 111.52,
+   "text": "फिर सती ने देखा विश्नु का भाग, ब्रह्मा का भाग, हर देवता का भाग, पर शिव",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 95.05,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.6,
+   "beats_in": [
+    105.0,
+    106.5,
+    109.0,
+    110.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00211.jpg",
+    "t00216.jpg",
+    "t00222.jpg"
+   ]
+  },
+  {
+   "n": 27,
+   "start": 111.52,
+   "end": 113.32,
+   "text": "का कोई भाग नहीं।",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 94.99,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 13.3,
+   "beats_in": [
+    112.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00224.jpg",
+    "t00225.jpg",
+    "t00227.jpg"
+   ]
+  },
+  {
+   "n": 28,
+   "start": 114.32,
+   "end": 120.32,
+   "text": "आगे की कहानी एपिसोड 6 में पूरी सीरीज के लिए माया इफेक्ट्स को फॉलो करें।",
+   "energy": "intense",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 122.43,
+   "pause_before": 1.0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.7,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00231.jpg",
+    "t00235.jpg",
+    "t00240.jpg"
+   ]
+  }
+ ]
+}

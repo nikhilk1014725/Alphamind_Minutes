@@ -29,7 +29,7 @@ You move videos strictly one verified gate at a time through `channel/pipeline/s
 
 | `action` | Subagent / Executor | Model | Effort | Heavy | Output / Check |
 |---|---|---|---|---|---|
-| `scripter` | `subagent_type: scripter` | `sonnet` | `xhigh` | no | `scripts/drafts/<id>/draft.md` + `script.json` (`leela_script_check.py` 0 blockers) |
+| `scripter` | `subagent_type: scripter` | `sonnet` | `xhigh` | no | `scripts/drafts/<id>/draft.md` + `script.json` with `see`/`pic`/`motif` per line (`leela_script_check.py` 0 blockers; PRINCIPLES 72) |
 | `script-auditor` | `subagent_type: script-auditor` (fresh) | `sonnet` | `xhigh` | no | `scripts/drafts/<id>/verdict.md` (PASS + 0 Hard-Fail Gates; on FIX scripter revises once) |
 | `visual-director` | `subagent_type: visual-director` (fresh) | `sonnet` | `xhigh` | no | `scripts/drafts/<id>/visual-plan.md` (+ `scripts/visuals/<id>/visual-plan.json` if `audit.py` requires) |
 | `editor:voice` | `editor` (follow `editor.md`) | `haiku` | `high` | **YES** | `build_voice.py` (reuse Knox cache; never regenerate cached audio) |

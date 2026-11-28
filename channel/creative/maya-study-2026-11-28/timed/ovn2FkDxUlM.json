@@ -1,0 +1,669 @@
+{
+ "meta": {
+  "id": "ovn2FkDxUlM",
+  "kind": "shorts",
+  "title": "The Universe Was Born From a Golden Egg? | सोने के अंडे से जन्मा ब्रह्मांड",
+  "views": 444790,
+  "upload_date": "20261113",
+  "duration": 149.0,
+  "chapters": [],
+  "cuts_total": 1,
+  "cuts_per_min": 0.4,
+  "beats_total": 19,
+  "beats_per_min": 7.7,
+  "beats": [
+   12.0,
+   19.0,
+   27.0,
+   38.0,
+   39.5,
+   41.0,
+   47.5,
+   48.5,
+   51.0,
+   54.0,
+   95.5,
+   97.5,
+   102.0,
+   103.0,
+   120.0,
+   124.0,
+   131.5,
+   137.5,
+   148.0
+  ],
+  "summary": {
+   "file": "/Users/nikhilkumar/Movies/AlphaMind - Shorts/research/maya-effects/shorts/ovn2FkDxUlM.mp4",
+   "sentences": 26,
+   "speech_seconds": 145.0,
+   "voice_f0_median_hz": 106.3,
+   "voice_guess": "low/male-range",
+   "pitch_range_st_median": 9.9,
+   "pitch_range_st_whole_file_p10_p90": 11.7,
+   "words_per_min": 119.1,
+   "pause_median_s": 0.0,
+   "pause_long_count_over_1s": 0,
+   "loudness_spread_db_p10_p90": 1.7,
+   "share": {
+    "energy": {
+     "soft": 0.08,
+     "normal": 0.92,
+     "intense": 0.0
+    },
+    "melody": {
+     "flat": 0.19,
+     "normal": 0.58,
+     "dramatic": 0.23
+    },
+    "pace": {
+     "slow": 0.19,
+     "calm": 0.5,
+     "rushed": 0.31
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 2.64,
+   "text": "जब कुछ भी नहीं था, तब क्या था?",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "rushed",
+   "f0": 99.69,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.4,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00001.jpg",
+    "t00003.jpg",
+    "t00005.jpg"
+   ]
+  },
+  {
+   "n": 2,
+   "start": 2.98,
+   "end": 5.92,
+   "text": "रिगवेद का रिशी भी बस यही पूछ पाया.",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 110.79,
+   "pause_before": 0.34,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 1.6,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00007.jpg",
+    "t00009.jpg",
+    "t00012.jpg"
+   ]
+  },
+  {
+   "n": 3,
+   "start": 6.38,
+   "end": 11.8,
+   "text": "इस ब्रह्मांड से पहले न धर्ती थी, न आकाश, न दिन, न रात.",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 111.57,
+   "pause_before": 0.46,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.9,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00015.jpg",
+    "t00019.jpg",
+    "t00023.jpg"
+   ]
+  },
+  {
+   "n": 4,
+   "start": 12.12,
+   "end": 15.58,
+   "text": "थे सिर्फ भगवान विश्णू, एक अनंत सागर पर.",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 105.73,
+   "pause_before": 0.32,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 0.9,
+   "beats_in": [],
+   "beat_at_start": true,
+   "frames3": [
+    "t00026.jpg",
+    "t00028.jpg",
+    "t00031.jpg"
+   ]
+  },
+  {
+   "n": 5,
+   "start": 15.84,
+   "end": 22.92,
+   "text": "उपनिशत कहते हैं, उस एक ने चाहा मैं अनेक हो जाऊं, और उस इच्छा से पांच तत्वजन",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 117.82,
+   "pause_before": 0.26,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.8,
+   "beats_in": [
+    19.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00034.jpg",
+    "t00039.jpg",
+    "t00045.jpg"
+   ]
+  },
+  {
+   "n": 6,
+   "start": 22.92,
+   "end": 30.01,
+   "text": "में, तब भगवान की शक्ती से वो आपस में मिले और एक अंडा बना, एक चमकता हुआ",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 114.96,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.9,
+   "beats_in": [
+    27.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00048.jpg",
+    "t00053.jpg",
+    "t00059.jpg"
+   ]
+  },
+  {
+   "n": 7,
+   "start": 30.01,
+   "end": 30.84,
+   "text": "सुनहरा अंडा.",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "rushed",
+   "f0": 106.65,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 1.0,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00061.jpg",
+    "t00061.jpg",
+    "t00062.jpg"
+   ]
+  },
+  {
+   "n": 8,
+   "start": 30.84,
+   "end": 38.22,
+   "text": "और इसी से बना वो शब्द जो हम आज भी बोलते हैं, ब्रह्मांड यानि ब्रह्मा का अंडा.",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 103.73,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.5,
+   "beats_in": [
+    38.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00064.jpg",
+    "t00070.jpg",
+    "t00075.jpg"
+   ]
+  },
+  {
+   "n": 9,
+   "start": 38.22,
+   "end": 41.26,
+   "text": "और ऐसा अंडा सिर्फ एक नहीं था.",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 96.95,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 11.3,
+   "beats_in": [
+    39.5,
+    41.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00078.jpg",
+    "t00080.jpg",
+    "t00082.jpg"
+   ]
+  },
+  {
+   "n": 10,
+   "start": 41.26,
+   "end": 48.64,
+   "text": "भागवत कहता है, भगवान के रोम रोम से अंगिनत ब्रह्मांड आते जाते हैं, और हमारा ब्रह्मांड उनमें",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 115.37,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.0,
+   "beats_in": [
+    47.5,
+    48.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00085.jpg",
+    "t00090.jpg",
+    "t00096.jpg"
+   ]
+  },
+  {
+   "n": 11,
+   "start": 48.64,
+   "end": 50.38,
+   "text": "से बस एक है.",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 111.56,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.8,
+   "beats_in": [],
+   "beat_at_start": true,
+   "frames3": [
+    "t00098.jpg",
+    "t00100.jpg",
+    "t00101.jpg"
+   ]
+  },
+  {
+   "n": 12,
+   "start": 50.38,
+   "end": 57.73,
+   "text": "फिर भगवान उस एक अंडे के भीतर गए, अंडे के अंदर सिर्फ",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 103.59,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.9,
+   "beats_in": [
+    51.0,
+    54.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00103.jpg",
+    "t00109.jpg",
+    "t00114.jpg"
+   ]
+  },
+  {
+   "n": 13,
+   "start": 57.73,
+   "end": 65.07,
+   "text": "अंधिरा था, तो अपने ही भीतर से उन्होंने वहां भी जल रचा",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 101.22,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.8,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00118.jpg",
+    "t00123.jpg",
+    "t00129.jpg"
+   ]
+  },
+  {
+   "n": 14,
+   "start": 65.07,
+   "end": 72.42,
+   "text": "और उस जल पर लेट गए, फिर भगवान की नाभी से एक",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 113.69,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.8,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00133.jpg",
+    "t00138.jpg",
+    "t00144.jpg"
+   ]
+  },
+  {
+   "n": 15,
+   "start": 72.42,
+   "end": 79.77,
+   "text": "डंठल उठा, उपर और उपर, और उसके सिरे पर हजार सूरजों जैसा",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 124.33,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.0,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00148.jpg",
+    "t00153.jpg",
+    "t00158.jpg"
+   ]
+  },
+  {
+   "n": 16,
+   "start": 79.77,
+   "end": 86.98,
+   "text": "ए चार मुख ये थे ब्रह्मा और ब्रह्मा का पहला विचार एक",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 107.15,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.7,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00162.jpg",
+    "t00167.jpg",
+    "t00173.jpg"
+   ]
+  },
+  {
+   "n": 17,
+   "start": 86.98,
+   "end": 94.18,
+   "text": "सवाल था मैं कौन हूँ ये कमल कहां से आया और मुझे",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 125.77,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.2,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00177.jpg",
+    "t00182.jpg",
+    "t00187.jpg"
+   ]
+  },
+  {
+   "n": 18,
+   "start": 94.18,
+   "end": 101.38,
+   "text": "किसने बनाया उत्तर खोजने वो कमल की डंडी के अंदर उतर गए",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 102.43,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.7,
+   "beats_in": [
+    95.5,
+    97.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00191.jpg",
+    "t00196.jpg",
+    "t00202.jpg"
+   ]
+  },
+  {
+   "n": 19,
+   "start": 101.38,
+   "end": 108.58,
+   "text": "नीचे और नीचे युग बीत गए पर उस डंडी की जड़ उन्हें",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 107.85,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.6,
+   "beats_in": [
+    102.0,
+    103.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00205.jpg",
+    "t00210.jpg",
+    "t00216.jpg"
+   ]
+  },
+  {
+   "n": 20,
+   "start": 108.58,
+   "end": 116.38,
+   "text": "कभी नहीं मिली ब्रह्मा ने आठों आखे मूंदली",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 110.56,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.9,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00220.jpg",
+    "t00225.jpg",
+    "t00231.jpg"
+   ]
+  },
+  {
+   "n": 21,
+   "start": 116.38,
+   "end": 122.37,
+   "text": "और ध्यान में बैठ गए।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 98.97,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.9,
+   "beats_in": [
+    120.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00235.jpg",
+    "t00239.jpg",
+    "t00244.jpg"
+   ]
+  },
+  {
+   "n": 22,
+   "start": 122.37,
+   "end": 129.57,
+   "text": "और ध्यान में अपने ही हृदय",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 101.19,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.5,
+   "beats_in": [
+    124.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00247.jpg",
+    "t00252.jpg",
+    "t00258.jpg"
+   ]
+  },
+  {
+   "n": 23,
+   "start": 129.57,
+   "end": 136.76,
+   "text": "के भीतर उन्होंने उसे देखा जिससे",
+   "energy": "soft",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 89.36,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.1,
+   "beats_in": [
+    131.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00262.jpg",
+    "t00267.jpg",
+    "t00272.jpg"
+   ]
+  },
+  {
+   "n": 24,
+   "start": 136.76,
+   "end": 140.36,
+   "text": "वो जन्मे थे।",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 73.48,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.4,
+   "beats_in": [
+    137.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00275.jpg",
+    "t00278.jpg",
+    "t00280.jpg"
+   ]
+  },
+  {
+   "n": 25,
+   "start": 140.38,
+   "end": 142.78,
+   "text": "भगवान विश्णु ने क्या जवाब दिया?",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "rushed",
+   "f0": 165.3,
+   "pause_before": 0.02,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 1.5,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00282.jpg",
+    "t00284.jpg",
+    "t00285.jpg"
+   ]
+  },
+  {
+   "n": 26,
+   "start": 142.78,
+   "end": 146.38,
+   "text": "वो पूरी कहानी जानने के लिए यहां क्लिक करें।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "rushed",
+   "f0": 124.38,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 0.6,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00287.jpg",
+    "t00290.jpg",
+    "t00292.jpg"
+   ]
+  }
+ ]
+}

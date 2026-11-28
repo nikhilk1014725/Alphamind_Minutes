@@ -1,0 +1,561 @@
+{
+ "meta": {
+  "id": "rCc5-Q5dPUc",
+  "kind": "shorts",
+  "title": "She had nothing to give her hungry children, so she gave her own head.",
+  "views": 126555,
+  "upload_date": "20261110",
+  "duration": 134.0,
+  "chapters": [],
+  "cuts_total": 3,
+  "cuts_per_min": 1.3,
+  "beats_total": 35,
+  "beats_per_min": 15.7,
+  "beats": [
+   6.0,
+   7.5,
+   10.0,
+   11.0,
+   13.5,
+   17.0,
+   19.5,
+   21.5,
+   28.5,
+   30.5,
+   44.0,
+   47.0,
+   53.5,
+   55.0,
+   59.0,
+   61.0,
+   64.0,
+   67.5,
+   69.0,
+   73.5,
+   76.5,
+   80.5,
+   84.0,
+   88.0,
+   94.0,
+   96.0,
+   102.0,
+   107.0,
+   108.5,
+   113.0,
+   121.0,
+   124.0,
+   127.5,
+   128.5,
+   131.0
+  ],
+  "summary": {
+   "file": "/Users/nikhilkumar/Movies/AlphaMind - Shorts/research/maya-effects/shorts/rCc5-Q5dPUc.mp4",
+   "sentences": 19,
+   "speech_seconds": 132.8,
+   "voice_f0_median_hz": 124.6,
+   "voice_guess": "low/male-range",
+   "pitch_range_st_median": 10.3,
+   "pitch_range_st_whole_file_p10_p90": 11.68,
+   "words_per_min": 139.3,
+   "pause_median_s": 0.0,
+   "pause_long_count_over_1s": 0,
+   "loudness_spread_db_p10_p90": 1.9,
+   "share": {
+    "energy": {
+     "soft": 0.0,
+     "normal": 1.0,
+     "intense": 0.0
+    },
+    "melody": {
+     "flat": 0.21,
+     "normal": 0.58,
+     "dramatic": 0.21
+    },
+    "pace": {
+     "slow": 0.05,
+     "calm": 0.89,
+     "rushed": 0.05
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 7.26,
+   "text": "चिन नमस्तां करेवा में धारयंतीम स्वमस्तकम एक हाथ में खडग, दूसरे",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 170.14,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.0,
+   "beats_in": [
+    6.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00003.jpg",
+    "t00008.jpg",
+    "t00013.jpg"
+   ]
+  },
+  {
+   "n": 2,
+   "start": 7.26,
+   "end": 14.68,
+   "text": "में अपना ही शीश और गले से रक्त की तीन धाराएं दो धाराएं दो सक्षियों",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 114.75,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 12.5,
+   "beats_in": [
+    7.5,
+    10.0,
+    11.0,
+    13.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00017.jpg",
+    "t00022.jpg",
+    "t00028.jpg"
+   ]
+  },
+  {
+   "n": 3,
+   "start": 14.68,
+   "end": 21.79,
+   "text": "के मुख में और तीसरी उनके अपने मुख में ये है मा चिन नमस्ता, पर एक",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 108.7,
+   "pause_before": 0,
+   "cuts_in": [
+    19.4
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 12.6,
+   "beats_in": [
+    17.0,
+    19.5,
+    21.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00032.jpg",
+    "t00037.jpg",
+    "t00042.jpg"
+   ]
+  },
+  {
+   "n": 4,
+   "start": 21.79,
+   "end": 28.81,
+   "text": "मा अपना ही शीश क्यों काटेगी और उनके पैरों के नीचे ये दो कौन है एक तंत्र",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 180.15,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 14.9,
+   "beats_in": [
+    28.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00046.jpg",
+    "t00051.jpg",
+    "t00056.jpg"
+   ]
+  },
+  {
+   "n": 5,
+   "start": 28.81,
+   "end": 36.24,
+   "text": "ग्रंथ कहता है कि एक दिन मा पार्वती अपनी दो सक्षियों के साथ मंदाकिनी में नहाने गई",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 118.5,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.4,
+   "beats_in": [
+    30.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00060.jpg",
+    "t00066.jpg",
+    "t00071.jpg"
+   ]
+  },
+  {
+   "n": 6,
+   "start": 36.24,
+   "end": 43.44,
+   "text": "लोटते समय सक्षियों को जोर की भूक लगी मा बहुत भूक लगी है कुछ खाने को दो",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 130.11,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.9,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00075.jpg",
+    "t00080.jpg",
+    "t00086.jpg"
+   ]
+  },
+  {
+   "n": 7,
+   "start": 43.44,
+   "end": 50.81,
+   "text": "मा बोली थोड़ा रुको घर पहुँच कर खिलाओंगी पर हर कदम के साथ भूक बढ़ती गई और",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 102.99,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.3,
+   "beats_in": [
+    44.0,
+    47.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00090.jpg",
+    "t00095.jpg",
+    "t00100.jpg"
+   ]
+  },
+  {
+   "n": 8,
+   "start": 50.81,
+   "end": 58.02,
+   "text": "दोनों उनके चरणों में गिरपणी आप तो जगत की मा है और बच्चे भूके हो तो मा देर नहीं",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 140.34,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.1,
+   "beats_in": [
+    53.5,
+    55.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00104.jpg",
+    "t00109.jpg",
+    "t00115.jpg"
+   ]
+  },
+  {
+   "n": 9,
+   "start": 58.02,
+   "end": 65.12,
+   "text": "करती मा ने चारों और देखा जंगल, नदी, पत्थर देने को कुछ भी नहीं",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 99.36,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.6,
+   "beats_in": [
+    59.0,
+    61.0,
+    64.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00119.jpg",
+    "t00124.jpg",
+    "t00129.jpg"
+   ]
+  },
+  {
+   "n": 10,
+   "start": 65.12,
+   "end": 72.34,
+   "text": "सिवाए खुद के वो मुस्कुराई और अपने ही नाखूनों से अपना शीश धर से अलग",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 108.52,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.8,
+   "beats_in": [
+    67.5,
+    69.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00133.jpg",
+    "t00138.jpg",
+    "t00143.jpg"
+   ]
+  },
+  {
+   "n": 11,
+   "start": 72.34,
+   "end": 79.66,
+   "text": "कर दिया रक्त की तीन धाराएं फूट पणी और तीनों ने जी भर कर पिया भूख मिटी,",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 170.01,
+   "pause_before": 0,
+   "cuts_in": [
+    73.7
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 12.4,
+   "beats_in": [
+    73.5,
+    76.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00147.jpg",
+    "t00153.jpg",
+    "t00158.jpg"
+   ]
+  },
+  {
+   "n": 12,
+   "start": 79.66,
+   "end": 86.78,
+   "text": "तो मा ने अपना शीश फिर से धर पर रख लिया और तीनों घर लोट आई, जैसे कुछ हुआ",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 129.51,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.2,
+   "beats_in": [
+    80.5,
+    84.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00162.jpg",
+    "t00167.jpg",
+    "t00172.jpg"
+   ]
+  },
+  {
+   "n": 13,
+   "start": 86.78,
+   "end": 89.8,
+   "text": "ही नहो और उनके पैरों के नीचे?",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 106.25,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.3,
+   "beats_in": [
+    88.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00175.jpg",
+    "t00177.jpg",
+    "t00179.jpg"
+   ]
+  },
+  {
+   "n": 14,
+   "start": 90.48,
+   "end": 97.68,
+   "text": "कोई राक्षस नहीं, बलकि प्रेम में लीन, कामदेव और रती वही कामदेव, जिनको शिव ने",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 114.55,
+   "pause_before": 0.68,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.1,
+   "beats_in": [
+    94.0,
+    96.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00184.jpg",
+    "t00189.jpg",
+    "t00194.jpg"
+   ]
+  },
+  {
+   "n": 15,
+   "start": 97.68,
+   "end": 104.71,
+   "text": "अपनी तीसरी आख से भस्म कर दिया था कुछ कहते हैं, मा ने इच्छा को अपने पैरों",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 130.32,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.4,
+   "beats_in": [
+    102.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00198.jpg",
+    "t00203.jpg",
+    "t00208.jpg"
+   ]
+  },
+  {
+   "n": 16,
+   "start": 104.71,
+   "end": 112.07,
+   "text": "तले दबा रखा है और कुछ कहते हैं, उसी प्रेम की उर्जा उपर उठकर तीन धाराओं में बहती",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 123.59,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.7,
+   "beats_in": [
+    107.0,
+    108.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00212.jpg",
+    "t00217.jpg",
+    "t00223.jpg"
+   ]
+  },
+  {
+   "n": 17,
+   "start": 112.07,
+   "end": 119.13,
+   "text": "है योगियों के लिए ये तीन धाराएं शरीर की तीन नाडियां हैं और ये कटा",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 105.95,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.7,
+   "beats_in": [
+    113.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00227.jpg",
+    "t00232.jpg",
+    "t00237.jpg"
+   ]
+  },
+  {
+   "n": 18,
+   "start": 119.13,
+   "end": 126.26,
+   "text": "हुआ शीश अहंकार पर एक मा के लिए बात इतनी सी थी देने को कुछ ना हो, तब भी मा",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 125.96,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.3,
+   "beats_in": [
+    121.0,
+    124.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00241.jpg",
+    "t00246.jpg",
+    "t00251.jpg"
+   ]
+  },
+  {
+   "n": 19,
+   "start": 126.26,
+   "end": 133.46,
+   "text": "खुद को दे देती है ऐसी ही और रोचक कहानियों के लिए माया एफेक्ट्स को फॉलो करें",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 165.82,
+   "pause_before": 0,
+   "cuts_in": [
+    128.57
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 14.7,
+   "beats_in": [
+    127.5,
+    128.5,
+    131.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00255.jpg",
+    "t00260.jpg",
+    "t00266.jpg"
+   ]
+  }
+ ]
+}

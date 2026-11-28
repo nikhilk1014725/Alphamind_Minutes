@@ -1,0 +1,27 @@
+files 51 lines parsed 2497
+
+== long: 1543 lines, 11 videos
+ codes (share of lines using it): TWO 31%, ACT 31%, SYMBOL 19%, EST 18%, CU 14%, SIL 9%, CROWD 8%, TEXT 7%, COSMIC 6%, MACRO 6%, ORB-M 4%, SHOCK 4%, STAGE 3%, GRIEF 3%, TIME 3%, COUNT 2%, MEDAL 2%, SOURCE 2%, MAP 1%, ORB-D 1%, OUTRO 1%, ORB-F 1%, SPLIT 0%, OTHER 0%, TRANS 0%, MOOD 0%, POV 0%
+ relation: LIT 92%, HOLD 5%, MOOD 1%, LAG 1%, LEAD 1%, CONTRA 0%
+ videos using code: TWO 11, STAGE 11, ACT 11, MACRO 11, SHOCK 11, OUTRO 11, TEXT 11, SYMBOL 11, GRIEF 11, CU 11, EST 11, SIL 11, CROWD 10, ORB-M 10, COSMIC 10, TIME 9, COUNT 9, SOURCE 7, MAP 7, MEDAL 6, ORB-D 6, ORB-F 4, OTHER 3, MOOD 2, POV 1, SPLIT 1, TRANS 1
+ soft lines (185): TWO 32%, ACT 20%, EST 18%, CU 16%, SYMBOL 15%, SIL 10%
+ intense lines (49): ACT 33%, TWO 33%, CU 16%, EST 14%, SYMBOL 14%, SIL 10%
+ dramatic-melody lines (402): TWO 33%, ACT 32%, SYMBOL 18%, CU 14%, EST 13%, SIL 10%
+ first 10% (142): TWO 25%, ACT 24%, SYMBOL 24%, EST 21%, SIL 15%, TEXT 14%, CU 11%
+ middle (1253): ACT 34%, TWO 32%, SYMBOL 18%, EST 17%, CU 15%, CROWD 9%, SIL 8%
+ last 10% (148): TWO 32%, SYMBOL 29%, EST 22%, SIL 13%, ACT 11%, CU 11%, STAGE 9%
+ top third views (3 vids, 314 lines): TWO 45%, ACT 40%, EST 17%, SYMBOL 15%, CU 12%, CROWD 11%, SIL 10%, TEXT 7%, MACRO 6% | rel: LIT 95%, HOLD 3%, LAG 1%, LEAD 1%
+ bottom third views (3 vids, 419 lines): TWO 34%, ACT 29%, EST 25%, CU 21%, SYMBOL 21%, TEXT 10%, CROWD 9%, MACRO 9%, COSMIC 6% | rel: LIT 93%, HOLD 3%, LAG 1%, MOOD 1%
+
+== shorts: 719 lines, 35 videos
+ codes (share of lines using it): ACT 38%, TWO 34%, SYMBOL 20%, CU 20%, EST 19%, SIL 14%, STAGE 9%, CROWD 7%, MACRO 7%, OUTRO 5%, TEXT 5%, MAP 4%, COSMIC 4%, SHOCK 4%, TIME 4%, GRIEF 3%, ORB-M 3%, COUNT 3%, SOURCE 2%, MEDAL 1%, ORB-F 1%, ORB-D 0%, MOOD 0%, TRANS 0%, OTHER 0%, HOLD 0%
+ relation: LIT 89%, HOLD 3%, MOOD 3%, LAG 2%, LEAD 1%, CONTRA 1%
+ videos using code: TWO 34, EST 34, ACT 34, SYMBOL 33, CU 33, OUTRO 32, STAGE 31, SIL 26, MACRO 22, CROWD 20, TEXT 19, SHOCK 18, COSMIC 15, TIME 14, COUNT 13, MAP 12, GRIEF 12, ORB-M 10, SOURCE 6, MEDAL 5, ORB-F 3, ORB-D 2, MOOD 2, TRANS 1, OTHER 1, HOLD 1
+ soft lines (94): TWO 34%, CU 24%, ACT 21%, SIL 15%, SYMBOL 14%, STAGE 11%
+ intense lines (29): TWO 34%, SIL 24%, ACT 21%, OUTRO 21%, CU 21%, STAGE 17%
+ dramatic-melody lines (175): ACT 39%, TWO 30%, CU 19%, STAGE 18%, SYMBOL 17%, OUTRO 17%
+ first 10% (87): SYMBOL 38%, ACT 32%, EST 30%, TWO 30%, SIL 24%, TEXT 17%, STAGE 14%
+ middle (576): ACT 43%, TWO 38%, CU 22%, EST 18%, SYMBOL 18%, SIL 13%, CROWD 8%
+ last 10% (56): OUTRO 62%, STAGE 52%, SYMBOL 16%, TEXT 12%, EST 9%, CU 5%, GRIEF 5%
+ top third views (11 vids, 216 lines): ACT 52%, SYMBOL 26%, TWO 24%, EST 19%, CU 15%, SIL 12%, MAP 10%, MACRO 8%, CROWD 6% | rel: LIT 94%, MOOD 2%, HOLD 2%, LAG 1%
+ bottom third views (11 vids, 238 lines): TWO 41%, ACT 30%, CU 24%, EST 20%, SYMBOL 18%, SIL 13%, CROWD 9%, STAGE 7%, TEXT 5% | rel: LIT 88%, MOOD 3%, LEAD 3%, HOLD 3%

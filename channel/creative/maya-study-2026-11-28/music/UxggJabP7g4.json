@@ -1,0 +1,80 @@
+{
+ "id": "UxggJabP7g4",
+ "seconds": 120.0,
+ "bed_share": 0.31,
+ "music_db_under_voice": -33.8,
+ "duck_db": 11.6,
+ "music_before_first_word_s": 0.0,
+ "music_after_last_word_s": -848.6,
+ "silence_share": 0.036,
+ "tempo_bpm": 98,
+ "brightness_hz": 971,
+ "hits": 4,
+ "hits_per_min": 2.0,
+ "hits_on_picture_beat": 0.0,
+ "picture_beats_with_hit": 0.0,
+ "hits_on_line_start": 0.5,
+ "hit_times": [
+  0.0,
+  39.8,
+  72.1,
+  98.4
+ ],
+ "tag_share": {
+  "Music": 0.78,
+  "Violin, fiddle": 0.12,
+  "Cello": 0.12,
+  "Brass instrument": 0.07,
+  "Piano": 0.05,
+  "Synthesizer": 0.05,
+  "Speech": 0.03,
+  "Gong": 0.02,
+  "Orchestra": 0.02,
+  "Silence": 0.02
+ },
+ "tag_times": {
+  "Violin, fiddle": [
+   10.0,
+   14.0,
+   22.0,
+   34.0,
+   84.0,
+   104.0,
+   118.0
+  ],
+  "Cello": [
+   22.0,
+   34.0,
+   74.0,
+   84.0,
+   104.0,
+   114.0,
+   118.0
+  ],
+  "Piano": [
+   98.0,
+   102.0,
+   108.0
+  ],
+  "Gong": [
+   0.0
+  ],
+  "Orchestra": [
+   114.0
+  ],
+  "Synthesizer": [
+   98.0,
+   102.0,
+   108.0
+  ],
+  "Brass instrument": [
+   98.0,
+   100.0,
+   102.0,
+   114.0
+  ],
+  "Silence": [
+   56.0
+  ]
+ }
+}

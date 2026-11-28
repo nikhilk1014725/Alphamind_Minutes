@@ -1,0 +1,785 @@
+{
+ "meta": {
+  "id": "gr_M29saqk4",
+  "kind": "shorts",
+  "title": "Shiva-Shakti, Episode 04. Everyone rose for Daksha. Shiva stayed seated, and Daksha cursed him.",
+  "views": 141840,
+  "upload_date": "20261119",
+  "duration": 119.0,
+  "chapters": [],
+  "cuts_total": 3,
+  "cuts_per_min": 1.5,
+  "beats_total": 45,
+  "beats_per_min": 22.7,
+  "beats": [
+   2.5,
+   4.5,
+   6.0,
+   8.5,
+   13.5,
+   16.5,
+   19.0,
+   20.5,
+   21.5,
+   24.5,
+   27.0,
+   29.0,
+   31.5,
+   35.5,
+   38.5,
+   42.0,
+   43.0,
+   46.5,
+   49.0,
+   51.5,
+   54.0,
+   56.0,
+   57.5,
+   60.0,
+   62.5,
+   64.0,
+   66.0,
+   68.0,
+   71.0,
+   73.5,
+   76.5,
+   78.5,
+   80.0,
+   82.5,
+   84.5,
+   86.5,
+   91.0,
+   93.5,
+   96.5,
+   99.0,
+   101.0,
+   104.0,
+   106.5,
+   108.0,
+   109.5
+  ],
+  "summary": {
+   "file": "/Users/nikhilkumar/Movies/AlphaMind - Shorts/research/maya-effects/shorts/gr_M29saqk4.mp4",
+   "sentences": 28,
+   "speech_seconds": 114.9,
+   "voice_f0_median_hz": 114.2,
+   "voice_guess": "low/male-range",
+   "pitch_range_st_median": 9.52,
+   "pitch_range_st_whole_file_p10_p90": 12.97,
+   "words_per_min": 125.6,
+   "pause_median_s": 0.0,
+   "pause_long_count_over_1s": 0,
+   "loudness_spread_db_p10_p90": 4.7,
+   "share": {
+    "energy": {
+     "soft": 0.18,
+     "normal": 0.57,
+     "intense": 0.25
+    },
+    "melody": {
+     "flat": 0.25,
+     "normal": 0.5,
+     "dramatic": 0.25
+    },
+    "pace": {
+     "slow": 0.36,
+     "calm": 0.46,
+     "rushed": 0.18
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 7.19,
+   "text": "एक सभा में शिव अपनी जगह से नहीं उठे और बस उसी बात पर दक्ष ने उन्हें",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 108.1,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.7,
+   "beats_in": [
+    2.5,
+    4.5,
+    6.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00003.jpg",
+    "t00008.jpg",
+    "t00013.jpg"
+   ]
+  },
+  {
+   "n": 2,
+   "start": 7.19,
+   "end": 8.46,
+   "text": "शाब दे दिया।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 102.45,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 1.9,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00015.jpg",
+    "t00016.jpg",
+    "t00017.jpg"
+   ]
+  },
+  {
+   "n": 3,
+   "start": 8.46,
+   "end": 16.01,
+   "text": "शिव शक्ती एपिसोड फोर अपमान प्रयाग में रिशियों का महायग्य",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 144.3,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.3,
+   "beats_in": [
+    8.5,
+    13.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00020.jpg",
+    "t00025.jpg",
+    "t00031.jpg"
+   ]
+  },
+  {
+   "n": 4,
+   "start": 16.01,
+   "end": 16.76,
+   "text": "था।",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 89.79,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 16.2,
+   "beats_in": [
+    16.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00033.jpg",
+    "t00033.jpg",
+    "t00034.jpg"
+   ]
+  },
+  {
+   "n": 5,
+   "start": 16.76,
+   "end": 21.46,
+   "text": "ब्रह्माजी, देवता, संकादी रिशी सब वहां थे।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 116.01,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 11.0,
+   "beats_in": [
+    19.0,
+    20.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00035.jpg",
+    "t00039.jpg",
+    "t00042.jpg"
+   ]
+  },
+  {
+   "n": 6,
+   "start": 21.46,
+   "end": 26.46,
+   "text": "शिव, सती और अपने गणों के साथ पहुँचे और सबने उन्हें प्रणाम किया।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "rushed",
+   "f0": 113.51,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.0,
+   "beats_in": [
+    21.5,
+    24.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00045.jpg",
+    "t00048.jpg",
+    "t00052.jpg"
+   ]
+  },
+  {
+   "n": 7,
+   "start": 27.18,
+   "end": 31.46,
+   "text": "फिर आये दक्ष, पूरे ब्रह्मांड के अधिपदी।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "slow",
+   "f0": 124.83,
+   "pause_before": 0.72,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.4,
+   "beats_in": [
+    29.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00056.jpg",
+    "t00059.jpg",
+    "t00062.jpg"
+   ]
+  },
+  {
+   "n": 8,
+   "start": 31.46,
+   "end": 34.46,
+   "text": "तेज से चमकते हुए और थोड़े अभिमान में।",
+   "energy": "intense",
+   "melody": "dramatic",
+   "pace": "rushed",
+   "f0": 116.98,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.8,
+   "beats_in": [
+    31.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00064.jpg",
+    "t00066.jpg",
+    "t00069.jpg"
+   ]
+  },
+  {
+   "n": 9,
+   "start": 35.26,
+   "end": 38.46,
+   "text": "सब उठ खड़े हुए, सबने सिर जोकाया।",
+   "energy": "soft",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 106.2,
+   "pause_before": 0.8,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.3,
+   "beats_in": [
+    35.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00072.jpg",
+    "t00074.jpg",
+    "t00077.jpg"
+   ]
+  },
+  {
+   "n": 10,
+   "start": 38.46,
+   "end": 41.46,
+   "text": "बस शिव, अपने आसन पर बैठे रहे।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 87.51,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.9,
+   "beats_in": [
+    38.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00078.jpg",
+    "t00080.jpg",
+    "t00083.jpg"
+   ]
+  },
+  {
+   "n": 11,
+   "start": 41.46,
+   "end": 43.46,
+   "text": "दक्ष भड़क उठे।",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 93.4,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 14.1,
+   "beats_in": [
+    42.0,
+    43.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00084.jpg",
+    "t00085.jpg",
+    "t00087.jpg"
+   ]
+  },
+  {
+   "n": 12,
+   "start": 43.46,
+   "end": 48.46,
+   "text": "भूत प्रेतों से घिरा, शमशान में घूमने वाला ये प्रणाम तक नहीं करता।",
+   "energy": "intense",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 225.12,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.9,
+   "beats_in": [
+    46.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00089.jpg",
+    "t00092.jpg",
+    "t00096.jpg"
+   ]
+  },
+  {
+   "n": 13,
+   "start": 48.46,
+   "end": 50.46,
+   "text": "मैं शाप देता हूँ।",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 138.55,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.1,
+   "beats_in": [
+    49.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00098.jpg",
+    "t00099.jpg",
+    "t00101.jpg"
+   ]
+  },
+  {
+   "n": 14,
+   "start": 50.46,
+   "end": 55.46,
+   "text": "आज से किसी यग्य में देवताओं के साथ इसे भाग नहीं मिलेगा।",
+   "energy": "intense",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 232.15,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.5,
+   "beats_in": [
+    51.5,
+    54.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00103.jpg",
+    "t00106.jpg",
+    "t00110.jpg"
+   ]
+  },
+  {
+   "n": 15,
+   "start": 55.46,
+   "end": 59.46,
+   "text": "भ्रिगू और कई रिशी दक्ष के साथ हसने लगे।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 120.81,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.7,
+   "beats_in": [
+    56.0,
+    57.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00113.jpg",
+    "t00115.jpg",
+    "t00118.jpg"
+   ]
+  },
+  {
+   "n": 16,
+   "start": 59.46,
+   "end": 61.46,
+   "text": "पर नंदी से रहा नहीं गया।",
+   "energy": "intense",
+   "melody": "dramatic",
+   "pace": "rushed",
+   "f0": 216.45,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.5,
+   "beats_in": [
+    60.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00120.jpg",
+    "t00121.jpg",
+    "t00123.jpg"
+   ]
+  },
+  {
+   "n": 17,
+   "start": 61.46,
+   "end": 63.46,
+   "text": "आखें लाल।",
+   "energy": "intense",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 226.49,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 12.9,
+   "beats_in": [
+    62.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00124.jpg",
+    "t00125.jpg",
+    "t00127.jpg"
+   ]
+  },
+  {
+   "n": 18,
+   "start": 63.46,
+   "end": 70.46,
+   "text": "दक्ष, जिस मुख से तुने महादेव का अपमान किया, वो मुख जल्द ही बक्रे का होगा।",
+   "energy": "intense",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 237.66,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.5,
+   "beats_in": [
+    64.0,
+    66.0,
+    68.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00130.jpg",
+    "t00134.jpg",
+    "t00140.jpg"
+   ]
+  },
+  {
+   "n": 19,
+   "start": 70.46,
+   "end": 72.46,
+   "text": "तभी शिव हस पड़े।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 128.89,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 11.8,
+   "beats_in": [
+    71.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00142.jpg",
+    "t00143.jpg",
+    "t00145.jpg"
+   ]
+  },
+  {
+   "n": 20,
+   "start": 72.46,
+   "end": 78.46,
+   "text": "शान्त हो जाओ नंदी, मुझे किसी का शाप छू भी नहीं सकता।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 105.55,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.1,
+   "beats_in": [
+    73.5,
+    76.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00147.jpg",
+    "t00151.jpg",
+    "t00156.jpg"
+   ]
+  },
+  {
+   "n": 21,
+   "start": 78.46,
+   "end": 82.46,
+   "text": "और वो सती के साथ मुस्कुराते हुए लोट गए।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 103.08,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.5,
+   "beats_in": [
+    78.5,
+    80.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00159.jpg",
+    "t00161.jpg",
+    "t00164.jpg"
+   ]
+  },
+  {
+   "n": 22,
+   "start": 82.46,
+   "end": 86.46,
+   "text": "पर दक्ष, अपमान की आग में जलते हुए लोटे।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 92.63,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.6,
+   "beats_in": [
+    82.5,
+    84.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00167.jpg",
+    "t00169.jpg",
+    "t00172.jpg"
+   ]
+  },
+  {
+   "n": 23,
+   "start": 86.46,
+   "end": 93.46,
+   "text": "फिर उन्होंने कंखल में एक ऐसा महायग्यरचा जैसा पहले कभी नहीं हुआ था।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 104.63,
+   "pause_before": 0,
+   "cuts_in": [
+    91.1
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 13.5,
+   "beats_in": [
+    86.5,
+    91.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00176.jpg",
+    "t00180.jpg",
+    "t00186.jpg"
+   ]
+  },
+  {
+   "n": 24,
+   "start": 93.46,
+   "end": 100.96,
+   "text": "विश्नु उसके अध्यक्ष, ब्रह्माजी विधी करवाने वाले, 86,000 रित्विज,",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 110.96,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.2,
+   "beats_in": [
+    93.5,
+    96.5,
+    99.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00190.jpg",
+    "t00195.jpg",
+    "t00201.jpg"
+   ]
+  },
+  {
+   "n": 25,
+   "start": 100.96,
+   "end": 103.46,
+   "text": "पूरा ब्रह्मांड आमंत्रित।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "slow",
+   "f0": 93.46,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 16.5,
+   "beats_in": [
+    101.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00203.jpg",
+    "t00205.jpg",
+    "t00207.jpg"
+   ]
+  },
+  {
+   "n": 26,
+   "start": 103.46,
+   "end": 109.46,
+   "text": "बस दो लोगों को छोड़कर, शिव और उनकी पतनी सती।",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 83.87,
+   "pause_before": 0,
+   "cuts_in": [
+    106.4,
+    107.9
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 13.6,
+   "beats_in": [
+    104.0,
+    106.5,
+    108.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00209.jpg",
+    "t00213.jpg",
+    "t00218.jpg"
+   ]
+  },
+  {
+   "n": 27,
+   "start": 109.46,
+   "end": 113.46,
+   "text": "आगे की कहानी एपिसोड 5 में।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 74.0,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.9,
+   "beats_in": [
+    109.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00221.jpg",
+    "t00223.jpg",
+    "t00226.jpg"
+   ]
+  },
+  {
+   "n": 28,
+   "start": 113.46,
+   "end": 116.46,
+   "text": "पूरी सीरीज के लिए माया इफेक्ट्स को फॉलो करें।",
+   "energy": "intense",
+   "melody": "dramatic",
+   "pace": "rushed",
+   "f0": 120.9,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 1.3,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00228.jpg",
+    "t00230.jpg",
+    "t00233.jpg"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,515 @@
+{
+ "meta": {
+  "id": "aw78sDnPXgk",
+  "kind": "shorts",
+  "title": "Only his own mother could kill him. She didn't know she was his mother.",
+  "views": 270757,
+  "upload_date": "20261108",
+  "duration": 91.0,
+  "chapters": [],
+  "cuts_total": 3,
+  "cuts_per_min": 2.0,
+  "beats_total": 26,
+  "beats_per_min": 17.1,
+  "beats": [
+   2.5,
+   6.0,
+   11.5,
+   14.5,
+   18.5,
+   23.0,
+   28.5,
+   29.5,
+   31.5,
+   34.0,
+   36.5,
+   38.5,
+   39.5,
+   44.0,
+   48.0,
+   54.5,
+   56.0,
+   59.5,
+   61.0,
+   72.0,
+   75.0,
+   76.5,
+   78.0,
+   81.0,
+   85.0,
+   89.0
+  ],
+  "summary": {
+   "file": "/Users/nikhilkumar/Movies/AlphaMind - Shorts/research/maya-effects/shorts/aw78sDnPXgk.mp4",
+   "sentences": 18,
+   "speech_seconds": 88.6,
+   "voice_f0_median_hz": 114.7,
+   "voice_guess": "low/male-range",
+   "pitch_range_st_median": 9.36,
+   "pitch_range_st_whole_file_p10_p90": 10.82,
+   "words_per_min": 138.2,
+   "pause_median_s": 0.0,
+   "pause_long_count_over_1s": 0,
+   "loudness_spread_db_p10_p90": 2.6,
+   "share": {
+    "energy": {
+     "soft": 0.17,
+     "normal": 0.78,
+     "intense": 0.06
+    },
+    "melody": {
+     "flat": 0.33,
+     "normal": 0.44,
+     "dramatic": 0.22
+    },
+    "pace": {
+     "slow": 0.11,
+     "calm": 0.83,
+     "rushed": 0.06
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 5.18,
+   "text": "दिवाली से एक दिन पहले, एक मा ने अपने ही बेटे पर तीर चलाया.",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 109.79,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.2,
+   "beats_in": [
+    2.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00002.jpg",
+    "t00006.jpg",
+    "t00010.jpg"
+   ]
+  },
+  {
+   "n": 2,
+   "start": 6.02,
+   "end": 11.04,
+   "text": "नर्क धर्ती मा भूदेवी का बेटा था, और पिता थे वराह.",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 97.05,
+   "pause_before": 0.84,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.9,
+   "beats_in": [],
+   "beat_at_start": true,
+   "frames3": [
+    "t00014.jpg",
+    "t00018.jpg",
+    "t00021.jpg"
+   ]
+  },
+  {
+   "n": 3,
+   "start": 11.54,
+   "end": 16.28,
+   "text": "कहते हैं, भूदेवी ने वर मांगा, मेरे बेटे को कोई न मार सके.",
+   "energy": "intense",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 133.43,
+   "pause_before": 0.5,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.3,
+   "beats_in": [
+    14.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00025.jpg",
+    "t00028.jpg",
+    "t00032.jpg"
+   ]
+  },
+  {
+   "n": 4,
+   "start": 16.84,
+   "end": 21.26,
+   "text": "विश्णु मुस्कुराये, उसकी मा के सिवा कोई नहीं।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 104.69,
+   "pause_before": 0.56,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.8,
+   "beats_in": [
+    18.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00036.jpg",
+    "t00039.jpg",
+    "t00042.jpg"
+   ]
+  },
+  {
+   "n": 5,
+   "start": 21.26,
+   "end": 25.44,
+   "text": "वर ने उसे निडर बनाया और निडरता ने कुरूर।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 102.47,
+   "pause_before": 0,
+   "cuts_in": [
+    23.1
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 19.5,
+   "beats_in": [
+    23.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00044.jpg",
+    "t00047.jpg",
+    "t00050.jpg"
+   ]
+  },
+  {
+   "n": 6,
+   "start": 25.44,
+   "end": 31.74,
+   "text": "उसने देव माता अदिती के कुंडल छीने और सोलह हजार राजकुमारियां कैद की।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 136.25,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.5,
+   "beats_in": [
+    28.5,
+    29.5,
+    31.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00053.jpg",
+    "t00058.jpg",
+    "t00062.jpg"
+   ]
+  },
+  {
+   "n": 7,
+   "start": 31.74,
+   "end": 39.0,
+   "text": "तब श्री कृष्ण गरुड पर चड़े और उनके साथ सत्य तब श्री कृष्ण गरुड पर चड़े और उनके साथ सत्यभामा, किले की दीवारें ढह गई।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 158.7,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.9,
+   "beats_in": [
+    34.0,
+    36.5,
+    38.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00066.jpg",
+    "t00071.jpg",
+    "t00077.jpg"
+   ]
+  },
+  {
+   "n": 8,
+   "start": 39.0,
+   "end": 46.38,
+   "text": "लोग कथाएं कहती हैं नर्क का तीर कृष्ण को लगा और वे गिर बड़े, या शायद यह",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 106.81,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.8,
+   "beats_in": [
+    39.5,
+    44.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00081.jpg",
+    "t00086.jpg",
+    "t00091.jpg"
+   ]
+  },
+  {
+   "n": 9,
+   "start": 46.38,
+   "end": 47.68,
+   "text": "उनकी लीला थी।",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 379.01,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.6,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00094.jpg",
+    "t00095.jpg",
+    "t00096.jpg"
+   ]
+  },
+  {
+   "n": 10,
+   "start": 47.68,
+   "end": 49.35,
+   "text": "सत्यभामा ने धनुश उठाया।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 133.81,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 12.3,
+   "beats_in": [
+    48.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00096.jpg",
+    "t00098.jpg",
+    "t00099.jpg"
+   ]
+  },
+  {
+   "n": 11,
+   "start": 49.35,
+   "end": 53.94,
+   "text": "वे नहीं जानती थी कि वे भूदेवी का ही अवतार हैं।",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 101.01,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.1,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00101.jpg",
+    "t00104.jpg",
+    "t00107.jpg"
+   ]
+  },
+  {
+   "n": 12,
+   "start": 53.94,
+   "end": 58.94,
+   "text": "तीर छूटा और सीधा अपने ही बेटे के हृदय में लगा।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 173.36,
+   "pause_before": 0,
+   "cuts_in": [
+    54.47
+   ],
+   "cuts_after": [],
+   "cut_near_start": true,
+   "motion": 9.4,
+   "beats_in": [
+    54.5,
+    56.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00110.jpg",
+    "t00113.jpg",
+    "t00117.jpg"
+   ]
+  },
+  {
+   "n": 13,
+   "start": 58.94,
+   "end": 62.94,
+   "text": "गिरते हुए नर्क ने उनमें अपनी मा को पहचान लिया।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 104.97,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.9,
+   "beats_in": [
+    59.5,
+    61.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00120.jpg",
+    "t00122.jpg",
+    "t00125.jpg"
+   ]
+  },
+  {
+   "n": 14,
+   "start": 62.94,
+   "end": 69.24,
+   "text": "उसने मा से आखरी वर मागा, मेरी मौत पर शोक नहीं, दिये जले।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 104.01,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.9,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00128.jpg",
+    "t00133.jpg",
+    "t00137.jpg"
+   ]
+  },
+  {
+   "n": 15,
+   "start": 69.24,
+   "end": 75.24,
+   "text": "राजकुमारियां आजाद हुई और कृष्ण ने उन्हें अपना नाम दिया।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 101.36,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.8,
+   "beats_in": [
+    72.0,
+    75.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00141.jpg",
+    "t00145.jpg",
+    "t00150.jpg"
+   ]
+  },
+  {
+   "n": 16,
+   "start": 75.24,
+   "end": 80.24,
+   "text": "इसलिए आज भी नर्क चतुरदशी पर छोटी दिवाली के दिये जलते हैं।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 106.18,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.4,
+   "beats_in": [
+    76.5,
+    78.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00152.jpg",
+    "t00156.jpg",
+    "t00160.jpg"
+   ]
+  },
+  {
+   "n": 17,
+   "start": 80.24,
+   "end": 85.54,
+   "text": "बेटे की आखरी इच्छा और मा के आशुओं के नाम।",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 110.52,
+   "pause_before": 0,
+   "cuts_in": [
+    85.2
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 14.9,
+   "beats_in": [
+    81.0,
+    85.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00163.jpg",
+    "t00166.jpg",
+    "t00170.jpg"
+   ]
+  },
+  {
+   "n": 18,
+   "start": 85.54,
+   "end": 90.54,
+   "text": "ऐसी ही और रोचक कहानियों के लिए माया इफेक्ट्स को फॉलो करें।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 136.3,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": true,
+   "motion": 8.7,
+   "beats_in": [
+    89.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00173.jpg",
+    "t00177.jpg",
+    "t00180.jpg"
+   ]
+  }
+ ]
+}

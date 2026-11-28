@@ -1,0 +1,2535 @@
+{
+ "meta": {
+  "id": "i60jgkHo4D0",
+  "kind": "long",
+  "title": "What Ravana Told Lakshmana Before He Died | रावण की पूरी कहानी",
+  "views": 704519,
+  "upload_date": "20261103",
+  "duration": 703.0,
+  "chapters": [
+   [
+    0,
+    "मंदोदरी का सवाल | Mandodari's Question"
+   ],
+   [
+    33,
+    "दारुण घड़ी में जन्म | Born at a Cruel Hour"
+   ],
+   [
+    110,
+    "दस हज़ार साल की तपस्या | Ten Thousand Years of Penance"
+   ],
+   [
+    133,
+    "ब्रह्मा का वरदान | Brahma's Boon"
+   ],
+   [
+    185,
+    "लंका और पुष्पक | Lanka and the Pushpaka"
+   ],
+   [
+    207,
+    "नंदी का श्राप और कैलाश | Nandi's Curse and Kailash"
+   ],
+   [
+    271,
+    "शिव ने दिया नाम रावण | Shiva Names Him Ravana"
+   ],
+   [
+    307,
+    "चार श्राप | Four Curses"
+   ],
+   [
+    392,
+    "सीता हरण | Sita Taken"
+   ],
+   [
+    442,
+    "हनुमान ने लंका जलाई | Hanuman Burns Lanka"
+   ],
+   [
+    462,
+    "विभीषण और कुंभकर्ण | Vibhishana and Kumbhakarna"
+   ],
+   [
+    516,
+    "राम से आमना-सामना | Face to Face with Rama"
+   ],
+   [
+    550,
+    "रावण की अंतिम सीख | Ravana's Last Lessons"
+   ],
+   [
+    630,
+    "बैर मृत्यु के साथ ख़त्म | Enmity Ends with Death"
+   ]
+  ],
+  "cuts_total": 7,
+  "cuts_per_min": 0.6,
+  "beats_total": 136,
+  "beats_per_min": 11.6,
+  "beats": [
+   14.5,
+   18.5,
+   37.5,
+   39.5,
+   41.0,
+   45.5,
+   52.0,
+   57.0,
+   60.0,
+   63.0,
+   68.0,
+   77.0,
+   79.5,
+   83.0,
+   86.0,
+   97.0,
+   101.0,
+   105.0,
+   108.5,
+   119.0,
+   121.5,
+   125.0,
+   127.5,
+   129.5,
+   130.5,
+   133.5,
+   140.0,
+   158.5,
+   164.5,
+   166.5,
+   167.5,
+   169.0,
+   174.0,
+   178.5,
+   182.5,
+   184.0,
+   189.5,
+   196.5,
+   199.5,
+   202.0,
+   204.5,
+   212.0,
+   215.5,
+   219.0,
+   225.0,
+   227.0,
+   234.5,
+   240.0,
+   241.5,
+   243.5,
+   246.0,
+   247.0,
+   251.5,
+   253.0,
+   255.0,
+   257.0,
+   259.0,
+   273.5,
+   276.0,
+   287.5,
+   294.5,
+   297.0,
+   299.5,
+   303.5,
+   306.5,
+   310.0,
+   317.5,
+   322.0,
+   323.5,
+   326.5,
+   330.5,
+   338.0,
+   349.5,
+   351.5,
+   353.0,
+   357.5,
+   360.0,
+   363.5,
+   375.0,
+   376.5,
+   381.5,
+   387.5,
+   392.0,
+   406.0,
+   415.5,
+   419.5,
+   422.5,
+   429.0,
+   442.0,
+   446.5,
+   452.5,
+   456.5,
+   461.5,
+   468.0,
+   472.5,
+   479.5,
+   481.5,
+   482.5,
+   484.5,
+   488.0,
+   490.0,
+   493.0,
+   496.0,
+   497.0,
+   503.0,
+   506.0,
+   509.5,
+   516.0,
+   520.5,
+   535.0,
+   536.0,
+   542.0,
+   544.5,
+   555.0,
+   558.0,
+   562.5,
+   571.0,
+   579.0,
+   583.5,
+   595.0,
+   606.5,
+   611.0,
+   620.0,
+   622.0,
+   625.5,
+   630.0,
+   638.5,
+   641.5,
+   649.0,
+   661.0,
+   673.0,
+   681.5,
+   687.0,
+   690.0,
+   694.5,
+   702.5
+  ],
+  "summary": {
+   "file": "/Users/nikhilkumar/Movies/AlphaMind - Shorts/research/maya-effects/long/i60jgkHo4D0.mp4",
+   "sentences": 94,
+   "speech_seconds": 691.6,
+   "voice_f0_median_hz": 111.7,
+   "voice_guess": "low/male-range",
+   "pitch_range_st_median": 10.16,
+   "pitch_range_st_whole_file_p10_p90": 14.24,
+   "words_per_min": 127.9,
+   "pause_median_s": 0.0,
+   "pause_long_count_over_1s": 1,
+   "loudness_spread_db_p10_p90": 2.3,
+   "share": {
+    "energy": {
+     "soft": 0.09,
+     "normal": 0.9,
+     "intense": 0.01
+    },
+    "melody": {
+     "flat": 0.23,
+     "normal": 0.45,
+     "dramatic": 0.32
+    },
+    "pace": {
+     "slow": 0.14,
+     "calm": 0.82,
+     "rushed": 0.04
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 7.54,
+   "text": "स्मरत भिरिवत अद्वैर मिंद्र येई रेवा निर्जित हा लंका का रणक्षेत्र",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 164.92,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.7,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00003.jpg",
+    "t00008.jpg",
+    "t00014.jpg"
+   ]
+  },
+  {
+   "n": 2,
+   "start": 7.54,
+   "end": 14.92,
+   "text": "युद्ध थम चुका है मंदोदरी अपने पती के चरणों में बैठी रो रही है पीछे चुपचाप खड़े",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 100.36,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.2,
+   "beats_in": [
+    14.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00018.jpg",
+    "t00023.jpg",
+    "t00029.jpg"
+   ]
+  },
+  {
+   "n": 3,
+   "start": 14.92,
+   "end": 22.18,
+   "text": "हैं श्री राम और लक्षमण और मंदोदरी के मन में बस एक सवाल है जिसे कभी शिव",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 100.57,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.3,
+   "beats_in": [
+    18.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00033.jpg",
+    "t00038.jpg",
+    "t00043.jpg"
+   ]
+  },
+  {
+   "n": 4,
+   "start": 22.18,
+   "end": 29.51,
+   "text": "का सबसे बड़ा भग्द कहा गया उसे उसके अपने ही एहंकार ने कैसे निगल लिया इसका जवाब रावण",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 112.61,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.2,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00047.jpg",
+    "t00052.jpg",
+    "t00058.jpg"
+   ]
+  },
+  {
+   "n": 5,
+   "start": 29.51,
+   "end": 36.8,
+   "text": "के जन्म से भी पहले शुरू होता है बहुत पहले लंका राक्षसों की थी",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 94.11,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.5,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00062.jpg",
+    "t00067.jpg",
+    "t00072.jpg"
+   ]
+  },
+  {
+   "n": 6,
+   "start": 36.8,
+   "end": 43.91,
+   "text": "फिर विश्णू के सुदर्शन ने उन्हें पाताल में खदेड दिया सूनी लंका में आकर बसा कुबेर, रिशी",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 98.84,
+   "pause_before": 0,
+   "cuts_in": [
+    39.4
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.4,
+   "beats_in": [
+    37.5,
+    39.5,
+    41.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00076.jpg",
+    "t00081.jpg",
+    "t00087.jpg"
+   ]
+  },
+  {
+   "n": 7,
+   "start": 43.91,
+   "end": 51.19,
+   "text": "विश्रवा का बेटा राक्षसों के सरदार सुमाली ने पुश्पक पर उड़ता कुबेर देखा और एक सपना पाल",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 109.8,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.5,
+   "beats_in": [
+    45.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00091.jpg",
+    "t00096.jpg",
+    "t00101.jpg"
+   ]
+  },
+  {
+   "n": 8,
+   "start": 51.19,
+   "end": 58.43,
+   "text": "लिया विश्रवा से ऐसा ही एक विश्रवा से ऐसा ही एक नाती जो लंका वापस दिला सके उसने अपनी बेटी कैकसी को",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "rushed",
+   "f0": 106.24,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.2,
+   "beats_in": [
+    52.0,
+    57.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00105.jpg",
+    "t00110.jpg",
+    "t00116.jpg"
+   ]
+  },
+  {
+   "n": 9,
+   "start": 58.43,
+   "end": 65.83,
+   "text": "रिशी के पास भेजा वो पहुँची सांज के समय रिशी बोले, दारुन घड़ी में आई हो तो",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 102.05,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.2,
+   "beats_in": [
+    60.0,
+    63.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00120.jpg",
+    "t00125.jpg",
+    "t00130.jpg"
+   ]
+  },
+  {
+   "n": 10,
+   "start": 65.83,
+   "end": 71.94,
+   "text": "पुत्र भी दारुन होंगे कैकसी उनके चरुनों में गिर पड़ी आपसे ऐसे पुत्र?",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 98.6,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.9,
+   "beats_in": [
+    68.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00134.jpg",
+    "t00138.jpg",
+    "t00143.jpg"
+   ]
+  },
+  {
+   "n": 11,
+   "start": 72.34,
+   "end": 79.51,
+   "text": "रिशी पसीजे, बस सबसे छोटा धर्म पर चलेगा फिर जन्म हुआ पहले पुत्र का दस",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 93.32,
+   "pause_before": 0.4,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.2,
+   "beats_in": [
+    77.0,
+    79.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00147.jpg",
+    "t00152.jpg",
+    "t00158.jpg"
+   ]
+  },
+  {
+   "n": 12,
+   "start": 79.51,
+   "end": 86.68,
+   "text": "सिर और आसमान से खून बरसा नाम रखा गया दशग्रीव उसके बाद आया",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 103.64,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.9,
+   "beats_in": [
+    83.0,
+    86.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00162.jpg",
+    "t00167.jpg",
+    "t00172.jpg"
+   ]
+  },
+  {
+   "n": 13,
+   "start": 86.68,
+   "end": 94.01,
+   "text": "कुम्भ करन, जन्म से ही पहाड जैसा फिर एक बेटी शूर्प नखा और सबसे आखिर",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 100.33,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.9,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00176.jpg",
+    "t00181.jpg",
+    "t00187.jpg"
+   ]
+  },
+  {
+   "n": 14,
+   "start": 94.01,
+   "end": 101.2,
+   "text": "में शांत, कोमल, विभीशन एक दिन कुबेर पुश्पक में पिता से मिलने आया मा ने",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 93.88,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.1,
+   "beats_in": [
+    97.0,
+    101.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00191.jpg",
+    "t00196.jpg",
+    "t00201.jpg"
+   ]
+  },
+  {
+   "n": 15,
+   "start": 101.2,
+   "end": 108.56,
+   "text": "दशग्रीव से कहा देख, तू भी उसके जैसा बन दशग्रीव ने कसम खाई उसके जैसा नहीं, उससे",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 115.13,
+   "pause_before": 0,
+   "cuts_in": [
+    108.53
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.9,
+   "beats_in": [
+    105.0,
+    108.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00205.jpg",
+    "t00210.jpg",
+    "t00216.jpg"
+   ]
+  },
+  {
+   "n": 16,
+   "start": 108.56,
+   "end": 109.54,
+   "text": "भी बड़ा",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 116.11,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": true,
+   "motion": 18.3,
+   "beats_in": [],
+   "beat_at_start": true,
+   "frames3": [
+    "t00218.jpg",
+    "t00219.jpg",
+    "t00219.jpg"
+   ]
+  },
+  {
+   "n": 17,
+   "start": 119.66,
+   "end": 126.86,
+   "text": "साल बिना अन, हर हजार साल उसने अपना एक सिर काटा और अगनी को चढ़ा दिया",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 120.36,
+   "pause_before": 10.12,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.5,
+   "beats_in": [
+    121.5,
+    125.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00242.jpg",
+    "t00247.jpg",
+    "t00252.jpg"
+   ]
+  },
+  {
+   "n": 18,
+   "start": 126.86,
+   "end": 134.27,
+   "text": "नौ सिर, नौ हजार साल और जैसे ही तलवार दस्वें सिर पर पहुँची ब्रह्मा प्रकट",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 97.94,
+   "pause_before": 0,
+   "cuts_in": [
+    133.6
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 13.3,
+   "beats_in": [
+    127.5,
+    129.5,
+    130.5,
+    133.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00256.jpg",
+    "t00262.jpg",
+    "t00267.jpg"
+   ]
+  },
+  {
+   "n": 19,
+   "start": 134.27,
+   "end": 141.93,
+   "text": "हुए ब्रह्मा ने सारे सिर लोटा दिये और कहा वर मांगो दशग्रीव ने मांगा देवता,",
+   "energy": "intense",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 117.09,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.0,
+   "beats_in": [
+    140.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00271.jpg",
+    "t00277.jpg",
+    "t00283.jpg"
+   ]
+  },
+  {
+   "n": 20,
+   "start": 141.93,
+   "end": 150.56,
+   "text": "दानव, यक्ष, नाग कोई मुझे मार न सके इंसानों का",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 153.14,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.4,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00287.jpg",
+    "t00293.jpg",
+    "t00300.jpg"
+   ]
+  },
+  {
+   "n": 21,
+   "start": 150.56,
+   "end": 158.99,
+   "text": "उसने नाम तक नहीं",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 167.92,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 1.8,
+   "beats_in": [
+    158.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00304.jpg",
+    "t00310.jpg",
+    "t00316.jpg"
+   ]
+  },
+  {
+   "n": 22,
+   "start": 158.99,
+   "end": 166.18,
+   "text": "लिया उसकी नजर में वो तिनके थे ब्रह्मा बोले तथास्तु",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 112.13,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.0,
+   "beats_in": [
+    164.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00321.jpg",
+    "t00326.jpg",
+    "t00331.jpg"
+   ]
+  },
+  {
+   "n": 23,
+   "start": 166.18,
+   "end": 173.24,
+   "text": "फिर बारी आई भाईयों की विभीशन ने मांगा संकट में भी मेरा मन धर्म से न डिगे",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 113.52,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.8,
+   "beats_in": [
+    166.5,
+    167.5,
+    169.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00335.jpg",
+    "t00340.jpg",
+    "t00345.jpg"
+   ]
+  },
+  {
+   "n": 24,
+   "start": 173.24,
+   "end": 180.47,
+   "text": "और कुम्भकर्ण देवता डर गए कहीं ये पूरी दुनिया न खा जाए तो सरस्वती उसकी वाणी में उतर",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 110.47,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.5,
+   "beats_in": [
+    174.0,
+    178.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00349.jpg",
+    "t00354.jpg",
+    "t00360.jpg"
+   ]
+  },
+  {
+   "n": 25,
+   "start": 180.47,
+   "end": 187.85,
+   "text": "गई और उसने मांग ली बरसों की नींद वर्दान मिलते ही नाना सुमाली पाताल",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 105.91,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.5,
+   "beats_in": [
+    182.5,
+    184.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00364.jpg",
+    "t00369.jpg",
+    "t00374.jpg"
+   ]
+  },
+  {
+   "n": 26,
+   "start": 187.85,
+   "end": 194.92,
+   "text": "से निकलाया लंका हमारी थी उसे वापस ले कुबेर ने भाई से युद्ध नहीं किया",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 132.2,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.1,
+   "beats_in": [
+    189.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00378.jpg",
+    "t00383.jpg",
+    "t00389.jpg"
+   ]
+  },
+  {
+   "n": 27,
+   "start": 194.92,
+   "end": 202.22,
+   "text": "पिता के कहने पर वो लंका छोड़ कर कैलाश चला गया पर दशग्रीव का मन नहीं भरा वो कैलाश",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 119.8,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.1,
+   "beats_in": [
+    196.5,
+    199.5,
+    202.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00393.jpg",
+    "t00398.jpg",
+    "t00403.jpg"
+   ]
+  },
+  {
+   "n": 28,
+   "start": 202.22,
+   "end": 209.24,
+   "text": "तक जा पहुँचा भाई को गदा से गिराया और पुश्पक छीन लिया लोटते समय कैलाश के",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 149.04,
+   "pause_before": 0,
+   "cuts_in": [
+    204.57
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.9,
+   "beats_in": [
+    204.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00407.jpg",
+    "t00412.jpg",
+    "t00417.jpg"
+   ]
+  },
+  {
+   "n": 29,
+   "start": 209.24,
+   "end": 216.4,
+   "text": "उपर पुश्पक अचानक रुख गया सामने खड़े थे नंदी शिव के द्वारपाल आगे मत जाओ",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 121.14,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.4,
+   "beats_in": [
+    212.0,
+    215.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00421.jpg",
+    "t00426.jpg",
+    "t00432.jpg"
+   ]
+  },
+  {
+   "n": 30,
+   "start": 216.4,
+   "end": 223.76,
+   "text": "महादेव यहां विराजमान है दश्ग्रीव हसा पशू के मुखवाला द्वारपाल ये रोकेगा",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "slow",
+   "f0": 121.35,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.6,
+   "beats_in": [
+    219.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00436.jpg",
+    "t00441.jpg",
+    "t00446.jpg"
+   ]
+  },
+  {
+   "n": 31,
+   "start": 223.76,
+   "end": 231.09,
+   "text": "मुझे नंदी की आँखें जल उठी जिस मुखपर तु हसा है ऐसे ही मुखवाले तेरी लंका",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 137.95,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.1,
+   "beats_in": [
+    225.0,
+    227.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00450.jpg",
+    "t00455.jpg",
+    "t00461.jpg"
+   ]
+  },
+  {
+   "n": 32,
+   "start": 231.09,
+   "end": 238.36,
+   "text": "जलाएंगे और तेरे कुल का अंत करेंगे दश्ग्रीव ने सुना ही नहीं बोला तो ये पहाड",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 151.05,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.8,
+   "beats_in": [
+    234.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00465.jpg",
+    "t00470.jpg",
+    "t00475.jpg"
+   ]
+  },
+  {
+   "n": 33,
+   "start": 238.36,
+   "end": 245.92,
+   "text": "ही उखाड दूंगा बीस भुजाएं पूरा कैलाश हिल उठा माता पारवती कांप गई शिव",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 172.92,
+   "pause_before": 0,
+   "cuts_in": [
+    241.5
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.2,
+   "beats_in": [
+    240.0,
+    241.5,
+    243.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00479.jpg",
+    "t00485.jpg",
+    "t00491.jpg"
+   ]
+  },
+  {
+   "n": 34,
+   "start": 245.92,
+   "end": 253.14,
+   "text": "मुस्कुराए और बस अपने पैर का अंगूठा जरा सा दबा दिया पहाड के नीचे बीसों",
+   "energy": "soft",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 107.95,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.0,
+   "beats_in": [
+    246.0,
+    247.0,
+    251.5,
+    253.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00495.jpg",
+    "t00500.jpg",
+    "t00505.jpg"
+   ]
+  },
+  {
+   "n": 35,
+   "start": 253.14,
+   "end": 260.57,
+   "text": "भुजाएं दब गई और दश्ग्रीव की चीख से तीनों लोग कांप उठे फिर उसी दर्द",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 117.4,
+   "pause_before": 0,
+   "cuts_in": [
+    257.0
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 11.4,
+   "beats_in": [
+    255.0,
+    257.0,
+    259.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00509.jpg",
+    "t00514.jpg",
+    "t00520.jpg"
+   ]
+  },
+  {
+   "n": 36,
+   "start": 260.57,
+   "end": 268.0,
+   "text": "में वो शिव की स्तुती गाने लगा कहते हैं हजार बरस तक और परंपरा कहती है यहीं",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 99.52,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.4,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00524.jpg",
+    "t00529.jpg",
+    "t00535.jpg"
+   ]
+  },
+  {
+   "n": 37,
+   "start": 268.0,
+   "end": 277.11,
+   "text": "से जन्मा शिव तांडव स्तोत्र महादेव प्रसन्न हुए उन्होंने अंगूठा उठा लिया तेरी",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "slow",
+   "f0": 101.79,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.9,
+   "beats_in": [
+    273.5,
+    276.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00539.jpg",
+    "t00546.jpg",
+    "t00553.jpg"
+   ]
+  },
+  {
+   "n": 38,
+   "start": 277.11,
+   "end": 285.89,
+   "text": "चीख से तीनों लोक",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 170.38,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 0.8,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00557.jpg",
+    "t00564.jpg",
+    "t00570.jpg"
+   ]
+  },
+  {
+   "n": 39,
+   "start": 285.89,
+   "end": 292.96,
+   "text": "रो उठे आज से तेरा नाम होगा",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 142.13,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.9,
+   "beats_in": [
+    287.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00574.jpg",
+    "t00579.jpg",
+    "t00585.jpg"
+   ]
+  },
+  {
+   "n": 40,
+   "start": 292.96,
+   "end": 300.07,
+   "text": "रावन जिस नाम से आज दुनिया डरती है वो शिव का दिया हुआ वर्दान था उस दिन",
+   "energy": "soft",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 90.31,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.6,
+   "beats_in": [
+    294.5,
+    297.0,
+    299.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00589.jpg",
+    "t00594.jpg",
+    "t00599.jpg"
+   ]
+  },
+  {
+   "n": 41,
+   "start": 300.07,
+   "end": 307.17,
+   "text": "शिव का सबसे बड़ा भक्त जन्मा और उसी दिन नंदी का श्राब भी अब रावन",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 88.67,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.1,
+   "beats_in": [
+    303.5,
+    306.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00603.jpg",
+    "t00608.jpg",
+    "t00613.jpg"
+   ]
+  },
+  {
+   "n": 42,
+   "start": 307.17,
+   "end": 314.43,
+   "text": "निकला दुनिया जीतने और जहां भी जाता साथ ले जाता सोने का एक शिवलिंग रेत",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 112.85,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.7,
+   "beats_in": [
+    310.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00617.jpg",
+    "t00622.jpg",
+    "t00628.jpg"
+   ]
+  },
+  {
+   "n": 43,
+   "start": 314.43,
+   "end": 321.99,
+   "text": "की वेदी बनाता और फूल चड़ाता एक हाथ में शिवलिंग दूसरे में तलवार देवता,",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 115.23,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.7,
+   "beats_in": [
+    317.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00632.jpg",
+    "t00637.jpg",
+    "t00643.jpg"
+   ]
+  },
+  {
+   "n": 44,
+   "start": 321.99,
+   "end": 329.3,
+   "text": "यक्ष, नाग एक-एक करके सब जुग गए पर जीत के इस रास्ते पर उसने तीन",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 120.99,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.6,
+   "beats_in": [
+    322.0,
+    323.5,
+    326.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00647.jpg",
+    "t00652.jpg",
+    "t00657.jpg"
+   ]
+  },
+  {
+   "n": 45,
+   "start": 329.3,
+   "end": 336.34,
+   "text": "और श्राब कमाए हिमालय में एक तपस्विनी वेदवती विष्णू को पती रूप में पाने के लिए",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 114.3,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.9,
+   "beats_in": [
+    330.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00661.jpg",
+    "t00666.jpg",
+    "t00671.jpg"
+   ]
+  },
+  {
+   "n": 46,
+   "start": 336.34,
+   "end": 343.54,
+   "text": "तप कर रही थी रावन ने उसे देखा और उसके बाल पकड़ लिए वेदवती ने अपने ही हाथ से",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "rushed",
+   "f0": 108.06,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.2,
+   "beats_in": [
+    338.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00675.jpg",
+    "t00680.jpg",
+    "t00686.jpg"
+   ]
+  },
+  {
+   "n": 47,
+   "start": 343.54,
+   "end": 350.74,
+   "text": "अपने बाल काट डाले और अगनी में उतरते हुए बोली मैं फिर जन्म लूँगी तेरे विनाश के लिए",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 130.53,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.4,
+   "beats_in": [
+    349.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00690.jpg",
+    "t00695.jpg",
+    "t00700.jpg"
+   ]
+  },
+  {
+   "n": 48,
+   "start": 350.74,
+   "end": 357.97,
+   "text": "फिर अयोध्या इकश्वाकू वंश के राजा अनरण्य लड़े और गिरे मरते हुए",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "slow",
+   "f0": 104.48,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.0,
+   "beats_in": [
+    351.5,
+    353.0,
+    357.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00704.jpg",
+    "t00709.jpg",
+    "t00715.jpg"
+   ]
+  },
+  {
+   "n": 49,
+   "start": 357.97,
+   "end": 365.54,
+   "text": "राजा बोले मेरे ही वंश में एक राजा जन्मेगा जो तेरे प्राण लेगा फिर कैलाश के पास",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 95.75,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.4,
+   "beats_in": [
+    360.0,
+    363.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00719.jpg",
+    "t00724.jpg",
+    "t00730.jpg"
+   ]
+  },
+  {
+   "n": 50,
+   "start": 365.54,
+   "end": 372.73,
+   "text": "एक रात उसने अपसरा रंभा का रास्ता रोका वो कांपती हुई बोली मैं आपके भतीजे नल कूबर की",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 126.78,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.1,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00734.jpg",
+    "t00739.jpg",
+    "t00744.jpg"
+   ]
+  },
+  {
+   "n": 51,
+   "start": 372.73,
+   "end": 380.08,
+   "text": "हूँ आपकी बहु समान रावन नहीं रुका नल कूबर ने श्राप दिया किसी इस्त्री पर",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 130.69,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.5,
+   "beats_in": [
+    375.0,
+    376.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00748.jpg",
+    "t00753.jpg",
+    "t00759.jpg"
+   ]
+  },
+  {
+   "n": 52,
+   "start": 380.08,
+   "end": 387.26,
+   "text": "फिर जबर्दस्ती की तो तेरे सिर के साथ टुकडे हो जाएंगे चार श्राप चार चेतावनिया",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 137.19,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.4,
+   "beats_in": [
+    381.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00763.jpg",
+    "t00768.jpg",
+    "t00773.jpg"
+   ]
+  },
+  {
+   "n": 53,
+   "start": 387.26,
+   "end": 394.71,
+   "text": "और रावन जीत के नशे में आगे बढ़ता गया सालों बाद उसकी बहन",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 100.99,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.2,
+   "beats_in": [
+    387.5,
+    392.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00777.jpg",
+    "t00782.jpg",
+    "t00788.jpg"
+   ]
+  },
+  {
+   "n": 54,
+   "start": 394.71,
+   "end": 402.01,
+   "text": "शूर्पनखा कटी नाक लेकर लंका लोटी उसने बताया वन में दो राजकुमार हैं राम",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 99.5,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.8,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00792.jpg",
+    "t00797.jpg",
+    "t00803.jpg"
+   ]
+  },
+  {
+   "n": 55,
+   "start": 402.01,
+   "end": 409.31,
+   "text": "और लक्षमन और राम के साथ हैं सीता उसने सीता की सुन्दरता का बखान किया और रावन",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 96.63,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.0,
+   "beats_in": [
+    406.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00807.jpg",
+    "t00812.jpg",
+    "t00817.jpg"
+   ]
+  },
+  {
+   "n": 56,
+   "start": 409.31,
+   "end": 416.46,
+   "text": "के भीतर कुछ जाग उठा सोने का एक हिरन राम उसके पीछे गए लक्षमन राम",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 102.13,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.5,
+   "beats_in": [
+    415.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00821.jpg",
+    "t00826.jpg",
+    "t00832.jpg"
+   ]
+  },
+  {
+   "n": 57,
+   "start": 416.46,
+   "end": 423.76,
+   "text": "के पीछे और साथू के वेश में आया रावन माता सीता को ले उड़ा वो नहीं जानता",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 111.75,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 15.3,
+   "beats_in": [
+    419.5,
+    422.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00836.jpg",
+    "t00841.jpg",
+    "t00846.jpg"
+   ]
+  },
+  {
+   "n": 58,
+   "start": 423.76,
+   "end": 431.08,
+   "text": "था जिसे वो ले जा रहा था वही वेदवती थी जो अगनी में उतरी थी अशोक वाटिका में",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 107.13,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.1,
+   "beats_in": [
+    429.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00850.jpg",
+    "t00855.jpg",
+    "t00861.jpg"
+   ]
+  },
+  {
+   "n": 59,
+   "start": 431.08,
+   "end": 438.44,
+   "text": "रावन ने उसे धमकाया लुभाया एक साल की मोहलत दी पर जबरदस्ती कभी नहीं कर पाया",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 110.55,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.6,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00865.jpg",
+    "t00870.jpg",
+    "t00876.jpg"
+   ]
+  },
+  {
+   "n": 60,
+   "start": 438.44,
+   "end": 446.08,
+   "text": "नलकूबर का श्राप उसे रोके खड़ा था फिर समुद्र लांग कर आया एक वानर हनुमान",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 123.3,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.7,
+   "beats_in": [
+    442.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00880.jpg",
+    "t00885.jpg",
+    "t00891.jpg"
+   ]
+  },
+  {
+   "n": 61,
+   "start": 446.08,
+   "end": 453.51,
+   "text": "राम की अंगूठी लेकर रावन की सभा में उसकी पूँच में आग लगाई गई और उसी आग",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 132.2,
+   "pause_before": 0,
+   "cuts_in": [
+    452.6
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 12.8,
+   "beats_in": [
+    446.5,
+    452.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00895.jpg",
+    "t00900.jpg",
+    "t00906.jpg"
+   ]
+  },
+  {
+   "n": 62,
+   "start": 453.51,
+   "end": 460.82,
+   "text": "से हनुमान ने लंका जला दी जिन मुखों पर रावन हसा था उन में से पहला आ चुका",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 115.79,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.9,
+   "beats_in": [
+    456.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00910.jpg",
+    "t00915.jpg",
+    "t00920.jpg"
+   ]
+  },
+  {
+   "n": 63,
+   "start": 460.82,
+   "end": 468.35,
+   "text": "था विभीशन ने भरी सभा में कहा भाया सीता को लोटा दो धर्म यही है रावन",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 122.12,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.7,
+   "beats_in": [
+    461.5,
+    468.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00924.jpg",
+    "t00930.jpg",
+    "t00935.jpg"
+   ]
+  },
+  {
+   "n": 64,
+   "start": 468.35,
+   "end": 475.54,
+   "text": "गर्जा धिकार है तुझ पर कुल के कलंक और वो भाई जिसका मन संकट में भी",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 116.31,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.7,
+   "beats_in": [
+    472.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00939.jpg",
+    "t00944.jpg",
+    "t00950.jpg"
+   ]
+  },
+  {
+   "n": 65,
+   "start": 475.54,
+   "end": 482.81,
+   "text": "धर्म से नहीं डिगा राम की शरण में चला गया समुद्र पर पुल बना और लंका के द्वार पर",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "rushed",
+   "f0": 112.9,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.5,
+   "beats_in": [
+    479.5,
+    481.5,
+    482.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00954.jpg",
+    "t00959.jpg",
+    "t00964.jpg"
+   ]
+  },
+  {
+   "n": 66,
+   "start": 482.81,
+   "end": 490.18,
+   "text": "आखडी हुई वानरों और भालूओं की सेना पशूओं के मुख हजारों, लाखों रावन",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 129.45,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.6,
+   "beats_in": [
+    484.5,
+    488.0,
+    490.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00968.jpg",
+    "t00973.jpg",
+    "t00979.jpg"
+   ]
+  },
+  {
+   "n": 67,
+   "start": 490.18,
+   "end": 497.54,
+   "text": "ने कुम्भ करण को जगाया नगाडे बजे, हाथी उस पर चले तब जाकर आँख खुली भाई की",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 132.83,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.6,
+   "beats_in": [
+    493.0,
+    496.0,
+    497.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00983.jpg",
+    "t00988.jpg",
+    "t00994.jpg"
+   ]
+  },
+  {
+   "n": 68,
+   "start": 497.54,
+   "end": 505.13,
+   "text": "बात सुनकर बोला तुमने गलत किया भाईया किसी की सलाह नहीं सुनी पर तुम मेरे भाई हो मैं",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 104.54,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.3,
+   "beats_in": [
+    503.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00998.jpg",
+    "t01003.jpg",
+    "t01009.jpg"
+   ]
+  },
+  {
+   "n": 69,
+   "start": 505.13,
+   "end": 512.47,
+   "text": "लडूंगा वो लड़ा और राम के बान से गिरा एक-एक करके भाई गया, बेटे",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 102.98,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.2,
+   "beats_in": [
+    506.0,
+    509.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01013.jpg",
+    "t01018.jpg",
+    "t01024.jpg"
+   ]
+  },
+  {
+   "n": 70,
+   "start": 512.47,
+   "end": 519.53,
+   "text": "गये आखिर में इंद्रजीत भी और फिर रावन खुद उत्रा राम के",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "slow",
+   "f0": 116.32,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.1,
+   "beats_in": [
+    516.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01028.jpg",
+    "t01033.jpg",
+    "t01038.jpg"
+   ]
+  },
+  {
+   "n": 71,
+   "start": 519.53,
+   "end": 526.56,
+   "text": "सामने राम ने उसका सिर काटा नया सिर उगाया फिर काटा, फिर उगाया",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 147.13,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.9,
+   "beats_in": [
+    520.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01042.jpg",
+    "t01047.jpg",
+    "t01052.jpg"
+   ]
+  },
+  {
+   "n": 72,
+   "start": 526.56,
+   "end": 533.81,
+   "text": "सौ बार तब राम ने उठाया ब्रह्मा का अस्त्र वही बान जो कभी रिशी अगस्त्य ने उन्हें",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 122.88,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.4,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t01056.jpg",
+    "t01061.jpg",
+    "t01066.jpg"
+   ]
+  },
+  {
+   "n": 73,
+   "start": 533.81,
+   "end": 541.12,
+   "text": "दिया था बान चला और रावन का हृदय चीरता हुआ धर्ती में समा गया एक मनुष्य का",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 147.82,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.4,
+   "beats_in": [
+    535.0,
+    536.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01070.jpg",
+    "t01075.jpg",
+    "t01081.jpg"
+   ]
+  },
+  {
+   "n": 74,
+   "start": 541.12,
+   "end": 548.78,
+   "text": "बान एक श्वाकू वंश का राजकुमार अनरण्य का श्राप पूरा हुआ रावन गिरा",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 106.66,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.7,
+   "beats_in": [
+    542.0,
+    544.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01085.jpg",
+    "t01090.jpg",
+    "t01096.jpg"
+   ]
+  },
+  {
+   "n": 75,
+   "start": 548.78,
+   "end": 556.04,
+   "text": "वालमी की कहते हैं रावन वही उसी पल चला गया पर पीडियों से सुनाई",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 103.87,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.0,
+   "beats_in": [
+    555.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01100.jpg",
+    "t01105.jpg",
+    "t01111.jpg"
+   ]
+  },
+  {
+   "n": 76,
+   "start": 556.04,
+   "end": 563.45,
+   "text": "जाने वाली एक कथा कहती है उसकी आखरी सांसे अभी बाकी थी श्री राम ने लक्षमन",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 90.17,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.2,
+   "beats_in": [
+    558.0,
+    562.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01115.jpg",
+    "t01120.jpg",
+    "t01126.jpg"
+   ]
+  },
+  {
+   "n": 77,
+   "start": 563.45,
+   "end": 570.64,
+   "text": "से कहा जाओ संसार का सबसे बड़ा ग्यानी जा रहा है जो सीख सको सीख लो",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 86.65,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.9,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t01130.jpg",
+    "t01135.jpg",
+    "t01140.jpg"
+   ]
+  },
+  {
+   "n": 78,
+   "start": 570.64,
+   "end": 578.1,
+   "text": "लक्षमन गये और रावन के सिरहाने खड़े हो गए रावन चुप रहा राम मुस्कुराए",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 99.14,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.1,
+   "beats_in": [
+    571.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t01144.jpg",
+    "t01149.jpg",
+    "t01155.jpg"
+   ]
+  },
+  {
+   "n": 79,
+   "start": 578.1,
+   "end": 585.17,
+   "text": "जिससे सीखना हो उसके सिर पर नहीं उसके चरणों में खड़े होते हैं लक्षमन चरणों में आये",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 101.42,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.4,
+   "beats_in": [
+    579.0,
+    583.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01159.jpg",
+    "t01164.jpg",
+    "t01169.jpg"
+   ]
+  },
+  {
+   "n": 80,
+   "start": 585.17,
+   "end": 592.2,
+   "text": "और हाथ जोड़े और तब रावन बोला शुभ काम में देर मत करना और अशुभ",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 92.82,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.3,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t01173.jpg",
+    "t01178.jpg",
+    "t01183.jpg"
+   ]
+  },
+  {
+   "n": 81,
+   "start": 592.2,
+   "end": 599.27,
+   "text": "को जितना हो सके टालना मैं स्वर्ग तक सीड़ी बनाना चाहता था समुद्र का खारा पानी",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 101.29,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.8,
+   "beats_in": [
+    595.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01187.jpg",
+    "t01192.jpg",
+    "t01197.jpg"
+   ]
+  },
+  {
+   "n": 82,
+   "start": 599.27,
+   "end": 606.6,
+   "text": "मीठा करना चाहता था टालता रहा पर सीता को ले जाने में एक पल नहीं सोचा और",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 92.09,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.9,
+   "beats_in": [
+    606.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01201.jpg",
+    "t01206.jpg",
+    "t01212.jpg"
+   ]
+  },
+  {
+   "n": 83,
+   "start": 606.6,
+   "end": 613.74,
+   "text": "दूसरी बात किसी को भी कभी छोटा मत समझना मैंने ब्रह्मा से हर शक्ती से सुरक्षा",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 118.62,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.6,
+   "beats_in": [
+    611.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t01216.jpg",
+    "t01221.jpg",
+    "t01226.jpg"
+   ]
+  },
+  {
+   "n": 84,
+   "start": 613.74,
+   "end": 620.87,
+   "text": "मांगी इंसान का नाम तक नहीं लिया मैं एक पशू के मुख पर हसा था आज एक इंसान",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 92.75,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.4,
+   "beats_in": [
+    620.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01230.jpg",
+    "t01235.jpg",
+    "t01241.jpg"
+   ]
+  },
+  {
+   "n": 85,
+   "start": 620.87,
+   "end": 628.07,
+   "text": "और वही मुख मेरे चारों ओर खड़े हैं इतना कहकर लंका पती ने आखे मूंद",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 103.07,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.4,
+   "beats_in": [
+    622.0,
+    625.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01244.jpg",
+    "t01249.jpg",
+    "t01255.jpg"
+   ]
+  },
+  {
+   "n": 86,
+   "start": 628.07,
+   "end": 635.37,
+   "text": "ली और मंदोदरी दोडती हुई आई और पती के चरणों में बैठ गई वहीं जहां से",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 92.85,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.0,
+   "beats_in": [
+    630.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01259.jpg",
+    "t01264.jpg",
+    "t01269.jpg"
+   ]
+  },
+  {
+   "n": 87,
+   "start": 635.37,
+   "end": 642.74,
+   "text": "ये कहानी शुरू हुई थी उसका जन्म एक दारुन घड़ी में हुआ था पर उसने शिव को",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 92.1,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.7,
+   "beats_in": [
+    638.5,
+    641.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01273.jpg",
+    "t01279.jpg",
+    "t01284.jpg"
+   ]
+  },
+  {
+   "n": 88,
+   "start": 642.74,
+   "end": 650.2,
+   "text": "पा लिया था उसे अंधेरे ने नहीं हराया अहंकार ने हराया विभीशन ठिटके",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 173.73,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.0,
+   "beats_in": [
+    649.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01288.jpg",
+    "t01293.jpg",
+    "t01299.jpg"
+   ]
+  },
+  {
+   "n": 89,
+   "start": 650.2,
+   "end": 657.54,
+   "text": "जिसने पराई स्त्री का हरण किया उसका अंतिम संसकार मैं कैसे करूँ तब श्री राम आगे",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 162.8,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.2,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t01303.jpg",
+    "t01308.jpg",
+    "t01314.jpg"
+   ]
+  },
+  {
+   "n": 90,
+   "start": 657.54,
+   "end": 673.62,
+   "text": "बढ़े और रावन के चरणों में फूल रखे बोले",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 165.92,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.8,
+   "beats_in": [
+    661.0,
+    673.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01320.jpg",
+    "t01332.jpg",
+    "t01344.jpg"
+   ]
+  },
+  {
+   "n": 91,
+   "start": 673.62,
+   "end": 680.74,
+   "text": "मृत्यू के साथ हर बैर खत्म हो जाता है ये जितने तुम्हारे हैं उतने ही मेरे भी और",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 96.18,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 1.6,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t01350.jpg",
+    "t01355.jpg",
+    "t01360.jpg"
+   ]
+  },
+  {
+   "n": 92,
+   "start": 680.74,
+   "end": 687.8,
+   "text": "जिस भाई को रावन ने ठुकराया था उसी ने उसकी चिता को अगनी दी जो अगनी कभी उसकी",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 114.28,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.6,
+   "beats_in": [
+    681.5,
+    687.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01364.jpg",
+    "t01369.jpg",
+    "t01374.jpg"
+   ]
+  },
+  {
+   "n": 93,
+   "start": 687.8,
+   "end": 695.52,
+   "text": "तपस्या में जली थी आज उसकी चिता में जल रही थी ऐसी ही और",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 73.48,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.9,
+   "beats_in": [
+    690.0,
+    694.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01378.jpg",
+    "t01384.jpg",
+    "t01390.jpg"
+   ]
+  },
+  {
+   "n": 94,
+   "start": 695.52,
+   "end": 702.16,
+   "text": "रोचक कहानियों के लिए माया इफेक्ट्स को सब्सक्राइब करें",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 94.5,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.3,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t01394.jpg",
+    "t01398.jpg",
+    "t01403.jpg"
+   ]
+  }
+ ]
+}

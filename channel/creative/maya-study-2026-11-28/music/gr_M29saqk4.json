@@ -1,0 +1,46 @@
+{
+ "id": "gr_M29saqk4",
+ "seconds": 119.4,
+ "bed_share": 0.14,
+ "music_db_under_voice": -37.1,
+ "duck_db": 7.3,
+ "music_before_first_word_s": 0.0,
+ "music_after_last_word_s": 3.0,
+ "silence_share": 0.026,
+ "tempo_bpm": 107,
+ "brightness_hz": 1335,
+ "hits": 2,
+ "hits_per_min": 1.0,
+ "hits_on_picture_beat": 1.0,
+ "picture_beats_with_hit": 0.04,
+ "hits_on_line_start": 0.5,
+ "hit_times": [
+  13.3,
+  101.2
+ ],
+ "tag_share": {
+  "Music": 0.65,
+  "Speech": 0.08,
+  "Violin, fiddle": 0.07,
+  "Orchestra": 0.02,
+  "Brass instrument": 0.02,
+  "Silence": 0.02
+ },
+ "tag_times": {
+  "Violin, fiddle": [
+   4.0,
+   92.0,
+   114.0,
+   116.0
+  ],
+  "Orchestra": [
+   110.0
+  ],
+  "Brass instrument": [
+   26.0
+  ],
+  "Silence": [
+   46.0
+  ]
+ }
+}

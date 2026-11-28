@@ -1,0 +1,696 @@
+{
+ "meta": {
+  "id": "IJoDtowo2yQ",
+  "kind": "shorts",
+  "title": "Shiva-Shakti, Episode 07. Shiva tore out one lock of his hair. Virabhadra rose from it.",
+  "views": 247281,
+  "upload_date": "20261126",
+  "duration": 128.0,
+  "chapters": [],
+  "cuts_total": 3,
+  "cuts_per_min": 1.4,
+  "beats_total": 47,
+  "beats_per_min": 22.0,
+  "beats": [
+   1.5,
+   3.5,
+   4.5,
+   7.0,
+   12.5,
+   16.5,
+   18.0,
+   19.5,
+   22.5,
+   25.0,
+   26.5,
+   34.0,
+   39.0,
+   41.0,
+   44.5,
+   48.0,
+   49.5,
+   51.0,
+   54.5,
+   57.5,
+   61.0,
+   64.5,
+   67.0,
+   68.5,
+   71.5,
+   73.0,
+   74.5,
+   76.5,
+   78.0,
+   80.5,
+   82.0,
+   85.5,
+   87.0,
+   88.0,
+   90.5,
+   93.5,
+   95.0,
+   96.5,
+   100.0,
+   103.0,
+   104.5,
+   109.5,
+   111.0,
+   113.0,
+   115.0,
+   116.5,
+   118.5
+  ],
+  "summary": {
+   "file": "/Users/nikhilkumar/Movies/AlphaMind - Shorts/research/maya-effects/shorts/IJoDtowo2yQ.mp4",
+   "sentences": 24,
+   "speech_seconds": 123.4,
+   "voice_f0_median_hz": 124.9,
+   "voice_guess": "low/male-range",
+   "pitch_range_st_median": 10.68,
+   "pitch_range_st_whole_file_p10_p90": 11.84,
+   "words_per_min": 126.0,
+   "pause_median_s": 0.0,
+   "pause_long_count_over_1s": 1,
+   "loudness_spread_db_p10_p90": 4.4,
+   "share": {
+    "energy": {
+     "soft": 0.29,
+     "normal": 0.71,
+     "intense": 0.0
+    },
+    "melody": {
+     "flat": 0.17,
+     "normal": 0.67,
+     "dramatic": 0.08
+    },
+    "pace": {
+     "slow": 0.04,
+     "calm": 0.79,
+     "rushed": 0.17
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 4.34,
+   "text": "शिव ने अपनी एक जटा उखाड़ी और परवत पर दे मारी।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "rushed",
+   "f0": 230.35,
+   "pause_before": 0,
+   "cuts_in": [
+    3.3
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 11.8,
+   "beats_in": [
+    1.5,
+    3.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00002.jpg",
+    "t00005.jpg",
+    "t00008.jpg"
+   ]
+  },
+  {
+   "n": 2,
+   "start": 4.34,
+   "end": 7.5,
+   "text": "उससे जो निकला, उसने तीनों लोग हिला दिये।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 257.01,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 17.1,
+   "beats_in": [
+    4.5,
+    7.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00010.jpg",
+    "t00012.jpg",
+    "t00015.jpg"
+   ]
+  },
+  {
+   "n": 3,
+   "start": 7.5,
+   "end": 14.69,
+   "text": "शिव शक्ती एपिसोड 7 वीर भद्र गणों ने रोते हुए सब",
+   "energy": "soft",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 141.24,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.3,
+   "beats_in": [
+    12.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00018.jpg",
+    "t00023.jpg",
+    "t00028.jpg"
+   ]
+  },
+  {
+   "n": 4,
+   "start": 14.69,
+   "end": 15.77,
+   "text": "कुछ पताया।",
+   "energy": "soft",
+   "melody": "?",
+   "pace": "calm",
+   "f0": null,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.1,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00030.jpg",
+    "t00031.jpg",
+    "t00032.jpg"
+   ]
+  },
+  {
+   "n": 5,
+   "start": 15.77,
+   "end": 19.0,
+   "text": "फिर नारदाय और पूरी कथा सुनाई।",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 109.1,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.9,
+   "beats_in": [
+    16.5,
+    18.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00033.jpg",
+    "t00035.jpg",
+    "t00038.jpg"
+   ]
+  },
+  {
+   "n": 6,
+   "start": 19.58,
+   "end": 24.58,
+   "text": "एक पल में महादेव का क्रोध प्रलै की अग्नी बन गया।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 130.5,
+   "pause_before": 0.58,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.9,
+   "beats_in": [
+    22.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00041.jpg",
+    "t00045.jpg",
+    "t00048.jpg"
+   ]
+  },
+  {
+   "n": 7,
+   "start": 24.58,
+   "end": 27.08,
+   "text": "जटा दो टुकडों में फटी।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 119.25,
+   "pause_before": 0,
+   "cuts_in": [
+    26.7
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 19.0,
+   "beats_in": [
+    25.0,
+    26.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00050.jpg",
+    "t00052.jpg",
+    "t00054.jpg"
+   ]
+  },
+  {
+   "n": 8,
+   "start": 27.08,
+   "end": 33.58,
+   "text": "एक से निकले वीर भद्र, हजार भुजाएं और प्रलै की आग जैसा तेज।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 130.08,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": true,
+   "motion": 6.9,
+   "beats_in": [],
+   "beat_at_start": true,
+   "frames3": [
+    "t00057.jpg",
+    "t00061.jpg",
+    "t00066.jpg"
+   ]
+  },
+  {
+   "n": 9,
+   "start": 33.58,
+   "end": 38.58,
+   "text": "और दूसरे से महाकाली, करोडों भूतों से घिरी हुई।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 122.33,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.2,
+   "beats_in": [
+    34.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00069.jpg",
+    "t00073.jpg",
+    "t00076.jpg"
+   ]
+  },
+  {
+   "n": 10,
+   "start": 38.58,
+   "end": 44.04,
+   "text": "शिव बोले, जाओ, दक्ष के यग्य को भस्म कर दो।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 133.49,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.2,
+   "beats_in": [
+    39.0,
+    41.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00079.jpg",
+    "t00083.jpg",
+    "t00087.jpg"
+   ]
+  },
+  {
+   "n": 11,
+   "start": 44.04,
+   "end": 51.38,
+   "text": "वीर भद्र का रत दस हजार सिंग खीच रहे थे और पीछे करोडों गणों की सेना।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 129.78,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 13.0,
+   "beats_in": [
+    44.5,
+    48.0,
+    49.5,
+    51.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00091.jpg",
+    "t00096.jpg",
+    "t00101.jpg"
+   ]
+  },
+  {
+   "n": 12,
+   "start": 51.38,
+   "end": 58.62,
+   "text": "कंखल में दिन में तारे निकलाए, सूरज के चारों और हजारों घेरे और दक्ष के",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 128.38,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.5,
+   "beats_in": [
+    54.5,
+    57.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00105.jpg",
+    "t00111.jpg",
+    "t00116.jpg"
+   ]
+  },
+  {
+   "n": 13,
+   "start": 58.62,
+   "end": 61.04,
+   "text": "सिर पर गिध मंडराने लगे।",
+   "energy": "soft",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 103.14,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.7,
+   "beats_in": [
+    61.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00118.jpg",
+    "t00120.jpg",
+    "t00122.jpg"
+   ]
+  },
+  {
+   "n": 14,
+   "start": 61.04,
+   "end": 68.18,
+   "text": "भैभीत दक्ष विश्नु के चर्णों में गिरे, पर विश्नु बोले, इसे रोकना मेरे बस में",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 118.18,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.1,
+   "beats_in": [
+    64.5,
+    67.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00125.jpg",
+    "t00130.jpg",
+    "t00135.jpg"
+   ]
+  },
+  {
+   "n": 15,
+   "start": 68.18,
+   "end": 68.66,
+   "text": "नहीं।",
+   "energy": "soft",
+   "melody": "?",
+   "pace": "calm",
+   "f0": null,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 19.4,
+   "beats_in": [
+    68.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00137.jpg",
+    "t00137.jpg",
+    "t00138.jpg"
+   ]
+  },
+  {
+   "n": 16,
+   "start": 68.66,
+   "end": 75.81,
+   "text": "और फिर गण तूट पड़े, यग्य हिरन बनकर आकाश में भागा, वीर भद्र ने उसका",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 133.26,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.4,
+   "beats_in": [
+    71.5,
+    73.0,
+    74.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00140.jpg",
+    "t00145.jpg",
+    "t00150.jpg"
+   ]
+  },
+  {
+   "n": 17,
+   "start": 75.81,
+   "end": 77.72,
+   "text": "भी सिर काट दिया।",
+   "energy": "soft",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 105.94,
+   "pause_before": 0,
+   "cuts_in": [
+    76.3
+   ],
+   "cuts_after": [],
+   "cut_near_start": true,
+   "motion": 12.2,
+   "beats_in": [
+    76.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00153.jpg",
+    "t00154.jpg",
+    "t00155.jpg"
+   ]
+  },
+  {
+   "n": 18,
+   "start": 77.72,
+   "end": 84.98,
+   "text": "भ्रिगू की दाढ़ी मूच नोच ली गई, पूशा के दाथ तोड़ दिये गए, क्योंकि वो शिव के अपमान पर",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 143.39,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 12.2,
+   "beats_in": [
+    78.0,
+    80.5,
+    82.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00158.jpg",
+    "t00163.jpg",
+    "t00169.jpg"
+   ]
+  },
+  {
+   "n": 19,
+   "start": 84.98,
+   "end": 90.72,
+   "text": "हसे थे, और भग की आखें नंदी ने निकाल ली, क्योंकि उन्होंने आख मारी थी।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 120.94,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.0,
+   "beats_in": [
+    85.5,
+    87.0,
+    88.0,
+    90.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00172.jpg",
+    "t00176.jpg",
+    "t00181.jpg"
+   ]
+  },
+  {
+   "n": 20,
+   "start": 90.72,
+   "end": 98.11,
+   "text": "दक्ष यग्य की वेदी में छिप गए, उन्हें खीच कर बाहर लाया गया, तलवार उनकी गर्दन नहीं",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 126.75,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.0,
+   "beats_in": [
+    93.5,
+    95.0,
+    96.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00184.jpg",
+    "t00189.jpg",
+    "t00195.jpg"
+   ]
+  },
+  {
+   "n": 21,
+   "start": 98.11,
+   "end": 105.5,
+   "text": "काट पाई, तो वीर भद्र ने उनकी चाती पर पैर रखा और अपने हाथों से सिर अलग",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 145.06,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.5,
+   "beats_in": [
+    100.0,
+    103.0,
+    104.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00199.jpg",
+    "t00204.jpg",
+    "t00210.jpg"
+   ]
+  },
+  {
+   "n": 22,
+   "start": 105.5,
+   "end": 110.72,
+   "text": "कर दिया, और वो सिर उसी यग्य की अगनी में जोंक दिया।",
+   "energy": "soft",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 100.21,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.0,
+   "beats_in": [
+    109.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00213.jpg",
+    "t00217.jpg",
+    "t00221.jpg"
+   ]
+  },
+  {
+   "n": 23,
+   "start": 110.72,
+   "end": 117.72,
+   "text": "वीर भद्र का टहास तीनों लोकों में गूँज उठा, और घायल देवता कैलाश की ओर चल पड़े।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 101.43,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 11.8,
+   "beats_in": [
+    111.0,
+    113.0,
+    115.0,
+    116.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00224.jpg",
+    "t00229.jpg",
+    "t00234.jpg"
+   ]
+  },
+  {
+   "n": 24,
+   "start": 119.44,
+   "end": 125.72,
+   "text": "आड़े की कहानी एपिसोड एट में, पूरी सीरीज के लिए माया इफेक्ट्स को फॉलो करें।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 121.53,
+   "pause_before": 1.72,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.5,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00241.jpg",
+    "t00246.jpg",
+    "t00250.jpg"
+   ]
+  }
+ ]
+}

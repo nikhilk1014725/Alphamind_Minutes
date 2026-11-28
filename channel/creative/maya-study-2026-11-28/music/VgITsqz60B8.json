@@ -1,0 +1,113 @@
+{
+ "id": "VgITsqz60B8",
+ "seconds": 178.2,
+ "bed_share": 0.38,
+ "music_db_under_voice": -30.2,
+ "duck_db": 8.8,
+ "music_before_first_word_s": 0.0,
+ "music_after_last_word_s": 1.6,
+ "silence_share": 0.019,
+ "tempo_bpm": 136,
+ "brightness_hz": 1180,
+ "hits": 12,
+ "hits_per_min": 4.0,
+ "hits_on_picture_beat": 0.25,
+ "picture_beats_with_hit": 0.06,
+ "hits_on_line_start": 0.0,
+ "hit_times": [
+  0.8,
+  7.5,
+  10.5,
+  17.5,
+  20.8,
+  28.1,
+  42.6,
+  61.9,
+  66.4,
+  130.8,
+  142.5,
+  143.8
+ ],
+ "tag_share": {
+  "Music": 0.85,
+  "Violin, fiddle": 0.2,
+  "Cello": 0.11,
+  "Orchestra": 0.07,
+  "Brass instrument": 0.06,
+  "Speech": 0.03,
+  "Roar": 0.02,
+  "Timpani": 0.01,
+  "Bell": 0.01,
+  "Church bell": 0.01,
+  "Whoosh, swoosh, swish": 0.01,
+  "Horse": 0.01
+ },
+ "tag_times": {
+  "Violin, fiddle": [
+   22.0,
+   28.0,
+   32.0,
+   82.0,
+   88.0,
+   90.0,
+   96.0,
+   98.0,
+   100.0,
+   102.0,
+   114.0,
+   120.0,
+   126.0,
+   142.0,
+   144.0,
+   146.0,
+   158.0,
+   164.0
+  ],
+  "Cello": [
+   22.0,
+   90.0,
+   98.0,
+   100.0,
+   102.0,
+   114.0,
+   120.0,
+   144.0,
+   158.0,
+   164.0
+  ],
+  "Timpani": [
+   6.0
+  ],
+  "Bell": [
+   66.0
+  ],
+  "Church bell": [
+   66.0
+  ],
+  "Orchestra": [
+   22.0,
+   90.0,
+   114.0,
+   120.0,
+   158.0,
+   164.0
+  ],
+  "Brass instrument": [
+   22.0,
+   120.0,
+   134.0,
+   136.0,
+   138.0
+  ],
+  "Whoosh, swoosh, swish": [
+   46.0
+  ],
+  "Roar": [
+   44.0,
+   128.0
+  ],
+  "Horse": [
+   128.0
+  ]
+ }
+}

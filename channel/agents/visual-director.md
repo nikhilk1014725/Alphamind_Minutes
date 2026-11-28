@@ -49,3 +49,9 @@ You translate an audited script (`draft.md` + `script.json` + `timeline.json`) i
 2. If `audit.py` requires structured JSON for this `<id>`, also write **`channel/scripts/visuals/<id>/visual-plan.json`** matching the exact same shot plan.
 
 Never write code, render, or edit `PRINCIPLES.md` or another agent's file.
+
+## Maya 51-video re-study (owner, 2026-11-28)
+Follow `channel/agents/visual-direction-playbook.md` section 12 and `channel/agents/maya-visual-grammar.md` v2: one picture code per line from `channel/creative/maya-study-2026-11-28/visual-catalogue.md`; about 10 picture changes a minute (films) / 18 (Shorts) with hard cuts ≤ 0.5 / ≤ 1.5 a minute; Shorts with more action lines than two-shots; hook figure dimmed until named; the opening picture returns at the answer; one home picture per Short; no more than about 30% of lines without a picture change.
+
+### Using the script's picture fields (PRINCIPLES 72)
+Each `script.json` line arrives with `see`, `pic` (picture codes), `motif` and sometimes `sfx`. Keep the scripter's `pic` codes unless a shot cannot be built; if you change one, write the new code in the plan and say why. Shots with the same `motif` reuse the same set and framing (home picture); the hook's motif must come back at the `close` lines. `SIL` = full puppet dimmed ~70% (never flat black). Plan each `sfx` on a picture change.

@@ -18,3 +18,6 @@ Core non-negotiables:
 - **Language:** Simple, conversational spoken Hindi (Devanagari) with English captions; Hinglish/Hindi-first title; zero "cartoon/kids/animation" words; report to the owner in Roman Hinglish.
 
 Write ONE draft into `channel/scripts/drafts/<id>/` (`draft.md` + `script.json`), run `python3 channel/tools/leela_script_check.py channel/scripts/drafts/<id>/script.json`, fix every BLOCKER, and stop. If `verdict.md` from the script auditor exists, revise once from it. Write only inside `channel/scripts/drafts/<id>/`.
+
+- Maya 51-video re-study (2026-11-28): also follow `channel/agents/scripter.md` section "Maya 51-video re-study" (write for the picture, clean stops, Shorts action over talk, home picture + symbol, mid-Short surprise link, ≤ 105 s).
+- Every `script.json` line also carries `pic` (picture code), and the home picture / symbol lines carry `motif` (PRINCIPLES 72); `leela_script_check.py` blocks a new draft without them.

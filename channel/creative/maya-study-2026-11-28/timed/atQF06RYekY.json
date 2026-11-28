@@ -1,0 +1,433 @@
+{
+ "meta": {
+  "id": "atQF06RYekY",
+  "kind": "shorts",
+  "title": "Valmiki's first verse was a curse. Read it again, and it blesses Rama.",
+  "views": 790752,
+  "upload_date": "20261105",
+  "duration": 104.0,
+  "chapters": [],
+  "cuts_total": 3,
+  "cuts_per_min": 1.7,
+  "beats_total": 18,
+  "beats_per_min": 10.4,
+  "beats": [
+   4.0,
+   5.5,
+   10.0,
+   20.0,
+   27.5,
+   29.5,
+   34.0,
+   37.0,
+   54.5,
+   57.5,
+   65.0,
+   71.5,
+   74.5,
+   78.0,
+   88.0,
+   92.0,
+   98.5,
+   102.5
+  ],
+  "summary": {
+   "file": "/Users/nikhilkumar/Movies/AlphaMind - Shorts/research/maya-effects/shorts/atQF06RYekY.mp4",
+   "sentences": 15,
+   "speech_seconds": 103.4,
+   "voice_f0_median_hz": 122.1,
+   "voice_guess": "low/male-range",
+   "pitch_range_st_median": 8.77,
+   "pitch_range_st_whole_file_p10_p90": 12.39,
+   "words_per_min": 125.1,
+   "pause_median_s": 0.0,
+   "pause_long_count_over_1s": 0,
+   "loudness_spread_db_p10_p90": 1.9,
+   "share": {
+    "energy": {
+     "soft": 0.0,
+     "normal": 1.0,
+     "intense": 0.0
+    },
+    "melody": {
+     "flat": 0.13,
+     "normal": 0.53,
+     "dramatic": 0.33
+    },
+    "pace": {
+     "slow": 0.13,
+     "calm": 0.87,
+     "rushed": 0.0
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 4.96,
+   "text": "क्या आप जानते हैं, वालमीकी का सबसे पहला श्लोक एक श्राप था?",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 130.38,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.0,
+   "beats_in": [
+    4.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00002.jpg",
+    "t00005.jpg",
+    "t00009.jpg"
+   ]
+  },
+  {
+   "n": 2,
+   "start": 4.96,
+   "end": 13.03,
+   "text": "और माना जाता है यही संस्कृत काव्य का पहला श्लोक है तमसा नदी के",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 153.91,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.3,
+   "beats_in": [
+    5.5,
+    10.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00013.jpg",
+    "t00018.jpg",
+    "t00025.jpg"
+   ]
+  },
+  {
+   "n": 3,
+   "start": 13.03,
+   "end": 20.1,
+   "text": "किनारे वालमीकी ने देखा क्रॉंच पक्षियों",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 168.55,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.3,
+   "beats_in": [
+    20.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00029.jpg",
+    "t00034.jpg",
+    "t00039.jpg"
+   ]
+  },
+  {
+   "n": 4,
+   "start": 20.1,
+   "end": 27.16,
+   "text": "का एक जोडा प्रेम में मगन",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 91.87,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.1,
+   "beats_in": [],
+   "beat_at_start": true,
+   "frames3": [
+    "t00043.jpg",
+    "t00048.jpg",
+    "t00053.jpg"
+   ]
+  },
+  {
+   "n": 5,
+   "start": 27.16,
+   "end": 34.63,
+   "text": "तभी एक शिकारी का तीर आया नर्पक्षी खून से लथपद किरा और मादा उसके",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 105.07,
+   "pause_before": 0,
+   "cuts_in": [
+    30.77
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.3,
+   "beats_in": [
+    27.5,
+    29.5,
+    34.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00057.jpg",
+    "t00062.jpg",
+    "t00068.jpg"
+   ]
+  },
+  {
+   "n": 6,
+   "start": 34.63,
+   "end": 41.78,
+   "text": "पास बिलखती रही रिशी का हृदय करुणा से भर आया और मुह से श्राप फूट पड़ा",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 109.59,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.9,
+   "beats_in": [
+    37.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00072.jpg",
+    "t00077.jpg",
+    "t00082.jpg"
+   ]
+  },
+  {
+   "n": 7,
+   "start": 41.78,
+   "end": 46.04,
+   "text": "फिर वे ठिठक गए, ये मैंने क्या कह दिया?",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 168.06,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.8,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00085.jpg",
+    "t00088.jpg",
+    "t00092.jpg"
+   ]
+  },
+  {
+   "n": 8,
+   "start": 46.04,
+   "end": 53.17,
+   "text": "उनका शोक लए में ढलकर चंद बन गया था शोक से जन्मा इसलिए नाम पड़ा",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 96.64,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 1.9,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00095.jpg",
+    "t00100.jpg",
+    "t00105.jpg"
+   ]
+  },
+  {
+   "n": 9,
+   "start": 53.17,
+   "end": 60.36,
+   "text": "श्लोक तब ही स्वयम ब्रह्मा प्रकट हुए बोले ये वाणी मेरी इच्छा से निकली है",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 138.76,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.7,
+   "beats_in": [
+    54.5,
+    57.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00109.jpg",
+    "t00114.jpg",
+    "t00119.jpg"
+   ]
+  },
+  {
+   "n": 10,
+   "start": 60.36,
+   "end": 67.83,
+   "text": "अब इसी चंद में श्री राम की पूरी कथा कहो और ऐसे एक श्राप से जन्मी",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 136.61,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.5,
+   "beats_in": [
+    65.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00123.jpg",
+    "t00129.jpg",
+    "t00134.jpg"
+   ]
+  },
+  {
+   "n": 11,
+   "start": 67.83,
+   "end": 75.1,
+   "text": "24,000 श्लोकों की रामायन पर इसी श्राप में एक रहस्य छिपा है टीका कार",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 129.97,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.1,
+   "beats_in": [
+    71.5,
+    74.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00138.jpg",
+    "t00143.jpg",
+    "t00149.jpg"
+   ]
+  },
+  {
+   "n": 12,
+   "start": 75.1,
+   "end": 82.37,
+   "text": "कहते हैं मा यानि लक्ष्मी तो मा निशाद हुए लक्ष्मी के स्वामी विष्णू तब यही",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 108.38,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.3,
+   "beats_in": [
+    78.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00153.jpg",
+    "t00158.jpg",
+    "t00163.jpg"
+   ]
+  },
+  {
+   "n": 13,
+   "start": 82.37,
+   "end": 89.58,
+   "text": "श्लोक कहता है हे प्रभु आपने युगों-युगों की कीर्ती पाई क्योंकि आपने रावन को मारा",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 113.62,
+   "pause_before": 0,
+   "cuts_in": [
+    89.47
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.7,
+   "beats_in": [
+    88.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00167.jpg",
+    "t00172.jpg",
+    "t00178.jpg"
+   ]
+  },
+  {
+   "n": 14,
+   "start": 89.58,
+   "end": 96.82,
+   "text": "जो काम में अंधा था एक ही श्लोक शिकारी के लिए श्राप और श्री राम के",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 107.16,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": true,
+   "motion": 5.6,
+   "beats_in": [
+    92.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00182.jpg",
+    "t00187.jpg",
+    "t00192.jpg"
+   ]
+  },
+  {
+   "n": 15,
+   "start": 96.82,
+   "end": 103.42,
+   "text": "लिए आशीरवाद ऐसी ही और रोचक कहानियों के लिए माया एफेक्ट्स को फॉलो करें",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 134.79,
+   "pause_before": 0,
+   "cuts_in": [
+    98.5
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 14.4,
+   "beats_in": [
+    98.5,
+    102.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00196.jpg",
+    "t00201.jpg",
+    "t00206.jpg"
+   ]
+  }
+ ]
+}

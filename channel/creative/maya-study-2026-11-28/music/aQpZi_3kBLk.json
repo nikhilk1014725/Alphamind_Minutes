@@ -1,0 +1,77 @@
+{
+ "id": "aQpZi_3kBLk",
+ "seconds": 118.9,
+ "bed_share": 0.15,
+ "music_db_under_voice": -38.9,
+ "duck_db": 13.5,
+ "music_before_first_word_s": 0.0,
+ "music_after_last_word_s": 0.8,
+ "silence_share": 0.079,
+ "tempo_bpm": 133,
+ "brightness_hz": 783,
+ "hits": 5,
+ "hits_per_min": 2.5,
+ "hits_on_picture_beat": 0.4,
+ "picture_beats_with_hit": 0.06,
+ "hits_on_line_start": 0.0,
+ "hit_times": [
+  15.4,
+  48.3,
+  79.2,
+  91.0,
+  94.9
+ ],
+ "tag_share": {
+  "Music": 0.59,
+  "Speech": 0.17,
+  "Piano": 0.07,
+  "Violin, fiddle": 0.05,
+  "Cello": 0.05,
+  "Silence": 0.05,
+  "Whoosh, swoosh, swish": 0.03,
+  "Roar": 0.03,
+  "Synthesizer": 0.02,
+  "Horse": 0.02,
+  "Snake": 0.02
+ },
+ "tag_times": {
+  "Violin, fiddle": [
+   64.0,
+   102.0,
+   104.0
+  ],
+  "Cello": [
+   26.0,
+   102.0,
+   104.0
+  ],
+  "Piano": [
+   4.0,
+   60.0,
+   104.0,
+   112.0
+  ],
+  "Synthesizer": [
+   112.0
+  ],
+  "Whoosh, swoosh, swish": [
+   48.0,
+   94.0
+  ],
+  "Roar": [
+   16.0,
+   44.0
+  ],
+  "Horse": [
+   0.0
+  ],
+  "Snake": [
+   78.0
+  ],
+  "Silence": [
+   96.0,
+   98.0,
+   114.0
+  ]
+ }
+}

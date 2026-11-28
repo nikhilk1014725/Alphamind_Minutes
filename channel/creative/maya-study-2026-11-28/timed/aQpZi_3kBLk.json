@@ -1,0 +1,510 @@
+{
+ "meta": {
+  "id": "aQpZi_3kBLk",
+  "kind": "shorts",
+  "title": "Why does India's Param Vir Chakra carry four Vajras, Indra's weapon?",
+  "views": 75869,
+  "upload_date": "20261101",
+  "duration": 119.0,
+  "chapters": [],
+  "cuts_total": 3,
+  "cuts_per_min": 1.5,
+  "beats_total": 33,
+  "beats_per_min": 16.6,
+  "beats": [
+   4.5,
+   9.5,
+   12.5,
+   18.0,
+   23.5,
+   26.5,
+   30.0,
+   33.0,
+   36.0,
+   41.5,
+   43.0,
+   46.0,
+   48.5,
+   51.0,
+   53.0,
+   60.5,
+   73.5,
+   77.5,
+   81.5,
+   82.5,
+   84.5,
+   89.0,
+   92.5,
+   94.5,
+   98.0,
+   101.0,
+   103.5,
+   106.5,
+   109.5,
+   111.0,
+   112.0,
+   113.0,
+   116.0
+  ],
+  "summary": {
+   "file": "/Users/nikhilkumar/Movies/AlphaMind - Shorts/research/maya-effects/shorts/aQpZi_3kBLk.mp4",
+   "sentences": 17,
+   "speech_seconds": 118.1,
+   "voice_f0_median_hz": 154.3,
+   "voice_guess": "low/male-range",
+   "pitch_range_st_median": 10.18,
+   "pitch_range_st_whole_file_p10_p90": 13.42,
+   "words_per_min": 123.6,
+   "pause_median_s": 0.0,
+   "pause_long_count_over_1s": 0,
+   "loudness_spread_db_p10_p90": 1.7,
+   "share": {
+    "energy": {
+     "soft": 0.0,
+     "normal": 1.0,
+     "intense": 0.0
+    },
+    "melody": {
+     "flat": 0.12,
+     "normal": 0.59,
+     "dramatic": 0.29
+    },
+    "pace": {
+     "slow": 0.0,
+     "calm": 0.94,
+     "rushed": 0.06
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 7.03,
+   "text": "भारत का सर्वोच वीर्ता सम्मान परम वीर चक्र वीर चक्र महा वीर चक्र और",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 162.82,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.6,
+   "beats_in": [
+    4.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00003.jpg",
+    "t00008.jpg",
+    "t00013.jpg"
+   ]
+  },
+  {
+   "n": 2,
+   "start": 7.03,
+   "end": 14.31,
+   "text": "सबसे उपर परम वीर यानि वीरों में सबसे वीर और इस पर बने हैं इंद्र के",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 141.13,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.4,
+   "beats_in": [
+    9.5,
+    12.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00017.jpg",
+    "t00022.jpg",
+    "t00027.jpg"
+   ]
+  },
+  {
+   "n": 3,
+   "start": 14.31,
+   "end": 21.61,
+   "text": "चार वज्र एक रिशी के त्याग की निशानी क्योंकि सबसे बड़ी वीरता है सब कुछ दे देना दूसरों",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 114.33,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.2,
+   "beats_in": [
+    18.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00031.jpg",
+    "t00036.jpg",
+    "t00042.jpg"
+   ]
+  },
+  {
+   "n": 4,
+   "start": 21.61,
+   "end": 28.9,
+   "text": "के लिए इंद्र का हाथी समुत्र से निकला और उनका वज्र एक रिशी की हड्डियों",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 113.07,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.8,
+   "beats_in": [
+    23.5,
+    26.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00046.jpg",
+    "t00051.jpg",
+    "t00057.jpg"
+   ]
+  },
+  {
+   "n": 5,
+   "start": 28.9,
+   "end": 36.25,
+   "text": "से मन्थन से उठा एक श्वेत हाथी चार दांत कैलाश से भी उजला एरावत",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 132.27,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.6,
+   "beats_in": [
+    30.0,
+    33.0,
+    36.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00061.jpg",
+    "t00066.jpg",
+    "t00071.jpg"
+   ]
+  },
+  {
+   "n": 6,
+   "start": 36.25,
+   "end": 43.53,
+   "text": "बादलों का हाथी इंद्र ने उसे अपना वाहन बनाया पर असुर वृत्र ने दुनिया का",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 146.34,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.4,
+   "beats_in": [
+    41.5,
+    43.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00075.jpg",
+    "t00080.jpg",
+    "t00086.jpg"
+   ]
+  },
+  {
+   "n": 7,
+   "start": 43.53,
+   "end": 50.86,
+   "text": "सारा पानी कैद कर लिया देवताओं ने सारे अस्त्र चलाए वृत्र सब निकल गया विश्णु",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 144.53,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.7,
+   "beats_in": [
+    46.0,
+    48.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00090.jpg",
+    "t00095.jpg",
+    "t00100.jpg"
+   ]
+  },
+  {
+   "n": 8,
+   "start": 50.86,
+   "end": 58.06,
+   "text": "ने एक ही राह बताई रिशी दधीची की हड्डिया इंद्र ने हाथ जोड़े मुनिवर हमें",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 134.04,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.6,
+   "beats_in": [
+    51.0,
+    53.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00104.jpg",
+    "t00109.jpg",
+    "t00115.jpg"
+   ]
+  },
+  {
+   "n": 9,
+   "start": 58.06,
+   "end": 65.36,
+   "text": "आपका शरीर चाहिए दधीची मुस्कुराए अपना शरीर किसे प्यारा नहीं देवराज ये शरीर तो",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 131.26,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.7,
+   "beats_in": [
+    60.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00119.jpg",
+    "t00124.jpg",
+    "t00129.jpg"
+   ]
+  },
+  {
+   "n": 10,
+   "start": 65.36,
+   "end": 72.72,
+   "text": "जाना ही है किसी के काम आये इससे बड़ा क्या रिशी ने आखे मूदी और प्राण त्याद दिये",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 123.76,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.0,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00133.jpg",
+    "t00139.jpg",
+    "t00144.jpg"
+   ]
+  },
+  {
+   "n": 11,
+   "start": 72.72,
+   "end": 79.85,
+   "text": "उन हड्डियों से विश्व कर्मा ने गढ़ा वज्र, अटूट, अजे एरावत पर",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 178.5,
+   "pause_before": 0,
+   "cuts_in": [
+    77.57
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 11.9,
+   "beats_in": [
+    73.5,
+    77.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00148.jpg",
+    "t00153.jpg",
+    "t00158.jpg"
+   ]
+  },
+  {
+   "n": 12,
+   "start": 79.85,
+   "end": 86.97,
+   "text": "सवार, हाथ में वज्र, इंद्र युद्ध में उत्रे वृत्र ने मूँ खोला और इंद्र को",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 179.03,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.3,
+   "beats_in": [
+    81.5,
+    82.5,
+    84.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00162.jpg",
+    "t00167.jpg",
+    "t00173.jpg"
+   ]
+  },
+  {
+   "n": 13,
+   "start": 86.97,
+   "end": 94.27,
+   "text": "एरावत समेथ निगल गया सन्नाटा फिर भीतर से वज्र ने उसका पेट चीर",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 208.62,
+   "pause_before": 0,
+   "cuts_in": [
+    92.9
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.8,
+   "beats_in": [
+    89.0,
+    92.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00177.jpg",
+    "t00182.jpg",
+    "t00187.jpg"
+   ]
+  },
+  {
+   "n": 14,
+   "start": 94.27,
+   "end": 101.59,
+   "text": "दिया इंद्र बाहर निकले, वृत्र गिरा और कैद पानी बह निकला समुद्र ने इंद्र",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 223.28,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.0,
+   "beats_in": [
+    94.5,
+    98.0,
+    101.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00191.jpg",
+    "t00196.jpg",
+    "t00202.jpg"
+   ]
+  },
+  {
+   "n": 15,
+   "start": 101.59,
+   "end": 109.01,
+   "text": "को हाथी दिया और एक रिशी ने अपनी हड्डिया आज भी भारत के परमवीर चक्र पर",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 153.09,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.7,
+   "beats_in": [
+    103.5,
+    106.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00206.jpg",
+    "t00211.jpg",
+    "t00217.jpg"
+   ]
+  },
+  {
+   "n": 16,
+   "start": 109.01,
+   "end": 116.22,
+   "text": "चार वज्र अंकित हैं उसी त्याग की याद में ऐसी ही और रोचक कहानियों के लिए",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 164.85,
+   "pause_before": 0,
+   "cuts_in": [
+    113.1
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 16.7,
+   "beats_in": [
+    109.5,
+    111.0,
+    112.0,
+    113.0,
+    116.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00221.jpg",
+    "t00226.jpg",
+    "t00231.jpg"
+   ]
+  },
+  {
+   "n": 17,
+   "start": 116.22,
+   "end": 118.14,
+   "text": "माया एफेक्ट्स को फॉलो करें",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "rushed",
+   "f0": 185.38,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.2,
+   "beats_in": [],
+   "beat_at_start": true,
+   "frames3": [
+    "t00234.jpg",
+    "t00235.jpg",
+    "t00236.jpg"
+   ]
+  }
+ ]
+}

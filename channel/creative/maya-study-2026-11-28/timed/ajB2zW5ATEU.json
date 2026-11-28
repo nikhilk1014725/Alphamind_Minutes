@@ -1,0 +1,710 @@
+{
+ "meta": {
+  "id": "ajB2zW5ATEU",
+  "kind": "shorts",
+  "title": "Fourteen years, Ayodhya to Lanka and back: Shri Ram's whole journey on one map.",
+  "views": 1869343,
+  "upload_date": "20261121",
+  "duration": 174.0,
+  "chapters": [],
+  "cuts_total": 3,
+  "cuts_per_min": 1.0,
+  "beats_total": 52,
+  "beats_per_min": 17.9,
+  "beats": [
+   1.5,
+   5.0,
+   9.0,
+   11.0,
+   12.0,
+   14.0,
+   16.0,
+   19.0,
+   21.5,
+   25.5,
+   30.0,
+   31.5,
+   37.0,
+   42.5,
+   45.0,
+   48.0,
+   49.5,
+   54.0,
+   56.5,
+   57.5,
+   61.0,
+   63.5,
+   67.5,
+   70.5,
+   72.0,
+   74.0,
+   81.5,
+   89.0,
+   91.5,
+   95.5,
+   98.0,
+   100.0,
+   103.0,
+   106.0,
+   109.0,
+   111.5,
+   115.5,
+   121.0,
+   123.0,
+   127.0,
+   130.0,
+   131.5,
+   134.5,
+   140.5,
+   147.0,
+   149.0,
+   151.0,
+   154.5,
+   156.5,
+   162.0,
+   165.5,
+   168.0
+  ],
+  "summary": {
+   "file": "/Users/nikhilkumar/Movies/AlphaMind - Shorts/research/maya-effects/shorts/ajB2zW5ATEU.mp4",
+   "sentences": 24,
+   "speech_seconds": 173.0,
+   "voice_f0_median_hz": 120.9,
+   "voice_guess": "low/male-range",
+   "pitch_range_st_median": 11.84,
+   "pitch_range_st_whole_file_p10_p90": 12.71,
+   "words_per_min": 139.4,
+   "pause_median_s": 0.0,
+   "pause_long_count_over_1s": 0,
+   "loudness_spread_db_p10_p90": 1.3,
+   "share": {
+    "energy": {
+     "soft": 0.0,
+     "normal": 1.0,
+     "intense": 0.0
+    },
+    "melody": {
+     "flat": 0.21,
+     "normal": 0.62,
+     "dramatic": 0.17
+    },
+    "pace": {
+     "slow": 0.04,
+     "calm": 0.92,
+     "rushed": 0.04
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 7.23,
+   "text": "14 साल, अयोध्या से लंका और फिर वापस अयोध्या श्री राम की पूरी यात्रा एक",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 122.13,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 14.5,
+   "beats_in": [
+    1.5,
+    5.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00003.jpg",
+    "t00008.jpg",
+    "t00013.jpg"
+   ]
+  },
+  {
+   "n": 2,
+   "start": 7.23,
+   "end": 14.72,
+   "text": "ही नक्षे पर कैकई के दो वर्दान और राम, सीता, लक्ष्मन, वन को चल पड़े",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 107.34,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 11.6,
+   "beats_in": [
+    9.0,
+    11.0,
+    12.0,
+    14.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00017.jpg",
+    "t00022.jpg",
+    "t00028.jpg"
+   ]
+  },
+  {
+   "n": 3,
+   "start": 14.72,
+   "end": 22.08,
+   "text": "निशाद राज गुह ने उन्हें गंगा पार कराई और रिशी भरद्वाज ने चित्रकूट भेजा चित्रकूट में",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 111.93,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 12.9,
+   "beats_in": [
+    16.0,
+    19.0,
+    21.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00032.jpg",
+    "t00037.jpg",
+    "t00043.jpg"
+   ]
+  },
+  {
+   "n": 4,
+   "start": 22.08,
+   "end": 29.28,
+   "text": "भरत आये और राम की खडाऊं सिर पर रखकर लोट गए फिर दंडक वन के आश्रमों में",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 116.48,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.7,
+   "beats_in": [
+    25.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00047.jpg",
+    "t00052.jpg",
+    "t00057.jpg"
+   ]
+  },
+  {
+   "n": 5,
+   "start": 29.28,
+   "end": 36.5,
+   "text": "दस साल शांती से बीद गए वनवास का ज्यादातर समय युद्ध में नहीं यहीं गुजरा यहीं",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 129.09,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 11.9,
+   "beats_in": [
+    30.0,
+    31.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00061.jpg",
+    "t00066.jpg",
+    "t00072.jpg"
+   ]
+  },
+  {
+   "n": 6,
+   "start": 36.5,
+   "end": 43.72,
+   "text": "अगस्ति मुनी ने राम को दिया विश्णू का धनुश और ब्रह्मा का दिया एक बान इस बान",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 123.21,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.2,
+   "beats_in": [
+    37.0,
+    42.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00076.jpg",
+    "t00081.jpg",
+    "t00086.jpg"
+   ]
+  },
+  {
+   "n": 7,
+   "start": 43.72,
+   "end": 51.09,
+   "text": "को याद रखेगा पंचवटी में शूर्प्रनखा की नाक कटी और राम ने अकेले",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 120.73,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 14.5,
+   "beats_in": [
+    45.0,
+    48.0,
+    49.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00090.jpg",
+    "t00095.jpg",
+    "t00101.jpg"
+   ]
+  },
+  {
+   "n": 8,
+   "start": 51.09,
+   "end": 58.42,
+   "text": "पैदल 14,000 राक्षस मार गिराए फिर सोने का हिरण और साधू बनकर आया रावन सीता",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 123.91,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 12.3,
+   "beats_in": [
+    54.0,
+    56.5,
+    57.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00105.jpg",
+    "t00110.jpg",
+    "t00116.jpg"
+   ]
+  },
+  {
+   "n": 9,
+   "start": 58.42,
+   "end": 65.73,
+   "text": "को ले उड़ा बूढे जटायू आकाश में भिड़े और अपने पंख गमा बैठे आकाश से सीता",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 131.93,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 16.4,
+   "beats_in": [
+    61.0,
+    63.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00120.jpg",
+    "t00125.jpg",
+    "t00130.jpg"
+   ]
+  },
+  {
+   "n": 10,
+   "start": 65.73,
+   "end": 72.87,
+   "text": "ने अपने गहने पांच वानरों के बीच गिरा दिये पंपा सरोवर पर शबरी का बरसों का इंतजार",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 133.32,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 11.7,
+   "beats_in": [
+    67.5,
+    70.5,
+    72.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00134.jpg",
+    "t00139.jpg",
+    "t00145.jpg"
+   ]
+  },
+  {
+   "n": 11,
+   "start": 72.87,
+   "end": 80.24,
+   "text": "पूरा हुआ और रिश्य मूख परवत पर हनुमान मिले सुग्रीव ने वही गहने दिखाए तो लक्षमन बोले",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 110.81,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.5,
+   "beats_in": [
+    74.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00148.jpg",
+    "t00154.jpg",
+    "t00159.jpg"
+   ]
+  },
+  {
+   "n": 12,
+   "start": 80.24,
+   "end": 87.64,
+   "text": "ना मैं बाजूबंद पहचानता हूं ना कुंडल बस ये पायल क्योंकि रोज मैं उनके चरण छूत बस ये पायल क्योंकि रोज मैं उनके चरण चूता",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "rushed",
+   "f0": 97.74,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.5,
+   "beats_in": [
+    81.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00163.jpg",
+    "t00168.jpg",
+    "t00174.jpg"
+   ]
+  },
+  {
+   "n": 13,
+   "start": 87.64,
+   "end": 94.94,
+   "text": "था राम के एक बाण से वाली गिरा और वानर सीता को खोजने निकले दक्षिण के तट",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 112.86,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.7,
+   "beats_in": [
+    89.0,
+    91.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00178.jpg",
+    "t00183.jpg",
+    "t00189.jpg"
+   ]
+  },
+  {
+   "n": 14,
+   "start": 94.94,
+   "end": 102.0,
+   "text": "पर जटायू के भाई संपाती ने बताया सीता लंका में है महेंद्र परवत से हनुमान ने",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 127.06,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 13.1,
+   "beats_in": [
+    95.5,
+    98.0,
+    100.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00192.jpg",
+    "t00197.jpg",
+    "t00203.jpg"
+   ]
+  },
+  {
+   "n": 15,
+   "start": 102.0,
+   "end": 109.24,
+   "text": "समुद्र लांगा सीता को राम की अंगूठी दी, उनकी चूडा मनी ली और लंका जला दी फिर युद्ध",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 156.87,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 14.0,
+   "beats_in": [
+    103.0,
+    106.0,
+    109.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00207.jpg",
+    "t00212.jpg",
+    "t00217.jpg"
+   ]
+  },
+  {
+   "n": 16,
+   "start": 109.24,
+   "end": 116.31,
+   "text": "से पहले ही राम ने शरण में आये विभीशन को लंका का राजा बना दिया और नल ने",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 123.59,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 11.5,
+   "beats_in": [
+    111.5,
+    115.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00221.jpg",
+    "t00226.jpg",
+    "t00231.jpg"
+   ]
+  },
+  {
+   "n": 17,
+   "start": 116.31,
+   "end": 123.41,
+   "text": "सिर्फ पाँच दिनों में सौ योजन का सेतु बांध दिया गरुण ने नाग पाश तोड़ा, कुम्भ कर्ण",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 146.79,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.9,
+   "beats_in": [
+    121.0,
+    123.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00235.jpg",
+    "t00240.jpg",
+    "t00246.jpg"
+   ]
+  },
+  {
+   "n": 18,
+   "start": 123.41,
+   "end": 130.58,
+   "text": "गिरा हनुमान हिमाले से परवत का शिकर ही उठा लाए और लक्षमन ने मेघनाद को मारा और अंत",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 151.52,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 18.1,
+   "beats_in": [
+    127.0,
+    130.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00249.jpg",
+    "t00254.jpg",
+    "t00260.jpg"
+   ]
+  },
+  {
+   "n": 19,
+   "start": 130.58,
+   "end": 137.82,
+   "text": "में अगस्ति का दिया वही बांध रावन के सीने में उत्रा फिर पुश्पक में घर वापसी",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 124.95,
+   "pause_before": 0,
+   "cuts_in": [
+    131.93
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 19.1,
+   "beats_in": [
+    131.5,
+    134.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00264.jpg",
+    "t00269.jpg",
+    "t00274.jpg"
+   ]
+  },
+  {
+   "n": 20,
+   "start": 137.82,
+   "end": 145.08,
+   "text": "रास्ते भर राम सीता को हर वो जगह दिखाते गए किशकिंधा से सीता के कहने पर तारा और",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 121.04,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.9,
+   "beats_in": [
+    140.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00278.jpg",
+    "t00283.jpg",
+    "t00289.jpg"
+   ]
+  },
+  {
+   "n": 21,
+   "start": 145.08,
+   "end": 152.33,
+   "text": "वानरों की पत्निया भी साथ चली 14 साल पूरे होते ही भरत ने खडाओं राम के चर्णों में",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 128.81,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 12.4,
+   "beats_in": [
+    147.0,
+    149.0,
+    151.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00293.jpg",
+    "t00298.jpg",
+    "t00303.jpg"
+   ]
+  },
+  {
+   "n": 22,
+   "start": 152.33,
+   "end": 159.67,
+   "text": "लोटा दी और अयोध्या जहां से ये लौ चली थी कहते हैं उस रात अंगिनत दीपों से",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 101.29,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.3,
+   "beats_in": [
+    154.5,
+    156.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00307.jpg",
+    "t00313.jpg",
+    "t00318.jpg"
+   ]
+  },
+  {
+   "n": 23,
+   "start": 159.67,
+   "end": 166.96,
+   "text": "जगमगा उठी 14 साल की ये यात्रा आज भी भारत के नक्षे पर तीर्थ बन कर जिन्दा",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 100.46,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.1,
+   "beats_in": [
+    162.0,
+    165.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00322.jpg",
+    "t00327.jpg",
+    "t00333.jpg"
+   ]
+  },
+  {
+   "n": 24,
+   "start": 166.96,
+   "end": 173.02,
+   "text": "है ऐसी ही और रोचक कहानियों के लिए माया एफेक्ट्स को फॉलो करें",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 145.98,
+   "pause_before": 0,
+   "cuts_in": [
+    168.1,
+    168.63
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 13.6,
+   "beats_in": [
+    168.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00336.jpg",
+    "t00340.jpg",
+    "t00345.jpg"
+   ]
+  }
+ ]
+}

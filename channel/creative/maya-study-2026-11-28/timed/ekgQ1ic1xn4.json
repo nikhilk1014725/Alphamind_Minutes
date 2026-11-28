@@ -1,0 +1,3084 @@
+{
+ "meta": {
+  "id": "ekgQ1ic1xn4",
+  "kind": "long",
+  "title": "The Sage Who Kicked Vishnu | जब ऋषि ने विष्णु को लात मारी",
+  "views": 332790,
+  "upload_date": "20261108",
+  "duration": 742.0,
+  "chapters": [
+   [
+    0,
+    "एक ऋषि, एक लात | A Sage Kicks Vishnu"
+   ],
+   [
+    44,
+    "भृगु कौन थे? | Who Was Bhrigu?"
+   ],
+   [
+    60,
+    "विष्णु को श्राप | The Curse on Vishnu"
+   ],
+   [
+    98,
+    "कौन सा देव श्रेष्ठ? | Which God Is Greatest?"
+   ],
+   [
+    133,
+    "ब्रह्मा को श्राप | Brahma's Curse"
+   ],
+   [
+    178,
+    "शिव को श्राप | Shiva's Curse"
+   ],
+   [
+    222,
+    "विष्णु की छाती पर लात | The Kick"
+   ],
+   [
+    248,
+    "भगवान ने माफ़ी माँगी | God Says Sorry"
+   ],
+   [
+    324,
+    "लक्ष्मी चली गईं | Lakshmi Leaves"
+   ],
+   [
+    358,
+    "धरती पर विष्णु | Vishnu Comes to Earth"
+   ],
+   [
+    387,
+    "गाय और कुल्हाड़ी | The Cow and the Axe"
+   ],
+   [
+    455,
+    "बालों का दान | Why Pilgrims Give Their Hair"
+   ],
+   [
+    474,
+    "वराह और वकुला | Varaha and Vakula"
+   ],
+   [
+    523,
+    "पद्मावती | Padmavati"
+   ],
+   [
+    590,
+    "कुबेर का कर्ज़ | Kubera's Loan"
+   ],
+   [
+    626,
+    "दो देवियाँ, एक पत्थर | Two Goddesses, One Stone"
+   ],
+   [
+    672,
+    "तिरुपति बालाजी | Tirupati Balaji"
+   ],
+   [
+    704,
+    "कर्ज़ आज भी | The Loan, Still Unpaid"
+   ]
+  ],
+  "cuts_total": 5,
+  "cuts_per_min": 0.4,
+  "beats_total": 150,
+  "beats_per_min": 12.1,
+  "beats": [
+   1.0,
+   2.5,
+   3.5,
+   14.5,
+   21.0,
+   24.5,
+   27.0,
+   29.0,
+   31.5,
+   33.5,
+   38.5,
+   55.5,
+   59.5,
+   60.5,
+   85.0,
+   89.5,
+   100.5,
+   105.0,
+   108.0,
+   111.0,
+   116.5,
+   118.5,
+   120.5,
+   122.5,
+   125.0,
+   128.5,
+   130.5,
+   132.0,
+   133.5,
+   138.0,
+   141.0,
+   144.5,
+   147.5,
+   151.0,
+   153.5,
+   157.0,
+   165.5,
+   169.0,
+   173.0,
+   178.5,
+   183.0,
+   185.0,
+   187.0,
+   190.0,
+   193.0,
+   196.0,
+   198.0,
+   202.0,
+   205.5,
+   208.0,
+   212.0,
+   218.5,
+   222.0,
+   227.0,
+   232.5,
+   236.5,
+   243.0,
+   248.0,
+   253.5,
+   262.0,
+   265.5,
+   272.5,
+   285.5,
+   289.0,
+   302.5,
+   311.5,
+   315.5,
+   317.5,
+   324.0,
+   328.5,
+   336.5,
+   339.0,
+   342.5,
+   344.5,
+   347.5,
+   351.0,
+   358.5,
+   360.5,
+   364.5,
+   386.5,
+   391.0,
+   394.0,
+   398.0,
+   401.5,
+   403.5,
+   405.0,
+   410.0,
+   413.0,
+   416.5,
+   421.0,
+   424.0,
+   425.5,
+   429.0,
+   431.0,
+   435.5,
+   440.0,
+   443.0,
+   446.5,
+   451.5,
+   455.5,
+   459.5,
+   461.0,
+   463.0,
+   469.0,
+   477.5,
+   481.0,
+   482.5,
+   488.0,
+   493.0,
+   496.5,
+   512.0,
+   516.0,
+   519.5,
+   522.5,
+   533.5,
+   540.0,
+   542.5,
+   544.5,
+   550.0,
+   555.0,
+   559.0,
+   563.5,
+   566.0,
+   571.0,
+   577.5,
+   598.0,
+   602.5,
+   608.5,
+   617.5,
+   626.5,
+   630.0,
+   636.5,
+   639.5,
+   641.0,
+   643.0,
+   652.5,
+   659.0,
+   666.0,
+   669.5,
+   689.5,
+   696.5,
+   699.5,
+   704.5,
+   708.5,
+   717.0,
+   722.0,
+   728.5,
+   730.5,
+   732.0,
+   741.0
+  ],
+  "summary": {
+   "file": "/Users/nikhilkumar/Movies/AlphaMind - Shorts/research/maya-effects/long/ekgQ1ic1xn4.mp4",
+   "sentences": 117,
+   "speech_seconds": 703.3,
+   "voice_f0_median_hz": 114.4,
+   "voice_guess": "low/male-range",
+   "pitch_range_st_median": 10.56,
+   "pitch_range_st_whole_file_p10_p90": 12.89,
+   "words_per_min": 132.7,
+   "pause_median_s": 0.0,
+   "pause_long_count_over_1s": 3,
+   "loudness_spread_db_p10_p90": 2.6,
+   "share": {
+    "energy": {
+     "soft": 0.1,
+     "normal": 0.85,
+     "intense": 0.04
+    },
+    "melody": {
+     "flat": 0.28,
+     "normal": 0.5,
+     "dramatic": 0.21
+    },
+    "pace": {
+     "slow": 0.15,
+     "calm": 0.79,
+     "rushed": 0.06
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 7.31,
+   "text": "शयानम्शिय उत्संगे पदावक्ष स्यताड़यत एक रिशी ने भगवान",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 170.01,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.9,
+   "beats_in": [
+    1.0,
+    2.5,
+    3.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00003.jpg",
+    "t00008.jpg",
+    "t00013.jpg"
+   ]
+  },
+  {
+   "n": 2,
+   "start": 7.31,
+   "end": 14.48,
+   "text": "विश्णू की चाती पर लात मारी उसी चाती पर जहां माता लक्ष्मी का वास है और",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 120.87,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.1,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00017.jpg",
+    "t00022.jpg",
+    "t00028.jpg"
+   ]
+  },
+  {
+   "n": 3,
+   "start": 14.48,
+   "end": 21.91,
+   "text": "भगवान ने क्रोध नहीं किया उन्होंने रिशी का पैर थामा और माफी मांगी पर उस एक लात",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 136.36,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.7,
+   "beats_in": [
+    14.5,
+    21.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00032.jpg",
+    "t00037.jpg",
+    "t00043.jpg"
+   ]
+  },
+  {
+   "n": 4,
+   "start": 21.91,
+   "end": 29.24,
+   "text": "की कीमत बहुत भारी पड़ी विश्णू को वैकुंठ छोड़ना पड़ा धर्ती पर उनका रक्त बहा",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 99.08,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.1,
+   "beats_in": [
+    24.5,
+    27.0,
+    29.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00047.jpg",
+    "t00052.jpg",
+    "t00057.jpg"
+   ]
+  },
+  {
+   "n": 5,
+   "start": 29.24,
+   "end": 36.12,
+   "text": "उन्हें कर्ज लेना पड़ा और अंत में वो पत्थर बन गए पर वो रिशी कौन था?",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 111.73,
+   "pause_before": 0,
+   "cuts_in": [
+    33.67,
+    34.0,
+    34.4
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 11.9,
+   "beats_in": [
+    31.5,
+    33.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00061.jpg",
+    "t00066.jpg",
+    "t00071.jpg"
+   ]
+  },
+  {
+   "n": 6,
+   "start": 36.68,
+   "end": 38.46,
+   "text": "उसने भगवान को लात क्यों मारी?",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "rushed",
+   "f0": 166.38,
+   "pause_before": 0.56,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.4,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00074.jpg",
+    "t00076.jpg",
+    "t00077.jpg"
+   ]
+  },
+  {
+   "n": 7,
+   "start": 38.46,
+   "end": 42.38,
+   "text": "और एक लात ने भगवान को पत्थर कैसे बना दिया?",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 110.73,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.3,
+   "beats_in": [
+    38.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00079.jpg",
+    "t00081.jpg",
+    "t00084.jpg"
+   ]
+  },
+  {
+   "n": 8,
+   "start": 43.34,
+   "end": 50.4,
+   "text": "उस रिशी का नाम था भ्रुगू ब्रह्मा जी के मानस पुत्र विश्णू पुरान कहता है",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 118.62,
+   "pause_before": 0.96,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.1,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00089.jpg",
+    "t00094.jpg",
+    "t00100.jpg"
+   ]
+  },
+  {
+   "n": 9,
+   "start": 50.4,
+   "end": 57.48,
+   "text": "कि माता लक्ष्मी भी एक जन्म में उन्हीं की बेटी बन कराई थी और उनके दूसरे पुत्र शुक्राचारे",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 104.12,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.2,
+   "beats_in": [
+    55.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00103.jpg",
+    "t00108.jpg",
+    "t00114.jpg"
+   ]
+  },
+  {
+   "n": 10,
+   "start": 57.48,
+   "end": 64.73,
+   "text": "असुरों के गुरू बने देवी भागवत कहता है एक बार असुरों ने भुगू के आश्रम में",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 115.41,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.6,
+   "beats_in": [
+    59.5,
+    60.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00118.jpg",
+    "t00123.jpg",
+    "t00128.jpg"
+   ]
+  },
+  {
+   "n": 11,
+   "start": 64.73,
+   "end": 71.91,
+   "text": "शरण ली और उनकी पत्नी कावे माता उनकी रक्षा में खड़ी हो गई तब विश्णू का सुदर्शन चला और",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 112.83,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.2,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00132.jpg",
+    "t00137.jpg",
+    "t00143.jpg"
+   ]
+  },
+  {
+   "n": 12,
+   "start": 71.91,
+   "end": 79.21,
+   "text": "उनका सिर धड़ से अलग हो गया भुगू ने श्राप दिया स्त्री का वध किया है तो अब",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 136.79,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.9,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00147.jpg",
+    "t00152.jpg",
+    "t00157.jpg"
+   ]
+  },
+  {
+   "n": 13,
+   "start": 79.21,
+   "end": 86.6,
+   "text": "तुम भी धर्ती पर बार बार जन्म लोगे और मनुश्यों की तरह दुख सहोगे फिर कमंडल के जल से",
+   "energy": "intense",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 131.6,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.9,
+   "beats_in": [
+    85.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00161.jpg",
+    "t00166.jpg",
+    "t00172.jpg"
+   ]
+  },
+  {
+   "n": 14,
+   "start": 86.6,
+   "end": 93.78,
+   "text": "उन्होंने पत्नी को फिर जीवित कर दिया कहते हैं भुगू के पैर के तलवे में एक तीसरी आँख",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 108.44,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.8,
+   "beats_in": [
+    89.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00176.jpg",
+    "t00181.jpg",
+    "t00186.jpg"
+   ]
+  },
+  {
+   "n": 15,
+   "start": 93.78,
+   "end": 101.17,
+   "text": "थी उसी में बसता था उनका अहंकार कलियुग शुरू होने वाला था सरस्वती नदी के",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 103.59,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.6,
+   "beats_in": [
+    100.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00190.jpg",
+    "t00195.jpg",
+    "t00201.jpg"
+   ]
+  },
+  {
+   "n": 16,
+   "start": 101.17,
+   "end": 108.59,
+   "text": "तट पर रिशी एक महा यग्य कर रहे थे तभी नारद मुनी आये और एक सवाल पूछ बैठे इस यग्य",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 109.49,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.9,
+   "beats_in": [
+    105.0,
+    108.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00205.jpg",
+    "t00210.jpg",
+    "t00216.jpg"
+   ]
+  },
+  {
+   "n": 17,
+   "start": 108.59,
+   "end": 115.64,
+   "text": "का फल किसे अर्पित होगा त्रिदेवों में सबसे शांत सबसे सात्विक कौन है",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 126.7,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.6,
+   "beats_in": [
+    111.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00220.jpg",
+    "t00225.jpg",
+    "t00230.jpg"
+   ]
+  },
+  {
+   "n": 18,
+   "start": 115.64,
+   "end": 123.05,
+   "text": "यग्य शाला में बहस छड़ गई कोई बोला ब्रह्मा कोई बोला महादेव कोई",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "slow",
+   "f0": 127.79,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.0,
+   "beats_in": [
+    116.5,
+    118.5,
+    120.5,
+    122.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00234.jpg",
+    "t00239.jpg",
+    "t00245.jpg"
+   ]
+  },
+  {
+   "n": 19,
+   "start": 123.05,
+   "end": 130.11,
+   "text": "बोला नारायन पर देवताओं की परीक्षा लेने जाएगा कौन सबकी नजरें एक ही रिशी पर",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 119.52,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.2,
+   "beats_in": [
+    125.0,
+    128.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00249.jpg",
+    "t00254.jpg",
+    "t00259.jpg"
+   ]
+  },
+  {
+   "n": 20,
+   "start": 130.11,
+   "end": 137.58,
+   "text": "जाकर रुग गई ब्रुगू तिरुमला की कथा कहती है ब्रिगू सबसे पहले पहुँचे",
+   "energy": "soft",
+   "melody": "dramatic",
+   "pace": "slow",
+   "f0": 114.65,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.4,
+   "beats_in": [
+    130.5,
+    132.0,
+    133.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00263.jpg",
+    "t00268.jpg",
+    "t00274.jpg"
+   ]
+  },
+  {
+   "n": 21,
+   "start": 137.58,
+   "end": 144.69,
+   "text": "सत्यलोक अपने पिता ब्रह्मा के पास ब्रह्मा जी वेदों के पाठ में डूबे थे और मादा",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 101.47,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.5,
+   "beats_in": [
+    138.0,
+    141.0,
+    144.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00278.jpg",
+    "t00283.jpg",
+    "t00288.jpg"
+   ]
+  },
+  {
+   "n": 22,
+   "start": 144.69,
+   "end": 146.8,
+   "text": "सरस्वती वीना बजा रही थी",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 106.79,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 1.8,
+   "beats_in": [],
+   "beat_at_start": true,
+   "frames3": [
+    "t00291.jpg",
+    "t00292.jpg",
+    "t00294.jpg"
+   ]
+  },
+  {
+   "n": 23,
+   "start": 157.82,
+   "end": 164.82,
+   "text": "अतने ही पुत्र की पुकार न सुनाई दे, उसे धर्ती पर कोई नहीं पूजेगा, आपके मंदिर नहीं बनेंगे।",
+   "energy": "intense",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 211.84,
+   "pause_before": 11.02,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.7,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00318.jpg",
+    "t00323.jpg",
+    "t00328.jpg"
+   ]
+  },
+  {
+   "n": 24,
+   "start": 164.82,
+   "end": 172.06,
+   "text": "ब्रह्मा जी की आखें क्रोध से लाल हो गई, पर सामने अपना ही पुत्र था, वो",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 103.98,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.2,
+   "beats_in": [
+    165.5,
+    169.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00332.jpg",
+    "t00337.jpg",
+    "t00343.jpg"
+   ]
+  },
+  {
+   "n": 25,
+   "start": 172.06,
+   "end": 172.96,
+   "text": "चुप रहे।",
+   "energy": "soft",
+   "melody": "?",
+   "pace": "calm",
+   "f0": null,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.3,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00345.jpg",
+    "t00346.jpg",
+    "t00346.jpg"
+   ]
+  },
+  {
+   "n": 26,
+   "start": 172.96,
+   "end": 178.3,
+   "text": "कहते हैं, इसी लिए आज ब्रह्मा जी के मंदिर गिने चुने ही हैं।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 121.67,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.8,
+   "beats_in": [
+    173.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00348.jpg",
+    "t00352.jpg",
+    "t00356.jpg"
+   ]
+  },
+  {
+   "n": 27,
+   "start": 178.3,
+   "end": 185.61,
+   "text": "फिर भ्रिगु पहुँचे कैलाश, नंदी ने रास्ता दे दिया, भीतर डमरु बज रहा था, गण ढोल",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 127.49,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.6,
+   "beats_in": [
+    178.5,
+    183.0,
+    185.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00359.jpg",
+    "t00364.jpg",
+    "t00370.jpg"
+   ]
+  },
+  {
+   "n": 28,
+   "start": 185.61,
+   "end": 189.72,
+   "text": "पीट रहे थे, और महादेव नृत्य में डूबे थे।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 130.08,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.3,
+   "beats_in": [
+    187.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00373.jpg",
+    "t00376.jpg",
+    "t00379.jpg"
+   ]
+  },
+  {
+   "n": 29,
+   "start": 189.72,
+   "end": 196.06,
+   "text": "माता पार्वती बस उन्हें ही निहार रही थी, किसी ने भ्रिगु को देखा तक नहीं।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 132.61,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.2,
+   "beats_in": [
+    190.0,
+    193.0,
+    196.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00382.jpg",
+    "t00386.jpg",
+    "t00391.jpg"
+   ]
+  },
+  {
+   "n": 30,
+   "start": 196.06,
+   "end": 203.28,
+   "text": "भ्रिगु गर्जे, जो नृत्य में इतना खोया है कि सामने खड़ा रिशी न दिखे, धर्थी पर उसकी पूजा",
+   "energy": "intense",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 209.83,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.6,
+   "beats_in": [
+    198.0,
+    202.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00395.jpg",
+    "t00400.jpg",
+    "t00405.jpg"
+   ]
+  },
+  {
+   "n": 31,
+   "start": 203.28,
+   "end": 205.28,
+   "text": "लिंग रूप में ही होगी।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 217.47,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 0.9,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00408.jpg",
+    "t00409.jpg",
+    "t00411.jpg"
+   ]
+  },
+  {
+   "n": 32,
+   "start": 205.28,
+   "end": 212.39,
+   "text": "नृत्य बीच में ही थंग गया, महादेव की आँखे जल उठी और त्रिशूल उठ गया, माता",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 129.54,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.8,
+   "beats_in": [
+    205.5,
+    208.0,
+    212.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00413.jpg",
+    "t00418.jpg",
+    "t00424.jpg"
+   ]
+  },
+  {
+   "n": 33,
+   "start": 212.39,
+   "end": 218.62,
+   "text": "पार्वती ने दोड़ कर उनका हाथ थाम लिया, स्वामी ये रिशी है, क्षमा कीजिये।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 139.97,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.8,
+   "beats_in": [
+    218.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00427.jpg",
+    "t00432.jpg",
+    "t00436.jpg"
+   ]
+  },
+  {
+   "n": 34,
+   "start": 218.62,
+   "end": 221.7,
+   "text": "भ्रिगु बिना डरे, मुढ कर चल दिये।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 112.24,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.0,
+   "beats_in": [],
+   "beat_at_start": true,
+   "frames3": [
+    "t00439.jpg",
+    "t00441.jpg",
+    "t00443.jpg"
+   ]
+  },
+  {
+   "n": 35,
+   "start": 221.7,
+   "end": 228.83,
+   "text": "वैकुंट, क्षीर सागर पर शेशनाक की शय्या भगवान विश्नु माता लक्ष्मी की गोद",
+   "energy": "soft",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 102.12,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.1,
+   "beats_in": [
+    222.0,
+    227.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00446.jpg",
+    "t00451.jpg",
+    "t00456.jpg"
+   ]
+  },
+  {
+   "n": 36,
+   "start": 228.83,
+   "end": 236.06,
+   "text": "में सिर रखे, आखे मूदे लेटे थे भ्रिगु ने पुकारा, नारायण, कोई उत्तर नहीं",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 105.43,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.9,
+   "beats_in": [
+    232.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00460.jpg",
+    "t00465.jpg",
+    "t00471.jpg"
+   ]
+  },
+  {
+   "n": 37,
+   "start": 236.06,
+   "end": 243.07,
+   "text": "दो देवता उन्हें अंदेखा कर चुके थे इस बार भिगु ने श्राप नहीं दिया उन्होंने पैर",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 131.85,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.9,
+   "beats_in": [
+    236.5,
+    243.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00475.jpg",
+    "t00480.jpg",
+    "t00485.jpg"
+   ]
+  },
+  {
+   "n": 38,
+   "start": 243.07,
+   "end": 250.18,
+   "text": "उठाया और भगवान विश्नु की चाती पर लात मार दी भागवत पुरान कहता है",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 153.74,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.7,
+   "beats_in": [
+    248.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00489.jpg",
+    "t00494.jpg",
+    "t00499.jpg"
+   ]
+  },
+  {
+   "n": 39,
+   "start": 250.18,
+   "end": 257.37,
+   "text": "विश्नु लक्ष्मी जी के साथ उठे, शय्या से उत्रे और रिशी के आगे सिर जुका दिया पधार",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 100.06,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.1,
+   "beats_in": [
+    253.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00503.jpg",
+    "t00508.jpg",
+    "t00514.jpg"
+   ]
+  },
+  {
+   "n": 40,
+   "start": 257.37,
+   "end": 264.63,
+   "text": "ये ब्रामन देव, एक पल इस आसन पर बैठिये आप कब आए हमें पता ही नहीं चला, ख्षमा",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 123.14,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.0,
+   "beats_in": [
+    262.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00517.jpg",
+    "t00523.jpg",
+    "t00528.jpg"
+   ]
+  },
+  {
+   "n": 41,
+   "start": 264.63,
+   "end": 271.89,
+   "text": "कीजिए आज से लक्ष्मी मेरी इसी चाती पर बसेंगी क्योंकि इस पर आपके चरण",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 108.92,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.3,
+   "beats_in": [
+    265.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00532.jpg",
+    "t00537.jpg",
+    "t00543.jpg"
+   ]
+  },
+  {
+   "n": 42,
+   "start": 271.89,
+   "end": 279.27,
+   "text": "पड़े हैं अध्याहम भगवल लक्ष्मिया आसमे कांत भाजनम फिर",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 169.76,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.5,
+   "beats_in": [
+    272.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00546.jpg",
+    "t00552.jpg",
+    "t00557.jpg"
+   ]
+  },
+  {
+   "n": 43,
+   "start": 279.27,
+   "end": 286.62,
+   "text": "उन्होंने रिशी का पैर अपने हाथों में",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 157.4,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.7,
+   "beats_in": [
+    285.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00561.jpg",
+    "t00566.jpg",
+    "t00572.jpg"
+   ]
+  },
+  {
+   "n": 44,
+   "start": 286.62,
+   "end": 293.82,
+   "text": "ले लिया कहते हैं वो बोले आपके चरण तो बहुत कोमल हैं मेरी",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 105.83,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.1,
+   "beats_in": [
+    289.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00576.jpg",
+    "t00581.jpg",
+    "t00586.jpg"
+   ]
+  },
+  {
+   "n": 45,
+   "start": 293.82,
+   "end": 300.87,
+   "text": "कठोर चाती से चोट तो नहीं लगी और पैर दबाते दबाते उन्होंने तलवे की वो तीसरी आँख",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 115.02,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.3,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00590.jpg",
+    "t00595.jpg",
+    "t00601.jpg"
+   ]
+  },
+  {
+   "n": 46,
+   "start": 300.87,
+   "end": 308.15,
+   "text": "दबा दी भ्रिगू का अहंकार उसी पल तूट गया भ्रिगू कुछ बोल न सके उनकी",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 114.68,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.7,
+   "beats_in": [
+    302.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00604.jpg",
+    "t00610.jpg",
+    "t00615.jpg"
+   ]
+  },
+  {
+   "n": 47,
+   "start": 308.15,
+   "end": 315.3,
+   "text": "आँखों से बस आसू बहते रहे वो यग्यशाला लोटे और सब कुछ कह सुनाया रिशियों",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 109.84,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.7,
+   "beats_in": [
+    311.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00619.jpg",
+    "t00624.jpg",
+    "t00629.jpg"
+   ]
+  },
+  {
+   "n": 48,
+   "start": 315.3,
+   "end": 322.56,
+   "text": "का संशय मिट गया यग्य का फल नारायन को अर्पित हुआ भ्रिगू की परीक्षा पूरी हो",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 114.81,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.0,
+   "beats_in": [
+    315.5,
+    317.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00633.jpg",
+    "t00638.jpg",
+    "t00644.jpg"
+   ]
+  },
+  {
+   "n": 49,
+   "start": 322.56,
+   "end": 329.79,
+   "text": "चुकी थी पर उस एक लात की कहानी तो अभी शुरू हुई थी पर लक्ष्मी जी चुप",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 101.93,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.0,
+   "beats_in": [
+    324.0,
+    328.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00648.jpg",
+    "t00653.jpg",
+    "t00658.jpg"
+   ]
+  },
+  {
+   "n": 50,
+   "start": 329.79,
+   "end": 337.07,
+   "text": "नहीं रही स्वामी जस च्छाती पर मैं रहती हूँ उस पर एक रिशी ने लात मारी और आपने उसी",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 129.56,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.6,
+   "beats_in": [
+    336.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00662.jpg",
+    "t00667.jpg",
+    "t00673.jpg"
+   ]
+  },
+  {
+   "n": 51,
+   "start": 337.07,
+   "end": 344.36,
+   "text": "का पैर दबाया देवी वो ब्रामन हैं रिशी हैं पर लक्ष्मी जीर रुकी नहीं",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 116.38,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.7,
+   "beats_in": [
+    339.0,
+    342.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00677.jpg",
+    "t00682.jpg",
+    "t00687.jpg"
+   ]
+  },
+  {
+   "n": 52,
+   "start": 344.36,
+   "end": 351.5,
+   "text": "वो वैकुंठ छोड़कर धर्ती पर उतर गई करवीरपुर जिसे आज कोलहपुर कहते हैं जिस",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 114.06,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.3,
+   "beats_in": [
+    344.5,
+    347.5,
+    351.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00691.jpg",
+    "t00696.jpg",
+    "t00702.jpg"
+   ]
+  },
+  {
+   "n": 53,
+   "start": 351.5,
+   "end": 358.83,
+   "text": "च्छाती पर लक्ष्मी के बसने की बात अभी अभी कही गई थी लक्ष्मी उसी को छोड़ गई सूने वैकुंठ",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 110.64,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.7,
+   "beats_in": [
+    358.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00706.jpg",
+    "t00711.jpg",
+    "t00716.jpg"
+   ]
+  },
+  {
+   "n": 54,
+   "start": 358.83,
+   "end": 365.85,
+   "text": "को छोड़कर विश्नु भी उन्हें ढूंडते हुए धर्ती पर उतर आए भटकते भटकते वो",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 105.93,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.1,
+   "beats_in": [
+    360.5,
+    364.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00720.jpg",
+    "t00725.jpg",
+    "t00731.jpg"
+   ]
+  },
+  {
+   "n": 55,
+   "start": 365.85,
+   "end": 371.98,
+   "text": "पहुँचे वैंकट परवत पर कहते हैं ये पहाडियां स्वयम शेशनाग हैं",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 108.2,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.2,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00734.jpg",
+    "t00738.jpg",
+    "t00743.jpg"
+   ]
+  },
+  {
+   "n": 56,
+   "start": 383.64,
+   "end": 390.89,
+   "text": "होठों पर लक्ष्मी का नाम ये देखकर ब्रह्मा और शिव का मन भाराया वही",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 103.39,
+   "pause_before": 11.66,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.2,
+   "beats_in": [
+    386.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00770.jpg",
+    "t00775.jpg",
+    "t00781.jpg"
+   ]
+  },
+  {
+   "n": 57,
+   "start": 390.89,
+   "end": 397.9,
+   "text": "दो देवता जिने भ्रगु ने श्राप दिया था ब्रह्मा एक गाय बने और शिव उसका बच्छडा",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 116.46,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.1,
+   "beats_in": [
+    391.0,
+    394.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00784.jpg",
+    "t00789.jpg",
+    "t00795.jpg"
+   ]
+  },
+  {
+   "n": 58,
+   "start": 397.9,
+   "end": 405.19,
+   "text": "और कहते हैं ग्वालिन के भेस में उन्हें चोल राजा को बेचने खुद लक्ष्मी जी गई नाराज थी",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 112.36,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.0,
+   "beats_in": [
+    398.0,
+    401.5,
+    403.5,
+    405.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00798.jpg",
+    "t00804.jpg",
+    "t00809.jpg"
+   ]
+  },
+  {
+   "n": 59,
+   "start": 405.19,
+   "end": 412.59,
+   "text": "पर अपने स्वामी के लिए दूद फिर भी भेज रही थी हर दिन वो गाय पहाड पर जाती और",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 98.76,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.8,
+   "beats_in": [
+    410.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00813.jpg",
+    "t00818.jpg",
+    "t00824.jpg"
+   ]
+  },
+  {
+   "n": 60,
+   "start": 412.59,
+   "end": 419.78,
+   "text": "अपना सारा दूद उस बाबी में उड़े लाती महल में गाय दूद देती ही नहीं थी ग्वाले को डाट",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 103.38,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.7,
+   "beats_in": [
+    413.0,
+    416.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00828.jpg",
+    "t00833.jpg",
+    "t00838.jpg"
+   ]
+  },
+  {
+   "n": 61,
+   "start": 419.78,
+   "end": 427.0,
+   "text": "पड़ी तो अगले दिन वो चुक्के से गाय के पीछे गया और उसने देखा दूद की धार सीधे बाबी में",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 114.44,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.1,
+   "beats_in": [
+    421.0,
+    424.0,
+    425.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00842.jpg",
+    "t00847.jpg",
+    "t00853.jpg"
+   ]
+  },
+  {
+   "n": 62,
+   "start": 427.0,
+   "end": 434.27,
+   "text": "गिर रही है ग्वाले का खून खौल उठा उसने कुलहाडी उठाई और गाय पर पूरी ताकत से",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 131.59,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.0,
+   "beats_in": [
+    429.0,
+    431.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00857.jpg",
+    "t00862.jpg",
+    "t00867.jpg"
+   ]
+  },
+  {
+   "n": 63,
+   "start": 434.27,
+   "end": 441.65,
+   "text": "वार किया पर उसी पल बाबी भटी और विश्णू उठ खड़े हुए कुलहाडी सीधे उनके सिर पर",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 167.79,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.8,
+   "beats_in": [
+    435.5,
+    440.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00871.jpg",
+    "t00876.jpg",
+    "t00882.jpg"
+   ]
+  },
+  {
+   "n": 64,
+   "start": 441.65,
+   "end": 449.07,
+   "text": "पड़ी पहाड पर भगवान का रक्त बहने लगा और ये देखकर ग्वाला वहीं गिरा और उसके",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 96.58,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.5,
+   "beats_in": [
+    443.0,
+    446.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00886.jpg",
+    "t00891.jpg",
+    "t00897.jpg"
+   ]
+  },
+  {
+   "n": 65,
+   "start": 449.07,
+   "end": 469.26,
+   "text": "प्राण निकल गए घाव से सिर पर बालों की जगा खाली रह गई जगह",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 98.21,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.4,
+   "beats_in": [
+    451.5,
+    455.5,
+    459.5,
+    461.0,
+    463.0,
+    469.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00905.jpg",
+    "t00919.jpg",
+    "t00934.jpg"
+   ]
+  },
+  {
+   "n": 66,
+   "start": 469.26,
+   "end": 483.38,
+   "text": "मिलेगी",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "slow",
+   "f0": 112.51,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.4,
+   "beats_in": [
+    477.5,
+    481.0,
+    482.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00943.jpg",
+    "t00953.jpg",
+    "t00964.jpg"
+   ]
+  },
+  {
+   "n": 67,
+   "start": 483.38,
+   "end": 490.54,
+   "text": "पर यहाँ आने वाला हर भग्त पहले मेरे दर्शन करेगा और आज भी तिरुमला में पहले वराह",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 111.35,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.7,
+   "beats_in": [
+    488.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00969.jpg",
+    "t00974.jpg",
+    "t00980.jpg"
+   ]
+  },
+  {
+   "n": 68,
+   "start": 490.54,
+   "end": 497.91,
+   "text": "स्वामी के ही दर्शन होते हैं उसी परवत पर रहती थी वकुला देवी उन्होंने घायल भगवान की मा",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 105.92,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.0,
+   "beats_in": [
+    493.0,
+    496.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00984.jpg",
+    "t00989.jpg",
+    "t00995.jpg"
+   ]
+  },
+  {
+   "n": 69,
+   "start": 497.91,
+   "end": 504.96,
+   "text": "की तरह सेवा की कहते हैं पिछले जन्म में वो यशोदा थी जो कानहा का एक भी विवाह न",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 111.33,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.9,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00998.jpg",
+    "t01003.jpg",
+    "t01009.jpg"
+   ]
+  },
+  {
+   "n": 70,
+   "start": 504.96,
+   "end": 512.01,
+   "text": "देख सकी और कृष्ण ने वादा किया था अगले युग में मेरा विवाह तुम ही कराओगी धर्ती",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 93.85,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.3,
+   "beats_in": [
+    512.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01013.jpg",
+    "t01017.jpg",
+    "t01023.jpg"
+   ]
+  },
+  {
+   "n": 71,
+   "start": 512.01,
+   "end": 519.05,
+   "text": "पर उनका नाम पड़ा श्री निवास जिसमें श्री यानि लक्ष्मी निवास करती",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 105.45,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.4,
+   "beats_in": [
+    516.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t01027.jpg",
+    "t01032.jpg",
+    "t01037.jpg"
+   ]
+  },
+  {
+   "n": 72,
+   "start": 519.05,
+   "end": 526.14,
+   "text": "हैं पर श्री तो जा चुकी थी पास ही नारायन वनम के नहसंतान राजा आकाश राज",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 108.26,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.0,
+   "beats_in": [
+    519.5,
+    522.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t01041.jpg",
+    "t01046.jpg",
+    "t01051.jpg"
+   ]
+  },
+  {
+   "n": 73,
+   "start": 526.14,
+   "end": 533.85,
+   "text": "को एक यग्य के समय हजार पंखुडियों वाले कमल में एक नन्ही बच्ची मिली नाम",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 113.73,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.1,
+   "beats_in": [
+    533.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01055.jpg",
+    "t01060.jpg",
+    "t01066.jpg"
+   ]
+  },
+  {
+   "n": 74,
+   "start": 533.85,
+   "end": 540.95,
+   "text": "रखा पदमावती बरसों बाद श्री निवास शिकार खेल रहे थे एक जंगली हाथी",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 119.66,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.2,
+   "beats_in": [
+    540.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t01070.jpg",
+    "t01075.jpg",
+    "t01081.jpg"
+   ]
+  },
+  {
+   "n": 75,
+   "start": 540.95,
+   "end": 545.82,
+   "text": "के पीछे दोड़ते दोड़ते वो सीधे एक राज की उपवन में जा पहुँचे।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "rushed",
+   "f0": 155.75,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 11.9,
+   "beats_in": [
+    542.5,
+    544.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01084.jpg",
+    "t01087.jpg",
+    "t01091.jpg"
+   ]
+  },
+  {
+   "n": 76,
+   "start": 545.82,
+   "end": 550.12,
+   "text": "हाथी ने सून्ड उठाकर उन्हें प्रणाम किया और चला गया।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 116.66,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.6,
+   "beats_in": [
+    550.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01093.jpg",
+    "t01096.jpg",
+    "t01100.jpg"
+   ]
+  },
+  {
+   "n": 77,
+   "start": 550.12,
+   "end": 554.82,
+   "text": "और सामने फूल चुनती हुई खड़ी थी पदमावती।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 93.42,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.4,
+   "beats_in": [],
+   "beat_at_start": true,
+   "frames3": [
+    "t01102.jpg",
+    "t01105.jpg",
+    "t01109.jpg"
+   ]
+  },
+  {
+   "n": 78,
+   "start": 554.82,
+   "end": 558.68,
+   "text": "दोनों की नजरें मिली और बस वही ठहर गई।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 105.29,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.2,
+   "beats_in": [
+    555.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t01111.jpg",
+    "t01114.jpg",
+    "t01117.jpg"
+   ]
+  },
+  {
+   "n": 79,
+   "start": 558.68,
+   "end": 563.4,
+   "text": "श्री निवास घर लोटे पर ना खाना ना सोना।",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 91.3,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.2,
+   "beats_in": [
+    559.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t01119.jpg",
+    "t01123.jpg",
+    "t01126.jpg"
+   ]
+  },
+  {
+   "n": 80,
+   "start": 563.4,
+   "end": 566.12,
+   "text": "उधर पदमावती भी बीमार पड़ गई।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 98.48,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.8,
+   "beats_in": [
+    563.5,
+    566.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t01128.jpg",
+    "t01130.jpg",
+    "t01132.jpg"
+   ]
+  },
+  {
+   "n": 81,
+   "start": 566.12,
+   "end": 570.76,
+   "text": "तभी महल में टोकरी लिए एक भविश्य बताने वाली औरत आई।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 126.62,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.4,
+   "beats_in": [],
+   "beat_at_start": true,
+   "frames3": [
+    "t01134.jpg",
+    "t01137.jpg",
+    "t01141.jpg"
+   ]
+  },
+  {
+   "n": 82,
+   "start": 570.76,
+   "end": 573.36,
+   "text": "उसने राज कुमारी का हाथ देखा।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 104.52,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.8,
+   "beats_in": [
+    571.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t01143.jpg",
+    "t01145.jpg",
+    "t01147.jpg"
+   ]
+  },
+  {
+   "n": 83,
+   "start": 573.36,
+   "end": 577.5,
+   "text": "जिसे तुमने उपवन में देखा वही तुम्हारा पती बनेगा।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 131.17,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.2,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t01148.jpg",
+    "t01151.jpg",
+    "t01155.jpg"
+   ]
+  },
+  {
+   "n": 84,
+   "start": 577.5,
+   "end": 583.28,
+   "text": "और वो भविश्य बताने वाली कोई और नहीं खुद श्री निवास थे भेज बदल कर।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 137.87,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.0,
+   "beats_in": [
+    577.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t01157.jpg",
+    "t01161.jpg",
+    "t01166.jpg"
+   ]
+  },
+  {
+   "n": 85,
+   "start": 583.28,
+   "end": 589.44,
+   "text": "फिर वकुला देवी रिष्टा लेकर पहुँची और आकाश राज ने खुशी-खुशी हाँ कह दी।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 116.97,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.1,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t01169.jpg",
+    "t01173.jpg",
+    "t01178.jpg"
+   ]
+  },
+  {
+   "n": 86,
+   "start": 589.44,
+   "end": 594.24,
+   "text": "राजकुमारी का विवा और दूले के पास कुछ भी नहीं।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 103.1,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.0,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t01181.jpg",
+    "t01184.jpg",
+    "t01188.jpg"
+   ]
+  },
+  {
+   "n": 87,
+   "start": 594.24,
+   "end": 598.02,
+   "text": "जिसकी श्री चली गई हो उसके पास धन कहां से आता।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "rushed",
+   "f0": 112.28,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.5,
+   "beats_in": [
+    598.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01190.jpg",
+    "t01193.jpg",
+    "t01196.jpg"
+   ]
+  },
+  {
+   "n": 88,
+   "start": 598.02,
+   "end": 602.56,
+   "text": "तो श्री निवास ने बुलाया देवताओं के कोशा ध्यक्ष कुबेर को।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 123.47,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.4,
+   "beats_in": [
+    602.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t01198.jpg",
+    "t01201.jpg",
+    "t01205.jpg"
+   ]
+  },
+  {
+   "n": 89,
+   "start": 602.56,
+   "end": 606.02,
+   "text": "कुबेर ने सोने का पहाड उधार दे दिया।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 132.45,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 1.8,
+   "beats_in": [],
+   "beat_at_start": true,
+   "frames3": [
+    "t01207.jpg",
+    "t01209.jpg",
+    "t01212.jpg"
+   ]
+  },
+  {
+   "n": 90,
+   "start": 606.02,
+   "end": 610.48,
+   "text": "ब्रम्हा और शिव साक्षी बने और शर्ट लिखी गई।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 93.84,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.2,
+   "beats_in": [
+    608.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01214.jpg",
+    "t01217.jpg",
+    "t01220.jpg"
+   ]
+  },
+  {
+   "n": 91,
+   "start": 610.48,
+   "end": 617.48,
+   "text": "ब्याज हर बरस चुकेगा कल्युक के अंत तक और मूल कल्युक के अंत में।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 102.56,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.1,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t01224.jpg",
+    "t01228.jpg",
+    "t01234.jpg"
+   ]
+  },
+  {
+   "n": 92,
+   "start": 617.48,
+   "end": 622.08,
+   "text": "फिर हुआ ऐसा विवा जैसा धर्ती ने कभी नहीं देखा।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 135.01,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.3,
+   "beats_in": [
+    617.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t01237.jpg",
+    "t01240.jpg",
+    "t01244.jpg"
+   ]
+  },
+  {
+   "n": 93,
+   "start": 622.08,
+   "end": 624.02,
+   "text": "हर देवता आया।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 115.74,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.8,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t01245.jpg",
+    "t01247.jpg",
+    "t01248.jpg"
+   ]
+  },
+  {
+   "n": 94,
+   "start": 624.02,
+   "end": 626.6,
+   "text": "आकाश से फूल बरसे।",
+   "energy": "soft",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 133.51,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.6,
+   "beats_in": [
+    626.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01249.jpg",
+    "t01251.jpg",
+    "t01253.jpg"
+   ]
+  },
+  {
+   "n": 95,
+   "start": 626.6,
+   "end": 630.18,
+   "text": "पर ये खबर कोलापुर तब भी पहुँची।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 75.05,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.5,
+   "beats_in": [
+    630.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t01255.jpg",
+    "t01257.jpg",
+    "t01260.jpg"
+   ]
+  },
+  {
+   "n": 96,
+   "start": 630.18,
+   "end": 633.44,
+   "text": "माता लक्ष्मी वेंकट परवत पर आ पहुँची।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 169.52,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.1,
+   "beats_in": [],
+   "beat_at_start": true,
+   "frames3": [
+    "t01262.jpg",
+    "t01264.jpg",
+    "t01267.jpg"
+   ]
+  },
+  {
+   "n": 97,
+   "start": 633.44,
+   "end": 636.52,
+   "text": "मेरे स्वामी ने दूसरा विवा कर लिया।",
+   "energy": "intense",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 229.98,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.7,
+   "beats_in": [
+    636.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01268.jpg",
+    "t01270.jpg",
+    "t01273.jpg"
+   ]
+  },
+  {
+   "n": 98,
+   "start": 636.52,
+   "end": 639.44,
+   "text": "सामने खड़ी थी पदमावती।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 98.06,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.8,
+   "beats_in": [],
+   "beat_at_start": true,
+   "frames3": [
+    "t01274.jpg",
+    "t01276.jpg",
+    "t01279.jpg"
+   ]
+  },
+  {
+   "n": 99,
+   "start": 639.44,
+   "end": 642.86,
+   "text": "एक और लक्ष्मी, दूसरी और पदमावती।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 111.62,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.3,
+   "beats_in": [
+    639.5,
+    641.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t01280.jpg",
+    "t01283.jpg",
+    "t01285.jpg"
+   ]
+  },
+  {
+   "n": 100,
+   "start": 642.86,
+   "end": 645.64,
+   "text": "और बीच में श्री निवास।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 87.3,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [
+    652.67,
+    653.0
+   ],
+   "cut_near_start": false,
+   "motion": 6.3,
+   "beats_in": [
+    643.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t01287.jpg",
+    "t01289.jpg",
+    "t01291.jpg"
+   ]
+  },
+  {
+   "n": 101,
+   "start": 656.6,
+   "end": 659.4,
+   "text": "देवियों, ये यूही पत्थर नहीं बने।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 133.48,
+   "pause_before": 10.96,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.8,
+   "beats_in": [
+    659.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01315.jpg",
+    "t01317.jpg",
+    "t01319.jpg"
+   ]
+  },
+  {
+   "n": 102,
+   "start": 659.4,
+   "end": 666.12,
+   "text": "कल्यूग में लोगों के दुख हरने के लिए ये यहीं खड़े रहेंगे कल्यूग के अंत तक।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 112.72,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.2,
+   "beats_in": [
+    666.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t01321.jpg",
+    "t01326.jpg",
+    "t01331.jpg"
+   ]
+  },
+  {
+   "n": 103,
+   "start": 666.12,
+   "end": 672.08,
+   "text": "लक्ष्मी और पदमावती दोनों ने उनकी चाती पर अपना स्थान ले लिया।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 97.15,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.4,
+   "beats_in": [
+    669.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t01335.jpg",
+    "t01339.jpg",
+    "t01343.jpg"
+   ]
+  },
+  {
+   "n": 104,
+   "start": 672.08,
+   "end": 680.58,
+   "text": "ये हैं तिरुपती के",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 161.37,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.9,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t01347.jpg",
+    "t01353.jpg",
+    "t01360.jpg"
+   ]
+  },
+  {
+   "n": 105,
+   "start": 680.58,
+   "end": 689.08,
+   "text": "बाला जी भगवान वेंकटेश्वर।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 168.53,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.4,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t01364.jpg",
+    "t01370.jpg",
+    "t01377.jpg"
+   ]
+  },
+  {
+   "n": 106,
+   "start": 689.08,
+   "end": 692.08,
+   "text": "उस दिन वैकुंठ में विश्णु ने कहा था।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 127.49,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.6,
+   "beats_in": [
+    689.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t01380.jpg",
+    "t01382.jpg",
+    "t01384.jpg"
+   ]
+  },
+  {
+   "n": 107,
+   "start": 692.08,
+   "end": 696.08,
+   "text": "आज से लक्ष्मी मेरी इसी चाती पर बसेंगी।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 119.93,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.0,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t01386.jpg",
+    "t01389.jpg",
+    "t01392.jpg"
+   ]
+  },
+  {
+   "n": 108,
+   "start": 696.08,
+   "end": 703.14,
+   "text": "लक्ष्मी रूठी दूर चली गई पर अंत में लोटी उसी चाती पर जिस पर लात",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 97.61,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.0,
+   "beats_in": [
+    696.5,
+    699.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t01395.jpg",
+    "t01400.jpg",
+    "t01405.jpg"
+   ]
+  },
+  {
+   "n": 109,
+   "start": 703.14,
+   "end": 704.08,
+   "text": "पड़ी थी।",
+   "energy": "soft",
+   "melody": "?",
+   "pace": "calm",
+   "f0": null,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.2,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t01407.jpg",
+    "t01408.jpg",
+    "t01408.jpg"
+   ]
+  },
+  {
+   "n": 110,
+   "start": 704.08,
+   "end": 711.28,
+   "text": "और वो कर्ज कहते हैं तिरुमला की हुंडी में गिरा हर सिक्का आज भी उसी का ब्यास चुका",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 148.0,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.6,
+   "beats_in": [
+    704.5,
+    708.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t01411.jpg",
+    "t01416.jpg",
+    "t01421.jpg"
+   ]
+  },
+  {
+   "n": 111,
+   "start": 711.28,
+   "end": 712.08,
+   "text": "रहा है।",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 85.06,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 1.1,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t01423.jpg",
+    "t01424.jpg",
+    "t01424.jpg"
+   ]
+  },
+  {
+   "n": 112,
+   "start": 712.62,
+   "end": 716.62,
+   "text": "वो कर्ज जो भगवान ने प्रेम के लिये लिया था।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 99.35,
+   "pause_before": 0.54,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 1.9,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t01427.jpg",
+    "t01430.jpg",
+    "t01433.jpg"
+   ]
+  },
+  {
+   "n": 113,
+   "start": 716.62,
+   "end": 721.62,
+   "text": "और ये सब शुरू हुआ था एक रिशी की एक लात से।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 106.04,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.7,
+   "beats_in": [
+    717.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t01435.jpg",
+    "t01439.jpg",
+    "t01443.jpg"
+   ]
+  },
+  {
+   "n": 114,
+   "start": 721.62,
+   "end": 724.62,
+   "text": "भगवान ने वो लात लोटाई नहीं।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 123.05,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.6,
+   "beats_in": [
+    722.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t01445.jpg",
+    "t01447.jpg",
+    "t01449.jpg"
+   ]
+  },
+  {
+   "n": 115,
+   "start": 725.2,
+   "end": 730.62,
+   "text": "कहते हैं उसका निशान उन्होंने गहने की तरह अपनी चाती पर सजा लिया।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 106.87,
+   "pause_before": 0.58,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.7,
+   "beats_in": [
+    728.5,
+    730.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01453.jpg",
+    "t01456.jpg",
+    "t01460.jpg"
+   ]
+  },
+  {
+   "n": 116,
+   "start": 731.62,
+   "end": 739.12,
+   "text": "एसी ही और रोचक कहानियों के लिए माया इफेक्ट्स को",
+   "energy": "soft",
+   "melody": "dramatic",
+   "pace": "slow",
+   "f0": 97.93,
+   "pause_before": 1.0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.3,
+   "beats_in": [
+    732.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t01466.jpg",
+    "t01471.jpg",
+    "t01477.jpg"
+   ]
+  },
+  {
+   "n": 117,
+   "start": 739.12,
+   "end": 740.62,
+   "text": "सब्सक्राइब करें।",
+   "energy": "intense",
+   "melody": "dramatic",
+   "pace": "slow",
+   "f0": 138.13,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 0.3,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t01479.jpg",
+    "t01480.jpg",
+    "t01481.jpg"
+   ]
+  }
+ ]
+}

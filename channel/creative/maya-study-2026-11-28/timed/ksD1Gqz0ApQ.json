@@ -1,0 +1,370 @@
+{
+ "meta": {
+  "id": "ksD1Gqz0ApQ",
+  "kind": "shorts",
+  "title": "For fourteen years, Lakshmana never slept. So who carried his sleep?",
+  "views": 2982699,
+  "upload_date": "20261026",
+  "duration": 80.0,
+  "chapters": [],
+  "cuts_total": 4,
+  "cuts_per_min": 3.0,
+  "beats_total": 30,
+  "beats_per_min": 22.5,
+  "beats": [
+   2.0,
+   4.5,
+   5.5,
+   8.0,
+   9.5,
+   12.5,
+   15.5,
+   18.0,
+   19.0,
+   22.0,
+   25.5,
+   27.0,
+   29.5,
+   31.5,
+   34.5,
+   40.0,
+   42.5,
+   45.0,
+   47.0,
+   49.5,
+   52.5,
+   54.5,
+   56.5,
+   59.0,
+   63.5,
+   65.5,
+   67.0,
+   70.0,
+   74.0,
+   77.0
+  ],
+  "summary": {
+   "file": "/Users/nikhilkumar/Movies/AlphaMind - Shorts/research/maya-effects/shorts/ksD1Gqz0ApQ.mp4",
+   "sentences": 11,
+   "speech_seconds": 78.4,
+   "voice_f0_median_hz": 118.8,
+   "voice_guess": "low/male-range",
+   "pitch_range_st_median": 10.71,
+   "pitch_range_st_whole_file_p10_p90": 11.06,
+   "words_per_min": 169.3,
+   "pause_median_s": 0.0,
+   "pause_long_count_over_1s": 0,
+   "loudness_spread_db_p10_p90": 0.6,
+   "share": {
+    "energy": {
+     "soft": 0.0,
+     "normal": 1.0,
+     "intense": 0.0
+    },
+    "melody": {
+     "flat": 0.09,
+     "normal": 0.64,
+     "dramatic": 0.27
+    },
+    "pace": {
+     "slow": 0.0,
+     "calm": 1.0,
+     "rushed": 0.0
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 7.32,
+   "text": "14 साल के वनवास में लक्षमन एक बार भी नहीं सोय, एक रात भी नहीं, पर नींद यूँ ही गायब",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 110.37,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.4,
+   "beats_in": [
+    2.0,
+    4.5,
+    5.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00003.jpg",
+    "t00008.jpg",
+    "t00013.jpg"
+   ]
+  },
+  {
+   "n": 2,
+   "start": 7.32,
+   "end": 14.63,
+   "text": "नहीं होती, किसी को तो वो नींद ढोनी थी, उसका नाम था उर्मिला, सीता की छोटी बहन और लक्षमन की",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 113.41,
+   "pause_before": 0,
+   "cuts_in": [
+    10.13
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 21.0,
+   "beats_in": [
+    8.0,
+    9.5,
+    12.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00017.jpg",
+    "t00022.jpg",
+    "t00028.jpg"
+   ]
+  },
+  {
+   "n": 3,
+   "start": 15.0,
+   "end": 22.09,
+   "text": "जब लक्षमन राम के साथ वन को चले उर्मिला पीछे रह गई कहते हैं वनवास की पहली ही रात निद्रा",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 129.19,
+   "pause_before": 0.37,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.9,
+   "beats_in": [
+    15.5,
+    18.0,
+    19.0,
+    22.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00033.jpg",
+    "t00038.jpg",
+    "t00043.jpg"
+   ]
+  },
+  {
+   "n": 4,
+   "start": 22.09,
+   "end": 29.15,
+   "text": "देवी, नींद की देवी लक्षमन के पास आई लक्षमन ने हाथ जोडे, मुझे 14 साल के लिए छोड़ दीजिये, मुझे",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 118.67,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.3,
+   "beats_in": [
+    25.5,
+    27.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00047.jpg",
+    "t00052.jpg",
+    "t00057.jpg"
+   ]
+  },
+  {
+   "n": 5,
+   "start": 29.15,
+   "end": 36.23,
+   "text": "अपने भाई की रक्षा करनी है नींद टाली नहीं जा सकती देवी बोली बस किसी और को सौपी जा सकती",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 136.84,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.6,
+   "beats_in": [
+    29.5,
+    31.5,
+    34.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00061.jpg",
+    "t00066.jpg",
+    "t00071.jpg"
+   ]
+  },
+  {
+   "n": 6,
+   "start": 36.23,
+   "end": 43.29,
+   "text": "है तो निद्रा देवी अयोध्या पहुँची उर्मिला के पास और उर्मिला ने हां कर दी जब तक लक्षमन वन",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 108.63,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.7,
+   "beats_in": [
+    40.0,
+    42.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00075.jpg",
+    "t00080.jpg",
+    "t00085.jpg"
+   ]
+  },
+  {
+   "n": 7,
+   "start": 43.29,
+   "end": 50.56,
+   "text": "में पहरा देते रहे उर्मिला महल में सोती रही दोनों के हिस्से की नींद लंका में रावन के बेटे इंद्रजीत को",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 119.06,
+   "pause_before": 0,
+   "cuts_in": [
+    49.33
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 11.1,
+   "beats_in": [
+    45.0,
+    47.0,
+    49.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00089.jpg",
+    "t00094.jpg",
+    "t00100.jpg"
+   ]
+  },
+  {
+   "n": 8,
+   "start": 50.56,
+   "end": 57.63,
+   "text": "एक वर्दान मिला था उसे सिर्फ वही मार सकता था जो 14 साल तक सोया ना हो लक्षमन के बान ने",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 127.42,
+   "pause_before": 0,
+   "cuts_in": [
+    56.7
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 12.2,
+   "beats_in": [
+    52.5,
+    54.5,
+    56.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00104.jpg",
+    "t00109.jpg",
+    "t00114.jpg"
+   ]
+  },
+  {
+   "n": 9,
+   "start": 57.63,
+   "end": 64.93,
+   "text": "उसे गिरा दिया बान लक्षमन का था पर उसके पीछे की ताकत उर्मिला की थी जब वनवास खत्म हुआ",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 123.19,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.7,
+   "beats_in": [
+    59.0,
+    63.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00118.jpg",
+    "t00123.jpg",
+    "t00129.jpg"
+   ]
+  },
+  {
+   "n": 10,
+   "start": 64.93,
+   "end": 72.0,
+   "text": "तब जाकर उर्मिला जागी सबको याद है वो भाई जो कभी नहीं सोया पर उस पत्नी को कौन याद करता है",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 110.44,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.5,
+   "beats_in": [
+    65.5,
+    67.0,
+    70.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00132.jpg",
+    "t00137.jpg",
+    "t00143.jpg"
+   ]
+  },
+  {
+   "n": 11,
+   "start": 72.0,
+   "end": 78.82,
+   "text": "जो उसके लिए सोती रही ऐसी ही और रोचक कहानियों के लिए माया एफेक्ट्स को फॉलो करें",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 129.4,
+   "pause_before": 0,
+   "cuts_in": [
+    74.07
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 14.2,
+   "beats_in": [
+    74.0,
+    77.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00147.jpg",
+    "t00151.jpg",
+    "t00157.jpg"
+   ]
+  }
+ ]
+}

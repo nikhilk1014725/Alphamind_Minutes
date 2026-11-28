@@ -1,0 +1,75 @@
+{
+ "id": "SnobKFTzfT8",
+ "seconds": 132.7,
+ "bed_share": 0.15,
+ "music_db_under_voice": -37.8,
+ "duck_db": 7.2,
+ "music_before_first_word_s": 0.0,
+ "music_after_last_word_s": 2.7,
+ "silence_share": 0.03,
+ "tempo_bpm": 150,
+ "brightness_hz": 1250,
+ "hits": 5,
+ "hits_per_min": 2.3,
+ "hits_on_picture_beat": 0.6,
+ "picture_beats_with_hit": 0.06,
+ "hits_on_line_start": 0.2,
+ "hit_times": [
+  13.9,
+  44.2,
+  77.0,
+  88.6,
+  102.0
+ ],
+ "tag_share": {
+  "Music": 0.61,
+  "Speech": 0.15,
+  "Violin, fiddle": 0.14,
+  "Cello": 0.05,
+  "Brass instrument": 0.03,
+  "Horse": 0.03,
+  "Silence": 0.03,
+  "Orchestra": 0.02,
+  "Heart sounds, heartbeat": 0.02,
+  "Hiss": 0.02
+ },
+ "tag_times": {
+  "Violin, fiddle": [
+   4.0,
+   32.0,
+   34.0,
+   52.0,
+   56.0,
+   60.0,
+   68.0,
+   78.0,
+   82.0
+  ],
+  "Cello": [
+   32.0,
+   56.0,
+   68.0
+  ],
+  "Orchestra": [
+   56.0
+  ],
+  "Brass instrument": [
+   66.0,
+   82.0
+  ],
+  "Horse": [
+   8.0,
+   48.0
+  ],
+  "Heart sounds, heartbeat": [
+   76.0
+  ],
+  "Hiss": [
+   20.0
+  ],
+  "Silence": [
+   24.0,
+   98.0
+  ]
+ }
+}

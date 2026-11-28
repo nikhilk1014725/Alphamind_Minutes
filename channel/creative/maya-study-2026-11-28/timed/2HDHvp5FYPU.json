@@ -1,0 +1,504 @@
+{
+ "meta": {
+  "id": "2HDHvp5FYPU",
+  "kind": "shorts",
+  "title": "Shiva-Shakti, Episode 08. Nandi said Daksha's face would be a goat's. That day came.",
+  "views": 58150,
+  "upload_date": "20261127",
+  "duration": 114.0,
+  "chapters": [],
+  "cuts_total": 1,
+  "cuts_per_min": 0.5,
+  "beats_total": 43,
+  "beats_per_min": 22.6,
+  "beats": [
+   1.5,
+   3.0,
+   5.0,
+   6.5,
+   13.0,
+   17.0,
+   22.0,
+   24.5,
+   26.5,
+   29.0,
+   30.5,
+   34.0,
+   38.0,
+   39.5,
+   41.5,
+   43.5,
+   44.5,
+   46.5,
+   49.5,
+   51.0,
+   54.0,
+   56.0,
+   59.0,
+   61.5,
+   63.5,
+   65.5,
+   68.0,
+   71.0,
+   73.0,
+   75.5,
+   77.5,
+   81.0,
+   82.5,
+   84.0,
+   87.5,
+   89.5,
+   90.5,
+   91.5,
+   93.5,
+   95.0,
+   100.5,
+   102.5,
+   104.0
+  ],
+  "summary": {
+   "file": "/Users/nikhilkumar/Movies/AlphaMind - Shorts/research/maya-effects/shorts/2HDHvp5FYPU.mp4",
+   "sentences": 16,
+   "speech_seconds": 111.1,
+   "voice_f0_median_hz": 105.3,
+   "voice_guess": "low/male-range",
+   "pitch_range_st_median": 9.7,
+   "pitch_range_st_whole_file_p10_p90": 11.15,
+   "words_per_min": 134.0,
+   "pause_median_s": 0.0,
+   "pause_long_count_over_1s": 0,
+   "loudness_spread_db_p10_p90": 1.1,
+   "share": {
+    "energy": {
+     "soft": 0.0,
+     "normal": 1.0,
+     "intense": 0.0
+    },
+    "melody": {
+     "flat": 0.12,
+     "normal": 0.69,
+     "dramatic": 0.19
+    },
+    "pace": {
+     "slow": 0.25,
+     "calm": 0.75,
+     "rushed": 0.0
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 7.48,
+   "text": "नंदी ने कहा था दक्ष तेरा मुख बकरे का होगा और वो",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 102.79,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 13.6,
+   "beats_in": [
+    1.5,
+    3.0,
+    5.0,
+    6.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00003.jpg",
+    "t00008.jpg",
+    "t00014.jpg"
+   ]
+  },
+  {
+   "n": 2,
+   "start": 7.48,
+   "end": 14.95,
+   "text": "दिन आ गया शिव शक्ती एपिसोड एट बकरे का सिर घायल देवता",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 150.47,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.1,
+   "beats_in": [
+    13.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00018.jpg",
+    "t00023.jpg",
+    "t00029.jpg"
+   ]
+  },
+  {
+   "n": 3,
+   "start": 14.95,
+   "end": 22.2,
+   "text": "कैलाश पहुँचे सौ योजन उचे बर्गत के नीचे महादेव शांत बैठे थे उन्होंने",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 111.72,
+   "pause_before": 0,
+   "cuts_in": [
+    16.97
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 12.0,
+   "beats_in": [
+    17.0,
+    22.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00033.jpg",
+    "t00038.jpg",
+    "t00043.jpg"
+   ]
+  },
+  {
+   "n": 4,
+   "start": 22.2,
+   "end": 29.37,
+   "text": "उठकर सबसे पहले विश्नु को प्रणाम किया देवताओंने हाथ जोडे शिव मुस्कुराए",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 97.03,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.3,
+   "beats_in": [
+    24.5,
+    26.5,
+    29.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00047.jpg",
+    "t00052.jpg",
+    "t00058.jpg"
+   ]
+  },
+  {
+   "n": 5,
+   "start": 29.37,
+   "end": 36.81,
+   "text": "मैं अपने बच्चों के अपराध गिंता नहीं वो कंखल आये दक्ष का शरीर",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 102.93,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.0,
+   "beats_in": [
+    30.5,
+    34.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00061.jpg",
+    "t00067.jpg",
+    "t00072.jpg"
+   ]
+  },
+  {
+   "n": 6,
+   "start": 36.81,
+   "end": 43.92,
+   "text": "देखकर पूछा सिर कहां है वीरभद्र बोले मैंने उसे अगनी में आहुती दे दी तब यग्य",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 116.77,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.2,
+   "beats_in": [
+    38.0,
+    39.5,
+    41.5,
+    43.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00076.jpg",
+    "t00081.jpg",
+    "t00087.jpg"
+   ]
+  },
+  {
+   "n": 7,
+   "start": 43.92,
+   "end": 51.29,
+   "text": "के बकरे का सिर लाया गया और दक्ष के शरीर पर जोड दिया गया शिव ने देखा और दक्ष",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 101.53,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.6,
+   "beats_in": [
+    44.5,
+    46.5,
+    49.5,
+    51.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00091.jpg",
+    "t00096.jpg",
+    "t00101.jpg"
+   ]
+  },
+  {
+   "n": 8,
+   "start": 51.29,
+   "end": 58.36,
+   "text": "जैसे नीन से जाग उठे पर कुछ बोल नहीं पाए बेटी के शोक में गला भर",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 108.78,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.7,
+   "beats_in": [
+    54.0,
+    56.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00105.jpg",
+    "t00110.jpg",
+    "t00116.jpg"
+   ]
+  },
+  {
+   "n": 9,
+   "start": 58.36,
+   "end": 65.53,
+   "text": "आया था फिर उसी मुक से दक्ष ने महादेव की स्तुती की और उस यग्य में शिव को",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 106.23,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.9,
+   "beats_in": [
+    59.0,
+    61.5,
+    63.5,
+    65.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00119.jpg",
+    "t00124.jpg",
+    "t00130.jpg"
+   ]
+  },
+  {
+   "n": 10,
+   "start": 65.53,
+   "end": 72.62,
+   "text": "उनका पूरा भाग मिला पर कैलाश लोट कर कई दिनों तक महादेव अपने गणों को बस",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 101.14,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.2,
+   "beats_in": [
+    68.0,
+    71.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00134.jpg",
+    "t00139.jpg",
+    "t00144.jpg"
+   ]
+  },
+  {
+   "n": 11,
+   "start": 72.62,
+   "end": 80.01,
+   "text": "सती की कथा सुनाते रहे देवी ने बाद में बताया कि शिव ने उनकी अस्थियों की माला",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 107.79,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.9,
+   "beats_in": [
+    73.0,
+    75.5,
+    77.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00148.jpg",
+    "t00153.jpg",
+    "t00159.jpg"
+   ]
+  },
+  {
+   "n": 12,
+   "start": 80.01,
+   "end": 87.24,
+   "text": "पहनी और रोते हुए लोकों में भटकते रहे फिर हिमालय की एक चोटी पर वो गहरी समाधी",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 98.65,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 12.8,
+   "beats_in": [
+    81.0,
+    82.5,
+    84.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00163.jpg",
+    "t00168.jpg",
+    "t00173.jpg"
+   ]
+  },
+  {
+   "n": 13,
+   "start": 87.24,
+   "end": 94.46,
+   "text": "में बैठ गए पर सती ने वचन दिया था वो लोटेंगी हिमालय की बेटी बन कर",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 98.48,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 13.5,
+   "beats_in": [
+    87.5,
+    89.5,
+    90.5,
+    91.5,
+    93.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00177.jpg",
+    "t00182.jpg",
+    "t00188.jpg"
+   ]
+  },
+  {
+   "n": 14,
+   "start": 94.46,
+   "end": 101.73,
+   "text": "और उधर एक असुर तारक ऐसे वर्दान के लिए तप कर रहा था जो सिर्फ शिव का",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 108.09,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.6,
+   "beats_in": [
+    95.0,
+    100.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00192.jpg",
+    "t00197.jpg",
+    "t00202.jpg"
+   ]
+  },
+  {
+   "n": 15,
+   "start": 101.73,
+   "end": 109.04,
+   "text": "पुत्र तोड सकता था आगे की कहानी एपिसोड नाइन में पूरी सीरीज के लिए माया",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 110.8,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.9,
+   "beats_in": [
+    102.5,
+    104.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00206.jpg",
+    "t00211.jpg",
+    "t00217.jpg"
+   ]
+  },
+  {
+   "n": 16,
+   "start": 109.04,
+   "end": 111.08,
+   "text": "इफेक्ट्स को फॉलो करें",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 126.79,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.5,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00219.jpg",
+    "t00221.jpg",
+    "t00222.jpg"
+   ]
+  }
+ ]
+}

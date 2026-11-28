@@ -1,0 +1,18 @@
+1SX68MS6bHc: 33 lines, share a code 88%, same first code 70%, overlap 63%, same relation 91%
+2HDHvp5FYPU: 16 lines, share a code 94%, same first code 81%, overlap 62%, same relation 81%
+T4RDqy23f9U: 17 lines, share a code 88%, same first code 65%, overlap 64%, same relation 100%
+VgITsqz60B8: 23 lines, share a code 100%, same first code 83%, overlap 80%, same relation 87%
+ekgQ1ic1xn4: 48 lines, share a code 96%, same first code 75%, overlap 74%, same relation 90%
+fJ5p31PrJwQ: 34 lines, share a code 94%, same first code 53%, overlap 54%, same relation 82%
+i60jgkHo4D0: 48 lines, share a code 85%, same first code 56%, overlap 58%, same relation 90%
+kXiI9RG65YY: 21 lines, share a code 86%, same first code 67%, overlap 53%, same relation 95%
+ksD1Gqz0ApQ: 11 lines, share a code 100%, same first code 45%, overlap 62%, same relation 73%
+nwZRpT5dRy0: 48 lines, share a code 92%, same first code 73%, overlap 65%, same relation 75%
+oGI5oaPvKV4: 19 lines, share a code 79%, same first code 63%, overlap 57%, same relation 84%
+qmWdATfHitI: 48 lines, share a code 90%, same first code 52%, overlap 65%, same relation 79%
+ALL: 366 lines; share at least one code 91%; same first code 65%; average overlap 64%; same relation 85%
+per-code agreement (both coders / either coder): TWO 95/166=57%, ACT 84/155=54%, SYMBOL 48/104=46%, CU 49/99=49%, EST 50/86=58%, CROWD 22/36=61%, MACRO 19/30=63%, SIL 19/30=63%, TEXT 26/27=96%, GRIEF 6/21=29%, SHOCK 7/18=39%, STAGE 15/18=83%, TIME 8/17=47%, COSMIC 5/13=38%, OUTRO 10/12=83%, MAP 5/11=45%
+high-view Shorts coder1: 101 lines ACT 45% TWO 20% LIT 93%
+high-view Shorts coder2: 101 lines ACT 48% TWO 22% LIT 91%
+low-view Shorts coder1: 73 lines ACT 27% TWO 36% LIT 86%
+low-view Shorts coder2: 73 lines ACT 26% TWO 36% LIT 89%

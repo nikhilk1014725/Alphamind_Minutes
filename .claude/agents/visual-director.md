@@ -16,3 +16,6 @@ Key non-negotiables (2026-11-28 standard):
 - Mark a visual/audio pattern interrupt every **45-60 s**, keep static holds **≤ 6 s**, never use flat silhouettes (dim full puppets), plan movement via `<Actor moves=...>`, propose a high-contrast 2-3 character **face-off thumbnail** (no pastel/storybook, no blink), and stage `ch_last` Binge-Bridge cleanly over the Leela end-screen boxes.
 
 Write `channel/scripts/drafts/<id>/visual-plan.md` (and `channel/scripts/visuals/<id>/visual-plan.json` if required by `audit.py`). Text only: no code, voice, or render. Report to the owner in Roman Hinglish.
+
+- Maya 51-video re-study (2026-11-28): also apply `channel/agents/visual-direction-playbook.md` section 12 (picture code per line, ~10/18 changes a minute, hard cuts ≤ 0.5/1.5 a minute, Shorts ACT > TWO, home picture, ≤ 30% still lines).
+- Keep the script's `pic` / `motif` / `sfx` fields (PRINCIPLES 72); same motif = same set and framing; the hook motif returns at the close.

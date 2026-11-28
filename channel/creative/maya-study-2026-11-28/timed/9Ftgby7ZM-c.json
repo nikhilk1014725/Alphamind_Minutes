@@ -1,0 +1,1928 @@
+{
+ "meta": {
+  "id": "9Ftgby7ZM-c",
+  "kind": "long",
+  "title": "Varaha Chapter 2: The Fall of Hiranyaksha",
+  "views": 62898,
+  "upload_date": "20250510",
+  "duration": 679.0,
+  "chapters": [],
+  "cuts_total": 95,
+  "cuts_per_min": 8.4,
+  "beats_total": 77,
+  "beats_per_min": 6.8,
+  "beats": [
+   0.5,
+   6.5,
+   26.5,
+   31.5,
+   33.0,
+   46.0,
+   53.5,
+   60.0,
+   63.0,
+   70.5,
+   76.0,
+   84.0,
+   86.0,
+   93.0,
+   97.5,
+   103.0,
+   107.0,
+   112.0,
+   116.0,
+   124.5,
+   133.5,
+   135.5,
+   169.0,
+   180.5,
+   186.5,
+   188.5,
+   190.0,
+   212.0,
+   216.0,
+   224.0,
+   225.5,
+   238.0,
+   245.5,
+   247.0,
+   249.0,
+   250.5,
+   254.0,
+   262.5,
+   268.5,
+   316.0,
+   329.5,
+   334.0,
+   342.5,
+   354.5,
+   362.5,
+   372.0,
+   377.0,
+   400.0,
+   409.0,
+   415.0,
+   434.5,
+   437.0,
+   442.0,
+   447.0,
+   450.5,
+   452.5,
+   459.0,
+   463.0,
+   466.0,
+   471.0,
+   476.0,
+   480.0,
+   561.5,
+   570.0,
+   583.0,
+   588.5,
+   605.0,
+   608.0,
+   622.0,
+   626.5,
+   627.5,
+   632.5,
+   636.5,
+   639.0,
+   646.0,
+   667.5,
+   678.5
+  ],
+  "summary": {
+   "file": "/Users/nikhilkumar/Movies/AlphaMind - Shorts/research/maya-effects/long/9Ftgby7ZM-c.mp4",
+   "sentences": 70,
+   "speech_seconds": 614.6,
+   "voice_f0_median_hz": 123.3,
+   "voice_guess": "low/male-range",
+   "pitch_range_st_median": 6.79,
+   "pitch_range_st_whole_file_p10_p90": 14.91,
+   "words_per_min": 30.0,
+   "pause_median_s": 0.0,
+   "pause_long_count_over_1s": 5,
+   "loudness_spread_db_p10_p90": 13.8,
+   "share": {
+    "energy": {
+     "soft": 0.34,
+     "normal": 0.34,
+     "intense": 0.31
+    },
+    "melody": {
+     "flat": 0.4,
+     "normal": 0.3,
+     "dramatic": 0.24
+    },
+    "pace": {
+     "slow": 0.41,
+     "calm": 0.11,
+     "rushed": 0.47
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 7.22,
+   "text": "सेना तैयार है महराज, इवला",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "rushed",
+   "f0": 73.66,
+   "pause_before": 0,
+   "cuts_in": [
+    1.8,
+    3.6,
+    5.35
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 37.2,
+   "beats_in": [
+    0.5,
+    6.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00003.jpg",
+    "t00008.jpg",
+    "t00013.jpg"
+   ]
+  },
+  {
+   "n": 2,
+   "start": 7.22,
+   "end": 14.44,
+   "text": "आपके संकेत्र प्रदीक्षा है, आज,",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "rushed",
+   "f0": 110.75,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 26.2,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00017.jpg",
+    "t00022.jpg",
+    "t00028.jpg"
+   ]
+  },
+  {
+   "n": 3,
+   "start": 14.44,
+   "end": 21.67,
+   "text": "इंद्र की दीवारे, अब उने",
+   "energy": "intense",
+   "melody": "?",
+   "pace": "rushed",
+   "f0": null,
+   "pause_before": 0,
+   "cuts_in": [
+    17.85
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 23.1,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00032.jpg",
+    "t00037.jpg",
+    "t00042.jpg"
+   ]
+  },
+  {
+   "n": 4,
+   "start": 21.67,
+   "end": 26.0,
+   "text": "नहीं बचा पाएगी",
+   "energy": "intense",
+   "melody": "?",
+   "pace": "rushed",
+   "f0": null,
+   "pause_before": 0,
+   "cuts_in": [
+    21.97
+   ],
+   "cuts_after": [
+    26.43
+   ],
+   "cut_near_start": true,
+   "motion": 13.0,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00045.jpg",
+    "t00048.jpg",
+    "t00051.jpg"
+   ]
+  },
+  {
+   "n": 5,
+   "start": 30.0,
+   "end": 37.5,
+   "text": "स्वर्ग हो या",
+   "energy": "normal",
+   "melody": "?",
+   "pace": "calm",
+   "f0": null,
+   "pause_before": 4.0,
+   "cuts_in": [
+    31.43
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 25.5,
+   "beats_in": [
+    31.5,
+    33.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00063.jpg",
+    "t00068.jpg",
+    "t00074.jpg"
+   ]
+  },
+  {
+   "n": 6,
+   "start": 37.5,
+   "end": 45.0,
+   "text": "प्रित्वी, मैं तुम्हें",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 296.49,
+   "pause_before": 0,
+   "cuts_in": [
+    37.82,
+    41.2,
+    44.55
+   ],
+   "cuts_after": [],
+   "cut_near_start": true,
+   "motion": 27.4,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00078.jpg",
+    "t00083.jpg",
+    "t00089.jpg"
+   ]
+  },
+  {
+   "n": 7,
+   "start": 45.0,
+   "end": 50.0,
+   "text": "खोच निकालूगा",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 76.14,
+   "pause_before": 0,
+   "cuts_in": [
+    48.55
+   ],
+   "cuts_after": [
+    53.3
+   ],
+   "cut_near_start": true,
+   "motion": 17.7,
+   "beats_in": [
+    46.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00092.jpg",
+    "t00096.jpg",
+    "t00099.jpg"
+   ]
+  },
+  {
+   "n": 8,
+   "start": 56.0,
+   "end": 64.42,
+   "text": "जब अधर्म अपनी सीमा पार करता है, तो नारायन स्वयम प्रकट होते हैं धर्ती",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "rushed",
+   "f0": 105.71,
+   "pause_before": 6.0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 32.2,
+   "beats_in": [
+    60.0,
+    63.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00115.jpg",
+    "t00121.jpg",
+    "t00127.jpg"
+   ]
+  },
+  {
+   "n": 9,
+   "start": 64.42,
+   "end": 71.5,
+   "text": "अब नहीं रही, हिरन्याक्ष ने",
+   "energy": "soft",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 123.67,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 12.7,
+   "beats_in": [
+    70.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00131.jpg",
+    "t00136.jpg",
+    "t00142.jpg"
+   ]
+  },
+  {
+   "n": 10,
+   "start": 71.5,
+   "end": 78.58,
+   "text": "उसे ब्रह्मान्डिय सागर में फेक",
+   "energy": "soft",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 219.97,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 22.5,
+   "beats_in": [
+    76.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00146.jpg",
+    "t00151.jpg",
+    "t00156.jpg"
+   ]
+  },
+  {
+   "n": 11,
+   "start": 78.58,
+   "end": 85.87,
+   "text": "दिया ब्रह्म लोक में वेदों की आवाज थम गई, तब लोक की",
+   "energy": "soft",
+   "melody": "dramatic",
+   "pace": "rushed",
+   "f0": 186.49,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 21.3,
+   "beats_in": [
+    84.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00160.jpg",
+    "t00165.jpg",
+    "t00170.jpg"
+   ]
+  },
+  {
+   "n": 12,
+   "start": 85.87,
+   "end": 93.21,
+   "text": "अगनिया बुझने लगी है गंधर्व लोक में संगीत रुप चुका है चंद्र लोक में",
+   "energy": "soft",
+   "melody": "dramatic",
+   "pace": "rushed",
+   "f0": 113.61,
+   "pause_before": 0,
+   "cuts_in": [
+    92.88
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 15.7,
+   "beats_in": [
+    86.0,
+    93.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00174.jpg",
+    "t00180.jpg",
+    "t00185.jpg"
+   ]
+  },
+  {
+   "n": 13,
+   "start": 93.21,
+   "end": 100.72,
+   "text": "चहाद दुख की परचाई में छिप गया है और इन सबसे उपर स्वर्ग",
+   "energy": "soft",
+   "melody": "dramatic",
+   "pace": "rushed",
+   "f0": 187.42,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": true,
+   "motion": 8.7,
+   "beats_in": [
+    97.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00189.jpg",
+    "t00194.jpg",
+    "t00200.jpg"
+   ]
+  },
+  {
+   "n": 14,
+   "start": 100.72,
+   "end": 106.56,
+   "text": "मौन है तूटा हुआ, शोक संतप्त",
+   "energy": "soft",
+   "melody": "dramatic",
+   "pace": "rushed",
+   "f0": 177.61,
+   "pause_before": 0,
+   "cuts_in": [
+    103.08
+   ],
+   "cuts_after": [
+    107.22,
+    112.23,
+    116.22,
+    121.05
+   ],
+   "cut_near_start": false,
+   "motion": 9.6,
+   "beats_in": [
+    103.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00204.jpg",
+    "t00208.jpg",
+    "t00212.jpg"
+   ]
+  },
+  {
+   "n": 15,
+   "start": 121.8,
+   "end": 136.79,
+   "text": "झाल",
+   "energy": "soft",
+   "melody": "dramatic",
+   "pace": "slow",
+   "f0": 123.41,
+   "pause_before": 15.24,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 12.4,
+   "beats_in": [
+    124.5,
+    133.5,
+    135.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00249.jpg",
+    "t00259.jpg",
+    "t00270.jpg"
+   ]
+  },
+  {
+   "n": 16,
+   "start": 136.79,
+   "end": 151.78,
+   "text": "झाल",
+   "energy": "soft",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 146.45,
+   "pause_before": 0,
+   "cuts_in": [
+    137.58,
+    142.85,
+    150.33
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 33.0,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00279.jpg",
+    "t00289.jpg",
+    "t00300.jpg"
+   ]
+  },
+  {
+   "n": 17,
+   "start": 151.8,
+   "end": 166.79,
+   "text": "झाल",
+   "energy": "soft",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 148.06,
+   "pause_before": 0.02,
+   "cuts_in": [
+    158.15,
+    163.35
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 46.3,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00309.jpg",
+    "t00319.jpg",
+    "t00330.jpg"
+   ]
+  },
+  {
+   "n": 18,
+   "start": 166.79,
+   "end": 181.78,
+   "text": "झाल",
+   "energy": "soft",
+   "melody": "dramatic",
+   "pace": "slow",
+   "f0": 184.95,
+   "pause_before": 0,
+   "cuts_in": [
+    173.0
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 20.7,
+   "beats_in": [
+    169.0,
+    180.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00339.jpg",
+    "t00349.jpg",
+    "t00360.jpg"
+   ]
+  },
+  {
+   "n": 19,
+   "start": 181.8,
+   "end": 188.94,
+   "text": "तुम होते कौन हो",
+   "energy": "intense",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 174.77,
+   "pause_before": 0.02,
+   "cuts_in": [
+    186.6
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 28.6,
+   "beats_in": [
+    186.5,
+    188.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00366.jpg",
+    "t00371.jpg",
+    "t00377.jpg"
+   ]
+  },
+  {
+   "n": 20,
+   "start": 188.94,
+   "end": 196.22,
+   "text": "हमें रोकने माएं स्वयम को क्या समझ",
+   "energy": "soft",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 174.43,
+   "pause_before": 0,
+   "cuts_in": [
+    192.1
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 19.2,
+   "beats_in": [
+    190.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00381.jpg",
+    "t00386.jpg",
+    "t00391.jpg"
+   ]
+  },
+  {
+   "n": 21,
+   "start": 196.22,
+   "end": 204.51,
+   "text": "दिया है बस अब",
+   "energy": "soft",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 112.53,
+   "pause_before": 0,
+   "cuts_in": [
+    196.95,
+    199.05
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 36.5,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00395.jpg",
+    "t00401.jpg",
+    "t00408.jpg"
+   ]
+  },
+  {
+   "n": 22,
+   "start": 204.51,
+   "end": 211.84,
+   "text": "बहुत हुआ",
+   "energy": "soft",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 75.12,
+   "pause_before": 0,
+   "cuts_in": [
+    209.1
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 22.7,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00412.jpg",
+    "t00417.jpg",
+    "t00422.jpg"
+   ]
+  },
+  {
+   "n": 23,
+   "start": 211.84,
+   "end": 219.25,
+   "text": "अंकार का परणा शाप का वचन है ये",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "rushed",
+   "f0": 213.85,
+   "pause_before": 0,
+   "cuts_in": [
+    214.12,
+    217.15
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 32.2,
+   "beats_in": [
+    212.0,
+    216.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00426.jpg",
+    "t00432.jpg",
+    "t00437.jpg"
+   ]
+  },
+  {
+   "n": 24,
+   "start": 219.25,
+   "end": 227.01,
+   "text": "सबना क्यों मेरा",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "slow",
+   "f0": 146.33,
+   "pause_before": 0,
+   "cuts_in": [
+    223.83
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 23.4,
+   "beats_in": [
+    224.0,
+    225.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00441.jpg",
+    "t00447.jpg",
+    "t00453.jpg"
+   ]
+  },
+  {
+   "n": 25,
+   "start": 227.01,
+   "end": 234.77,
+   "text": "पीछा कर रहा",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 87.17,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 24.5,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00457.jpg",
+    "t00462.jpg",
+    "t00468.jpg"
+   ]
+  },
+  {
+   "n": 26,
+   "start": 234.77,
+   "end": 242.18,
+   "text": "है कौन थे वो जो श्राब दे रहे थे",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "rushed",
+   "f0": 81.91,
+   "pause_before": 0,
+   "cuts_in": [
+    237.87
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.6,
+   "beats_in": [
+    238.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00472.jpg",
+    "t00477.jpg",
+    "t00483.jpg"
+   ]
+  },
+  {
+   "n": 27,
+   "start": 242.18,
+   "end": 249.56,
+   "text": "क्या ये संकेत है कि कोई आने वाला है कोई जो मुझसे",
+   "energy": "soft",
+   "melody": "dramatic",
+   "pace": "rushed",
+   "f0": 91.99,
+   "pause_before": 0,
+   "cuts_in": [
+    247.92
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 12.2,
+   "beats_in": [
+    245.5,
+    247.0,
+    249.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00487.jpg",
+    "t00492.jpg",
+    "t00498.jpg"
+   ]
+  },
+  {
+   "n": 28,
+   "start": 249.56,
+   "end": 256.61,
+   "text": "पृत्वी झीन लेगा नहीं ये असंभव है ये",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 83.3,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 22.0,
+   "beats_in": [
+    250.5,
+    254.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00502.jpg",
+    "t00507.jpg",
+    "t00512.jpg"
+   ]
+  },
+  {
+   "n": 29,
+   "start": 256.61,
+   "end": 264.2,
+   "text": "प्रम है पर ये बेचैनी क्यों नहीं जाती यदि कोई",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "rushed",
+   "f0": 87.23,
+   "pause_before": 0,
+   "cuts_in": [
+    262.38
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 19.3,
+   "beats_in": [
+    262.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00516.jpg",
+    "t00521.jpg",
+    "t00527.jpg"
+   ]
+  },
+  {
+   "n": 30,
+   "start": 264.2,
+   "end": 268.52,
+   "text": "आएगा तो मैं स्वयम उसका अंध बनूंगा",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "rushed",
+   "f0": 76.05,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.5,
+   "beats_in": [
+    268.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00530.jpg",
+    "t00533.jpg",
+    "t00537.jpg"
+   ]
+  },
+  {
+   "n": 31,
+   "start": 281.7,
+   "end": 290.91,
+   "text": "हर",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 92.18,
+   "pause_before": 13.18,
+   "cuts_in": [
+    289.7
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 38.8,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00567.jpg",
+    "t00573.jpg",
+    "t00580.jpg"
+   ]
+  },
+  {
+   "n": 32,
+   "start": 290.91,
+   "end": 300.13,
+   "text": "यूग",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 92.76,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 38.7,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00585.jpg",
+    "t00592.jpg",
+    "t00599.jpg"
+   ]
+  },
+  {
+   "n": 33,
+   "start": 300.13,
+   "end": 309.34,
+   "text": "में",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 83.08,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 34.4,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00604.jpg",
+    "t00610.jpg",
+    "t00617.jpg"
+   ]
+  },
+  {
+   "n": 34,
+   "start": 309.34,
+   "end": 316.56,
+   "text": "जब अधर्म बढ़ता है धर्म स्वयम मार्ग चुनता है धरा डूप चुकी",
+   "energy": "intense",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 115.44,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 11.2,
+   "beats_in": [
+    316.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00621.jpg",
+    "t00626.jpg",
+    "t00632.jpg"
+   ]
+  },
+  {
+   "n": 35,
+   "start": 316.56,
+   "end": 323.97,
+   "text": "है और लोकों की आशा अब जागरित हो रही है जब घमंड अपनी",
+   "energy": "intense",
+   "melody": "dramatic",
+   "pace": "rushed",
+   "f0": 100.24,
+   "pause_before": 0,
+   "cuts_in": [
+    320.48
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 19.1,
+   "beats_in": [],
+   "beat_at_start": true,
+   "frames3": [
+    "t00636.jpg",
+    "t00641.jpg",
+    "t00647.jpg"
+   ]
+  },
+  {
+   "n": 36,
+   "start": 323.97,
+   "end": 331.03,
+   "text": "सीमाएं भूलता है तब न्याय को अस्तक्षेप करना ही पड़ता है जो",
+   "energy": "intense",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 105.72,
+   "pause_before": 0,
+   "cuts_in": [
+    325.7,
+    331.02
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 22.6,
+   "beats_in": [
+    329.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00651.jpg",
+    "t00656.jpg",
+    "t00661.jpg"
+   ]
+  },
+  {
+   "n": 37,
+   "start": 331.03,
+   "end": 338.04,
+   "text": "कभी मेरे द्वार थे आज अधर्म के द्वार खोन",
+   "energy": "intense",
+   "melody": "dramatic",
+   "pace": "rushed",
+   "f0": 96.21,
+   "pause_before": 0,
+   "cuts_in": [
+    337.72
+   ],
+   "cuts_after": [],
+   "cut_near_start": true,
+   "motion": 15.0,
+   "beats_in": [
+    334.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00665.jpg",
+    "t00670.jpg",
+    "t00675.jpg"
+   ]
+  },
+  {
+   "n": 38,
+   "start": 338.04,
+   "end": 345.24,
+   "text": "रहे हैं परन्तु समय की गती किसी के लिए नहीं रुकती काल",
+   "energy": "intense",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 99.04,
+   "pause_before": 0,
+   "cuts_in": [
+    344.42
+   ],
+   "cuts_after": [],
+   "cut_near_start": true,
+   "motion": 16.1,
+   "beats_in": [
+    342.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00679.jpg",
+    "t00684.jpg",
+    "t00689.jpg"
+   ]
+  },
+  {
+   "n": 39,
+   "start": 345.24,
+   "end": 352.28,
+   "text": "का चक्र फिर से चल पड़ा है शेशा अब मुझे",
+   "energy": "intense",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 125.62,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 14.7,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00693.jpg",
+    "t00698.jpg",
+    "t00703.jpg"
+   ]
+  },
+  {
+   "n": 40,
+   "start": 352.28,
+   "end": 354.56,
+   "text": "चलना होगा",
+   "energy": "intense",
+   "melody": "dramatic",
+   "pace": "rushed",
+   "f0": 81.08,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [
+    357.82
+   ],
+   "cut_near_start": false,
+   "motion": 10.8,
+   "beats_in": [
+    354.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00706.jpg",
+    "t00707.jpg",
+    "t00709.jpg"
+   ]
+  },
+  {
+   "n": 41,
+   "start": 378.86,
+   "end": 393.85,
+   "text": "झाल",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 130.7,
+   "pause_before": 24.3,
+   "cuts_in": [
+    384.22
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 39.0,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00763.jpg",
+    "t00773.jpg",
+    "t00785.jpg"
+   ]
+  },
+  {
+   "n": 42,
+   "start": 393.85,
+   "end": 408.84,
+   "text": "झाल",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 131.23,
+   "pause_before": 0,
+   "cuts_in": [
+    397.23,
+    403.3
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 24.2,
+   "beats_in": [
+    400.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00793.jpg",
+    "t00803.jpg",
+    "t00815.jpg"
+   ]
+  },
+  {
+   "n": 43,
+   "start": 408.86,
+   "end": 423.85,
+   "text": "झाल",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 99.22,
+   "pause_before": 0.02,
+   "cuts_in": [
+    409.67,
+    419.87
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 28.1,
+   "beats_in": [
+    409.0,
+    415.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00823.jpg",
+    "t00833.jpg",
+    "t00845.jpg"
+   ]
+  },
+  {
+   "n": 44,
+   "start": 423.85,
+   "end": 438.84,
+   "text": "झाल",
+   "energy": "intense",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 83.5,
+   "pause_before": 0,
+   "cuts_in": [
+    424.95,
+    430.03,
+    435.12
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 18.4,
+   "beats_in": [
+    434.5,
+    437.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00853.jpg",
+    "t00863.jpg",
+    "t00875.jpg"
+   ]
+  },
+  {
+   "n": 45,
+   "start": 438.86,
+   "end": 448.86,
+   "text": "झाल झाल",
+   "energy": "intense",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 93.41,
+   "pause_before": 0.02,
+   "cuts_in": [
+    441.93,
+    447.02
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 12.8,
+   "beats_in": [
+    442.0,
+    447.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00881.jpg",
+    "t00888.jpg",
+    "t00896.jpg"
+   ]
+  },
+  {
+   "n": 46,
+   "start": 448.86,
+   "end": 460.19,
+   "text": "झाल झाल झाल हर",
+   "energy": "intense",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 117.35,
+   "pause_before": 0,
+   "cuts_in": [
+    453.73,
+    458.82
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 12.6,
+   "beats_in": [
+    450.5,
+    452.5,
+    459.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00902.jpg",
+    "t00910.jpg",
+    "t00918.jpg"
+   ]
+  },
+  {
+   "n": 47,
+   "start": 460.19,
+   "end": 470.86,
+   "text": "दियमानी थी",
+   "energy": "soft",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 114.57,
+   "pause_before": 0,
+   "cuts_in": [
+    462.75,
+    465.87
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.4,
+   "beats_in": [
+    463.0,
+    466.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00924.jpg",
+    "t00932.jpg",
+    "t00940.jpg"
+   ]
+  },
+  {
+   "n": 48,
+   "start": 470.86,
+   "end": 478.61,
+   "text": "हमने उसे ट्रबोया अब कुई देफताओं से चुड़ा कर भाग रहा है खून बहाओं और उस वरा",
+   "energy": "intense",
+   "melody": "dramatic",
+   "pace": "rushed",
+   "f0": 89.7,
+   "pause_before": 0,
+   "cuts_in": [
+    476.03
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 16.1,
+   "beats_in": [
+    471.0,
+    476.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00945.jpg",
+    "t00950.jpg",
+    "t00956.jpg"
+   ]
+  },
+  {
+   "n": 49,
+   "start": 478.61,
+   "end": 486.86,
+   "text": "को मिटा दो झाल झाल",
+   "energy": "soft",
+   "melody": "dramatic",
+   "pace": "rushed",
+   "f0": 116.3,
+   "pause_before": 0,
+   "cuts_in": [
+    480.03
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 24.8,
+   "beats_in": [
+    480.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00960.jpg",
+    "t00966.jpg",
+    "t00972.jpg"
+   ]
+  },
+  {
+   "n": 50,
+   "start": 486.86,
+   "end": 494.86,
+   "text": "झाल झाल झाल झाल",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 104.12,
+   "pause_before": 0,
+   "cuts_in": [
+    490.77
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 30.6,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00977.jpg",
+    "t00982.jpg",
+    "t00988.jpg"
+   ]
+  },
+  {
+   "n": 51,
+   "start": 494.86,
+   "end": 502.86,
+   "text": "झाल झाल झाल झाल",
+   "energy": "intense",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 101.63,
+   "pause_before": 0,
+   "cuts_in": [
+    495.0,
+    500.02
+   ],
+   "cuts_after": [],
+   "cut_near_start": true,
+   "motion": 31.7,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00993.jpg",
+    "t00998.jpg",
+    "t01004.jpg"
+   ]
+  },
+  {
+   "n": 52,
+   "start": 502.86,
+   "end": 510.86,
+   "text": "झाल झाल झाल झाल",
+   "energy": "intense",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 102.26,
+   "pause_before": 0,
+   "cuts_in": [
+    503.67
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 35.9,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t01009.jpg",
+    "t01014.jpg",
+    "t01020.jpg"
+   ]
+  },
+  {
+   "n": 53,
+   "start": 510.86,
+   "end": 527.85,
+   "text": "झाल झाल",
+   "energy": "intense",
+   "melody": "?",
+   "pace": "slow",
+   "f0": null,
+   "pause_before": 0,
+   "cuts_in": [
+    511.17,
+    516.17,
+    517.43,
+    520.27,
+    524.75
+   ],
+   "cuts_after": [],
+   "cut_near_start": true,
+   "motion": 41.1,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t01027.jpg",
+    "t01039.jpg",
+    "t01052.jpg"
+   ]
+  },
+  {
+   "n": 54,
+   "start": 527.85,
+   "end": 542.84,
+   "text": "झाल",
+   "energy": "intense",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 73.18,
+   "pause_before": 0,
+   "cuts_in": [
+    532.98,
+    534.12
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 36.6,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t01061.jpg",
+    "t01071.jpg",
+    "t01083.jpg"
+   ]
+  },
+  {
+   "n": 55,
+   "start": 542.86,
+   "end": 557.85,
+   "text": "झाल",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 73.45,
+   "pause_before": 0.02,
+   "cuts_in": [
+    543.88,
+    550.8,
+    553.33,
+    556.72
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 27.0,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t01091.jpg",
+    "t01101.jpg",
+    "t01113.jpg"
+   ]
+  },
+  {
+   "n": 56,
+   "start": 557.85,
+   "end": 572.84,
+   "text": "झाल",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 73.35,
+   "pause_before": 0,
+   "cuts_in": [
+    560.73,
+    569.75
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 25.0,
+   "beats_in": [
+    561.5,
+    570.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01121.jpg",
+    "t01131.jpg",
+    "t01143.jpg"
+   ]
+  },
+  {
+   "n": 57,
+   "start": 572.86,
+   "end": 580.36,
+   "text": "कर",
+   "energy": "intense",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 73.15,
+   "pause_before": 0.02,
+   "cuts_in": [
+    573.0,
+    575.82
+   ],
+   "cuts_after": [],
+   "cut_near_start": true,
+   "motion": 48.6,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t01148.jpg",
+    "t01154.jpg",
+    "t01159.jpg"
+   ]
+  },
+  {
+   "n": 58,
+   "start": 580.36,
+   "end": 587.85,
+   "text": "दो,",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 73.54,
+   "pause_before": 0,
+   "cuts_in": [
+    583.02
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 21.3,
+   "beats_in": [
+    583.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01163.jpg",
+    "t01169.jpg",
+    "t01174.jpg"
+   ]
+  },
+  {
+   "n": 59,
+   "start": 587.85,
+   "end": 595.35,
+   "text": "झाल",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 80.64,
+   "pause_before": 0,
+   "cuts_in": [
+    590.48,
+    593.3
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 40.9,
+   "beats_in": [
+    588.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01178.jpg",
+    "t01184.jpg",
+    "t01189.jpg"
+   ]
+  },
+  {
+   "n": 60,
+   "start": 595.35,
+   "end": 602.84,
+   "text": "झाल",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 293.21,
+   "pause_before": 0,
+   "cuts_in": [
+    596.6,
+    601.68
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 28.7,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t01193.jpg",
+    "t01199.jpg",
+    "t01204.jpg"
+   ]
+  },
+  {
+   "n": 61,
+   "start": 602.84,
+   "end": 610.34,
+   "text": "कर",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 77.2,
+   "pause_before": 0,
+   "cuts_in": [
+    605.07,
+    607.83
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 25.2,
+   "beats_in": [
+    605.0,
+    608.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01208.jpg",
+    "t01214.jpg",
+    "t01219.jpg"
+   ]
+  },
+  {
+   "n": 62,
+   "start": 610.34,
+   "end": 617.83,
+   "text": "दो,",
+   "energy": "intense",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 78.18,
+   "pause_before": 0,
+   "cuts_in": [
+    610.35,
+    615.43
+   ],
+   "cuts_after": [],
+   "cut_near_start": true,
+   "motion": 44.4,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t01223.jpg",
+    "t01229.jpg",
+    "t01234.jpg"
+   ]
+  },
+  {
+   "n": 63,
+   "start": 617.83,
+   "end": 625.33,
+   "text": "झाल",
+   "energy": "intense",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 206.39,
+   "pause_before": 0,
+   "cuts_in": [
+    619.5,
+    624.62
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 26.9,
+   "beats_in": [
+    622.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01238.jpg",
+    "t01244.jpg",
+    "t01249.jpg"
+   ]
+  },
+  {
+   "n": 64,
+   "start": 625.33,
+   "end": 632.82,
+   "text": "झाल",
+   "energy": "intense",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 103.99,
+   "pause_before": 0,
+   "cuts_in": [
+    626.65
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 30.9,
+   "beats_in": [
+    626.5,
+    627.5,
+    632.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01253.jpg",
+    "t01259.jpg",
+    "t01264.jpg"
+   ]
+  },
+  {
+   "n": 65,
+   "start": 632.82,
+   "end": 640.86,
+   "text": "जब सारे लोख विजय का उत्सव मना",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "rushed",
+   "f0": 114.34,
+   "pause_before": 0,
+   "cuts_in": [
+    636.82,
+    639.87
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 21.6,
+   "beats_in": [
+    636.5,
+    639.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t01269.jpg",
+    "t01274.jpg",
+    "t01280.jpg"
+   ]
+  },
+  {
+   "n": 66,
+   "start": 640.86,
+   "end": 648.18,
+   "text": "रहे थे वे यह नहीं जाते थे कि शत्रु केवल एक नहीं था",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 103.36,
+   "pause_before": 0,
+   "cuts_in": [
+    646.03
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 13.0,
+   "beats_in": [
+    646.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01284.jpg",
+    "t01290.jpg",
+    "t01295.jpg"
+   ]
+  },
+  {
+   "n": 67,
+   "start": 648.18,
+   "end": 655.69,
+   "text": "उसके साथ था एक और और अब उसका पत्र क्रोध से जल",
+   "energy": "soft",
+   "melody": "dramatic",
+   "pace": "rushed",
+   "f0": 130.76,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 22.1,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t01299.jpg",
+    "t01304.jpg",
+    "t01310.jpg"
+   ]
+  },
+  {
+   "n": 68,
+   "start": 655.69,
+   "end": 662.91,
+   "text": "रहा है विश्णू, तूने मेरा भाई मार कर एक भयानक भूल की है अब मैं",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 128.65,
+   "pause_before": 0,
+   "cuts_in": [
+    658.25
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.7,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t01314.jpg",
+    "t01319.jpg",
+    "t01325.jpg"
+   ]
+  },
+  {
+   "n": 69,
+   "start": 662.91,
+   "end": 670.15,
+   "text": "तुझे और तेरे समस्त लोकों को भस्म कर दूंगा कर दो कर",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "rushed",
+   "f0": 111.28,
+   "pause_before": 0,
+   "cuts_in": [
+    667.4
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 11.9,
+   "beats_in": [
+    667.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01328.jpg",
+    "t01334.jpg",
+    "t01339.jpg"
+   ]
+  },
+  {
+   "n": 70,
+   "start": 670.15,
+   "end": 677.42,
+   "text": "दो कर दो कर दो कर दूंगा",
+   "energy": "soft",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 130.72,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.3,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t01343.jpg",
+    "t01348.jpg",
+    "t01354.jpg"
+   ]
+  }
+ ]
+}

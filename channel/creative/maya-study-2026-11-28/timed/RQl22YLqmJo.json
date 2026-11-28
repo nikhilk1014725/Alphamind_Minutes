@@ -1,0 +1,715 @@
+{
+ "meta": {
+  "id": "RQl22YLqmJo",
+  "kind": "shorts",
+  "title": "Shiva refused to create death, and the universe froze.",
+  "views": 191148,
+  "upload_date": "20261120",
+  "duration": 166.0,
+  "chapters": [],
+  "cuts_total": 0,
+  "cuts_per_min": 0.0,
+  "beats_total": 10,
+  "beats_per_min": 3.6,
+  "beats": [
+   1.5,
+   17.5,
+   44.0,
+   87.5,
+   94.0,
+   109.5,
+   117.0,
+   127.0,
+   132.0,
+   165.5
+  ],
+  "summary": {
+   "file": "/private/tmp/claude-501/-Users-nikhilkumar-Library-Application-Support-Claude-scratch-workspaces-9e0e7b1a-6e70-44ff-a70c-20ac104db4c3-86c9af51-5308-47be-9245-e1a23b2d5068-scratch-2026-11-28-7f2217/edb0bec3-9299-4dcd-9f68-ba9d883f82c6/scratchpad/wav/RQl22YLqmJo.wav",
+   "sentences": 29,
+   "speech_seconds": 160.6,
+   "voice_f0_median_hz": 114.6,
+   "voice_guess": "low/male-range",
+   "pitch_range_st_median": 9.72,
+   "pitch_range_st_whole_file_p10_p90": 12.04,
+   "words_per_min": 117.7,
+   "pause_median_s": 0.0,
+   "pause_long_count_over_1s": 0,
+   "loudness_spread_db_p10_p90": 2.3,
+   "share": {
+    "energy": {
+     "soft": 0.1,
+     "normal": 0.86,
+     "intense": 0.03
+    },
+    "melody": {
+     "flat": 0.24,
+     "normal": 0.45,
+     "dramatic": 0.31
+    },
+    "pace": {
+     "slow": 0.28,
+     "calm": 0.41,
+     "rushed": 0.31
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 7.03,
+   "text": "भागवत कहता है रुद्र ब्रह्मा के क्रोध से जन में, पर शिव पुरान कहता है शिव कभी जन",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "rushed",
+   "f0": 123.72,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.0,
+   "beats_in": [
+    1.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00003.jpg",
+    "t00008.jpg",
+    "t00013.jpg"
+   ]
+  },
+  {
+   "n": 2,
+   "start": 7.03,
+   "end": 9.76,
+   "text": "में ही नहीं, तो सच क्या है?",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "rushed",
+   "f0": 164.65,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.0,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00015.jpg",
+    "t00017.jpg",
+    "t00019.jpg"
+   ]
+  },
+  {
+   "n": 3,
+   "start": 9.86,
+   "end": 17.02,
+   "text": "और अगर शिव कभी जन में ही नहीं, तो ब्रह्मा की भौहों के बीच से रोता हुआ वो बालक कौन था?",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "rushed",
+   "f0": 159.43,
+   "pause_before": 0.1,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.5,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00022.jpg",
+    "t00027.jpg",
+    "t00033.jpg"
+   ]
+  },
+  {
+   "n": 4,
+   "start": 17.5,
+   "end": 24.62,
+   "text": "ब्रह्मा ने अपने मन से पहली संतान रची थी, चार नन्हे कुमार, पर उन्होंने हाथ चोड़",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 90.29,
+   "pause_before": 0.48,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 1.5,
+   "beats_in": [
+    17.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00038.jpg",
+    "t00043.jpg",
+    "t00048.jpg"
+   ]
+  },
+  {
+   "n": 5,
+   "start": 24.62,
+   "end": 29.52,
+   "text": "दिये, हमें स्रिष्टी नहीं चाहिए पिता जी, हमें सिर्फ भगवान चाहिए.",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 95.95,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 1.0,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00051.jpg",
+    "t00055.jpg",
+    "t00058.jpg"
+   ]
+  },
+  {
+   "n": 6,
+   "start": 29.64,
+   "end": 36.97,
+   "text": "ब्रह्मा को गुस्सा आया, पर वो गुस्सा उनकी भौहों के बीच सुलगने लगा, नीला",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 108.0,
+   "pause_before": 0.12,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.1,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00062.jpg",
+    "t00067.jpg",
+    "t00073.jpg"
+   ]
+  },
+  {
+   "n": 7,
+   "start": 36.97,
+   "end": 44.3,
+   "text": "और लाल, और फिर वो माथा फटा, और उस आग से एक बालक निकला,",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 203.41,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.8,
+   "beats_in": [
+    44.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00077.jpg",
+    "t00082.jpg",
+    "t00087.jpg"
+   ]
+  },
+  {
+   "n": 8,
+   "start": 44.3,
+   "end": 47.44,
+   "text": "आधा नीला, आधा लाल, नील लोहित.",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 106.46,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 1.2,
+   "beats_in": [],
+   "beat_at_start": true,
+   "frames3": [
+    "t00090.jpg",
+    "t00092.jpg",
+    "t00095.jpg"
+   ]
+  },
+  {
+   "n": 9,
+   "start": 47.44,
+   "end": 52.54,
+   "text": "और जन्म लेते ही उसने ब्रह्मांड की पहली आवाज निकाली.",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 130.71,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 1.6,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00097.jpg",
+    "t00100.jpg",
+    "t00104.jpg"
+   ]
+  },
+  {
+   "n": 10,
+   "start": 52.54,
+   "end": 56.11,
+   "text": "वो हसा नहीं, वो रोया, जोर-जोर से.",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 103.08,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 1.8,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00107.jpg",
+    "t00109.jpg",
+    "t00112.jpg"
+   ]
+  },
+  {
+   "n": 11,
+   "start": 56.11,
+   "end": 63.24,
+   "text": "ब्रह्मा ने उसे प्यार से कहा, मत रो, तुम रोए, इसलिए लोग तुम्हें इस",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 119.32,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 1.5,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00115.jpg",
+    "t00120.jpg",
+    "t00125.jpg"
+   ]
+  },
+  {
+   "n": 12,
+   "start": 63.24,
+   "end": 67.32,
+   "text": "नाम से पुकारेंगे, रुद्र, रुद्र, यानी जो रोया.",
+   "energy": "soft",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 94.68,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.0,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00128.jpg",
+    "t00131.jpg",
+    "t00134.jpg"
+   ]
+  },
+  {
+   "n": 13,
+   "start": 67.32,
+   "end": 70.7,
+   "text": "पर एक देवता जन्म लेते ही रोया क्यूं?",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "rushed",
+   "f0": 175.57,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.0,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00136.jpg",
+    "t00139.jpg",
+    "t00141.jpg"
+   ]
+  },
+  {
+   "n": 14,
+   "start": 70.7,
+   "end": 77.89,
+   "text": "कहते हैं, जब असीम पहली बार किसी आकार में बंधता है, तो उसकी पहली आवाज पीडा ही",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 108.56,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.0,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00144.jpg",
+    "t00149.jpg",
+    "t00155.jpg"
+   ]
+  },
+  {
+   "n": 15,
+   "start": 77.89,
+   "end": 78.74,
+   "text": "होती है.",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "rushed",
+   "f0": 102.47,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 1.4,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00157.jpg",
+    "t00157.jpg",
+    "t00158.jpg"
+   ]
+  },
+  {
+   "n": 16,
+   "start": 79.42,
+   "end": 86.56,
+   "text": "रुद्र ने आखे मूदी और स्रिष्टी शुरू की, पर रुद्र",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 96.59,
+   "pause_before": 0.68,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.1,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00161.jpg",
+    "t00166.jpg",
+    "t00172.jpg"
+   ]
+  },
+  {
+   "n": 17,
+   "start": 86.56,
+   "end": 93.71,
+   "text": "से जो जन में वो साधारन जीव नहीं थे, बिलकुल",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 116.18,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.5,
+   "beats_in": [
+    87.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00176.jpg",
+    "t00181.jpg",
+    "t00186.jpg"
+   ]
+  },
+  {
+   "n": 18,
+   "start": 93.71,
+   "end": 100.85,
+   "text": "उनके जैसे, जटाधारी, तीन आखे, नीला कंट, हाथ में त्रिशूल,",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "slow",
+   "f0": 132.61,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.5,
+   "beats_in": [
+    94.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00190.jpg",
+    "t00195.jpg",
+    "t00200.jpg"
+   ]
+  },
+  {
+   "n": 19,
+   "start": 100.85,
+   "end": 107.99,
+   "text": "एक के बाद एक, हजारों, लाखों, करोडों, न उन्हें भूख",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 117.19,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.3,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00204.jpg",
+    "t00209.jpg",
+    "t00215.jpg"
+   ]
+  },
+  {
+   "n": 20,
+   "start": 107.99,
+   "end": 115.11,
+   "text": "लगती � और खुद ब्रम्मा भी, ब्रम्मा घबरा उठे, बस करो रुद्र, ऐसी प्रजा मत रचो,",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 138.39,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.0,
+   "beats_in": [
+    109.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00219.jpg",
+    "t00224.jpg",
+    "t00229.jpg"
+   ]
+  },
+  {
+   "n": 21,
+   "start": 115.11,
+   "end": 122.17,
+   "text": "जो कभी मरे ही नहीं, ऐसी रचो, जो जन्म ले और मरे, रुद्र ने शांत",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 160.22,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.5,
+   "beats_in": [
+    117.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00233.jpg",
+    "t00238.jpg",
+    "t00243.jpg"
+   ]
+  },
+  {
+   "n": 22,
+   "start": 122.17,
+   "end": 129.67,
+   "text": "स्वर में कहा, मृत्यू मैं नहीं रचूंगा, यहीं मैं स्थिर हूँ।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 107.12,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.8,
+   "beats_in": [
+    127.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00247.jpg",
+    "t00252.jpg",
+    "t00258.jpg"
+   ]
+  },
+  {
+   "n": 23,
+   "start": 129.67,
+   "end": 137.17,
+   "text": "इसलिए शिव का एक नाम है स्थानू, जो अचल खड़ा रहे।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 108.31,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.8,
+   "beats_in": [
+    132.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00262.jpg",
+    "t00267.jpg",
+    "t00273.jpg"
+   ]
+  },
+  {
+   "n": 24,
+   "start": 137.17,
+   "end": 144.67,
+   "text": "रुद्र मुस्कुराये, ब्रह्मा की परिक्रमा की और तब के लिए वन",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 98.81,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.9,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00277.jpg",
+    "t00282.jpg",
+    "t00288.jpg"
+   ]
+  },
+  {
+   "n": 25,
+   "start": 144.67,
+   "end": 146.71,
+   "text": "में चले गए।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 92.3,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 1.9,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00290.jpg",
+    "t00292.jpg",
+    "t00293.jpg"
+   ]
+  },
+  {
+   "n": 26,
+   "start": 146.71,
+   "end": 152.98,
+   "text": "और उनके साथ उनकी स वो रोता हुआ बालक असल में कौन था?",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 93.31,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.6,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00296.jpg",
+    "t00300.jpg",
+    "t00305.jpg"
+   ]
+  },
+  {
+   "n": 27,
+   "start": 153.6,
+   "end": 156.76,
+   "text": "ब्रह्मा और विश्णू के बीच आग का खंभा क्यों फटा?",
+   "energy": "intense",
+   "melody": "dramatic",
+   "pace": "rushed",
+   "f0": 147.42,
+   "pause_before": 0.62,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 1.7,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00309.jpg",
+    "t00311.jpg",
+    "t00313.jpg"
+   ]
+  },
+  {
+   "n": 28,
+   "start": 157.26,
+   "end": 159.9,
+   "text": "और रुकी हुई स्रिष्टी आखिर चली कैसे?",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 173.71,
+   "pause_before": 0.5,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 0.5,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00316.jpg",
+    "t00318.jpg",
+    "t00320.jpg"
+   ]
+  },
+  {
+   "n": 29,
+   "start": 160.5,
+   "end": 163.7,
+   "text": "वो पूरी कहानी जानने के लिए यहां क्लिक करें.",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "rushed",
+   "f0": 140.57,
+   "pause_before": 0.6,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 0.7,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00322.jpg",
+    "t00325.jpg",
+    "t00327.jpg"
+   ]
+  }
+ ]
+}

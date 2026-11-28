@@ -1,0 +1,556 @@
+{
+ "meta": {
+  "id": "oGI5oaPvKV4",
+  "kind": "shorts",
+  "title": "An elephant fought death for a thousand years... and God never came. Why?",
+  "views": 1873605,
+  "upload_date": "20261031",
+  "duration": 101.0,
+  "chapters": [],
+  "cuts_total": 4,
+  "cuts_per_min": 2.4,
+  "beats_total": 32,
+  "beats_per_min": 19.0,
+  "beats": [
+   3.0,
+   5.0,
+   7.5,
+   8.5,
+   14.5,
+   24.0,
+   27.0,
+   29.0,
+   33.5,
+   35.5,
+   39.0,
+   40.0,
+   43.5,
+   52.5,
+   59.5,
+   60.5,
+   63.0,
+   65.0,
+   67.5,
+   69.0,
+   70.5,
+   72.5,
+   74.5,
+   77.0,
+   78.0,
+   80.0,
+   82.0,
+   85.5,
+   91.5,
+   93.5,
+   95.5,
+   98.5
+  ],
+  "summary": {
+   "file": "/Users/nikhilkumar/Movies/AlphaMind - Shorts/research/maya-effects/shorts/oGI5oaPvKV4.mp4",
+   "sentences": 19,
+   "speech_seconds": 99.9,
+   "voice_f0_median_hz": 113.5,
+   "voice_guess": "low/male-range",
+   "pitch_range_st_median": 9.18,
+   "pitch_range_st_whole_file_p10_p90": 10.64,
+   "words_per_min": 102.3,
+   "pause_median_s": 0.0,
+   "pause_long_count_over_1s": 0,
+   "loudness_spread_db_p10_p90": 3.7,
+   "share": {
+    "energy": {
+     "soft": 0.16,
+     "normal": 0.84,
+     "intense": 0.0
+    },
+    "melody": {
+     "flat": 0.32,
+     "normal": 0.37,
+     "dramatic": 0.32
+    },
+    "pace": {
+     "slow": 0.21,
+     "calm": 0.47,
+     "rushed": 0.32
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 7.24,
+   "text": "एक हाथी, हजार साल तक मौत से लड़ता रहा, और भगवान नहीं आए,",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 96.72,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.3,
+   "beats_in": [
+    3.0,
+    5.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00003.jpg",
+    "t00008.jpg",
+    "t00013.jpg"
+   ]
+  },
+  {
+   "n": 2,
+   "start": 7.24,
+   "end": 7.8,
+   "text": "क्यूं?",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 153.44,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 25.2,
+   "beats_in": [
+    7.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00015.jpg",
+    "t00016.jpg",
+    "t00016.jpg"
+   ]
+  },
+  {
+   "n": 3,
+   "start": 8.32,
+   "end": 15.82,
+   "text": "गजेंद्र, हाथियों के राजा, प्यासे जुंड के साथ वे कमल जील",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 109.86,
+   "pause_before": 0.52,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.3,
+   "beats_in": [
+    8.5,
+    14.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00019.jpg",
+    "t00025.jpg",
+    "t00030.jpg"
+   ]
+  },
+  {
+   "n": 4,
+   "start": 15.82,
+   "end": 23.32,
+   "text": "में उत्रे, और पानी के नीचे से एक मगर ने उनका",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 116.73,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.6,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00034.jpg",
+    "t00040.jpg",
+    "t00045.jpg"
+   ]
+  },
+  {
+   "n": 5,
+   "start": 23.32,
+   "end": 30.82,
+   "text": "पैर जकड लिया, उन्होंने खींचा, जुंड ने खींचा, पर पानी में",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 99.79,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.0,
+   "beats_in": [
+    24.0,
+    27.0,
+    29.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00049.jpg",
+    "t00055.jpg",
+    "t00060.jpg"
+   ]
+  },
+  {
+   "n": 6,
+   "start": 30.82,
+   "end": 38.32,
+   "text": "राजा मगर था, सदियां बीती, जुंड हार गया, और गजेंद्र को",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 122.11,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.9,
+   "beats_in": [
+    33.5,
+    35.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00064.jpg",
+    "t00070.jpg",
+    "t00075.jpg"
+   ]
+  },
+  {
+   "n": 7,
+   "start": 38.32,
+   "end": 46.6,
+   "text": "प्रिशी अगस्त्य",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 183.92,
+   "pause_before": 0.0,
+   "cuts_in": [
+    40.87
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.9,
+   "beats_in": [
+    39.0,
+    40.0,
+    43.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00080.jpg",
+    "t00085.jpg",
+    "t00092.jpg"
+   ]
+  },
+  {
+   "n": 8,
+   "start": 46.6,
+   "end": 54.88,
+   "text": "के लिए",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "slow",
+   "f0": 120.42,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.0,
+   "beats_in": [
+    52.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00096.jpg",
+    "t00102.jpg",
+    "t00108.jpg"
+   ]
+  },
+  {
+   "n": 9,
+   "start": 54.88,
+   "end": 63.16,
+   "text": "उठे तक",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "slow",
+   "f0": 114.7,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.4,
+   "beats_in": [
+    59.5,
+    60.5,
+    63.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00113.jpg",
+    "t00119.jpg",
+    "t00125.jpg"
+   ]
+  },
+  {
+   "n": 10,
+   "start": 63.16,
+   "end": 67.3,
+   "text": "नहीं।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "slow",
+   "f0": 122.99,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.5,
+   "beats_in": [
+    65.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00128.jpg",
+    "t00131.jpg",
+    "t00134.jpg"
+   ]
+  },
+  {
+   "n": 11,
+   "start": 67.3,
+   "end": 70.32,
+   "text": "हाथी जैसी जडबुद्धी, तो हाथी ही बनो।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 267.45,
+   "pause_before": 0,
+   "cuts_in": [
+    69.87
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.3,
+   "beats_in": [
+    67.5,
+    69.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00136.jpg",
+    "t00138.jpg",
+    "t00140.jpg"
+   ]
+  },
+  {
+   "n": 12,
+   "start": 70.32,
+   "end": 72.54,
+   "text": "चक्र ने दोनों को मुक्त किया।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "rushed",
+   "f0": 124.69,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": true,
+   "motion": 9.9,
+   "beats_in": [
+    70.5,
+    72.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00142.jpg",
+    "t00143.jpg",
+    "t00145.jpg"
+   ]
+  },
+  {
+   "n": 13,
+   "start": 72.54,
+   "end": 78.02,
+   "text": "हुहु गंधर्व लोक लोटे और गजेंद्र विश्णु का रूप पाकर चले वैकुंट।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 114.64,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.7,
+   "beats_in": [
+    74.5,
+    77.0,
+    78.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00147.jpg",
+    "t00151.jpg",
+    "t00155.jpg"
+   ]
+  },
+  {
+   "n": 14,
+   "start": 78.02,
+   "end": 85.48,
+   "text": "जील है यह संसार, मगर काल और कमल कीचड से उठा एक सच्चा मन।",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 100.22,
+   "pause_before": 0,
+   "cuts_in": [
+    85.43
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.7,
+   "beats_in": [
+    80.0,
+    82.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00159.jpg",
+    "t00164.jpg",
+    "t00170.jpg"
+   ]
+  },
+  {
+   "n": 15,
+   "start": 85.48,
+   "end": 87.24,
+   "text": "तो हजार साल क्यूं?",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 151.6,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": true,
+   "motion": 13.8,
+   "beats_in": [
+    85.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00172.jpg",
+    "t00173.jpg",
+    "t00175.jpg"
+   ]
+  },
+  {
+   "n": 16,
+   "start": 87.24,
+   "end": 91.2,
+   "text": "क्योंकि हजार साल गजेंद्र अपने बल पर लड़ते रहे।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 97.58,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.1,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00176.jpg",
+    "t00179.jpg",
+    "t00182.jpg"
+   ]
+  },
+  {
+   "n": 17,
+   "start": 91.2,
+   "end": 94.13,
+   "text": "भगवान देर से नहीं आये।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 98.71,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 11.3,
+   "beats_in": [
+    91.5,
+    93.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00184.jpg",
+    "t00186.jpg",
+    "t00188.jpg"
+   ]
+  },
+  {
+   "n": 18,
+   "start": 94.13,
+   "end": 96.48,
+   "text": "पुकार देर से आई।",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 91.47,
+   "pause_before": 0,
+   "cuts_in": [
+    95.7
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 18.1,
+   "beats_in": [
+    95.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00189.jpg",
+    "t00191.jpg",
+    "t00193.jpg"
+   ]
+  },
+  {
+   "n": 19,
+   "start": 96.48,
+   "end": 100.46,
+   "text": "ऐसी ही और रोचक कहानियों के लिए Maya Effects को follow करें.",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "rushed",
+   "f0": 138.22,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 14.8,
+   "beats_in": [
+    98.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00195.jpg",
+    "t00197.jpg",
+    "t00200.jpg"
+   ]
+  }
+ ]
+}

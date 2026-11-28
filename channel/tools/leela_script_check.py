@@ -2,7 +2,11 @@
 """Checker for Leela-standard script JSON (films and Shorts), before any voice request. Light job, stdlib only.
 
 Usage: python3 channel/tools/leela_script_check.py channel/scripts/drafts/<id>/script.json
-Rules: PRINCIPLES 36, 40-45, 67 (film opening order, owner, 2026-11-28), agents/scripter.md, agents/voice-playbook.md. BLOCKER = must fix; warn = craft.
+Rules: PRINCIPLES 36, 40-45, 67 (film opening order, owner, 2026-11-28), 72 (Maya 51-video re-study, owner, 2026-11-28),
+agents/scripter.md, agents/voice-playbook.md, agents/maya-script-bible.md F, agents/maya-visual-grammar.md v2.
+Line fields checked for new drafts: "see" (picture note), "pic" (picture code(s) from creative/maya-study-2026-11-28/
+visual-catalogue.md, e.g. "ACT" or "SIL>ACT"), "motif" (home picture / repeated symbol name), optional "sfx".
+BLOCKER = must fix; warn = craft; info = picture-mix summary.
 """
 import json
 import re
@@ -65,6 +69,128 @@ def film_opening(L):
     return out
 
 
+# ---- Maya 51-video re-study (owner, 2026-11-28) ----
+# Evidence: creative/maya-study-2026-11-28/ (visual-catalogue.md, deep-checks.md); rules: agents/maya-script-bible.md F,
+# agents/maya-visual-grammar.md v2, PRINCIPLES 72. Every line carries "pic" (picture code(s), e.g. "ACT" or "SIL>ACT"),
+# optional "motif" (name of a home picture / repeated symbol on that line) and optional "sfx" (one sound hit).
+PIC_CODES = {"ACT", "TWO", "SYMBOL", "EST", "CU", "SIL", "CROWD", "TEXT", "COSMIC", "MACRO", "ORB-M", "ORB-F", "ORB-D",
+             "MEDAL", "COUNT", "SHOCK", "STAGE", "GRIEF", "TIME", "MAP", "SOURCE", "OUTRO", "TRANS", "POV", "SPLIT",
+             "HOLD", "MOOD", "CONTRA"}
+NON_LITERAL = {"HOLD", "MOOD", "CONTRA"}
+QUIET_OK = {"GRIEF", "TEXT"}  # still lines are fine on grief and verse/title cards
+# Drafts that existed before this standard (2026-11-28): Maya v2 field checks are warnings for them, blockers for new ones.
+LEGACY = frozenset("""18-clear-brief 19-birsa-munda 20-padhne-ki-habit 21-student-ka-pehla-ai-kaam 22-cv-raman 23-diwali-diya
+24-ai-quiz-khud-ko 25-gita-6-5-khud-ko-uthao 26-interview-kamra-awaaz 27-birsa-munda-v2 28-roz-ek-english-line
+29-surpanakha-panchavati 30-sita-agni-pariksha 31-sita-dharti-mein-samaa 32-ekalavya-guru-dakshina 33-sabha-dice-game
+34-chhath-arghya 35-chhath-nahay-khay 36-chhath-kharna 37-chhath-sandhya-arghya 38-chhath-usha-arghya
+39-rani-lakshmibai-jhansi 40-padhai-man-nahi-lagta 41-salim-ali-parinde 42-roz-50-bachao 43-guru-nanak-ghaal-khaye
+44-ai-seekhne-ke-5-kadam film-m04-karna film-r-indrajit film-r-kumbhakarna film-r-ram-setu film-r-ravana-curses
+film-r-ravana-end film-r-ravana-end-s1 film-r-ravana-end-s2 film-r-vibhishana film-r-vibhishana-leela
+film-r-vibhishana-leela-s1 film-r-vibhishana-leela-s2 film-r-vibhishana-leela-s3 test-short-jatayu""".split())
+def flat_shadow(see):
+    s = (see or "").lower()
+    if re.search(r"\b(black|flat|solid)\s+(silhouette|shadow)", s):
+        return True
+    return "silhouette" in s and "dim" not in s
+WEAK_OPEN = re.compile(r"प्रस्तुत|presents|भाषा चुन|language", re.I)
+TRAILER_END = re.compile(r"यहां क्लिक|यहाँ क्लिक|पूरी कहानी जानने|लिंक पर")
+
+
+def pic_codes(l):
+    return [c.strip().upper() for c in re.split(r"[>+/, ]+", l.get("pic") or "") if c.strip()]
+
+
+def maya_v2(L, kind, legacy, teaser=False):
+    """Maya 51-video rules (owner, 2026-11-28). Returns [(severity, line id, message)]."""
+    out = []
+    hard = "warn" if legacy else "BLOCKER"
+    if not L:
+        return out
+    T = line_times(L)
+    body = [(i, l) for i, l in enumerate(L) if not l.get("chant")]
+    # 1. every line has a picture note and a picture code (write for the picture)
+    missing_see = [l.get("id") for l in L if not (l.get("see") or "").strip()]
+    missing_pic = [l.get("id") for l in L if not pic_codes(l)]
+    if missing_see:
+        out.append((hard, None, f"{len(missing_see)} lines without a `see` picture note ({', '.join(map(str, missing_see[:6]))}…): every line needs one showable thing (Maya 92% of lines shown literally)"))
+    if missing_pic:
+        out.append((hard, None, f"{len(missing_pic)} lines without a `pic` code ({', '.join(map(str, missing_pic[:6]))}…): pick from visual-catalogue.md section 2"))
+    for l in L:
+        bad = [c for c in pic_codes(l) if c not in PIC_CODES]
+        if bad:
+            out.append(("BLOCKER", l.get("id"), f"unknown pic code {bad}; allowed: {' '.join(sorted(PIC_CODES))}"))
+        if flat_shadow(l.get("see")):
+            out.append((hard, l.get("id"), "flat/black silhouette in `see`: keep the full puppet visible, dimmed ~70% and cooled (PRINCIPLES 51); write 'dim' in the note"))
+    coded = [(i, l, pic_codes(l)) for i, l in body if pic_codes(l)]
+    if len(coded) < max(5, len(body) // 2):
+        return out
+    n = len(coded)
+    share = lambda code: sum(1 for _, _, c in coded if code in c) / n
+    # 2. literal pictures (Maya 92% films / 89% Shorts); mood/contrast/hold only at twists and quiet moments
+    nonlit = sum(1 for _, _, c in coded if set(c) <= NON_LITERAL) / n
+    if nonlit > 0.12:
+        out.append(("warn", None, f"{nonlit:.0%} of lines are only HOLD/MOOD/CONTRA (Maya 8-11%): give those lines a literal picture"))
+    # 3. still stretches: HOLD lines outside grief/verse; > 30% = blocker, 3 in a row = warn
+    still = [(i, l, c) for i, l, c in coded if "HOLD" in c and not (set(c) & QUIET_OK) and l.get("theme") != "grief"]
+    if len(still) / n > 0.30:
+        out.append((hard, None, f"{len(still)/n:.0%} of lines hold the picture (max ~30%; Maya slow explainers at 48-69% sit at or under the channel median)"))
+    run, best = 0, 0
+    for _, _, c in coded:
+        run = run + 1 if "HOLD" in c else 0
+        best = max(best, run)
+    if best >= 3:
+        out.append(("warn", None, f"{best} HOLD lines in a row: change the picture at least every line (Maya: about one change per line)"))
+    # 4. long single-picture lines: Maya changes the picture about every 6 s (films 10/min, Shorts 18/min)
+    limit = 4.5 if kind == "short" else 7.0
+    for i, l, c in coded:
+        dur = T[i][1] - T[i][0]
+        if dur > limit and len(c) == 1 and c[0] not in QUIET_OK | {"HOLD", "GRIEF"}:
+            out.append(("warn", l.get("id"), f"~{dur:.0f} s line with one picture: add a second beat (e.g. 'EST>ACT') or split the sentence"))
+    # 5. Shorts: deeds over talk (top third 52% ACT / 24% TWO; bottom third 30% / 41%)
+    act, two = share("ACT"), share("TWO")
+    if kind == "short" and not teaser and two > act:
+        out.append((hard, None, f"talk-heavy Short: TWO {two:.0%} > ACT {act:.0%} of lines (top Maya Shorts 52% ACT / 24% TWO): show the deed, not the talk"))
+    if kind == "film" and share("COSMIC") + share("TEXT") > 0.25:
+        out.append(("warn", None, f"{share('COSMIC') + share('TEXT'):.0%} diagram/text lines: Maya's top films keep explanation pictures near 0-10%; play scenes instead"))
+    if kind == "film" and act + two < 0.45 and n > 30:
+        out.append(("warn", None, f"ACT+TWO only {act + two:.0%} of lines (Maya films ~55-60%): more people doing and facing each other"))
+    # 6. home picture / repeated symbol and the opening picture returning at the answer
+    motifs = {}
+    for l in L:
+        for m in [x.strip().lower() for x in re.split(r"[,;]", l.get("motif") or "") if x.strip()]:
+            motifs.setdefault(m, []).append(l.get("part"))
+    rep = {m: p for m, p in motifs.items() if len(p) >= (2 if kind == "short" else 3)}
+    if not teaser:
+        if not rep:
+            out.append((hard if kind == "short" else "warn", None, f"no `motif` repeats ({'≥ 2' if kind == 'short' else '≥ 3'} lines): set one home picture / symbol that returns 2-4 times (door, lake, thrones, kick-shadow)"))
+        hook_m = {m for m, p in motifs.items() if "hook" in p}
+        if hook_m and not any(("close" in motifs[m]) or (kind == "short" and "story" in motifs[m][1:]) for m in hook_m):
+            out.append(("warn", None, f"the hook's motif ({', '.join(sorted(hook_m))}) never returns in the closing lines: bring back the opening picture at the answer"))
+        if not hook_m:
+            out.append(("warn", None, "no `motif` on the hook lines: name the opening picture so it can return at the answer"))
+    # 7. Maya's weak patterns
+    if L and WEAK_OPEN.search(L[0].get("say", "") + " " + (L[0].get("see") or "")):
+        out.append(("BLOCKER", L[0].get("id"), "ritual/menu/'presents' cold open: Maya's newest uploads with it are their weakest; open on the deed"))
+    if kind == "short" and any(TRAILER_END.search(l.get("say", "")) for l in L[-3:]):
+        out.append(("BLOCKER", L[-1].get("id"), "trailer ending ('click here for the full story'): end the story on the mirror line; the shared outro points to the film"))
+    # 8. pauses and sound hits
+    if kind == "short":
+        long_p = [l.get("id") for l in L if l.get("pause_after", 0) > 1.0]
+        if long_p:
+            out.append(("warn", None, f"pauses over 1 s in a Short ({', '.join(map(str, long_p[:5]))}): Maya Shorts have none"))
+    hits = [(T[i][0], l) for i, l in enumerate(L) if (l.get("sfx") or "").strip()]
+    total = (T[-1][1] if T else 0) or 1
+    if len(hits) > total / 20 + 1:
+        out.append(("warn", None, f"{len(hits)} sound hits in ~{total:.0f} s (Maya: about one per 20-30 s; Shorts 2.3/min)"))
+    for t, l in hits:
+        if "HOLD" in pic_codes(l):
+            out.append(("warn", l.get("id"), "sound hit on a HOLD line: hits land on a picture change"))
+    # summary line (info)
+    top = sorted(((c, share(c)) for c in PIC_CODES), key=lambda x: -x[1])[:6]
+    out.append(("info", None, "picture mix: " + ", ".join(f"{c} {s:.0%}" for c, s in top if s) + (" | Maya Shorts ACT 38% TWO 34% SYMBOL 20% CU 20% EST 19%" if kind == "short" else " | Maya films ACT 31% TWO 31% SYMBOL 19% EST 18% CU 14%")))
+    return out
+
+
 def main(path):
     d = json.load(open(path))
     kind = d.get("kind", "film")
@@ -104,8 +230,6 @@ def main(path):
             add("BLOCKER", f"theme must be one of {sorted(THEMES)}", lid)
         if l.get("part") not in PARTS:
             add("BLOCKER", f"part must be one of {sorted(PARTS)}", lid)
-        if not (l.get("see") or "").strip():
-            add("warn", "no `see` picture note", lid)
         if not l.get("chant"):
             if re.search(r"[A-Za-z]{3,}", say):
                 add("warn", "English word in say (use Hindi)", lid)
@@ -235,9 +359,15 @@ def main(path):
             add("warn", f"estimated runtime {est:.0f} s (Shorts 85-98 s)")
     if kind == "film" and not teaser and not 480 <= est <= 630:
         add("warn", f"estimated runtime {est/60:.1f} min (films 8-10 min plus the outro)")
+    # Maya 51-video re-study (owner, 2026-11-28; PRINCIPLES 72)
+    legacy = str(d.get("id", "")) in LEGACY
+    for sev, lid, msg in maya_v2(L, kind, legacy, teaser):
+        add(sev, msg, lid)
     b = sum(1 for o in out if o[0] == "BLOCKER")
-    print(f"{path}: {len(L)} lines, ~{spoken} words, ~{est:.0f} s incl. shloka, pauses and outro, {b} blockers, {len(out) - b} warnings")
-    for sev, lid, msg in sorted(out, key=lambda o: o[0] != "BLOCKER"):
+    w = sum(1 for o in out if o[0] == "warn")
+    print(f"{path}: {len(L)} lines, ~{spoken} words, ~{est:.0f} s incl. shloka, pauses and outro, {b} blockers, {w} warnings" + (" (pre-2026-11-28 draft: Maya v2 field checks are warnings)" if legacy else ""))
+    order = {"BLOCKER": 0, "warn": 1, "info": 2}
+    for sev, lid, msg in sorted(out, key=lambda o: order.get(o[0], 3)):
         print(f"  {sev:7} {lid or '-':10} {msg}")
     return 1 if b else 0
 

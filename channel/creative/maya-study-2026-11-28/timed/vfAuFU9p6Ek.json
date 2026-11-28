@@ -1,0 +1,196 @@
+{
+ "meta": {
+  "id": "vfAuFU9p6Ek",
+  "kind": "shorts",
+  "title": "The Demon Whose Life Mirrored Hanuman's | वो राक्षस कौन था?",
+  "views": 100407,
+  "upload_date": "20261106",
+  "duration": 57.0,
+  "chapters": [],
+  "cuts_total": 1,
+  "cuts_per_min": 1.1,
+  "beats_total": 7,
+  "beats_per_min": 7.4,
+  "beats": [
+   17.5,
+   20.0,
+   22.5,
+   29.5,
+   31.0,
+   36.5,
+   56.5
+  ],
+  "summary": {
+   "file": "/Users/nikhilkumar/Movies/AlphaMind - Shorts/research/maya-effects/shorts/vfAuFU9p6Ek.mp4",
+   "sentences": 6,
+   "speech_seconds": 44.7,
+   "voice_f0_median_hz": 126.3,
+   "voice_guess": "low/male-range",
+   "pitch_range_st_median": 12.12,
+   "pitch_range_st_whole_file_p10_p90": 12.92,
+   "words_per_min": 58.2,
+   "pause_median_s": 0.0,
+   "pause_long_count_over_1s": 1,
+   "loudness_spread_db_p10_p90": 2.0,
+   "share": {
+    "energy": {
+     "soft": 0.0,
+     "normal": 1.0,
+     "intense": 0.0
+    },
+    "melody": {
+     "flat": 0.33,
+     "normal": 0.5,
+     "dramatic": 0.17
+    },
+    "pace": {
+     "slow": 0.5,
+     "calm": 0.0,
+     "rushed": 0.5
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "n": 1,
+   "start": 1.0,
+   "end": 8.3,
+   "text": "सशूला निर्भिन्न महा भुजान तरफ प्रविष्वल शोनित मुद्वमन मुखात हर महायोध्धा के",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "rushed",
+   "f0": 167.96,
+   "pause_before": 1.0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.7,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00005.jpg",
+    "t00010.jpg",
+    "t00015.jpg"
+   ]
+  },
+  {
+   "n": 2,
+   "start": 8.3,
+   "end": 15.46,
+   "text": "जीवन में एक युद्ध ऐसा आता है जो सबसे कठिन होता है हनुमान भी इससे",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "rushed",
+   "f0": 100.21,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.3,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00019.jpg",
+    "t00024.jpg",
+    "t00030.jpg"
+   ]
+  },
+  {
+   "n": 3,
+   "start": 15.46,
+   "end": 22.02,
+   "text": "नहीं बचपाए वो जिसने समुद्र लांगा जिसने अकेले लंका जला दी",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "rushed",
+   "f0": 145.03,
+   "pause_before": 0,
+   "cuts_in": [
+    20.0
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.6,
+   "beats_in": [
+    17.5,
+    20.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00033.jpg",
+    "t00038.jpg",
+    "t00043.jpg"
+   ]
+  },
+  {
+   "n": 4,
+   "start": 30.0,
+   "end": 40.17,
+   "text": "पूरी कहानी के",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 125.57,
+   "pause_before": 7.98,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.8,
+   "beats_in": [
+    31.0,
+    36.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00064.jpg",
+    "t00071.jpg",
+    "t00078.jpg"
+   ]
+  },
+  {
+   "n": 5,
+   "start": 40.17,
+   "end": 50.33,
+   "text": "लिए यहां क्लिक",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 142.52,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.6,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00084.jpg",
+    "t00091.jpg",
+    "t00099.jpg"
+   ]
+  },
+  {
+   "n": 6,
+   "start": 50.33,
+   "end": 53.72,
+   "text": "करें",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 145.02,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 1.8,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00102.jpg",
+    "t00105.jpg",
+    "t00107.jpg"
+   ]
+  }
+ ]
+}

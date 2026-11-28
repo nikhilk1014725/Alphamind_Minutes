@@ -1,0 +1,433 @@
+{
+ "meta": {
+  "id": "v2TO8N4pUp0",
+  "kind": "long",
+  "title": "Surya Ashtakam: A Sunrise Prayer for Makar Sankranti",
+  "views": 2564,
+  "upload_date": "20260117",
+  "duration": 112.0,
+  "chapters": [],
+  "cuts_total": 26,
+  "cuts_per_min": 13.9,
+  "beats_total": 23,
+  "beats_per_min": 12.3,
+  "beats": [
+   0.5,
+   10.0,
+   15.0,
+   25.0,
+   30.0,
+   35.0,
+   37.0,
+   45.0,
+   51.5,
+   56.0,
+   60.0,
+   61.5,
+   63.0,
+   66.0,
+   71.5,
+   83.5,
+   85.5,
+   93.0,
+   94.5,
+   98.0,
+   103.0,
+   105.5,
+   109.0
+  ],
+  "summary": {
+   "file": "/Users/nikhilkumar/Movies/AlphaMind - Shorts/research/maya-effects/long/v2TO8N4pUp0.mp4",
+   "sentences": 13,
+   "speech_seconds": 110.6,
+   "voice_f0_median_hz": 239.1,
+   "voice_guess": "high/female-or-child-range",
+   "pitch_range_st_median": 7.23,
+   "pitch_range_st_whole_file_p10_p90": 10.0,
+   "words_per_min": 26.7,
+   "pause_median_s": 0.0,
+   "pause_long_count_over_1s": 0,
+   "loudness_spread_db_p10_p90": 2.4,
+   "share": {
+    "energy": {
+     "soft": 0.15,
+     "normal": 0.85,
+     "intense": 0.0
+    },
+    "melody": {
+     "flat": 0.38,
+     "normal": 0.38,
+     "dramatic": 0.23
+    },
+    "pace": {
+     "slow": 0.31,
+     "calm": 0.38,
+     "rushed": 0.31
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 8.98,
+   "text": "हादी देव नमस्तुप्यं प्रसीदाम",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 263.07,
+   "pause_before": 0,
+   "cuts_in": [
+    5.0
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 11.9,
+   "beats_in": [
+    0.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00003.jpg",
+    "t00009.jpg",
+    "t00016.jpg"
+   ]
+  },
+  {
+   "n": 2,
+   "start": 8.98,
+   "end": 17.96,
+   "text": "आभास्करा दीवाकरा नमस्तुप्यं प्रभाकरा",
+   "energy": "soft",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 333.08,
+   "pause_before": 0,
+   "cuts_in": [
+    10.22,
+    15.2
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 16.6,
+   "beats_in": [
+    10.0,
+    15.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00021.jpg",
+    "t00027.jpg",
+    "t00034.jpg"
+   ]
+  },
+  {
+   "n": 3,
+   "start": 17.96,
+   "end": 26.14,
+   "text": "नमोस्थुटे संताश्वारतमारूहं रचंदं खष्यपात्माजं श्वेतापत्मधरं",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "rushed",
+   "f0": 98.1,
+   "pause_before": 0,
+   "cuts_in": [
+    20.22,
+    22.87,
+    25.22
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 23.7,
+   "beats_in": [
+    25.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00039.jpg",
+    "t00045.jpg",
+    "t00051.jpg"
+   ]
+  },
+  {
+   "n": 4,
+   "start": 26.14,
+   "end": 35.67,
+   "text": "देवं तंसुरियं प्रणमाम्यहं लोहितं",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 276.03,
+   "pause_before": 0,
+   "cuts_in": [
+    30.23,
+    35.23
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.4,
+   "beats_in": [
+    30.0,
+    35.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00056.jpg",
+    "t00062.jpg",
+    "t00070.jpg"
+   ]
+  },
+  {
+   "n": 5,
+   "start": 35.67,
+   "end": 45.82,
+   "text": "रधमारूधं सर्वलोकपितमाहं",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "slow",
+   "f0": 207.85,
+   "pause_before": 0,
+   "cuts_in": [
+    40.23
+   ],
+   "cuts_after": [],
+   "cut_near_start": true,
+   "motion": 16.9,
+   "beats_in": [
+    37.0,
+    45.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00075.jpg",
+    "t00082.jpg",
+    "t00090.jpg"
+   ]
+  },
+  {
+   "n": 6,
+   "start": 45.82,
+   "end": 53.62,
+   "text": "माहपापाहरं देवं तंसुरियं प्रणमाम्यहं माहपाहरं देवं",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 261.29,
+   "pause_before": 0,
+   "cuts_in": [
+    51.3
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.0,
+   "beats_in": [
+    51.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00094.jpg",
+    "t00100.jpg",
+    "t00106.jpg"
+   ]
+  },
+  {
+   "n": 7,
+   "start": 53.62,
+   "end": 60.82,
+   "text": "तंसुरियं प्रणमाम्यहं माहपाहरं देवं",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "rushed",
+   "f0": 261.31,
+   "pause_before": 0,
+   "cuts_in": [
+    56.1,
+    58.88
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 19.0,
+   "beats_in": [
+    56.0,
+    60.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00110.jpg",
+    "t00115.jpg",
+    "t00120.jpg"
+   ]
+  },
+  {
+   "n": 8,
+   "start": 60.82,
+   "end": 68.02,
+   "text": "तंसुरियं प्रणमाम्यहं माहपाहरं देवं",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "rushed",
+   "f0": 80.26,
+   "pause_before": 0,
+   "cuts_in": [
+    63.88,
+    66.27
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 20.7,
+   "beats_in": [
+    61.5,
+    63.0,
+    66.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00124.jpg",
+    "t00129.jpg",
+    "t00135.jpg"
+   ]
+  },
+  {
+   "n": 9,
+   "start": 68.02,
+   "end": 76.22,
+   "text": "तंसुरियं प्रणमाम्यहं माहपाहरं देवं",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 103.62,
+   "pause_before": 0,
+   "cuts_in": [
+    71.27
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 20.5,
+   "beats_in": [
+    71.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00139.jpg",
+    "t00145.jpg",
+    "t00151.jpg"
+   ]
+  },
+  {
+   "n": 10,
+   "start": 76.22,
+   "end": 86.84,
+   "text": "तंसुरियं प्रणमाम्यहं माहपाहरं",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "slow",
+   "f0": 234.14,
+   "pause_before": 0,
+   "cuts_in": [
+    76.27,
+    81.27,
+    83.68
+   ],
+   "cuts_after": [],
+   "cut_near_start": true,
+   "motion": 19.6,
+   "beats_in": [
+    83.5,
+    85.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00156.jpg",
+    "t00164.jpg",
+    "t00172.jpg"
+   ]
+  },
+  {
+   "n": 11,
+   "start": 86.84,
+   "end": 96.89,
+   "text": "देवं तंसुरियं",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "slow",
+   "f0": 216.15,
+   "pause_before": 0,
+   "cuts_in": [
+    87.03,
+    89.53,
+    93.07
+   ],
+   "cuts_after": [],
+   "cut_near_start": true,
+   "motion": 17.9,
+   "beats_in": [
+    93.0,
+    94.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00177.jpg",
+    "t00184.jpg",
+    "t00192.jpg"
+   ]
+  },
+  {
+   "n": 12,
+   "start": 96.89,
+   "end": 104.14,
+   "text": "प्रणमाम्यहं माहपाहरं",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 104.86,
+   "pause_before": 0,
+   "cuts_in": [
+    98.07,
+    103.08,
+    103.1
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.3,
+   "beats_in": [
+    98.0,
+    103.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00196.jpg",
+    "t00202.jpg",
+    "t00207.jpg"
+   ]
+  },
+  {
+   "n": 13,
+   "start": 104.14,
+   "end": 110.62,
+   "text": "देवं तंसुरियं प्रणमाम्यहं",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 235.54,
+   "pause_before": 0,
+   "cuts_in": [
+    105.72,
+    109.05
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 16.0,
+   "beats_in": [
+    105.5,
+    109.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00211.jpg",
+    "t00215.jpg",
+    "t00220.jpg"
+   ]
+  }
+ ]
+}

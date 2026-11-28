@@ -35,7 +35,7 @@ Every script line gets one tag in its `"gv"` field. Untagged = calm.
 | Rising action / chase | Fast events, "दौड़ते-दौड़ते", battle lists | `en-us-knox~dramatic` | Quicker, more energy |
 | Peak moment (the blow, the reveal) | Short sentence, 4-8 words, the turning point | `en-us-knox~dramatic` | Highest energy and pitch in the chapter |
 | Right after the peak | Consequence: "धरती पर रक्त बहने लगा।" | `en-us-knox~soft` | Drop straight to low and quiet. **Peak → soft is the signature move** |
-| Grief, silence, someone dying | "वह चुप रहा।", "प्राण निकल गए।" | `en-us-knox~soft` | Low (70-100 Hz in Maya), slow, almost whispered |
+| Grief, silence, someone dying | "वह चुप रहा।", "प्राण निकल गए।" | `en-us-knox~soft` | Low (70-100 Hz in Maya), slow, **fully voiced, NOT a whisper** (lesson in section 5) |
 | A god's calm or a blessing | "शिव मुस्कुराए।", boons, forgiveness | `en-us-knox~soft` | Gentle, smiling, slow |
 | Wonder / scale | "करोड़ों सूरज, अनगिनत ब्रह्मांड", big numbers | `en-us-knox~dramatic` | Slow AND wide melody: awe, not shouting |
 | Character speaks: anger, curse, command | Quoted speech of an angry sage, a king, a demon | `en-us-knox~character` | Acted: higher, sharper, intense |
@@ -106,3 +106,22 @@ Also check by ear: every tag change, the first 30 s, and every peak → soft dro
 - The "next time" line must promise something the next video really opens with (same as its hook).
 - **Shloka is required in every film and every Short** (only teasers may skip it): a verse from the source text, `"chant": true`, source in `"cap"`.
 - Shorts: no "last time" line; the shloka comes after the hook (never the first sound). The story ends on a mirror line that reuses line 1's key noun (`~soft` or `~dramatic`), then the 4.5 s `LeelaShortOutro` with the shared Knox line 03 "लाइक, शेयर और सब्सक्राइब कीजिए, पूरी कथा चैनल पर है".
+
+## 7. Maya 51-video re-study (owner, 2026-11-28) — new baseline; wins over the 3-film numbers above
+Source: `channel/creative/maya-study-2026-11-28/voice-analysis.md` (12 narrated films + 33 Shorts; hymns, 2025 AI films and two very short teasers left out) and `channel/creative/maya-study-2026-11-28/deep-checks.md` (music).
+| Measure | Maya films | Maya Shorts | 3-film study (2026-11-18) |
+|---|---|---|---|
+| Voice pitch | 114 Hz | 115 Hz | 112-114 Hz |
+| Pitch range per line | 10.2 semitones | 9.7 | 9.9-10.5 |
+| Pitch range whole file | 13.3 | 11.7 | 12.9-14.2 |
+| Words/min | 125 | 133 | 128-134 |
+| Pauses > 1 s | 1.5 per film | 0 | 1-3 |
+| Loudness spread (p10-p90) | 2.7 dB | 2.3 dB | — |
+| Soft / intense lines | 11% / 3% | 10% / 0% | 12-14% / 3-4% |
+| Flat / dramatic lines | 26% / 27% | 26% / 25% | 26-30% / 22-27% |
+Rules that follow:
+1. **Light and shade by melody, not loudness.** Tag Knox `~dramatic` (wide melody) where you might reach for intense; keep intense to 0-3% of lines (character anger/curse only). Loudness spread stays small (2-3 dB).
+2. **Shorts never stop:** no pause over 1 s; films at most 1-2.
+3. **Pictures change in the breath:** a clean sentence stop gives a pause the editor uses for the visual beat (Maya: 35% of film lines and 63% of Short lines after a > 0.6 s pause start with a picture change). Do not cut pauses so short that no beat fits.
+4. **Intense lines get one big continuous visual move** (motion 13.8 vs 5.8, fewer separate beats 1.6 vs 1.9 per 10 s); soft lines keep gentle motion (2.1 beats per 10 s), never a dead freeze.
+5. **Music under the voice:** voice from 0:00 (no music intro); quiet strings-led bed that never stops and rises about 8-10 dB in pauses; at most one sound hit every 20-30 s, on a picture change.

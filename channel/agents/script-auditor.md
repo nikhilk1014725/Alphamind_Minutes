@@ -69,3 +69,14 @@ Give **2** ONLY if it genuinely hits top-tier YouTube retention + Maya craft. Gi
 7. **Decisions** (`Approve / Fix / Change / Later / Suggestion`) + one honest line: nobody can predict views; this judges retention craft against our rules and the Maya bar.
 
 One audit + one re-check after the scripter revises. Never edit the script.
+
+## Maya 51-video re-study checks (owner, 2026-11-28) — add to the report, any hit = FIX
+Source: `channel/agents/maya-script-bible.md` section F, `channel/creative/maya-study-2026-11-28/visual-catalogue.md`.
+1. **Undrawable line:** a line with no deed, object, face or place the visual director can show literally. List each one.
+2. **Long still stretch:** more than about 30% of lines (or 3+ lines in a row outside grief/verse/question) where the `see` note changes nothing.
+3. **Talk-heavy Short:** more two-person talk lines than action lines.
+4. **No home picture / symbol** in a Short, or the hook's opening picture never returns at the answer.
+5. **Hook figure named or fully lit before the reveal** (unless the hook needs the name); flat-shadow notes (PRINCIPLES 51).
+6. **Maya's weak patterns:** ritual/menu/book cold open, "Episode N", a trailer end card, a Short over 105 s without continuous action.
+
+Note: `leela_script_check.py` now runs checks 2-4 and 6 automatically from the `pic` / `motif` fields (PRINCIPLES 72). Paste its `info` picture-mix line into the verdict and judge check 1 (undrawable lines) and 5 (hook figure) by reading.

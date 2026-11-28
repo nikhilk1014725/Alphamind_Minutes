@@ -1,9 +1,21 @@
 # Maya visual grammar: what the screen shows for each kind of line
 
 Owner, 2026-11-18: make our agents work like Maya Effects. Built by watching the Ravana film (`i60jgkHo4D0`, 596k views, 4.1x channel median) line by line against its Hindi captions (Kailash scene 3:45-4:35, death scene 8:45-10:00; frame sheets in the 2026-11-18 study) plus the earlier frame study of all 31 videos. Use it in the visual director's plan and the editor's build. We copy the **grammar**, never their drawings.
+**v2, 2026-11-28 (owner: redo the study on the whole channel):** checked against all 51 videos, 2,497 lines timed by local whisper and coded by eye, 3 frames per line. Full catalogue with counts, timing rules and evidence: `channel/creative/maya-study-2026-11-28/visual-catalogue.md`; per video line tables: `.../visual/<id>.md`.
 
 ## The core rule: one line, one visual beat
-Every narrated line (2.5-5 s) gets its own visual beat. A beat is NOT always a hard cut: it can be a camera push, a new element appearing, an orb opening, a character moving, light changing. A 50-second scene had ~18 beats and only a few true cuts. Never hold the same picture across two lines with nothing new.
+Every narrated line gets its own visual beat. A beat is NOT always a hard cut: it can be a camera push, a new element appearing, an orb opening, a character moving, light changing. A 50-second scene had ~18 beats and only a few true cuts. Never hold the same picture across two lines with nothing new.
+**Measured (v2):** picture changes 10 a minute in films, 18 in Shorts; hard cuts only 0.45 / 1.5 a minute. 92% of film lines and 89% of Short lines show **literally** what the words say. The allowed exceptions to "something new every line" are quiet lines: grief, silence, a held question, a diagram being explained (28% of film lines, 17% of Short lines have no change). Do not let quiet stretches run long: the slow explainers with half their lines unchanged all sit at or under the channel median.
+
+## Timing rules (v2, measured)
+1. **Change on the breath.** Put the picture change in the pause between lines, landing as the new line starts (Shorts: 63% of lines after a pause > 0.6 s start with a change; films 35%).
+2. **The verb moves the puppet.** ACT (the figure does what the line says) is the top type in Shorts (38%) and tied first in films (31%). The move starts on the verb.
+3. **Loud lines get one big move, not many cuts.** Intense lines carry double the motion but fewer separate changes: a push, a shake, a blast, then hold.
+4. **Name later, obscured first.** In hooks, an unnamed person is shown obscured before the narration names them (the only place LEAD timing is used). Maya uses a black silhouette; **ours (PRINCIPLES 51): the full puppet stays visible, dimmed and cooled to about 70% brightness, back-lit or half in shadow, never a flat-colour fill**; full light comes on the name.
+5. **The answer returns to the opening picture.** When the hook's question is answered, the first scene or symbol comes back.
+6. **One home picture per Short.** A door, a lake, twin thrones, a moon window: it returns 2-4 times and carries the meaning.
+7. **Do, don't talk.** Top-third Shorts: 52% of lines show action, 24% two-shots; bottom third: 30% action, 41% two-shots. When a line can be shown as a deed, show the deed.
+8. **Last line = curtains.** Every film and 31 of 35 Shorts end with curtains closing on the final image or cast; in Shorts the curtain close is the outro.
 
 ## Line type → what the screen shows
 | Line type (script) | Example shape | What Maya shows | Leela tool |
@@ -26,10 +38,20 @@ Every narrated line (2.5-5 s) gets its own visual beat. A beat is NOT always a h
 | Death, silence, grief | "रावण गिरा।", "रावण चुप रहा।" | **slow, still, low light**: the figure falls/lies, camera stops, dust floats, music drops | `grief` theme, spotlight |
 | Place or time fragment ("कैलाश।", "सालों बाद।") | scene opener | **establishing wide** of the new set, slow pan | set + theme change |
 | Mystery or question to the viewer | chapter-end question | **hold on the key face or object**, slight push, then cut on the answer | push + hold |
+| (v2) Hook claim about someone not yet named | "एक ऋषि ने भगवान को लात मारी" | Maya: **silhouette** on a cream glow, held over the claims; name and colour come later | ours: full puppet **dimmed ~70%**, cooled, back-glow behind it (PRINCIPLES 51); full light on the name |
+| (v2) Cost list in the hook | four costs in a row | **one new picture per cost**, in order (4 pictures in 14 s) | 3-4 s per item |
+| (v2) Killing, war, cruelty | "बाण चला…", the brawl | Maya: **shadow-play screen** (black puppets on a lit cloth) | ours: same cloth-screen set, puppets **dimmed and cooled, still fully drawn** (PRINCIPLES 51); keep the violence off-frame or behind the cloth |
+| (v2) Same soul in a new life | "त्रेता में वही लक्ष्मण बने" | **dissolve** from one figure into the next on the same spot | crossfade in place |
+| (v2) Two figures easy to mix up | brothers, demon pairs | a **colour tag** kept the whole video (white vs green hood; purple vs blue) | fixed palette per character |
+| (v2) A journey | "अयोध्या से लंका तक" | **map with a glowing route**, the camera flies to each place label as it is said; kanda names as small cards | map set + route line |
+| (v2) A backstory told inside the story | "सभा में ऋषि ने कथा सुनाई" | **frame story**: return to the same lamp-lit circle or fire hall each time a flashback ends | fixed frame set |
+| (v2) Shape change | Vishnu becomes Mohini | **transform on screen** (TRANS) | morph / glow swap |
+| (v2) The hook's question is answered | the payoff line | the **opening scene or symbol returns** | reuse the hook set |
 
 ## Frame and look rules seen in every scene
 - **Stage flats in layers**: sky, hanging clouds/sun on strings, far mountains or city line-art, mid props (huts, trees with red fruit, flags), ground band, characters. 3-4 depth layers always.
 - **Warm back-glow** on every character and orb; floating dust; vignette; grain. Night scenes stay warm-brown, not black.
 - **Characters are big**: the hero fills 40-70% of frame height in most shots; wide shots are short.
 - **Subtitles**: one short English phrase at a time, small caps, one key word coloured.
+- **(v2) Mix of picture types to aim for** (share of lines, Maya films / Shorts): action 31/38%, two-shot 31/34%, symbol 19/20%, establishing wide 18/19%, close-up 14/20%, silhouette 9/14% (ours: dimmed puppet, PRINCIPLES 51), crowd 8/7%, verse/title text 7/5%, cosmic diorama 6/4%, macro insert 6/7%, orbs 6/4%, shock 4/4%, curtains/stage 3/9%, grief 3/3%, time arc 3/4%, count 2/3%, medallions 2/1%, map 1/4%.
 - **Opening**: closed stage → curtains open → shloka text at the top with English gloss → push into the scene. **Ending**: a shloka card over the opening tableau (callback), then curtains close on the channel name. (Ours: frame 0 must already show the characters — PRINCIPLES 43 — so we open on the scene, not on closed curtains.)

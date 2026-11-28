@@ -1,0 +1,833 @@
+{
+ "meta": {
+  "id": "SnobKFTzfT8",
+  "kind": "shorts",
+  "title": "Shiva-Shakti, Episode 06. Sati never jumped into the fire. The fire rose from within her.",
+  "views": 64436,
+  "upload_date": "20261124",
+  "duration": 133.0,
+  "chapters": [],
+  "cuts_total": 1,
+  "cuts_per_min": 0.5,
+  "beats_total": 49,
+  "beats_per_min": 22.1,
+  "beats": [
+   2.0,
+   4.0,
+   6.0,
+   7.0,
+   8.5,
+   13.5,
+   16.0,
+   18.0,
+   20.0,
+   22.0,
+   27.0,
+   31.0,
+   33.0,
+   36.0,
+   38.5,
+   40.5,
+   42.5,
+   44.5,
+   49.5,
+   51.5,
+   53.5,
+   56.0,
+   58.0,
+   60.5,
+   62.0,
+   64.0,
+   65.5,
+   73.0,
+   76.5,
+   79.5,
+   82.5,
+   85.0,
+   88.5,
+   90.5,
+   92.5,
+   96.0,
+   98.0,
+   100.5,
+   102.0,
+   104.5,
+   107.0,
+   110.0,
+   112.5,
+   114.5,
+   116.0,
+   118.0,
+   119.5,
+   121.0,
+   123.0
+  ],
+  "summary": {
+   "file": "/Users/nikhilkumar/Movies/AlphaMind - Shorts/research/maya-effects/shorts/SnobKFTzfT8.mp4",
+   "sentences": 30,
+   "speech_seconds": 130.0,
+   "voice_f0_median_hz": 143.3,
+   "voice_guess": "low/male-range",
+   "pitch_range_st_median": 9.46,
+   "pitch_range_st_whole_file_p10_p90": 14.95,
+   "words_per_min": 133.3,
+   "pause_median_s": 0.0,
+   "pause_long_count_over_1s": 0,
+   "loudness_spread_db_p10_p90": 4.4,
+   "share": {
+    "energy": {
+     "soft": 0.33,
+     "normal": 0.63,
+     "intense": 0.03
+    },
+    "melody": {
+     "flat": 0.17,
+     "normal": 0.5,
+     "dramatic": 0.3
+    },
+    "pace": {
+     "slow": 0.1,
+     "calm": 0.87,
+     "rushed": 0.03
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 7.17,
+   "text": "उस दिन सती ने अपने पिता के यग्य में अपना शरीर त्याग दिया, पर किसी अग्नी कुंड में",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 96.56,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.0,
+   "beats_in": [
+    2.0,
+    4.0,
+    6.0,
+    7.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00003.jpg",
+    "t00008.jpg",
+    "t00013.jpg"
+   ]
+  },
+  {
+   "n": 2,
+   "start": 7.17,
+   "end": 8.36,
+   "text": "कूद कर नहीं।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 144.67,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.6,
+   "beats_in": [],
+   "beat_at_start": true,
+   "frames3": [
+    "t00015.jpg",
+    "t00016.jpg",
+    "t00017.jpg"
+   ]
+  },
+  {
+   "n": 3,
+   "start": 8.36,
+   "end": 16.06,
+   "text": "शिव का भागना देखकर सती क्रोज से भर उठी, जिस",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 167.17,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.0,
+   "beats_in": [
+    8.5,
+    13.5,
+    16.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00020.jpg",
+    "t00025.jpg",
+    "t00031.jpg"
+   ]
+  },
+  {
+   "n": 4,
+   "start": 16.06,
+   "end": 22.22,
+   "text": "यग्य में शिव नहीं, वो यग्य अधूरा है।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "slow",
+   "f0": 248.42,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.9,
+   "beats_in": [
+    18.0,
+    20.0,
+    22.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00034.jpg",
+    "t00039.jpg",
+    "t00043.jpg"
+   ]
+  },
+  {
+   "n": 5,
+   "start": 22.22,
+   "end": 27.28,
+   "text": "ब्रह्मा जी, आपके पांचवे सिर का अहंकार शिव ने ही तोड़ा था।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 233.25,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.8,
+   "beats_in": [
+    27.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00046.jpg",
+    "t00050.jpg",
+    "t00054.jpg"
+   ]
+  },
+  {
+   "n": 6,
+   "start": 27.28,
+   "end": 31.08,
+   "text": "इंद्र, तुम्हारा वज्र शिव ने ही भस्म किया था।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 252.04,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.5,
+   "beats_in": [
+    31.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00056.jpg",
+    "t00059.jpg",
+    "t00062.jpg"
+   ]
+  },
+  {
+   "n": 7,
+   "start": 31.08,
+   "end": 36.0,
+   "text": "दक्ष बोले, जाओ या रहो, पर आई ही क्यूं हो।",
+   "energy": "soft",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 102.25,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.7,
+   "beats_in": [
+    33.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00064.jpg",
+    "t00068.jpg",
+    "t00071.jpg"
+   ]
+  },
+  {
+   "n": 8,
+   "start": 36.0,
+   "end": 42.0,
+   "text": "ब्रह्मा जी के कहने पर ही मैंने तु वो अमंगल है, भूतों का राजा, ब्रह्मा जी के कहने पर ही मैंने तुम्हे उसे सौपा था।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 178.99,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.0,
+   "beats_in": [
+    36.0,
+    38.5,
+    40.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00074.jpg",
+    "t00079.jpg",
+    "t00083.jpg"
+   ]
+  },
+  {
+   "n": 9,
+   "start": 42.0,
+   "end": 47.0,
+   "text": "फिर हलका सा मुस्कुराए, शान्त हो जाओ, अपना भाग ले लो।",
+   "energy": "soft",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 140.12,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.8,
+   "beats_in": [
+    42.5,
+    44.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00086.jpg",
+    "t00090.jpg",
+    "t00093.jpg"
+   ]
+  },
+  {
+   "n": 10,
+   "start": 47.0,
+   "end": 53.0,
+   "text": "जो शिव की निंदा करता है और जो उसे सुनता है, दोनों नरक में जाते हैं।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 208.47,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.5,
+   "beats_in": [
+    49.5,
+    51.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00096.jpg",
+    "t00101.jpg",
+    "t00105.jpg"
+   ]
+  },
+  {
+   "n": 11,
+   "start": 53.0,
+   "end": 58.4,
+   "text": "आपसे मिला ये शरीर, अब मैं एक शव की तरह त्यात दूँगी।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 182.25,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.5,
+   "beats_in": [
+    53.5,
+    56.0,
+    58.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00108.jpg",
+    "t00112.jpg",
+    "t00116.jpg"
+   ]
+  },
+  {
+   "n": 12,
+   "start": 58.4,
+   "end": 62.0,
+   "text": "दाक्शायनी, ये नाम भी मुझे दुख देता है।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 180.8,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.7,
+   "beats_in": [
+    60.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00118.jpg",
+    "t00121.jpg",
+    "t00124.jpg"
+   ]
+  },
+  {
+   "n": 13,
+   "start": 62.0,
+   "end": 67.0,
+   "text": "वो चुप चाप उत्तर की ओर मुख करके धर्ती पर बैठ गई।",
+   "energy": "soft",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 90.7,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.1,
+   "beats_in": [
+    62.0,
+    64.0,
+    65.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00126.jpg",
+    "t00130.jpg",
+    "t00133.jpg"
+   ]
+  },
+  {
+   "n": 14,
+   "start": 67.0,
+   "end": 72.0,
+   "text": "आचमन किया, वस्त्र से पूरा शरीर ढगा और आखे मून ली।",
+   "energy": "soft",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 93.05,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.7,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00136.jpg",
+    "t00140.jpg",
+    "t00143.jpg"
+   ]
+  },
+  {
+   "n": 15,
+   "start": 72.0,
+   "end": 79.0,
+   "text": "प्राण को नाभी से हृदय, हृदय से कंठ और कंठ से भौहों के बीच ले गई।",
+   "energy": "soft",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 97.3,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.1,
+   "beats_in": [
+    73.0,
+    76.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00147.jpg",
+    "t00152.jpg",
+    "t00157.jpg"
+   ]
+  },
+  {
+   "n": 16,
+   "start": 79.0,
+   "end": 82.0,
+   "text": "मन में बस शिव के चरण।",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 95.22,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.5,
+   "beats_in": [
+    79.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00159.jpg",
+    "t00162.jpg",
+    "t00164.jpg"
+   ]
+  },
+  {
+   "n": 17,
+   "start": 82.0,
+   "end": 89.5,
+   "text": "और तभी उनके भीतर से योग की अगनी उठी और सती का शरीर भस्म हो",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 104.5,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 12.7,
+   "beats_in": [
+    82.5,
+    85.0,
+    88.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00167.jpg",
+    "t00172.jpg",
+    "t00178.jpg"
+   ]
+  },
+  {
+   "n": 18,
+   "start": 89.5,
+   "end": 90.0,
+   "text": "गया।",
+   "energy": "soft",
+   "melody": "?",
+   "pace": "calm",
+   "f0": null,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.2,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00180.jpg",
+    "t00180.jpg",
+    "t00180.jpg"
+   ]
+  },
+  {
+   "n": 19,
+   "start": 90.0,
+   "end": 94.0,
+   "text": "पहली चेतावनी सच हो चुकी थी।",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 90.94,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 15.6,
+   "beats_in": [
+    90.5,
+    92.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00182.jpg",
+    "t00185.jpg",
+    "t00188.jpg"
+   ]
+  },
+  {
+   "n": 20,
+   "start": 94.0,
+   "end": 95.68,
+   "text": "हाहा कार मच गया।",
+   "energy": "intense",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 274.85,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.1,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00189.jpg",
+    "t00190.jpg",
+    "t00191.jpg"
+   ]
+  },
+  {
+   "n": 21,
+   "start": 95.68,
+   "end": 102.0,
+   "text": "द्वार पर खड़े गणों में से बीस हजार ने शोक में अपने प्राण दे दिये।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 203.77,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.5,
+   "beats_in": [
+    96.0,
+    98.0,
+    100.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00194.jpg",
+    "t00198.jpg",
+    "t00203.jpg"
+   ]
+  },
+  {
+   "n": 22,
+   "start": 102.0,
+   "end": 104.53,
+   "text": "बाकी गण दक्ष पर तूट पड़े।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 185.08,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.9,
+   "beats_in": [
+    102.0,
+    104.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00205.jpg",
+    "t00207.jpg",
+    "t00209.jpg"
+   ]
+  },
+  {
+   "n": 23,
+   "start": 104.53,
+   "end": 110.0,
+   "text": "पर भ्रिगु ने मंत्रों से अगनी में से हजारों रिभु प्रकट कर दिये।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 210.99,
+   "pause_before": 0,
+   "cuts_in": [
+    107.0
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.7,
+   "beats_in": [
+    107.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00211.jpg",
+    "t00215.jpg",
+    "t00219.jpg"
+   ]
+  },
+  {
+   "n": 24,
+   "start": 110.0,
+   "end": 112.24,
+   "text": "गण भाग खड़े हुए।",
+   "energy": "soft",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 177.03,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.2,
+   "beats_in": [
+    110.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00221.jpg",
+    "t00223.jpg",
+    "t00224.jpg"
+   ]
+  },
+  {
+   "n": 25,
+   "start": 112.24,
+   "end": 114.48,
+   "text": "तब आकाश वानी हुई।",
+   "energy": "soft",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 121.14,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 16.8,
+   "beats_in": [
+    112.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00226.jpg",
+    "t00227.jpg",
+    "t00229.jpg"
+   ]
+  },
+  {
+   "n": 26,
+   "start": 114.48,
+   "end": 116.72,
+   "text": "दक्ष तेरा मुख जले।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 231.75,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 11.7,
+   "beats_in": [
+    114.5,
+    116.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00230.jpg",
+    "t00232.jpg",
+    "t00233.jpg"
+   ]
+  },
+  {
+   "n": 27,
+   "start": 116.72,
+   "end": 118.96,
+   "text": "तेरा यग्य नश्ठ हो।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 207.59,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 15.2,
+   "beats_in": [
+    118.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00235.jpg",
+    "t00236.jpg",
+    "t00238.jpg"
+   ]
+  },
+  {
+   "n": 28,
+   "start": 118.96,
+   "end": 124.0,
+   "text": "और भागते हुए गण कैलाश की ओर दौड पड़े।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 99.95,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 12.4,
+   "beats_in": [
+    119.5,
+    121.0,
+    123.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00240.jpg",
+    "t00243.jpg",
+    "t00247.jpg"
+   ]
+  },
+  {
+   "n": 29,
+   "start": 124.0,
+   "end": 126.4,
+   "text": "आगे की कहानी एपिसोड 7 में।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 148.02,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.7,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00249.jpg",
+    "t00251.jpg",
+    "t00253.jpg"
+   ]
+  },
+  {
+   "n": 30,
+   "start": 126.4,
+   "end": 130.0,
+   "text": "पूरी सीरीज के लिए माया इफेक्ट्स को फॉलो करें।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 114.74,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 1.7,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00254.jpg",
+    "t00257.jpg",
+    "t00260.jpg"
+   ]
+  }
+ ]
+}

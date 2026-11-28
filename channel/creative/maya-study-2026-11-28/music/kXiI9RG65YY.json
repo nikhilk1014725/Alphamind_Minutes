@@ -1,0 +1,73 @@
+{
+ "id": "kXiI9RG65YY",
+ "seconds": 97.9,
+ "bed_share": 0.12,
+ "music_db_under_voice": -37.1,
+ "duck_db": 4.8,
+ "music_before_first_word_s": 0.0,
+ "music_after_last_word_s": 1.0,
+ "silence_share": 0.059,
+ "tempo_bpm": 162,
+ "brightness_hz": 687,
+ "hits": 4,
+ "hits_per_min": 2.5,
+ "hits_on_picture_beat": 0.5,
+ "picture_beats_with_hit": 0.07,
+ "hits_on_line_start": 0.25,
+ "hit_times": [
+  29.5,
+  40.8,
+  42.1,
+  75.6
+ ],
+ "tag_share": {
+  "Music": 0.59,
+  "Violin, fiddle": 0.2,
+  "Cello": 0.1,
+  "Speech": 0.1,
+  "Piano": 0.08,
+  "Synthesizer": 0.08,
+  "Brass instrument": 0.04,
+  "Heart sounds, heartbeat": 0.02
+ },
+ "tag_times": {
+  "Violin, fiddle": [
+   4.0,
+   18.0,
+   36.0,
+   48.0,
+   62.0,
+   66.0,
+   74.0,
+   78.0,
+   82.0,
+   90.0
+  ],
+  "Cello": [
+   4.0,
+   36.0,
+   74.0,
+   78.0,
+   90.0
+  ],
+  "Piano": [
+   10.0,
+   26.0,
+   48.0,
+   74.0
+  ],
+  "Synthesizer": [
+   18.0,
+   24.0,
+   66.0,
+   86.0
+  ],
+  "Brass instrument": [
+   14.0,
+   82.0
+  ],
+  "Heart sounds, heartbeat": [
+   60.0
+  ]
+ }
+}

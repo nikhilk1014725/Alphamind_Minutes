@@ -1,0 +1,80 @@
+{
+ "id": "AlysRm7R-jI",
+ "seconds": 120.0,
+ "bed_share": 0.22,
+ "music_db_under_voice": -34.8,
+ "duck_db": 7.2,
+ "music_before_first_word_s": 0.0,
+ "music_after_last_word_s": -809.2,
+ "silence_share": 0.034,
+ "tempo_bpm": 107,
+ "brightness_hz": 1189,
+ "hits": 0,
+ "hits_per_min": 0.0,
+ "hits_on_picture_beat": 0.0,
+ "picture_beats_with_hit": 0.0,
+ "hits_on_line_start": 0.0,
+ "hit_times": [],
+ "tag_share": {
+  "Music": 0.87,
+  "Violin, fiddle": 0.2,
+  "Brass instrument": 0.08,
+  "Orchestra": 0.05,
+  "Cello": 0.03,
+  "Piano": 0.03,
+  "Synthesizer": 0.03,
+  "Speech": 0.03,
+  "Sitar": 0.02,
+  "String section": 0.02,
+  "Ding": 0.02
+ },
+ "tag_times": {
+  "Sitar": [
+   0.0
+  ],
+  "Violin, fiddle": [
+   10.0,
+   32.0,
+   36.0,
+   72.0,
+   84.0,
+   88.0,
+   94.0,
+   98.0,
+   102.0,
+   112.0,
+   116.0,
+   118.0
+  ],
+  "Cello": [
+   84.0,
+   98.0
+  ],
+  "Piano": [
+   48.0,
+   60.0
+  ],
+  "Orchestra": [
+   50.0,
+   92.0,
+   118.0
+  ],
+  "Synthesizer": [
+   48.0,
+   60.0
+  ],
+  "String section": [
+   98.0
+  ],
+  "Brass instrument": [
+   50.0,
+   80.0,
+   84.0,
+   88.0,
+   92.0
+  ],
+  "Ding": [
+   64.0
+  ]
+ }
+}

@@ -1,0 +1,428 @@
+{
+ "meta": {
+  "id": "pF3auKouPsY",
+  "kind": "shorts",
+  "title": "Vishnu's ten avatars read like the story of evolution, told centuries before Darwin.",
+  "views": 256988,
+  "upload_date": "20261107",
+  "duration": 87.0,
+  "chapters": [],
+  "cuts_total": 3,
+  "cuts_per_min": 2.1,
+  "beats_total": 19,
+  "beats_per_min": 13.1,
+  "beats": [
+   4.0,
+   6.5,
+   8.0,
+   9.5,
+   11.0,
+   22.0,
+   30.0,
+   34.5,
+   37.5,
+   41.5,
+   43.0,
+   44.5,
+   49.5,
+   56.5,
+   66.0,
+   70.0,
+   78.5,
+   80.5,
+   85.0
+  ],
+  "summary": {
+   "file": "/Users/nikhilkumar/Movies/AlphaMind - Shorts/research/maya-effects/shorts/pF3auKouPsY.mp4",
+   "sentences": 15,
+   "speech_seconds": 77.3,
+   "voice_f0_median_hz": 119.2,
+   "voice_guess": "low/male-range",
+   "pitch_range_st_median": 10.14,
+   "pitch_range_st_whole_file_p10_p90": 12.28,
+   "words_per_min": 129.2,
+   "pause_median_s": 0.66,
+   "pause_long_count_over_1s": 2,
+   "loudness_spread_db_p10_p90": 2.1,
+   "share": {
+    "energy": {
+     "soft": 0.07,
+     "normal": 0.87,
+     "intense": 0.07
+    },
+    "melody": {
+     "flat": 0.27,
+     "normal": 0.33,
+     "dramatic": 0.4
+    },
+    "pace": {
+     "slow": 0.0,
+     "calm": 0.87,
+     "rushed": 0.13
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 5.76,
+   "text": "डार्विन से सदियों पहले, क्या पुराणों में जीवन के विकास की कहानी छिपी थी?",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 125.93,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.3,
+   "beats_in": [
+    4.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00002.jpg",
+    "t00006.jpg",
+    "t00011.jpg"
+   ]
+  },
+  {
+   "n": 2,
+   "start": 6.28,
+   "end": 10.1,
+   "text": "भगवान विश्णू के दस अवतार, बस क्रम से देखिए.",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 154.62,
+   "pause_before": 0.52,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.0,
+   "beats_in": [
+    6.5,
+    8.0,
+    9.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00014.jpg",
+    "t00017.jpg",
+    "t00020.jpg"
+   ]
+  },
+  {
+   "n": 3,
+   "start": 10.76,
+   "end": 15.54,
+   "text": "पहला, मच्य, एक मचली, जीवन पानी में ही शुरू हुआ था.",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 113.61,
+   "pause_before": 0.66,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.4,
+   "beats_in": [
+    11.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00023.jpg",
+    "t00027.jpg",
+    "t00030.jpg"
+   ]
+  },
+  {
+   "n": 4,
+   "start": 16.2,
+   "end": 21.5,
+   "text": "दूसरा, कूर्म, एक कच्छुआ, जो पानी में भी रहता है और जमीन पर भी.",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 132.57,
+   "pause_before": 0.66,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.5,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00034.jpg",
+    "t00038.jpg",
+    "t00042.jpg"
+   ]
+  },
+  {
+   "n": 5,
+   "start": 22.08,
+   "end": 28.88,
+   "text": "तीसरा, वराह, जिसने धर्ती को समुद्र से बाहर उठाया, अब जीवन जमीन पर था.",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 119.64,
+   "pause_before": 0.58,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.3,
+   "beats_in": [],
+   "beat_at_start": true,
+   "frames3": [
+    "t00047.jpg",
+    "t00051.jpg",
+    "t00057.jpg"
+   ]
+  },
+  {
+   "n": 6,
+   "start": 29.24,
+   "end": 36.4,
+   "text": "और चौथा, नरसिंग, आधा सिंग, आधा मनुष्य, पशू से मनुष्य तक का पुल.",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 148.78,
+   "pause_before": 0.36,
+   "cuts_in": [
+    30.7,
+    31.0
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 15.7,
+   "beats_in": [
+    30.0,
+    34.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00061.jpg",
+    "t00066.jpg",
+    "t00072.jpg"
+   ]
+  },
+  {
+   "n": 7,
+   "start": 37.28,
+   "end": 43.96,
+   "text": "पाँच्वा, वामन, एक छोटा सा मनुष्य, जिसके तीन कदमों ने पूरा संसार नाप लिया.",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 112.23,
+   "pause_before": 0.88,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.2,
+   "beats_in": [
+    37.5,
+    41.5,
+    43.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00077.jpg",
+    "t00082.jpg",
+    "t00087.jpg"
+   ]
+  },
+  {
+   "n": 8,
+   "start": 44.98,
+   "end": 48.86,
+   "text": "इसके बाद शरीर नहीं बदलता, ओजार बदलते हैं.",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 108.66,
+   "pause_before": 1.02,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.7,
+   "beats_in": [],
+   "beat_at_start": true,
+   "frames3": [
+    "t00092.jpg",
+    "t00094.jpg",
+    "t00097.jpg"
+   ]
+  },
+  {
+   "n": 9,
+   "start": 49.52,
+   "end": 56.12,
+   "text": "परशुराम का फरसा, श्रीराम का धनुष, बलराम का हल और कृष्ण की गाएं.",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 111.48,
+   "pause_before": 0.66,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.0,
+   "beats_in": [],
+   "beat_at_start": true,
+   "frames3": [
+    "t00102.jpg",
+    "t00106.jpg",
+    "t00111.jpg"
+   ]
+  },
+  {
+   "n": 10,
+   "start": 56.12,
+   "end": 60.3,
+   "text": "ठीक उसी क्रम में, जिसमें इनसान ने इन्हें अपनाया.",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 106.67,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.7,
+   "beats_in": [
+    56.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00114.jpg",
+    "t00117.jpg",
+    "t00120.jpg"
+   ]
+  },
+  {
+   "n": 11,
+   "start": 61.2,
+   "end": 65.34,
+   "text": "नौवें, बुद्ध, अब शरीर नहीं, मन का विकास.",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 99.85,
+   "pause_before": 0.9,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.8,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00124.jpg",
+    "t00127.jpg",
+    "t00130.jpg"
+   ]
+  },
+  {
+   "n": 12,
+   "start": 66.22,
+   "end": 72.34,
+   "text": "और दस्वें, कल की, अभी आये ही नहीं, यानि कहानी अभी बाकी है.",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 96.24,
+   "pause_before": 0.88,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.2,
+   "beats_in": [
+    70.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00135.jpg",
+    "t00139.jpg",
+    "t00144.jpg"
+   ]
+  },
+  {
+   "n": 13,
+   "start": 73.1,
+   "end": 79.88,
+   "text": "पुराण इसे विकास नहीं कहते, तो ये संयोग है या हमारे पूर्वजों की गहरी दृष्टी?",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 122.33,
+   "pause_before": 0.76,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.6,
+   "beats_in": [
+    78.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00149.jpg",
+    "t00153.jpg",
+    "t00159.jpg"
+   ]
+  },
+  {
+   "n": 14,
+   "start": 79.88,
+   "end": 80.78,
+   "text": "आप बताईए.",
+   "energy": "soft",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 93.67,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [
+    81.5
+   ],
+   "cut_near_start": false,
+   "motion": 12.8,
+   "beats_in": [
+    80.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00161.jpg",
+    "t00161.jpg",
+    "t00162.jpg"
+   ]
+  },
+  {
+   "n": 15,
+   "start": 82.04,
+   "end": 86.4,
+   "text": "ऐसी ही और रोचक कहानियों के लिए माया एफेक्ट्स को फॉलो करें.",
+   "energy": "intense",
+   "melody": "dramatic",
+   "pace": "rushed",
+   "f0": 141.46,
+   "pause_before": 1.26,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": true,
+   "motion": 7.6,
+   "beats_in": [
+    85.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00166.jpg",
+    "t00169.jpg",
+    "t00172.jpg"
+   ]
+  }
+ ]
+}

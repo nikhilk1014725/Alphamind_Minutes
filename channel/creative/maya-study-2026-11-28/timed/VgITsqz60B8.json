@@ -1,0 +1,669 @@
+{
+ "meta": {
+  "id": "VgITsqz60B8",
+  "kind": "shorts",
+  "title": "She drowned seven newborn sons, and the king who loved her could not say a word.",
+  "views": 28688,
+  "upload_date": "20261122",
+  "duration": 178.0,
+  "chapters": [],
+  "cuts_total": 2,
+  "cuts_per_min": 0.7,
+  "beats_total": 47,
+  "beats_per_min": 15.8,
+  "beats": [
+   0.5,
+   12.5,
+   15.0,
+   19.0,
+   29.5,
+   37.5,
+   42.5,
+   44.5,
+   50.0,
+   52.5,
+   56.0,
+   59.0,
+   62.0,
+   65.0,
+   67.0,
+   69.0,
+   71.5,
+   74.0,
+   75.5,
+   81.5,
+   84.5,
+   85.5,
+   91.5,
+   99.5,
+   102.0,
+   113.5,
+   115.0,
+   117.5,
+   119.0,
+   122.5,
+   125.0,
+   127.5,
+   129.5,
+   131.5,
+   134.5,
+   136.0,
+   138.0,
+   140.0,
+   141.5,
+   144.5,
+   145.5,
+   147.5,
+   148.5,
+   151.5,
+   153.0,
+   154.0,
+   177.5
+  ],
+  "summary": {
+   "file": "/Users/nikhilkumar/Movies/AlphaMind - Shorts/research/maya-effects/shorts/VgITsqz60B8.mp4",
+   "sentences": 23,
+   "speech_seconds": 165.2,
+   "voice_f0_median_hz": 109.3,
+   "voice_guess": "low/male-range",
+   "pitch_range_st_median": 10.23,
+   "pitch_range_st_whole_file_p10_p90": 12.45,
+   "words_per_min": 132.5,
+   "pause_median_s": 0.0,
+   "pause_long_count_over_1s": 1,
+   "loudness_spread_db_p10_p90": 3.3,
+   "share": {
+    "energy": {
+     "soft": 0.26,
+     "normal": 0.74,
+     "intense": 0.0
+    },
+    "melody": {
+     "flat": 0.39,
+     "normal": 0.35,
+     "dramatic": 0.26
+    },
+    "pace": {
+     "slow": 0.26,
+     "calm": 0.7,
+     "rushed": 0.04
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 9.18,
+   "text": "सदियों से महाभारत इसी",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 73.45,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.1,
+   "beats_in": [
+    0.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00003.jpg",
+    "t00010.jpg",
+    "t00017.jpg"
+   ]
+  },
+  {
+   "n": 2,
+   "start": 9.18,
+   "end": 18.37,
+   "text": "प्रणाम से शुरू होती",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 73.42,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.8,
+   "beats_in": [
+    12.5,
+    15.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00022.jpg",
+    "t00028.jpg",
+    "t00035.jpg"
+   ]
+  },
+  {
+   "n": 3,
+   "start": 18.37,
+   "end": 25.42,
+   "text": "आई है और व्यास जी ने खुद इस",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 110.32,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.3,
+   "beats_in": [
+    19.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00039.jpg",
+    "t00044.jpg",
+    "t00050.jpg"
+   ]
+  },
+  {
+   "n": 4,
+   "start": 25.42,
+   "end": 32.46,
+   "text": "कथा को एक नाम दिया था जय यानि जीत पर जीत किसकी हुई ये",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 347.46,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.5,
+   "beats_in": [
+    29.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00053.jpg",
+    "t00058.jpg",
+    "t00064.jpg"
+   ]
+  },
+  {
+   "n": 5,
+   "start": 32.46,
+   "end": 39.66,
+   "text": "आप इस कथा के आखिर में खुद तै करेंगे और ये कथा",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 86.12,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.5,
+   "beats_in": [
+    37.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00068.jpg",
+    "t00073.jpg",
+    "t00078.jpg"
+   ]
+  },
+  {
+   "n": 6,
+   "start": 39.66,
+   "end": 47.02,
+   "text": "पहली बार सुनाई गई थी एक आग के सामने एक राजा ने",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 86.83,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 14.5,
+   "beats_in": [
+    42.5,
+    44.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00082.jpg",
+    "t00087.jpg",
+    "t00093.jpg"
+   ]
+  },
+  {
+   "n": 7,
+   "start": 47.02,
+   "end": 54.1,
+   "text": "धर्ती के हर साप को जिन्दा जला देने की ठान ली थी राजा जनमे जय अर्जुन",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 120.17,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.7,
+   "beats_in": [
+    50.0,
+    52.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00097.jpg",
+    "t00102.jpg",
+    "t00107.jpg"
+   ]
+  },
+  {
+   "n": 8,
+   "start": 54.1,
+   "end": 61.32,
+   "text": "के परपोते और सर्प यग्य शुरू हुआ और आसमान से साप गिरने लगे",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 99.15,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.1,
+   "beats_in": [
+    56.0,
+    59.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00111.jpg",
+    "t00116.jpg",
+    "t00121.jpg"
+   ]
+  },
+  {
+   "n": 9,
+   "start": 61.32,
+   "end": 68.7,
+   "text": "अभी यग्य में एक रिशी आए महर्शी व्यास राजा ने हाथ जोड़ कर पूछा",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 108.27,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.4,
+   "beats_in": [
+    62.0,
+    65.0,
+    67.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00125.jpg",
+    "t00131.jpg",
+    "t00136.jpg"
+   ]
+  },
+  {
+   "n": 10,
+   "start": 68.7,
+   "end": 75.76,
+   "text": "मुनिवर आपने कौरवों और पांडवों को अपनी आखों से देखा है उनमें फूट कैसे पड़ी भाई होकर",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 135.36,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.2,
+   "beats_in": [
+    69.0,
+    71.5,
+    74.0,
+    75.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00140.jpg",
+    "t00145.jpg",
+    "t00150.jpg"
+   ]
+  },
+  {
+   "n": 11,
+   "start": 75.76,
+   "end": 82.88,
+   "text": "भी वो भाईयों से क्यों लड़े और वो युद्ध जिसने सब कुछ खत्म कर दिया वो हुआ कैसे ये",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 181.91,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.5,
+   "beats_in": [
+    81.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00154.jpg",
+    "t00159.jpg",
+    "t00165.jpg"
+   ]
+  },
+  {
+   "n": 12,
+   "start": 82.88,
+   "end": 90.21,
+   "text": "कहानी एक नदी से शुरू होती है हस्तिनापुर के राजा शांतनू एक दिन गंगा के किनारे घूम",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 106.34,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.2,
+   "beats_in": [
+    84.5,
+    85.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00168.jpg",
+    "t00174.jpg",
+    "t00179.jpg"
+   ]
+  },
+  {
+   "n": 13,
+   "start": 90.21,
+   "end": 96.6,
+   "text": "रहे थे और वहाँ उन्होंने एक स्त्री को देखा राजा ने पूछा तुम कौन हो?",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 128.51,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.7,
+   "beats_in": [
+    91.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00183.jpg",
+    "t00187.jpg",
+    "t00192.jpg"
+   ]
+  },
+  {
+   "n": 14,
+   "start": 108.04,
+   "end": 115.52,
+   "text": "मुझसे कोई कड़वी बात नहीं कहोगे राजा ने हाँ कह दी साल ऐसे बीते जैसे दिन फिर",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 109.2,
+   "pause_before": 11.44,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.0,
+   "beats_in": [
+    113.5,
+    115.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00219.jpg",
+    "t00224.jpg",
+    "t00230.jpg"
+   ]
+  },
+  {
+   "n": 15,
+   "start": 115.52,
+   "end": 122.7,
+   "text": "एक बेटा हुआ राजा खुशी से भर गए खाट की आखरी सीड़ी पर रानी रुकी बच्चे को",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 114.0,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.6,
+   "beats_in": [
+    117.5,
+    119.0,
+    122.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00234.jpg",
+    "t00239.jpg",
+    "t00244.jpg"
+   ]
+  },
+  {
+   "n": 16,
+   "start": 122.7,
+   "end": 130.03,
+   "text": "देखा और धीरे से कहा ये तुम्हारे सुक के लिए है और उसे गंगा की धारा में डुबो",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 90.28,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.0,
+   "beats_in": [
+    125.0,
+    127.5,
+    129.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00248.jpg",
+    "t00253.jpg",
+    "t00259.jpg"
+   ]
+  },
+  {
+   "n": 17,
+   "start": 130.03,
+   "end": 137.44,
+   "text": "दिया राजा के मुझ से एक शब्द नहीं निकला क्योंकि अगर वो बोलते तो वो चली जाती",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 88.5,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.1,
+   "beats_in": [
+    131.5,
+    134.5,
+    136.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00263.jpg",
+    "t00268.jpg",
+    "t00274.jpg"
+   ]
+  },
+  {
+   "n": 18,
+   "start": 137.44,
+   "end": 144.9,
+   "text": "फिर दूसरा बेटा फिर तीसरा चौथा पांचवा छठा सात्वा",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 83.37,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.6,
+   "beats_in": [
+    138.0,
+    140.0,
+    141.5,
+    144.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00278.jpg",
+    "t00283.jpg",
+    "t00289.jpg"
+   ]
+  },
+  {
+   "n": 19,
+   "start": 144.9,
+   "end": 152.14,
+   "text": "फिर आठवा बेटा हुआ रानी उसे लेकर चली और राजा ने देखा वो मानो मुस्कुरा रही",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 104.67,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 12.0,
+   "beats_in": [
+    145.5,
+    147.5,
+    148.5,
+    151.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00292.jpg",
+    "t00298.jpg",
+    "t00303.jpg"
+   ]
+  },
+  {
+   "n": 20,
+   "start": 152.14,
+   "end": 159.32,
+   "text": "थी अर्जुन का परपोता धर्ती के हर साप को जिन्दा क्यों जला रहा था वो",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 130.38,
+   "pause_before": 0,
+   "cuts_in": [
+    152.93,
+    153.93
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 11.6,
+   "beats_in": [
+    153.0,
+    154.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00307.jpg",
+    "t00312.jpg",
+    "t00317.jpg"
+   ]
+  },
+  {
+   "n": 21,
+   "start": 159.32,
+   "end": 166.35,
+   "text": "मा अपने ही बेटों को क्यों डुबो रही थी और कौन थी वो देवी जवाब व्यास महाभारत",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 166.04,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.6,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00321.jpg",
+    "t00326.jpg",
+    "t00332.jpg"
+   ]
+  },
+  {
+   "n": 22,
+   "start": 166.35,
+   "end": 173.47,
+   "text": "के एपिसोड वन में हर रविवार नया एपिसोड हिंदी, इंग्लिश, तेलुगू, तमिल और",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 144.12,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 0.3,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00335.jpg",
+    "t00340.jpg",
+    "t00346.jpg"
+   ]
+  },
+  {
+   "n": 23,
+   "start": 173.47,
+   "end": 176.64,
+   "text": "कन्नड में देखने के लिए यहां क्लिक करें",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 132.02,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 0.4,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00348.jpg",
+    "t00351.jpg",
+    "t00353.jpg"
+   ]
+  }
+ ]
+}

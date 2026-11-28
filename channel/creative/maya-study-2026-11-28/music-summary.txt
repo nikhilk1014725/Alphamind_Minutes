@@ -1,0 +1,12 @@
+== long (11 files, first 120 s only)
+ music audible (within 25 dB of voice) share of time: 0.25 | music level under voice dB: -34.5 | music rises in voice gaps by dB: 9.2
+ sound hits/min: 1.0 | hits landing on a picture change: 0.0 | hits on a line start: 0.0 | tempo bpm: 115 | brightness Hz: 1077
+ tags present in N files: {'Violin, fiddle': 11, 'Piano': 10, 'Brass instrument': 10, 'Synthesizer': 9, 'Cello': 9, 'Orchestra': 6, 'Roar': 2, 'Gong': 2, 'Whoosh, swoosh, swish': 2, 'Horse': 2, 'Ding': 2, 'Timpani': 1, 'Bell': 1, 'Church bell': 1}
+ music before first word s (median): 0.0
+== shorts (35 files)
+ music audible (within 25 dB of voice) share of time: 0.15 | music level under voice dB: -36.1 | music rises in voice gaps by dB: 7.8
+ sound hits/min: 2.3 | hits landing on a picture change: 0.4 | hits on a line start: 0.25 | tempo bpm: 125 | brightness Hz: 1063
+ tags present in N files: {'Violin, fiddle': 29, 'Cello': 29, 'Brass instrument': 25, 'Horse': 18, 'Piano': 17, 'Orchestra': 15, 'Synthesizer': 13, 'Whoosh, swoosh, swish': 11, 'Roar': 7, 'Heart sounds, heartbeat': 4, 'Timpani': 3, 'Bell': 3, 'Church bell': 3, 'Hiss': 2}
+  top third: bed 0.16 duck 10.2 hits/min 3.0 under voice -36.3
+  bottom third: bed 0.15 duck 7.0 hits/min 2.3 under voice -35.8
+ music before first word s (median): 0.0

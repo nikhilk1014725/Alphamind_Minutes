@@ -1,0 +1,496 @@
+{
+ "meta": {
+  "id": "dh_yw_a_VL4",
+  "kind": "shorts",
+  "title": "The enemy who blessed his own destroyer. 🔱",
+  "views": 85043,
+  "upload_date": "20261029",
+  "duration": 106.0,
+  "chapters": [],
+  "cuts_total": 5,
+  "cuts_per_min": 2.8,
+  "beats_total": 29,
+  "beats_per_min": 16.4,
+  "beats": [
+   5.0,
+   8.5,
+   11.5,
+   13.5,
+   16.5,
+   30.5,
+   34.0,
+   38.5,
+   43.0,
+   44.5,
+   47.5,
+   55.0,
+   57.5,
+   59.0,
+   65.0,
+   67.5,
+   69.0,
+   70.5,
+   74.0,
+   77.0,
+   81.5,
+   83.5,
+   86.5,
+   89.0,
+   91.0,
+   93.0,
+   98.0,
+   100.0,
+   103.0
+  ],
+  "summary": {
+   "file": "/private/tmp/claude-501/-Users-nikhilkumar-Library-Application-Support-Claude-scratch-workspaces-9e0e7b1a-6e70-44ff-a70c-20ac104db4c3-86c9af51-5308-47be-9245-e1a23b2d5068-scratch-2026-11-28-7f2217/edb0bec3-9299-4dcd-9f68-ba9d883f82c6/scratchpad/wav/dh_yw_a_VL4.wav",
+   "sentences": 17,
+   "speech_seconds": 97.0,
+   "voice_f0_median_hz": 108.2,
+   "voice_guess": "low/male-range",
+   "pitch_range_st_median": 9.58,
+   "pitch_range_st_whole_file_p10_p90": 10.19,
+   "words_per_min": 173.1,
+   "pause_median_s": 0.0,
+   "pause_long_count_over_1s": 0,
+   "loudness_spread_db_p10_p90": 1.9,
+   "share": {
+    "energy": {
+     "soft": 0.12,
+     "normal": 0.88,
+     "intense": 0.0
+    },
+    "melody": {
+     "flat": 0.12,
+     "normal": 0.65,
+     "dramatic": 0.24
+    },
+    "pace": {
+     "slow": 0.24,
+     "calm": 0.59,
+     "rushed": 0.18
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 4.8,
+   "text": "चेतावनी, यह कथा वालमी की रामायन में नहीं है, ना ही किसी प्रमुख गरंथ में.",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 99.0,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.4,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00002.jpg",
+    "t00005.jpg",
+    "t00009.jpg"
+   ]
+  },
+  {
+   "n": 2,
+   "start": 5.08,
+   "end": 8.46,
+   "text": "यह एक लोग कथा है, जो पीडियों से सुनाई जाती रही है.",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 106.22,
+   "pause_before": 0.28,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.0,
+   "beats_in": [],
+   "beat_at_start": true,
+   "frames3": [
+    "t00012.jpg",
+    "t00014.jpg",
+    "t00017.jpg"
+   ]
+  },
+  {
+   "n": 3,
+   "start": 8.82,
+   "end": 16.1,
+   "text": "कहते हैं, लंका के युद्ध से पहले राम को एक पुरोहित की जरूरत थी, और इसके योग्य सिर्फ एक ही इं और इसके योग्य सिर्फ एक ही इंसान",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 103.71,
+   "pause_before": 0.36,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.7,
+   "beats_in": [
+    11.5,
+    13.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00020.jpg",
+    "t00025.jpg",
+    "t00031.jpg"
+   ]
+  },
+  {
+   "n": 4,
+   "start": 16.1,
+   "end": 18.84,
+   "text": "था, वही, जिससे वे युद्ध करने आये थे।",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 87.4,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.7,
+   "beats_in": [
+    16.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00034.jpg",
+    "t00035.jpg",
+    "t00038.jpg"
+   ]
+  },
+  {
+   "n": 5,
+   "start": 18.84,
+   "end": 25.26,
+   "text": "रामेश्वरम में सेतू बनने से पहले राम शिवलिंग स्थापित करके विजय की प्रार्थना करना चाहते थे।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 115.61,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.6,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00040.jpg",
+    "t00045.jpg",
+    "t00049.jpg"
+   ]
+  },
+  {
+   "n": 6,
+   "start": 25.26,
+   "end": 30.3,
+   "text": "इस अनुष्ठान के लिए चाहिए था वेदों का महाग्यान इस अनुष्ठान के लिए चाहिए था वेदों का महाग्यानी और शिव का परमभक्त।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 114.22,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.3,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00053.jpg",
+    "t00056.jpg",
+    "t00060.jpg"
+   ]
+  },
+  {
+   "n": 7,
+   "start": 30.3,
+   "end": 34.22,
+   "text": "समुद्र के उस पार रहता था इन दोनों में सबसे महान।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 95.18,
+   "pause_before": 0,
+   "cuts_in": [
+    34.1
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.8,
+   "beats_in": [
+    30.5,
+    34.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00062.jpg",
+    "t00065.jpg",
+    "t00068.jpg"
+   ]
+  },
+  {
+   "n": 8,
+   "start": 34.22,
+   "end": 38.6,
+   "text": "रावण तो समुद्र पार करके लंका तक एक निमंत्रन पहुँचा।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 111.03,
+   "pause_before": 0,
+   "cuts_in": [
+    34.5
+   ],
+   "cuts_after": [],
+   "cut_near_start": true,
+   "motion": 10.4,
+   "beats_in": [
+    38.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00070.jpg",
+    "t00073.jpg",
+    "t00077.jpg"
+   ]
+  },
+  {
+   "n": 9,
+   "start": 38.6,
+   "end": 45.95,
+   "text": "रावण जानता था यह पूजा किस लि� रावण जानता था यह पूजा किस लिए है, उसकी अपनी हार के",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 113.53,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.9,
+   "beats_in": [
+    43.0,
+    44.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00080.jpg",
+    "t00085.jpg",
+    "t00091.jpg"
+   ]
+  },
+  {
+   "n": 10,
+   "start": 45.95,
+   "end": 53.29,
+   "text": "लिए, फिर भी वह आया, ब्रामण यग्य को कभी मना नहीं करता,",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "slow",
+   "f0": 111.99,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.8,
+   "beats_in": [
+    47.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00095.jpg",
+    "t00100.jpg",
+    "t00105.jpg"
+   ]
+  },
+  {
+   "n": 11,
+   "start": 53.29,
+   "end": 60.64,
+   "text": "भक्त शिव को कभी मना नहीं करता, पर उसकी एक ही शर्त",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 109.07,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.9,
+   "beats_in": [
+    55.0,
+    57.5,
+    59.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00109.jpg",
+    "t00114.jpg",
+    "t00120.jpg"
+   ]
+  },
+  {
+   "n": 12,
+   "start": 60.64,
+   "end": 67.99,
+   "text": "थी, पतनी के बिना कोई पुरुष इस अनुष्ठान में नहीं बैठ सकता,",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 99.4,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.3,
+   "beats_in": [
+    65.0,
+    67.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00124.jpg",
+    "t00129.jpg",
+    "t00135.jpg"
+   ]
+  },
+  {
+   "n": 13,
+   "start": 67.99,
+   "end": 75.2,
+   "text": "तो हर आहुती सच्ची जब पूजा पूरी हुई राम और सीता ने उसके चरण छुए और रावण ने अपने",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 111.12,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.0,
+   "beats_in": [
+    69.0,
+    70.5,
+    74.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00139.jpg",
+    "t00144.jpg",
+    "t00149.jpg"
+   ]
+  },
+  {
+   "n": 14,
+   "start": 75.2,
+   "end": 82.27,
+   "text": "शत्रू को आशिरवाद दिया विज़ई भव तुम्हारी विज़ए हो फिर राम ने पूछा दक्षणा में क्या चाहिए रावण ने बस इतना रावन ने",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 125.29,
+   "pause_before": 0,
+   "cuts_in": [
+    77.03
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.9,
+   "beats_in": [
+    77.0,
+    81.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00153.jpg",
+    "t00158.jpg",
+    "t00163.jpg"
+   ]
+  },
+  {
+   "n": 15,
+   "start": 82.27,
+   "end": 89.39,
+   "text": "बस इतना मांगा जब मेरी मृत्यू हो तुम मेरे सामने रहना फिर वह सीता को वापस लंका ले गया वह राम",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 97.19,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.6,
+   "beats_in": [
+    83.5,
+    86.5,
+    89.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00167.jpg",
+    "t00172.jpg",
+    "t00178.jpg"
+   ]
+  },
+  {
+   "n": 16,
+   "start": 89.39,
+   "end": 96.67,
+   "text": "का शत्रू हो सकता था पर जूठा पुरोहित कभी नहीं कुछ दिनों बाद जब रावन मृत्यू शया पर था राम उसके",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 115.33,
+   "pause_before": 0,
+   "cuts_in": [
+    90.8
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.0,
+   "beats_in": [
+    91.0,
+    93.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00181.jpg",
+    "t00187.jpg",
+    "t00192.jpg"
+   ]
+  },
+  {
+   "n": 17,
+   "start": 96.67,
+   "end": 97.66,
+   "text": "सामने खड़े थे",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 91.46,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 1.1,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00194.jpg",
+    "t00195.jpg",
+    "t00196.jpg"
+   ]
+  }
+ ]
+}

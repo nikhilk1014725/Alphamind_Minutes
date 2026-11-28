@@ -1,0 +1,535 @@
+{
+ "meta": {
+  "id": "cGplvFjI2Pk",
+  "kind": "shorts",
+  "title": "Shiva-Shakti, Episode 01. Before she was even born, Sati told her father the day she would leave him",
+  "views": 116571,
+  "upload_date": "20261115",
+  "duration": 127.0,
+  "chapters": [],
+  "cuts_total": 4,
+  "cuts_per_min": 1.9,
+  "beats_total": 44,
+  "beats_per_min": 20.8,
+  "beats": [
+   3.0,
+   5.0,
+   6.5,
+   12.5,
+   15.5,
+   17.0,
+   19.0,
+   24.0,
+   27.0,
+   30.5,
+   33.5,
+   35.5,
+   37.5,
+   40.0,
+   43.5,
+   45.0,
+   47.5,
+   50.5,
+   52.5,
+   54.5,
+   57.0,
+   59.0,
+   60.0,
+   61.0,
+   63.5,
+   66.5,
+   69.0,
+   72.5,
+   74.5,
+   80.5,
+   82.0,
+   83.5,
+   84.5,
+   86.0,
+   89.0,
+   92.0,
+   93.0,
+   96.5,
+   100.5,
+   102.5,
+   109.0,
+   111.0,
+   113.0,
+   115.0
+  ],
+  "summary": {
+   "file": "/Users/nikhilkumar/Movies/AlphaMind - Shorts/research/maya-effects/shorts/cGplvFjI2Pk.mp4",
+   "sentences": 17,
+   "speech_seconds": 123.6,
+   "voice_f0_median_hz": 107.7,
+   "voice_guess": "low/male-range",
+   "pitch_range_st_median": 9.99,
+   "pitch_range_st_whole_file_p10_p90": 11.45,
+   "words_per_min": 130.8,
+   "pause_median_s": 0.0,
+   "pause_long_count_over_1s": 0,
+   "loudness_spread_db_p10_p90": 2.8,
+   "share": {
+    "energy": {
+     "soft": 0.12,
+     "normal": 0.76,
+     "intense": 0.12
+    },
+    "melody": {
+     "flat": 0.24,
+     "normal": 0.53,
+     "dramatic": 0.24
+    },
+    "pace": {
+     "slow": 0.12,
+     "calm": 0.76,
+     "rushed": 0.12
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 7.43,
+   "text": "जन्म लेने से पहले ही सती ने अपने पिता को बता दिया था कि वो उन्हें किस दिन छोड़ जाएंगी महादेव",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 102.53,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.3,
+   "beats_in": [
+    3.0,
+    5.0,
+    6.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00003.jpg",
+    "t00008.jpg",
+    "t00014.jpg"
+   ]
+  },
+  {
+   "n": 2,
+   "start": 7.43,
+   "end": 14.49,
+   "text": "विवाक करना ही नहीं चाहते थे, कामदेव के बान",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "slow",
+   "f0": 146.35,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.3,
+   "beats_in": [
+    12.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00017.jpg",
+    "t00022.jpg",
+    "t00028.jpg"
+   ]
+  },
+  {
+   "n": 3,
+   "start": 14.49,
+   "end": 21.88,
+   "text": "भी उन्हें छू नहीं पाए तब विश्णु बोले उनका मन सिर्फ आदिशक्ती",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 119.58,
+   "pause_before": 0,
+   "cuts_in": [
+    17.13
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 12.3,
+   "beats_in": [
+    15.5,
+    17.0,
+    19.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00032.jpg",
+    "t00037.jpg",
+    "t00042.jpg"
+   ]
+  },
+  {
+   "n": 4,
+   "start": 21.88,
+   "end": 29.01,
+   "text": "जीत सकती है और उन्हें बेटी के रूप में पाने के लिए ब्रह्मा जी के पुत्र दक्ष ने क्षीर",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 99.08,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.7,
+   "beats_in": [
+    24.0,
+    27.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00046.jpg",
+    "t00051.jpg",
+    "t00057.jpg"
+   ]
+  },
+  {
+   "n": 5,
+   "start": 29.01,
+   "end": 36.42,
+   "text": "सागर के किनारे तीन हजार दिव्य वर्ष तब किया तब देवी प्रकट हुई मैं तुम्हारी बेटी",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 103.39,
+   "pause_before": 0,
+   "cuts_in": [
+    33.57
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 12.5,
+   "beats_in": [
+    30.5,
+    33.5,
+    35.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00061.jpg",
+    "t00066.jpg",
+    "t00072.jpg"
+   ]
+  },
+  {
+   "n": 6,
+   "start": 36.42,
+   "end": 43.43,
+   "text": "बनूँगी पर जिस दिन तुमने मेरा अनादर किया उसी दिन ये शरीर त्याग दूँगी सती का",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 89.42,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.9,
+   "beats_in": [
+    37.5,
+    40.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00075.jpg",
+    "t00080.jpg",
+    "t00086.jpg"
+   ]
+  },
+  {
+   "n": 7,
+   "start": 43.43,
+   "end": 50.73,
+   "text": "जन्म हुआ तो आसमान से फूल बरसे और दक्ष ने पहली बार गोद में लिया तो नन्नी",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 107.8,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.1,
+   "beats_in": [
+    43.5,
+    45.0,
+    47.5,
+    50.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00090.jpg",
+    "t00095.jpg",
+    "t00100.jpg"
+   ]
+  },
+  {
+   "n": 8,
+   "start": 50.73,
+   "end": 58.08,
+   "text": "बच्ची फुस फुसाई तुम्हारी इच्चा पूरी हुई खेल में भी सती हर रोज शिव के ही चित्र बनाती",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 115.63,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.8,
+   "beats_in": [
+    52.5,
+    54.5,
+    57.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00104.jpg",
+    "t00109.jpg",
+    "t00115.jpg"
+   ]
+  },
+  {
+   "n": 9,
+   "start": 58.08,
+   "end": 65.4,
+   "text": "बड़ी हुई तो शिव के लिए साल भर नंदावरत रखा माग की ठंडी रात गीले",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 118.74,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.8,
+   "beats_in": [
+    59.0,
+    60.0,
+    61.0,
+    63.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00119.jpg",
+    "t00124.jpg",
+    "t00130.jpg"
+   ]
+  },
+  {
+   "n": 10,
+   "start": 65.4,
+   "end": 72.54,
+   "text": "वस्त्रों में नदी किनारे जागरण जेट की धूप में महीने भर निराहार देवता शिव",
+   "energy": "intense",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 117.26,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.4,
+   "beats_in": [
+    66.5,
+    69.0,
+    72.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00133.jpg",
+    "t00138.jpg",
+    "t00144.jpg"
+   ]
+  },
+  {
+   "n": 11,
+   "start": 72.54,
+   "end": 79.92,
+   "text": "के पास पहुचे शिव बोले विवा बंधन है फिर माने पर एक शर्थ पर",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 110.83,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.0,
+   "beats_in": [
+    74.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00148.jpg",
+    "t00153.jpg",
+    "t00159.jpg"
+   ]
+  },
+  {
+   "n": 12,
+   "start": 79.92,
+   "end": 87.29,
+   "text": "जिस दिन उसने मेरी बात पर संदेह किया उस दिन मैं उसे त्याग दूँगा वरत पूरा हुआ और",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 108.69,
+   "pause_before": 0,
+   "cuts_in": [
+    80.4
+   ],
+   "cuts_after": [],
+   "cut_near_start": true,
+   "motion": 9.6,
+   "beats_in": [
+    80.5,
+    82.0,
+    83.5,
+    84.5,
+    86.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00163.jpg",
+    "t00168.jpg",
+    "t00173.jpg"
+   ]
+  },
+  {
+   "n": 13,
+   "start": 87.29,
+   "end": 94.77,
+   "text": "नवमी के दिन स्वयम महादेव सती के सामने खड़े थे वर मांगो सती शर्माई मुझे",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 103.14,
+   "pause_before": 0,
+   "cuts_in": [
+    89.03
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.3,
+   "beats_in": [
+    89.0,
+    92.0,
+    93.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00177.jpg",
+    "t00183.jpg",
+    "t00188.jpg"
+   ]
+  },
+  {
+   "n": 14,
+   "start": 94.77,
+   "end": 102.11,
+   "text": "ऐसा पती और शिव बीच में ही बोले मेरी पत्नी बनो सती ने शिव को पा",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 106.02,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.0,
+   "beats_in": [
+    96.5,
+    100.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00192.jpg",
+    "t00197.jpg",
+    "t00203.jpg"
+   ]
+  },
+  {
+   "n": 15,
+   "start": 102.11,
+   "end": 109.4,
+   "text": "लिया पर अब उनके जीवन पर दो चेतावनिया थी एक जो उन्होंने पिता को दी थी और एक",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 102.19,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.5,
+   "beats_in": [
+    102.5,
+    109.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00207.jpg",
+    "t00212.jpg",
+    "t00218.jpg"
+   ]
+  },
+  {
+   "n": 16,
+   "start": 109.4,
+   "end": 116.52,
+   "text": "जो शिव ने कभी बताई ही नहीं और दोनों एक एक करके सच होने वाली थी",
+   "energy": "soft",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 92.38,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.2,
+   "beats_in": [
+    111.0,
+    113.0,
+    115.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00221.jpg",
+    "t00226.jpg",
+    "t00232.jpg"
+   ]
+  },
+  {
+   "n": 17,
+   "start": 116.52,
+   "end": 123.61,
+   "text": "आगे की कहानी एपिसोड टू में पूरी सीरीज के लिए माया इफेक्ट्स को फॉलो",
+   "energy": "intense",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 111.3,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.3,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00236.jpg",
+    "t00241.jpg",
+    "t00246.jpg"
+   ]
+  }
+ ]
+}

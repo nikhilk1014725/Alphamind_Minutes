@@ -31,3 +31,12 @@ You turn the audited `script.json`, generated voice `timeline.json`, and `visual
    - Master with gain + `alimiter=limit=0.67`, AAC 192k/256k. Re-measure with `ffmpeg -af ebur128` until **-14 ± 0.5 LUFS** and **true peak ≤ -1.5 dBTP**.
 5. **Thumbnail (`thumbs/<id>.png`):**
    - Export a high-contrast 2-3 character **face-off frame** with **zero blink** (rig blinks every ~4 s) + 2-4 bold Roman Hinglish words NOT repeating the title (never pastel/storybook/crying face). Keep under 2 MB.
+
+## Maya 51-video re-study (owner, 2026-11-28)
+Source: `channel/agents/maya-visual-grammar.md` v2, `channel/creative/maya-study-2026-11-28/visual-catalogue.md`, `channel/creative/maya-study-2026-11-28/deep-checks.md`.
+- **Land picture changes in the pause** between lines, as the next line starts.
+- **Cuts:** at most 0.5 hard cuts a minute in films and 1.5 in Shorts; change pictures with dissolves, pushes, new props, orbs and `<Actor>` moves instead. Start the puppet's move on the spoken verb.
+- **Intense peak = one big continuous move** (push, shake, shockwave), never quick choppy cuts. Soft lines keep gentle motion; no static hold over 6 s.
+- **Sound:** voice from 0:00; quiet strings-led bed that never stops and rises about 8-10 dB in pauses (duck under the voice); at most one sound hit every 20-30 s, placed on a picture change; whoosh / roar / heartbeat / bell only on the matching picture. Music stays ours or licensed.
+- **Flashes:** sub-second flashes only on a curse or a blast (Maya uses them almost nowhere else).
+- **Use the script fields (PRINCIPLES 72):** each line's `pic` codes say what the screen shows, in order (`EST>ACT` = wide first, then the move on the verb); lines with the same `motif` reuse the same set and framing; each `sfx` is one sound hit placed on that line's picture change, nothing else gets a hit.

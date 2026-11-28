@@ -1,0 +1,808 @@
+{
+ "meta": {
+  "id": "R2wmWFGFzmE",
+  "kind": "shorts",
+  "title": "Shiva-Shakti, Episode 03. Sati took Sita's form to test Rama, and lost Shiva for it.",
+  "views": 119783,
+  "upload_date": "20261117",
+  "duration": 130.0,
+  "chapters": [],
+  "cuts_total": 3,
+  "cuts_per_min": 1.4,
+  "beats_total": 46,
+  "beats_per_min": 21.2,
+  "beats": [
+   3.0,
+   5.0,
+   9.0,
+   14.0,
+   17.0,
+   19.0,
+   21.5,
+   23.5,
+   25.5,
+   29.5,
+   32.0,
+   35.5,
+   38.0,
+   42.0,
+   44.5,
+   47.5,
+   50.0,
+   52.5,
+   56.0,
+   58.5,
+   62.0,
+   67.5,
+   70.5,
+   74.0,
+   76.5,
+   79.5,
+   80.5,
+   83.0,
+   84.0,
+   85.5,
+   88.0,
+   91.0,
+   94.0,
+   95.5,
+   98.0,
+   100.5,
+   101.5,
+   103.5,
+   104.5,
+   106.5,
+   107.5,
+   109.0,
+   112.0,
+   114.5,
+   116.5,
+   118.5
+  ],
+  "summary": {
+   "file": "/Users/nikhilkumar/Movies/AlphaMind - Shorts/research/maya-effects/shorts/R2wmWFGFzmE.mp4",
+   "sentences": 29,
+   "speech_seconds": 126.3,
+   "voice_f0_median_hz": 102.0,
+   "voice_guess": "low/male-range",
+   "pitch_range_st_median": 8.13,
+   "pitch_range_st_whole_file_p10_p90": 11.39,
+   "words_per_min": 126.7,
+   "pause_median_s": 0.0,
+   "pause_long_count_over_1s": 0,
+   "loudness_spread_db_p10_p90": 2.7,
+   "share": {
+    "energy": {
+     "soft": 0.03,
+     "normal": 0.83,
+     "intense": 0.14
+    },
+    "melody": {
+     "flat": 0.21,
+     "normal": 0.52,
+     "dramatic": 0.28
+    },
+    "pace": {
+     "slow": 0.1,
+     "calm": 0.79,
+     "rushed": 0.1
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 7.17,
+   "text": "एक बार माता सती ने माता सीता का रूप धरा और उस एक पल ने शिव को उन",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 100.61,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.1,
+   "beats_in": [
+    3.0,
+    5.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00003.jpg",
+    "t00008.jpg",
+    "t00013.jpg"
+   ]
+  },
+  {
+   "n": 2,
+   "start": 7.17,
+   "end": 8.76,
+   "text": "से दूर कर दिया।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 93.12,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.7,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00015.jpg",
+    "t00016.jpg",
+    "t00018.jpg"
+   ]
+  },
+  {
+   "n": 3,
+   "start": 8.76,
+   "end": 16.1,
+   "text": "शिव शक्ती, एपिसोड थ्री, सीता का रूप दंडक वन में श्री राम",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "slow",
+   "f0": 130.92,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.1,
+   "beats_in": [
+    9.0,
+    14.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00020.jpg",
+    "t00025.jpg",
+    "t00031.jpg"
+   ]
+  },
+  {
+   "n": 4,
+   "start": 16.1,
+   "end": 21.46,
+   "text": "हा सीता कहते हुए लक्षमन के साथ भटक रहे थे।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 95.85,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.5,
+   "beats_in": [
+    17.0,
+    19.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00034.jpg",
+    "t00038.jpg",
+    "t00042.jpg"
+   ]
+  },
+  {
+   "n": 5,
+   "start": 21.46,
+   "end": 25.92,
+   "text": "और महादेव ने उन्हें प्रणाम किया, जै हो।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 90.73,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.2,
+   "beats_in": [
+    21.5,
+    23.5,
+    25.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00045.jpg",
+    "t00048.jpg",
+    "t00051.jpg"
+   ]
+  },
+  {
+   "n": 6,
+   "start": 25.92,
+   "end": 31.96,
+   "text": "सती चौक गई, आप तीनों लोकों के स्वामी हैं और एक दुखी राजकुमार को प्रणाम।",
+   "energy": "intense",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 177.25,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.5,
+   "beats_in": [
+    29.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00054.jpg",
+    "t00058.jpg",
+    "t00063.jpg"
+   ]
+  },
+  {
+   "n": 7,
+   "start": 31.96,
+   "end": 38.26,
+   "text": "शिव बोले, वो विश्नु के पूर्ण अफतार हैं, पर सती को विश्वास नहीं हुआ।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 112.01,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.4,
+   "beats_in": [
+    32.0,
+    35.5,
+    38.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00066.jpg",
+    "t00071.jpg",
+    "t00076.jpg"
+   ]
+  },
+  {
+   "n": 8,
+   "start": 38.26,
+   "end": 42.26,
+   "text": "शिव मुस्कुराए, तो जाओ, स्वयम परीक्षा ले लो।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 141.76,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.3,
+   "beats_in": [
+    42.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00078.jpg",
+    "t00081.jpg",
+    "t00084.jpg"
+   ]
+  },
+  {
+   "n": 9,
+   "start": 42.26,
+   "end": 47.26,
+   "text": "सती ने सीता का रूप धरा और श्री राम के सामने जाखडी हुई।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 108.45,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.2,
+   "beats_in": [
+    44.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00087.jpg",
+    "t00090.jpg",
+    "t00094.jpg"
+   ]
+  },
+  {
+   "n": 10,
+   "start": 47.26,
+   "end": 52.34,
+   "text": "राम ने एक पल में पहचान लिया, मुस्कुरा कर हाथ जोडे।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 107.02,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.2,
+   "beats_in": [
+    47.5,
+    50.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00097.jpg",
+    "t00100.jpg",
+    "t00104.jpg"
+   ]
+  },
+  {
+   "n": 11,
+   "start": 52.34,
+   "end": 54.26,
+   "text": "माता सती प्रणाम।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 101.24,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.8,
+   "beats_in": [
+    52.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00106.jpg",
+    "t00107.jpg",
+    "t00109.jpg"
+   ]
+  },
+  {
+   "n": 12,
+   "start": 54.26,
+   "end": 55.43,
+   "text": "महादेव कहा हैं?",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "rushed",
+   "f0": 141.05,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.4,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00109.jpg",
+    "t00110.jpg",
+    "t00111.jpg"
+   ]
+  },
+  {
+   "n": 13,
+   "start": 55.43,
+   "end": 57.78,
+   "text": "और आपने अपना रूप क्यों छोड़ा?",
+   "energy": "intense",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 166.42,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.4,
+   "beats_in": [
+    56.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00112.jpg",
+    "t00114.jpg",
+    "t00115.jpg"
+   ]
+  },
+  {
+   "n": 14,
+   "start": 58.42,
+   "end": 64.74,
+   "text": "सती लज्जा से भर गई, अपने रूप में लोटी और चुप चाप शिव के पास आई।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 101.05,
+   "pause_before": 0.64,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.8,
+   "beats_in": [
+    58.5,
+    62.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00119.jpg",
+    "t00124.jpg",
+    "t00128.jpg"
+   ]
+  },
+  {
+   "n": 15,
+   "start": 64.74,
+   "end": 67.62,
+   "text": "शिव ने पूछा, परीक्षा हो गई?",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 94.9,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.6,
+   "beats_in": [
+    67.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00131.jpg",
+    "t00133.jpg",
+    "t00135.jpg"
+   ]
+  },
+  {
+   "n": 16,
+   "start": 67.62,
+   "end": 70.5,
+   "text": "सती ने कोई उत्तर नहीं दिया।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 89.21,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.8,
+   "beats_in": [],
+   "beat_at_start": true,
+   "frames3": [
+    "t00137.jpg",
+    "t00139.jpg",
+    "t00141.jpg"
+   ]
+  },
+  {
+   "n": 17,
+   "start": 70.5,
+   "end": 73.7,
+   "text": "शिव ने आखे मूदी और सब जान गए।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 91.99,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.9,
+   "beats_in": [
+    70.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00142.jpg",
+    "t00145.jpg",
+    "t00147.jpg"
+   ]
+  },
+  {
+   "n": 18,
+   "start": 73.7,
+   "end": 75.7,
+   "text": "उन्हें अपनी शर्त याद आई।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 103.6,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.1,
+   "beats_in": [
+    74.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00149.jpg",
+    "t00150.jpg",
+    "t00151.jpg"
+   ]
+  },
+  {
+   "n": 19,
+   "start": 75.7,
+   "end": 82.5,
+   "text": "उन्होंने कुछ नहीं कहा, पर मन ही मन उन्होंने सती को पत्नी के रूप में त्याग दिया।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 92.25,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.7,
+   "beats_in": [
+    76.5,
+    79.5,
+    80.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00154.jpg",
+    "t00159.jpg",
+    "t00164.jpg"
+   ]
+  },
+  {
+   "n": 20,
+   "start": 83.02,
+   "end": 85.5,
+   "text": "तभी आकाश वानी हुई।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 87.09,
+   "pause_before": 0.52,
+   "cuts_in": [
+    85.47
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 15.7,
+   "beats_in": [
+    84.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00167.jpg",
+    "t00169.jpg",
+    "t00171.jpg"
+   ]
+  },
+  {
+   "n": 21,
+   "start": 85.5,
+   "end": 90.5,
+   "text": "हे परमेश्वर, तुम धन्य हो, और धन्य है तुम्हारी प्रतिज्या।",
+   "energy": "intense",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 152.53,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": true,
+   "motion": 6.5,
+   "beats_in": [
+    85.5,
+    88.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00173.jpg",
+    "t00177.jpg",
+    "t00180.jpg"
+   ]
+  },
+  {
+   "n": 22,
+   "start": 90.5,
+   "end": 93.36,
+   "text": "सती ने पूछा कौन सी प्रतिज्या।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 166.1,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.7,
+   "beats_in": [
+    91.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00182.jpg",
+    "t00184.jpg",
+    "t00187.jpg"
+   ]
+  },
+  {
+   "n": 23,
+   "start": 93.36,
+   "end": 94.79,
+   "text": "शिव चुप रहे।",
+   "energy": "soft",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 118.64,
+   "pause_before": 0,
+   "cuts_in": [
+    93.77
+   ],
+   "cuts_after": [],
+   "cut_near_start": true,
+   "motion": 15.1,
+   "beats_in": [
+    94.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00188.jpg",
+    "t00189.jpg",
+    "t00190.jpg"
+   ]
+  },
+  {
+   "n": 24,
+   "start": 94.79,
+   "end": 100.5,
+   "text": "पर ध्यान में सती सब जान गई और फूट फूट कर रोपणी।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 92.3,
+   "pause_before": 0,
+   "cuts_in": [
+    95.27
+   ],
+   "cuts_after": [],
+   "cut_near_start": true,
+   "motion": 11.4,
+   "beats_in": [
+    95.5,
+    98.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00192.jpg",
+    "t00196.jpg",
+    "t00200.jpg"
+   ]
+  },
+  {
+   "n": 25,
+   "start": 100.5,
+   "end": 107.5,
+   "text": "शिव लंबी समाधी में बैठ गए, जागे तो सती को सामने बिठा कर कथाएं सुनाई।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 98.28,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 12.4,
+   "beats_in": [
+    100.5,
+    101.5,
+    103.5,
+    104.5,
+    106.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00204.jpg",
+    "t00209.jpg",
+    "t00214.jpg"
+   ]
+  },
+  {
+   "n": 26,
+   "start": 107.5,
+   "end": 111.5,
+   "text": "सती मुस्कुराईं, पर प्रतिज्या अब भी वही थी।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 91.5,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 11.4,
+   "beats_in": [
+    107.5,
+    109.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00217.jpg",
+    "t00220.jpg",
+    "t00223.jpg"
+   ]
+  },
+  {
+   "n": 27,
+   "start": 111.5,
+   "end": 118.61,
+   "text": "और उन्ही दिनों प्रयाग में एक महा सभा सज रही थी, जहां आने वाले थे",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 92.64,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.4,
+   "beats_in": [
+    112.0,
+    114.5,
+    116.5,
+    118.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00226.jpg",
+    "t00231.jpg",
+    "t00236.jpg"
+   ]
+  },
+  {
+   "n": 28,
+   "start": 118.61,
+   "end": 120.5,
+   "text": "सती के पिता दक्ष।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 89.9,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 15.2,
+   "beats_in": [],
+   "beat_at_start": true,
+   "frames3": [
+    "t00238.jpg",
+    "t00240.jpg",
+    "t00241.jpg"
+   ]
+  },
+  {
+   "n": 29,
+   "start": 120.5,
+   "end": 127.5,
+   "text": "हागे की कहानी एपिसोड फोर में पूरी सीरीज के लिए माया इफेक्ट्स को फॉलो करें।",
+   "energy": "intense",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 123.42,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.6,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00244.jpg",
+    "t00249.jpg",
+    "t00254.jpg"
+   ]
+  }
+ ]
+}

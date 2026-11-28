@@ -1,0 +1,817 @@
+{
+ "meta": {
+  "id": "3nSA6cCnwqY",
+  "kind": "shorts",
+  "title": "How Rahu and Ketu Drank the Nectar of Immortality | The Eclipse Story in Puppets",
+  "views": 2283991,
+  "upload_date": "20261101",
+  "duration": 103.0,
+  "chapters": [],
+  "cuts_total": 2,
+  "cuts_per_min": 1.2,
+  "beats_total": 43,
+  "beats_per_min": 25.0,
+  "beats": [
+   2.0,
+   3.5,
+   4.5,
+   9.5,
+   10.5,
+   12.5,
+   17.0,
+   19.0,
+   20.5,
+   22.5,
+   25.5,
+   27.0,
+   29.5,
+   31.0,
+   36.5,
+   40.0,
+   44.0,
+   46.0,
+   47.0,
+   51.5,
+   52.5,
+   54.5,
+   56.0,
+   58.5,
+   60.5,
+   63.5,
+   68.0,
+   69.0,
+   70.0,
+   71.0,
+   73.0,
+   75.0,
+   76.5,
+   78.5,
+   83.5,
+   84.5,
+   86.0,
+   88.5,
+   90.0,
+   93.0,
+   94.5,
+   96.0,
+   100.5
+  ],
+  "summary": {
+   "file": "/Users/nikhilkumar/Movies/AlphaMind - Shorts/research/maya-effects/shorts/3nSA6cCnwqY.mp4",
+   "sentences": 30,
+   "speech_seconds": 89.7,
+   "voice_f0_median_hz": 108.4,
+   "voice_guess": "low/male-range",
+   "pitch_range_st_median": 9.5,
+   "pitch_range_st_whole_file_p10_p90": 10.09,
+   "words_per_min": 124.1,
+   "pause_median_s": 0.0,
+   "pause_long_count_over_1s": 1,
+   "loudness_spread_db_p10_p90": 3.9,
+   "share": {
+    "energy": {
+     "soft": 0.23,
+     "normal": 0.63,
+     "intense": 0.13
+    },
+    "melody": {
+     "flat": 0.33,
+     "normal": 0.47,
+     "dramatic": 0.2
+    },
+    "pace": {
+     "slow": 0.1,
+     "calm": 0.7,
+     "rushed": 0.2
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 4.74,
+   "text": "राहू और केतू दो नहीं हैं, एक हैं।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 93.77,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.5,
+   "beats_in": [
+    2.0,
+    3.5,
+    4.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00002.jpg",
+    "t00005.jpg",
+    "t00009.jpg"
+   ]
+  },
+  {
+   "n": 2,
+   "start": 4.74,
+   "end": 10.3,
+   "text": "एक दानव जिसने अमरित पिया और दो टुकडों में अमर हो गया।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 95.9,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.1,
+   "beats_in": [
+    9.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00012.jpg",
+    "t00016.jpg",
+    "t00020.jpg"
+   ]
+  },
+  {
+   "n": 3,
+   "start": 10.3,
+   "end": 12.64,
+   "text": "नाम था स्वरभानू।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 103.58,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 12.9,
+   "beats_in": [
+    10.5,
+    12.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00022.jpg",
+    "t00023.jpg",
+    "t00025.jpg"
+   ]
+  },
+  {
+   "n": 4,
+   "start": 12.64,
+   "end": 16.74,
+   "text": "मन्थन में दानवों ने भी वासुकी को खीचा था।",
+   "energy": "intense",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 113.27,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.0,
+   "beats_in": [],
+   "beat_at_start": true,
+   "frames3": [
+    "t00027.jpg",
+    "t00030.jpg",
+    "t00033.jpg"
+   ]
+  },
+  {
+   "n": 5,
+   "start": 16.74,
+   "end": 19.0,
+   "text": "वादा था अमरित बटेगा।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 116.9,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.2,
+   "beats_in": [
+    17.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00035.jpg",
+    "t00036.jpg",
+    "t00038.jpg"
+   ]
+  },
+  {
+   "n": 6,
+   "start": 19.0,
+   "end": 22.38,
+   "text": "पर अमरित निकलते ही विष्णू मोहिनी बन कर आये।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 109.98,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.3,
+   "beats_in": [
+    19.0,
+    20.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00040.jpg",
+    "t00042.jpg",
+    "t00044.jpg"
+   ]
+  },
+  {
+   "n": 7,
+   "start": 22.38,
+   "end": 25.56,
+   "text": "मोहित दानवों ने कलश उन्हें थमा दिया।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 96.03,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.9,
+   "beats_in": [
+    22.5,
+    25.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00046.jpg",
+    "t00048.jpg",
+    "t00051.jpg"
+   ]
+  },
+  {
+   "n": 8,
+   "start": 25.56,
+   "end": 27.06,
+   "text": "दो पंक्तियां बैठी।",
+   "energy": "soft",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 97.2,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.9,
+   "beats_in": [
+    27.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00052.jpg",
+    "t00053.jpg",
+    "t00054.jpg"
+   ]
+  },
+  {
+   "n": 9,
+   "start": 27.06,
+   "end": 30.8,
+   "text": "मोहिनी अमरित पिलाती गई सिर्फ देवताओं को।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 112.07,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.5,
+   "beats_in": [
+    29.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00056.jpg",
+    "t00058.jpg",
+    "t00061.jpg"
+   ]
+  },
+  {
+   "n": 10,
+   "start": 30.8,
+   "end": 33.38,
+   "text": "पर स्वरभानू ने चाल पहचान ली।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 100.79,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.1,
+   "beats_in": [
+    31.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00063.jpg",
+    "t00065.jpg",
+    "t00067.jpg"
+   ]
+  },
+  {
+   "n": 11,
+   "start": 33.38,
+   "end": 36.26,
+   "text": "मेहनत हमारी और अमरित उनका।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 188.96,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.3,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00068.jpg",
+    "t00070.jpg",
+    "t00072.jpg"
+   ]
+  },
+  {
+   "n": 12,
+   "start": 36.26,
+   "end": 41.72,
+   "text": "देवता का रूप धर कर वो चुपके से जा बैठा सूर्य और चंद्र के बीच।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 110.45,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.8,
+   "beats_in": [
+    36.5,
+    40.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00075.jpg",
+    "t00078.jpg",
+    "t00083.jpg"
+   ]
+  },
+  {
+   "n": 13,
+   "start": 41.72,
+   "end": 43.72,
+   "text": "मोहिनी ने अमरित डाला।",
+   "energy": "intense",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 132.81,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.4,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00085.jpg",
+    "t00086.jpg",
+    "t00087.jpg"
+   ]
+  },
+  {
+   "n": 14,
+   "start": 43.72,
+   "end": 47.96,
+   "text": "घूट गले तक पहुँचा ही था कि सूर्य और चंद्र चीख पड़े।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 164.43,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.7,
+   "beats_in": [
+    44.0,
+    46.0,
+    47.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00089.jpg",
+    "t00092.jpg",
+    "t00095.jpg"
+   ]
+  },
+  {
+   "n": 15,
+   "start": 47.96,
+   "end": 49.16,
+   "text": "ये दानव है।",
+   "energy": "intense",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 265.33,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 20.3,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00097.jpg",
+    "t00098.jpg",
+    "t00099.jpg"
+   ]
+  },
+  {
+   "n": 16,
+   "start": 49.16,
+   "end": 51.2,
+   "text": "उसी इक्षन सुदर्शन चला।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 197.63,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.0,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00099.jpg",
+    "t00101.jpg",
+    "t00102.jpg"
+   ]
+  },
+  {
+   "n": 17,
+   "start": 51.2,
+   "end": 53.4,
+   "text": "और गर्दन कट गई।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 135.27,
+   "pause_before": 0,
+   "cuts_in": [
+    52.33
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 14.8,
+   "beats_in": [
+    51.5,
+    52.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00104.jpg",
+    "t00105.jpg",
+    "t00107.jpg"
+   ]
+  },
+  {
+   "n": 18,
+   "start": 66.26,
+   "end": 67.94,
+   "text": "जिन्होंने उसे पहचाना।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 103.83,
+   "pause_before": 12.86,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.9,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00134.jpg",
+    "t00135.jpg",
+    "t00136.jpg"
+   ]
+  },
+  {
+   "n": 19,
+   "start": 67.94,
+   "end": 70.74,
+   "text": "सूरज और चांद को निगल जाता है।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 109.11,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.9,
+   "beats_in": [
+    68.0,
+    69.0,
+    70.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00137.jpg",
+    "t00139.jpg",
+    "t00141.jpg"
+   ]
+  },
+  {
+   "n": 20,
+   "start": 70.74,
+   "end": 72.82,
+   "text": "पर पेट तो है ही नहीं।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 107.77,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 12.7,
+   "beats_in": [
+    71.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00143.jpg",
+    "t00144.jpg",
+    "t00146.jpg"
+   ]
+  },
+  {
+   "n": 21,
+   "start": 72.82,
+   "end": 76.18,
+   "text": "रौशनी कटे गले से फिर निकलाती है।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 103.61,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.7,
+   "beats_in": [
+    73.0,
+    75.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00147.jpg",
+    "t00150.jpg",
+    "t00152.jpg"
+   ]
+  },
+  {
+   "n": 22,
+   "start": 76.18,
+   "end": 78.58,
+   "text": "यही है ग्रहन।",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 89.37,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 11.5,
+   "beats_in": [
+    76.5,
+    78.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00154.jpg",
+    "t00155.jpg",
+    "t00157.jpg"
+   ]
+  },
+  {
+   "n": 23,
+   "start": 78.58,
+   "end": 81.1,
+   "text": "राहू बिना देह का सिर।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 102.61,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.3,
+   "beats_in": [],
+   "beat_at_start": true,
+   "frames3": [
+    "t00158.jpg",
+    "t00160.jpg",
+    "t00162.jpg"
+   ]
+  },
+  {
+   "n": 24,
+   "start": 81.1,
+   "end": 83.78,
+   "text": "एक भूख जो कभी नहीं भरती।",
+   "energy": "soft",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 103.01,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.1,
+   "beats_in": [
+    83.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00164.jpg",
+    "t00165.jpg",
+    "t00167.jpg"
+   ]
+  },
+  {
+   "n": 25,
+   "start": 83.78,
+   "end": 86.16,
+   "text": "केतू बिना सिर की देह।",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 92.71,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 11.6,
+   "beats_in": [
+    84.5,
+    86.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00169.jpg",
+    "t00170.jpg",
+    "t00172.jpg"
+   ]
+  },
+  {
+   "n": 26,
+   "start": 86.16,
+   "end": 89.84,
+   "text": "न चाह न अहंग बस वैराग्य।",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 90.49,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.7,
+   "beats_in": [
+    88.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00174.jpg",
+    "t00177.jpg",
+    "t00179.jpg"
+   ]
+  },
+  {
+   "n": 27,
+   "start": 89.84,
+   "end": 92.68,
+   "text": "दोनों हम सब के भीतर हैं।",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 97.05,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.5,
+   "beats_in": [
+    90.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00181.jpg",
+    "t00183.jpg",
+    "t00185.jpg"
+   ]
+  },
+  {
+   "n": 28,
+   "start": 92.68,
+   "end": 95.6,
+   "text": "भूख रौशनी को निगल सकती है।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 97.27,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.3,
+   "beats_in": [
+    93.0,
+    94.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00187.jpg",
+    "t00189.jpg",
+    "t00191.jpg"
+   ]
+  },
+  {
+   "n": 29,
+   "start": 95.6,
+   "end": 97.68,
+   "text": "पर रख नहीं सकती।",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 102.05,
+   "pause_before": 0,
+   "cuts_in": [
+    97.4
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 30.1,
+   "beats_in": [
+    96.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00192.jpg",
+    "t00194.jpg",
+    "t00195.jpg"
+   ]
+  },
+  {
+   "n": 30,
+   "start": 97.68,
+   "end": 102.56,
+   "text": "ऐसी ही और रोचक कहानियों के लिए माया एफेक्ट्स को फॉलो करें।",
+   "energy": "intense",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 149.84,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": true,
+   "motion": 13.8,
+   "beats_in": [
+    100.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00197.jpg",
+    "t00201.jpg",
+    "t00204.jpg"
+   ]
+  }
+ ]
+}

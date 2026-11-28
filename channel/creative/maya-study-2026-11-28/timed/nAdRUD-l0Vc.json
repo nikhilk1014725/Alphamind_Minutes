@@ -1,0 +1,436 @@
+{
+ "meta": {
+  "id": "nAdRUD-l0Vc",
+  "kind": "shorts",
+  "title": "Even death could not reach Rama, because Hanuman stood at his door.",
+  "views": 3742106,
+  "upload_date": "20261028",
+  "duration": 90.0,
+  "chapters": [],
+  "cuts_total": 6,
+  "cuts_per_min": 4.0,
+  "beats_total": 27,
+  "beats_per_min": 18.0,
+  "beats": [
+   3.0,
+   6.0,
+   9.0,
+   12.0,
+   15.0,
+   17.0,
+   19.5,
+   23.5,
+   27.5,
+   29.5,
+   35.0,
+   38.5,
+   40.0,
+   43.0,
+   44.5,
+   50.0,
+   53.0,
+   59.0,
+   60.5,
+   62.0,
+   64.0,
+   68.0,
+   71.0,
+   75.5,
+   79.0,
+   84.0,
+   86.5
+  ],
+  "summary": {
+   "file": "/Users/nikhilkumar/Movies/AlphaMind - Shorts/research/maya-effects/shorts/nAdRUD-l0Vc.mp4",
+   "sentences": 14,
+   "speech_seconds": 90.0,
+   "voice_f0_median_hz": 105.9,
+   "voice_guess": "low/male-range",
+   "pitch_range_st_median": 9.63,
+   "pitch_range_st_whole_file_p10_p90": 9.22,
+   "words_per_min": 82.0,
+   "pause_median_s": 0.0,
+   "pause_long_count_over_1s": 0,
+   "loudness_spread_db_p10_p90": 1.2,
+   "share": {
+    "energy": {
+     "soft": 0.0,
+     "normal": 1.0,
+     "intense": 0.0
+    },
+    "melody": {
+     "flat": 0.36,
+     "normal": 0.43,
+     "dramatic": 0.21
+    },
+    "pace": {
+     "slow": 0.0,
+     "calm": 1.0,
+     "rushed": 0.0
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 7.17,
+   "text": "धर्ती पर राम का समय पूरा हो चुका था, पर मृत्यू",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 87.85,
+   "pause_before": 0,
+   "cuts_in": [
+    6.1
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.1,
+   "beats_in": [
+    3.0,
+    6.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00003.jpg",
+    "t00008.jpg",
+    "t00013.jpg"
+   ]
+  },
+  {
+   "n": 2,
+   "start": 7.17,
+   "end": 14.35,
+   "text": "भी उन तक नहीं पहुँच पा रही थी, क्योंकि उनके द्वार",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 95.8,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.8,
+   "beats_in": [
+    9.0,
+    12.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00017.jpg",
+    "t00022.jpg",
+    "t00027.jpg"
+   ]
+  },
+  {
+   "n": 3,
+   "start": 14.35,
+   "end": 21.52,
+   "text": "पर हनुमान खड़े थे, कहते हैं यमराज बार बार अयोध्या आये,",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 110.02,
+   "pause_before": 0,
+   "cuts_in": [
+    16.9
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.1,
+   "beats_in": [
+    15.0,
+    17.0,
+    19.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00031.jpg",
+    "t00036.jpg",
+    "t00042.jpg"
+   ]
+  },
+  {
+   "n": 4,
+   "start": 21.52,
+   "end": 28.7,
+   "text": "और हर बार हनुमान ने उन्हें लोटा दिया, तब राम ने",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 122.09,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.1,
+   "beats_in": [
+    23.5,
+    27.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00046.jpg",
+    "t00051.jpg",
+    "t00056.jpg"
+   ]
+  },
+  {
+   "n": 5,
+   "start": 28.7,
+   "end": 36.15,
+   "text": "अपनी अंगू और नीचे, सीधे पाताल तक, वहां मिले नागराज",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 113.18,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.9,
+   "beats_in": [
+    29.5,
+    35.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00060.jpg",
+    "t00065.jpg",
+    "t00071.jpg"
+   ]
+  },
+  {
+   "n": 6,
+   "start": 36.15,
+   "end": 43.85,
+   "text": "वासुकी, हनुमान बोले मैं अपने प्रभू की अंगूठी लेने आया",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 120.39,
+   "pause_before": 0,
+   "cuts_in": [
+    39.8,
+    40.17
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.8,
+   "beats_in": [
+    38.5,
+    40.0,
+    43.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00075.jpg",
+    "t00081.jpg",
+    "t00086.jpg"
+   ]
+  },
+  {
+   "n": 7,
+   "start": 43.85,
+   "end": 51.54,
+   "text": "हूँ, वासुकी मुस्कुराए, सामने अंगूठियों का एक पहाड था, हजारों",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 104.62,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.3,
+   "beats_in": [
+    44.5,
+    50.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00091.jpg",
+    "t00096.jpg",
+    "t00102.jpg"
+   ]
+  },
+  {
+   "n": 8,
+   "start": 51.54,
+   "end": 59.23,
+   "text": "अंगूठियां और हर एक राम की, वासुकी बोले हर युग",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 102.0,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.7,
+   "beats_in": [
+    53.0,
+    59.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00106.jpg",
+    "t00111.jpg",
+    "t00117.jpg"
+   ]
+  },
+  {
+   "n": 9,
+   "start": 59.23,
+   "end": 66.59,
+   "text": "म यहां जितनी अंगूठियां हैं उतने राम आ चुके हैं।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 115.07,
+   "pause_before": 0,
+   "cuts_in": [
+    60.3
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 15.2,
+   "beats_in": [
+    60.5,
+    62.0,
+    64.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00121.jpg",
+    "t00126.jpg",
+    "t00132.jpg"
+   ]
+  },
+  {
+   "n": 10,
+   "start": 66.59,
+   "end": 70.24,
+   "text": "हर अंगूठी एक अलग रामायन।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 100.85,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.0,
+   "beats_in": [
+    68.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00135.jpg",
+    "t00137.jpg",
+    "t00140.jpg"
+   ]
+  },
+  {
+   "n": 11,
+   "start": 70.24,
+   "end": 73.17,
+   "text": "तब हनुमान समझ गए।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 101.18,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.7,
+   "beats_in": [
+    71.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00142.jpg",
+    "t00144.jpg",
+    "t00146.jpg"
+   ]
+  },
+  {
+   "n": 12,
+   "start": 73.17,
+   "end": 78.29,
+   "text": "अंगूठी गिरी नहीं थी, गिराई गई थी।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 100.15,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.8,
+   "beats_in": [
+    75.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00148.jpg",
+    "t00152.jpg",
+    "t00156.jpg"
+   ]
+  },
+  {
+   "n": 13,
+   "start": 78.29,
+   "end": 82.68,
+   "text": "उपर अयोध्या में द्वार खाली था।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 93.54,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.4,
+   "beats_in": [
+    79.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00158.jpg",
+    "t00161.jpg",
+    "t00165.jpg"
+   ]
+  },
+  {
+   "n": 14,
+   "start": 82.68,
+   "end": 90.0,
+   "text": "यमराज भीतराय और राम सर्यू में उतर कर अपने धाम",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 146.3,
+   "pause_before": 0,
+   "cuts_in": [
+    83.8
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.2,
+   "beats_in": [
+    84.0,
+    86.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00168.jpg",
+    "t00173.jpg",
+    "t00179.jpg"
+   ]
+  }
+ ]
+}

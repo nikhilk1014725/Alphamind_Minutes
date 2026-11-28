@@ -1,0 +1,3353 @@
+{
+ "meta": {
+  "id": "AlysRm7R-jI",
+  "kind": "long",
+  "title": "The Ramayana Hero Who Walked Into the Mahabharata | राम के बाद, कृष्ण के साथ",
+  "views": 138639,
+  "upload_date": "20261115",
+  "duration": 931.0,
+  "chapters": [
+   [
+    0,
+    "पाताल से लौटे हनुमान | Back From Patala"
+   ],
+   [
+    75,
+    "जो रह गए | The Ones Who Stayed"
+   ],
+   [
+    153,
+    "रावण के ससुर | Ravana's Father-in-Law"
+   ],
+   [
+    285,
+    "रास्ते में बूढ़ा वानर | The Old Monkey on the Path"
+   ],
+   [
+    471,
+    "महाभारत के भीतर रामायण | The Ramayana Inside the Mahabharata"
+   ],
+   [
+    546,
+    "ध्वज पर वानर | The Monkey on the Banner"
+   ],
+   [
+    684,
+    "लंका से आए शब्द | Words From Lanka"
+   ],
+   [
+    797,
+    "जलता हुआ रथ | The Chariot Burns"
+   ],
+   [
+    861,
+    "कथा जो चलती रही | The Story That Went On"
+   ]
+  ],
+  "cuts_total": 0,
+  "cuts_per_min": 0.0,
+  "beats_total": 147,
+  "beats_per_min": 9.5,
+  "beats": [
+   21.0,
+   25.0,
+   38.0,
+   61.0,
+   62.0,
+   66.0,
+   67.5,
+   75.0,
+   77.0,
+   78.0,
+   79.0,
+   80.0,
+   93.5,
+   95.5,
+   100.0,
+   103.0,
+   106.0,
+   110.0,
+   114.5,
+   128.0,
+   132.5,
+   137.5,
+   144.0,
+   145.0,
+   146.5,
+   150.5,
+   153.0,
+   161.5,
+   165.5,
+   171.0,
+   174.0,
+   176.0,
+   178.5,
+   183.5,
+   193.5,
+   201.0,
+   202.5,
+   208.0,
+   217.0,
+   218.0,
+   223.5,
+   225.0,
+   230.0,
+   233.5,
+   242.5,
+   247.5,
+   251.0,
+   258.5,
+   260.0,
+   264.0,
+   268.5,
+   270.5,
+   273.5,
+   278.5,
+   285.5,
+   297.5,
+   308.5,
+   314.0,
+   325.5,
+   330.5,
+   337.5,
+   342.0,
+   344.5,
+   349.5,
+   351.0,
+   353.0,
+   366.5,
+   376.5,
+   390.0,
+   395.5,
+   400.5,
+   411.0,
+   415.0,
+   421.0,
+   425.5,
+   430.5,
+   432.0,
+   436.0,
+   440.5,
+   461.5,
+   465.5,
+   480.0,
+   488.5,
+   498.5,
+   502.5,
+   504.0,
+   508.5,
+   510.5,
+   514.5,
+   519.0,
+   525.0,
+   530.5,
+   537.5,
+   554.0,
+   562.0,
+   573.0,
+   580.5,
+   585.0,
+   591.5,
+   595.5,
+   597.5,
+   600.0,
+   602.5,
+   619.5,
+   627.5,
+   639.0,
+   643.0,
+   644.5,
+   660.0,
+   670.0,
+   671.5,
+   679.0,
+   695.5,
+   715.0,
+   723.0,
+   725.5,
+   728.5,
+   732.5,
+   736.5,
+   742.0,
+   752.5,
+   756.0,
+   769.0,
+   776.5,
+   781.0,
+   786.5,
+   790.5,
+   793.5,
+   828.5,
+   830.5,
+   833.0,
+   836.5,
+   848.0,
+   850.5,
+   852.5,
+   855.5,
+   860.5,
+   866.0,
+   872.5,
+   878.0,
+   881.0,
+   887.0,
+   888.0,
+   897.0,
+   905.5,
+   920.0,
+   929.5
+  ],
+  "summary": {
+   "file": "/Users/nikhilkumar/Movies/AlphaMind - Shorts/research/maya-effects/long/AlysRm7R-jI.mp4",
+   "sentences": 131,
+   "speech_seconds": 925.0,
+   "voice_f0_median_hz": 122.3,
+   "voice_guess": "low/male-range",
+   "pitch_range_st_median": 10.32,
+   "pitch_range_st_whole_file_p10_p90": 12.53,
+   "words_per_min": 126.6,
+   "pause_median_s": 0.0,
+   "pause_long_count_over_1s": 0,
+   "loudness_spread_db_p10_p90": 2.7,
+   "share": {
+    "energy": {
+     "soft": 0.11,
+     "normal": 0.84,
+     "intense": 0.05
+    },
+    "melody": {
+     "flat": 0.3,
+     "normal": 0.44,
+     "dramatic": 0.27
+    },
+    "pace": {
+     "slow": 0.12,
+     "calm": 0.81,
+     "rushed": 0.07
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 7.49,
+   "text": "हनुमान पाताल तक कैसे पहुँचे ताकि श्री राम अपना अवतार पूरा कर सकें वो",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 177.62,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 0.3,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00003.jpg",
+    "t00008.jpg",
+    "t00014.jpg"
+   ]
+  },
+  {
+   "n": 2,
+   "start": 7.49,
+   "end": 14.58,
+   "text": "कहानी हमारी एक रील में है अगर आपने नहीं देखी तो लिंक उपर है या पिन किये",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 118.46,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 0.4,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00018.jpg",
+    "t00023.jpg",
+    "t00028.jpg"
+   ]
+  },
+  {
+   "n": 3,
+   "start": 14.58,
+   "end": 21.82,
+   "text": "हुए कॉमेंट में पहले वो देखिए फिर इस विडियो पर लौट आईए पाताल से लौट कर हनुमान उपर",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 125.68,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.6,
+   "beats_in": [
+    21.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00032.jpg",
+    "t00037.jpg",
+    "t00042.jpg"
+   ]
+  },
+  {
+   "n": 4,
+   "start": 21.82,
+   "end": 29.14,
+   "text": "आए तो महल खाली था वो सर्यू के घाट तक दोड़े सीड़ियां खाली थी और पानी",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 107.38,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.9,
+   "beats_in": [
+    25.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00046.jpg",
+    "t00051.jpg",
+    "t00057.jpg"
+   ]
+  },
+  {
+   "n": 5,
+   "start": 29.14,
+   "end": 36.18,
+   "text": "पर बस फूल बह रहे थे श्री राम जा चुके थे पर हनुमान को",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 102.55,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.5,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00061.jpg",
+    "t00066.jpg",
+    "t00071.jpg"
+   ]
+  },
+  {
+   "n": 6,
+   "start": 36.18,
+   "end": 43.37,
+   "text": "जाना नहीं था बरसों पहले उन्होंने श्री राम से बस एक चीज मागी थी जब तक",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 99.92,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.1,
+   "beats_in": [
+    38.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00075.jpg",
+    "t00080.jpg",
+    "t00086.jpg"
+   ]
+  },
+  {
+   "n": 7,
+   "start": 43.37,
+   "end": 50.56,
+   "text": "धर्ती पर राम की कथा सुनाई दे तब तक मेरे प्राण इस शरीर में रहे और",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 94.34,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.5,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00089.jpg",
+    "t00094.jpg",
+    "t00100.jpg"
+   ]
+  },
+  {
+   "n": 8,
+   "start": 50.56,
+   "end": 58.47,
+   "text": "श्री राम ने कहा",
+   "energy": "intense",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 168.22,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 1.7,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00104.jpg",
+    "t00110.jpg",
+    "t00116.jpg"
+   ]
+  },
+  {
+   "n": 9,
+   "start": 58.47,
+   "end": 65.53,
+   "text": "था तथास तू तो जब त्रेता",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 146.7,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.2,
+   "beats_in": [
+    61.0,
+    62.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00120.jpg",
+    "t00125.jpg",
+    "t00130.jpg"
+   ]
+  },
+  {
+   "n": 10,
+   "start": 65.53,
+   "end": 72.61,
+   "text": "युग बीता और धर्ती पर एक नई कथा शुरू हुई महा भारत तो क्या रामायन वहीं खत्म हो",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 109.63,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.7,
+   "beats_in": [
+    66.0,
+    67.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00134.jpg",
+    "t00139.jpg",
+    "t00144.jpg"
+   ]
+  },
+  {
+   "n": 11,
+   "start": 72.61,
+   "end": 79.62,
+   "text": "गई युग का पहिया घूमा अयोध्या के महलों पर जंगलों गाए",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 126.87,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.9,
+   "beats_in": [
+    75.0,
+    77.0,
+    78.0,
+    79.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00148.jpg",
+    "t00153.jpg",
+    "t00158.jpg"
+   ]
+  },
+  {
+   "n": 12,
+   "start": 79.62,
+   "end": 86.64,
+   "text": "हनुमान उत्तर की ओर चल पड़े हिमालय में गंध मादन परवत तक और केलों के एक घने",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 113.0,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.6,
+   "beats_in": [
+    80.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00162.jpg",
+    "t00167.jpg",
+    "t00172.jpg"
+   ]
+  },
+  {
+   "n": 13,
+   "start": 86.64,
+   "end": 93.76,
+   "text": "वन में आखे मूंद कर बैठ गए होटों पर बस एक नाम राम पर हनुमान",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 101.57,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.9,
+   "beats_in": [
+    93.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00176.jpg",
+    "t00181.jpg",
+    "t00186.jpg"
+   ]
+  },
+  {
+   "n": 14,
+   "start": 93.76,
+   "end": 100.86,
+   "text": "अकेले नहीं थे रामायन के कुछ और लोग भी अभी धर्ती पर थे लंका में विभीशन",
+   "energy": "intense",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 123.6,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.0,
+   "beats_in": [
+    95.5,
+    100.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00190.jpg",
+    "t00195.jpg",
+    "t00201.jpg"
+   ]
+  },
+  {
+   "n": 15,
+   "start": 100.86,
+   "end": 108.27,
+   "text": "अभी राजा थे अपनी गुफा में बूढे जामबवान किशकिंधा में वानर भाई मैंध",
+   "energy": "intense",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 117.42,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.6,
+   "beats_in": [
+    103.0,
+    106.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00204.jpg",
+    "t00210.jpg",
+    "t00215.jpg"
+   ]
+  },
+  {
+   "n": 16,
+   "start": 108.27,
+   "end": 115.41,
+   "text": "और द्विविद और महेंद्र परवत पर अपना फरसा लिये परशुराम और रामायन के दो",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 120.61,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.9,
+   "beats_in": [
+    110.0,
+    114.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00219.jpg",
+    "t00224.jpg",
+    "t00230.jpg"
+   ]
+  },
+  {
+   "n": 17,
+   "start": 115.41,
+   "end": 122.71,
+   "text": "गुरु उनकी कहानी भी खत्म नहीं हुई थी श्री राम के कुल गुरु वसिष्ठ उनके बेटे शक्ती,",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 126.54,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.9,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00234.jpg",
+    "t00239.jpg",
+    "t00244.jpg"
+   ]
+  },
+  {
+   "n": 18,
+   "start": 122.71,
+   "end": 129.97,
+   "text": "शक्ती के बेटे पराशर और पराशर के बेटे वेद व्यास यानी जिन्होंने महाभारत रची, वो",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 121.98,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.9,
+   "beats_in": [
+    128.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00248.jpg",
+    "t00253.jpg",
+    "t00259.jpg"
+   ]
+  },
+  {
+   "n": 19,
+   "start": 129.97,
+   "end": 137.16,
+   "text": "वसिष्ठ के परपोते थे और विश्वामित्र, जिन्होंने बालक राम को दिव्य अस्त्र दिये थे उनकी",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 124.8,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.3,
+   "beats_in": [
+    132.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00263.jpg",
+    "t00268.jpg",
+    "t00273.jpg"
+   ]
+  },
+  {
+   "n": 20,
+   "start": 137.16,
+   "end": 144.44,
+   "text": "बेटी शकुंतला, शकुंतला का बेटा भरत और भरत के वंश से कुरु वंश के राजा राम के",
+   "energy": "intense",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 129.64,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.0,
+   "beats_in": [
+    137.5,
+    144.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00277.jpg",
+    "t00282.jpg",
+    "t00288.jpg"
+   ]
+  },
+  {
+   "n": 21,
+   "start": 144.44,
+   "end": 151.51,
+   "text": "दो गुरु, एक के वंश से महाभारत का कवी आया, दूसरे के वंश से उसके",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 127.97,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.5,
+   "beats_in": [
+    145.0,
+    146.5,
+    150.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00292.jpg",
+    "t00296.jpg",
+    "t00302.jpg"
+   ]
+  },
+  {
+   "n": 22,
+   "start": 151.51,
+   "end": 158.54,
+   "text": "राजा फिर एक दिन खांडव वन में आग लगी, अगनी देव भूखे थे और",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 125.85,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.1,
+   "beats_in": [
+    153.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00306.jpg",
+    "t00311.jpg",
+    "t00316.jpg"
+   ]
+  },
+  {
+   "n": 23,
+   "start": 158.54,
+   "end": 165.88,
+   "text": "पूरा वन उनका भोजन था आग की रक्षा कर रहे थे श्री कृष्ण और अर्जुन और इसके",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 106.86,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.9,
+   "beats_in": [
+    161.5,
+    165.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00320.jpg",
+    "t00325.jpg",
+    "t00330.jpg"
+   ]
+  },
+  {
+   "n": 24,
+   "start": 165.88,
+   "end": 172.99,
+   "text": "लिए अगनी ने अर्जुन को दिया गांडीव धनुश और एक रत उस रत के ध्वज पर एक वानर",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 119.42,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.6,
+   "beats_in": [
+    171.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00334.jpg",
+    "t00339.jpg",
+    "t00345.jpg"
+   ]
+  },
+  {
+   "n": 25,
+   "start": 172.99,
+   "end": 180.12,
+   "text": "था पर अभी कोई नहीं जानता था कि उस ध्वज पर कौन बैठेगा आग से एक आकरिती",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 126.72,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 11.1,
+   "beats_in": [
+    174.0,
+    176.0,
+    178.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00349.jpg",
+    "t00354.jpg",
+    "t00359.jpg"
+   ]
+  },
+  {
+   "n": 26,
+   "start": 180.12,
+   "end": 187.38,
+   "text": "भागी मैं दानवों का शिल्पी कृष्ण का चक्र उठा मैं अर्जुन के पैरों में गिर",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 163.59,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.7,
+   "beats_in": [
+    183.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00363.jpg",
+    "t00368.jpg",
+    "t00374.jpg"
+   ]
+  },
+  {
+   "n": 27,
+   "start": 187.38,
+   "end": 194.4,
+   "text": "पड़ा बचालो पार्थ अर्जुन ने कहा डरो मत और चक्र थम गया कहते हैं ये",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 122.69,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.7,
+   "beats_in": [
+    193.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00377.jpg",
+    "t00382.jpg",
+    "t00388.jpg"
+   ]
+  },
+  {
+   "n": 28,
+   "start": 194.4,
+   "end": 201.64,
+   "text": "वही मैं दानव था जिसकी बेटी मंदोदरी कभी रावन की रानी बनी थी रावन का ससुर",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 103.33,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.1,
+   "beats_in": [
+    201.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00391.jpg",
+    "t00397.jpg",
+    "t00402.jpg"
+   ]
+  },
+  {
+   "n": 29,
+   "start": 201.64,
+   "end": 208.79,
+   "text": "और उसने जान बचाने के बदले पांडवों के लिए एक सभा बनाई ऐसी सभा जिसमें",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 111.16,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.6,
+   "beats_in": [
+    202.5,
+    208.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00406.jpg",
+    "t00411.jpg",
+    "t00416.jpg"
+   ]
+  },
+  {
+   "n": 30,
+   "start": 208.79,
+   "end": 216.06,
+   "text": "फर्ष पानी जैसा दिखता था और पानी फर्ष जैसा फिर युधिष्ठिर ने राजसुय यग्य किया",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 125.01,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.5,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00420.jpg",
+    "t00425.jpg",
+    "t00431.jpg"
+   ]
+  },
+  {
+   "n": 31,
+   "start": 216.06,
+   "end": 223.3,
+   "text": "और भेट लाने सहदेव दक्षण की ओर गए किशकिंधा की गुफाओं में साथ दिन तक वो लड़े",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 135.48,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.8,
+   "beats_in": [
+    217.0,
+    218.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00435.jpg",
+    "t00440.jpg",
+    "t00445.jpg"
+   ]
+  },
+  {
+   "n": 32,
+   "start": 223.3,
+   "end": 230.31,
+   "text": "मैंद और द्विद से और आखिर में दोनों वानरों ने प्रसन होकर भेट दी फिर समुद्र",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 127.09,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.8,
+   "beats_in": [
+    223.5,
+    225.0,
+    230.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00449.jpg",
+    "t00454.jpg",
+    "t00459.jpg"
+   ]
+  },
+  {
+   "n": 33,
+   "start": 230.31,
+   "end": 237.51,
+   "text": "के पार लंका दूद भेजे गए और विभीशन ने जिन्हें कभी श्री राम ने लंका का राजा बनाया",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 117.75,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.2,
+   "beats_in": [
+    233.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00463.jpg",
+    "t00468.jpg",
+    "t00474.jpg"
+   ]
+  },
+  {
+   "n": 34,
+   "start": 237.51,
+   "end": 244.7,
+   "text": "था भेजे रत्न, चंदन, दिव्याभूशन और वस्त्र रामायन की दुनिया पांडवों के यग्य",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 119.34,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.6,
+   "beats_in": [
+    242.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00478.jpg",
+    "t00483.jpg",
+    "t00488.jpg"
+   ]
+  },
+  {
+   "n": 35,
+   "start": 244.7,
+   "end": 252.0,
+   "text": "में भेट भेज रही थी और फिर उस सभा में आये दुरियोधन सूखे फर्ष पर",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 110.15,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.2,
+   "beats_in": [
+    247.5,
+    251.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00492.jpg",
+    "t00497.jpg",
+    "t00503.jpg"
+   ]
+  },
+  {
+   "n": 36,
+   "start": 252.0,
+   "end": 259.58,
+   "text": "उन्होंने धोती उपर उठा ली और जिसे फर्ष समझा उसमें चपाक सेवक हस पड़े",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 142.38,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.0,
+   "beats_in": [
+    258.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00507.jpg",
+    "t00512.jpg",
+    "t00518.jpg"
+   ]
+  },
+  {
+   "n": 37,
+   "start": 259.58,
+   "end": 266.91,
+   "text": "फिर भीम, अर्जुन, नकुल और सहदेव भी वो हसी दुरियोधन के मन में काटे की तरह",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 117.11,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.5,
+   "beats_in": [
+    260.0,
+    264.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00522.jpg",
+    "t00527.jpg",
+    "t00533.jpg"
+   ]
+  },
+  {
+   "n": 38,
+   "start": 266.91,
+   "end": 274.08,
+   "text": "चुब गई फिर शकुनी के पासे भरी सभा में द्रौपदी का अपमान और पांडवों को",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 141.18,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.6,
+   "beats_in": [
+    268.5,
+    270.5,
+    273.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00536.jpg",
+    "t00541.jpg",
+    "t00547.jpg"
+   ]
+  },
+  {
+   "n": 39,
+   "start": 274.08,
+   "end": 281.29,
+   "text": "बारह साल का वनवास और एक साल चिप कर रहना रावण के ससुर ने जो सभा बनाई उसी",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 127.81,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.0,
+   "beats_in": [
+    278.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00551.jpg",
+    "t00556.jpg",
+    "t00561.jpg"
+   ]
+  },
+  {
+   "n": 40,
+   "start": 281.29,
+   "end": 288.68,
+   "text": "में महाभारत के युद्ध का बीज पड़ा वनवास के दिनों में एक दिन हवा",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 105.52,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.8,
+   "beats_in": [
+    285.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00565.jpg",
+    "t00570.jpg",
+    "t00576.jpg"
+   ]
+  },
+  {
+   "n": 41,
+   "start": 288.68,
+   "end": 296.03,
+   "text": "में उड़ता हुआ हजार पंखुडियों वाला एक कमल द्रौपदी के पास आगिरा भीम, ऐसे और कमल",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 115.02,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.4,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00580.jpg",
+    "t00585.jpg",
+    "t00591.jpg"
+   ]
+  },
+  {
+   "n": 42,
+   "start": 296.03,
+   "end": 297.0,
+   "text": "ला दोगे?",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 124.6,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.6,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00593.jpg",
+    "t00594.jpg",
+    "t00594.jpg"
+   ]
+  },
+  {
+   "n": 43,
+   "start": 297.58,
+   "end": 304.74,
+   "text": "और भीम, गदा उठा कर गंध मादन परवत पर चड़ गए गरचते हुए, पेडों को तोड़ते हुए",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 169.97,
+   "pause_before": 0.58,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.5,
+   "beats_in": [],
+   "beat_at_start": true,
+   "frames3": [
+    "t00598.jpg",
+    "t00603.jpg",
+    "t00608.jpg"
+   ]
+  },
+  {
+   "n": 44,
+   "start": 304.74,
+   "end": 312.04,
+   "text": "उसी केलों के वन में रास्ते पर एक बूढ़ा वानर लेटा था और उसकी पूँच पूरा रास्ता",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 105.89,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.2,
+   "beats_in": [
+    308.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00612.jpg",
+    "t00617.jpg",
+    "t00623.jpg"
+   ]
+  },
+  {
+   "n": 45,
+   "start": 312.04,
+   "end": 316.5,
+   "text": "घेरे हुए थी हटो रास्ते से जानते हो मैं कौन हूँ?",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 247.67,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.1,
+   "beats_in": [
+    314.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00626.jpg",
+    "t00629.jpg",
+    "t00632.jpg"
+   ]
+  },
+  {
+   "n": 46,
+   "start": 317.06,
+   "end": 324.41,
+   "text": "पवन का पुत्र, भीम वही पवन, जिनके बेटे हनुमान ने समुद्र लांगा था मेरे बड़े",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 209.35,
+   "pause_before": 0.56,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.2,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00637.jpg",
+    "t00642.jpg",
+    "t00648.jpg"
+   ]
+  },
+  {
+   "n": 47,
+   "start": 324.41,
+   "end": 331.78,
+   "text": "भाई बूढ़े वानर ने आधी आँख खोली और हलका सा मुस्कुराया मैं बूढ़ा हूँ",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 122.3,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.9,
+   "beats_in": [
+    325.5,
+    330.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00652.jpg",
+    "t00657.jpg",
+    "t00662.jpg"
+   ]
+  },
+  {
+   "n": 48,
+   "start": 331.78,
+   "end": 339.04,
+   "text": "बीमार हूँ उठा नहीं जाता तुम ही मेरी पूँच हटा दो और चले जाओ भीम हसे बाए",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 157.68,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.1,
+   "beats_in": [
+    337.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00666.jpg",
+    "t00671.jpg",
+    "t00677.jpg"
+   ]
+  },
+  {
+   "n": 49,
+   "start": 339.04,
+   "end": 346.39,
+   "text": "हाथ से पूँच पकड़ी और खीची पूँच हिली तक नहीं फिर दोनों हाथों से माथे",
+   "energy": "soft",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 156.03,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.0,
+   "beats_in": [
+    342.0,
+    344.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00681.jpg",
+    "t00686.jpg",
+    "t00692.jpg"
+   ]
+  },
+  {
+   "n": 50,
+   "start": 346.39,
+   "end": 353.95,
+   "text": "पर पसीना आखे बाहर को पूरी ताकत पर पूँच जरा भी नहीं हिली भीम पीछे",
+   "energy": "soft",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 138.43,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.0,
+   "beats_in": [
+    349.5,
+    351.0,
+    353.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00696.jpg",
+    "t00701.jpg",
+    "t00707.jpg"
+   ]
+  },
+  {
+   "n": 51,
+   "start": 353.95,
+   "end": 358.44,
+   "text": "हटे सिर जुका लिया और हाथ जोड़ दिये आप कौन है?",
+   "energy": "soft",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 112.62,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.7,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00710.jpg",
+    "t00713.jpg",
+    "t00716.jpg"
+   ]
+  },
+  {
+   "n": 52,
+   "start": 359.38,
+   "end": 366.64,
+   "text": "वही जिसका नाम तुम अभी ले रहे थे मैं हनुमान हूँ भीम तुम मेरे भाई हो भीम",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 94.54,
+   "pause_before": 0.94,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.3,
+   "beats_in": [
+    366.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00721.jpg",
+    "t00727.jpg",
+    "t00732.jpg"
+   ]
+  },
+  {
+   "n": 53,
+   "start": 366.64,
+   "end": 373.97,
+   "text": "की आखें भर आई और वहीं केलों की च्छाओं में हनुमान ने अपने छोटे",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 120.49,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.2,
+   "beats_in": [],
+   "beat_at_start": true,
+   "frames3": [
+    "t00736.jpg",
+    "t00741.jpg",
+    "t00747.jpg"
+   ]
+  },
+  {
+   "n": 54,
+   "start": 373.97,
+   "end": 381.11,
+   "text": "भाई को राम की कथा सुनाई और फिर अपना वर्दान जब तक संसार में राम की",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 100.11,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.1,
+   "beats_in": [
+    376.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00751.jpg",
+    "t00756.jpg",
+    "t00761.jpg"
+   ]
+  },
+  {
+   "n": 55,
+   "start": 381.11,
+   "end": 388.22,
+   "text": "कथा रहेगी तब तक मैं जीवित रहूंगा वालमीकी ने जो वर्दान लिखा वही व्यास के हनुमान",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 100.87,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.0,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00765.jpg",
+    "t00770.jpg",
+    "t00775.jpg"
+   ]
+  },
+  {
+   "n": 56,
+   "start": 388.22,
+   "end": 395.54,
+   "text": "ने भीम को सुनाया भाया मुझे वो रूप दिखाईए जिससे आपने समुद्र लांगा था वो",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 125.69,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.4,
+   "beats_in": [
+    390.0,
+    395.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00779.jpg",
+    "t00784.jpg",
+    "t00790.jpg"
+   ]
+  },
+  {
+   "n": 57,
+   "start": 395.54,
+   "end": 402.62,
+   "text": "रूप उस युग का था भीम वो युग अब नहीं रहा सत्य युग में धर्म",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 105.08,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.9,
+   "beats_in": [
+    400.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00794.jpg",
+    "t00799.jpg",
+    "t00804.jpg"
+   ]
+  },
+  {
+   "n": 58,
+   "start": 402.62,
+   "end": 409.92,
+   "text": "चारों पैरों पर खड़ा था त्रेता में तीन पर और अब द्वापर में बस दो पर और आगे",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 105.35,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.0,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00808.jpg",
+    "t00813.jpg",
+    "t00819.jpg"
+   ]
+  },
+  {
+   "n": 59,
+   "start": 409.92,
+   "end": 417.34,
+   "text": "आएगा कल युग जब धर्म बस एक पैर पर बचेगा समय से कोई नहीं जीत सकता",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 106.98,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.5,
+   "beats_in": [
+    411.0,
+    415.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00823.jpg",
+    "t00828.jpg",
+    "t00833.jpg"
+   ]
+  },
+  {
+   "n": 60,
+   "start": 417.34,
+   "end": 424.82,
+   "text": "मैं भी युग के साथ चलता हूँ भीम ने फिर विंती की भाया बस एक बार",
+   "energy": "soft",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 114.52,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.8,
+   "beats_in": [
+    421.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00837.jpg",
+    "t00843.jpg",
+    "t00848.jpg"
+   ]
+  },
+  {
+   "n": 61,
+   "start": 424.82,
+   "end": 431.91,
+   "text": "और हनुमान बढ़ने लगे केलों से उपर चट्टानों से उपर बादलों के पार जैसे",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 142.26,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.0,
+   "beats_in": [
+    425.5,
+    430.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00852.jpg",
+    "t00857.jpg",
+    "t00863.jpg"
+   ]
+  },
+  {
+   "n": 62,
+   "start": 431.91,
+   "end": 439.3,
+   "text": "आकाश में एक दूसरा सूरज उगाया हो भीम की आखें चौंधिया गई उन्होंने आखें",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 143.19,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.7,
+   "beats_in": [
+    432.0,
+    436.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00867.jpg",
+    "t00872.jpg",
+    "t00877.jpg"
+   ]
+  },
+  {
+   "n": 63,
+   "start": 439.3,
+   "end": 446.69,
+   "text": "मूंद ली जब खोली तो सामने फिर वही बूढ़ा वानर था हनुमान ने भीम को गले",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 133.92,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.9,
+   "beats_in": [
+    440.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00881.jpg",
+    "t00886.jpg",
+    "t00892.jpg"
+   ]
+  },
+  {
+   "n": 64,
+   "start": 446.69,
+   "end": 454.01,
+   "text": "लगा लिया और भीम की सारी थकान उतर गई फिर हनुमान ने वचन दिया जब तुम",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 119.54,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.0,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00896.jpg",
+    "t00901.jpg",
+    "t00907.jpg"
+   ]
+  },
+  {
+   "n": 65,
+   "start": 454.01,
+   "end": 461.14,
+   "text": "रण भूमी में सिंग की तरह गर्जोगे तो मैं अपनी गर्जना तुम्हारी गर्जना में मिला दूंगा",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 137.72,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.0,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00911.jpg",
+    "t00916.jpg",
+    "t00921.jpg"
+   ]
+  },
+  {
+   "n": 66,
+   "start": 461.14,
+   "end": 468.6,
+   "text": "और अर्जन के रथ के धोज पर मैं बैठूंगा भीम ने सिर उठाया तो केलों का वन",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 122.77,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.1,
+   "beats_in": [
+    461.5,
+    465.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00925.jpg",
+    "t00930.jpg",
+    "t00936.jpg"
+   ]
+  },
+  {
+   "n": 67,
+   "start": 468.6,
+   "end": 475.75,
+   "text": "खाली था वनवास के एक और दिन जब भाई शिकार पर गए थे सिंधू के राजा",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 109.65,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.9,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00940.jpg",
+    "t00945.jpg",
+    "t00950.jpg"
+   ]
+  },
+  {
+   "n": 68,
+   "start": 475.75,
+   "end": 482.81,
+   "text": "जैदरत ने द्रौपदी को जबरन रथ पर बिठा लिया पांडवों ने उसका पीछा किया और द्रौपदी को छुड़ा",
+   "energy": "intense",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 192.66,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.0,
+   "beats_in": [
+    480.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00954.jpg",
+    "t00959.jpg",
+    "t00964.jpg"
+   ]
+  },
+  {
+   "n": 69,
+   "start": 482.81,
+   "end": 490.01,
+   "text": "लाए उस रात युद्रिष्ठिर रिशी मारकंडेय के पास बैठे थे क्या मुझसे ज्यादा अभागा कोई",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 131.62,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.5,
+   "beats_in": [
+    488.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00968.jpg",
+    "t00973.jpg",
+    "t00979.jpg"
+   ]
+  },
+  {
+   "n": 70,
+   "start": 490.01,
+   "end": 497.39,
+   "text": "इंसान आपने देखा है या सुना है राज्य गया भाई जंगल में और पत्नी छीनी ग राज्य गया भाई जंगल में और पतनी छीनी",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 143.26,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 1.7,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00983.jpg",
+    "t00988.jpg",
+    "t00994.jpg"
+   ]
+  },
+  {
+   "n": 71,
+   "start": 497.39,
+   "end": 504.48,
+   "text": "गई मारकंडेय मुस्कुराए है राजन सुनो राम की कथा एक राजकुमार",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 146.97,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.3,
+   "beats_in": [
+    498.5,
+    502.5,
+    504.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00997.jpg",
+    "t01002.jpg",
+    "t01008.jpg"
+   ]
+  },
+  {
+   "n": 72,
+   "start": 504.48,
+   "end": 511.82,
+   "text": "जिसे राज्य मिलने वाला था और मिला 14 साल का वनवास एक रानी जिसे जंगल",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 99.85,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.1,
+   "beats_in": [
+    508.5,
+    510.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t01012.jpg",
+    "t01017.jpg",
+    "t01022.jpg"
+   ]
+  },
+  {
+   "n": 73,
+   "start": 511.82,
+   "end": 519.27,
+   "text": "से एक राक्षस उठा ले गया और एक युद्ध जो समुद्र पर पुल बांध कर लड़ा गया युधिष्ठिर",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 146.26,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.0,
+   "beats_in": [
+    514.5,
+    519.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01026.jpg",
+    "t01032.jpg",
+    "t01037.jpg"
+   ]
+  },
+  {
+   "n": 74,
+   "start": 519.27,
+   "end": 526.55,
+   "text": "चुपचाप सुनते रहे हर बात में उन्हें अपना दुख दिख रहा था व्यास ने रामायन की",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 112.42,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.6,
+   "beats_in": [
+    525.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t01041.jpg",
+    "t01046.jpg",
+    "t01052.jpg"
+   ]
+  },
+  {
+   "n": 75,
+   "start": 526.55,
+   "end": 533.59,
+   "text": "पूरी कथा अपनी महाभारत के भीतर रख दी और सुनाई उस घड़ी जब पांडव वही दुख जी",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 119.2,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.3,
+   "beats_in": [
+    530.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01056.jpg",
+    "t01061.jpg",
+    "t01066.jpg"
+   ]
+  },
+  {
+   "n": 76,
+   "start": 533.59,
+   "end": 540.63,
+   "text": "रहे थे जो कभी श्री राम ने जिया था और दूर गंध मादन पर एक बूढ़े",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 112.36,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.0,
+   "beats_in": [
+    537.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01070.jpg",
+    "t01075.jpg",
+    "t01080.jpg"
+   ]
+  },
+  {
+   "n": 77,
+   "start": 540.63,
+   "end": 548.37,
+   "text": "वानर ने आखें खोली एक वचन इंतजार कर रहा था कुरुक्षेत्र दो सेनाएं",
+   "energy": "soft",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 93.11,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.6,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t01084.jpg",
+    "t01090.jpg",
+    "t01095.jpg"
+   ]
+  },
+  {
+   "n": 78,
+   "start": 548.37,
+   "end": 555.64,
+   "text": "आमने सामने शंख बजे और धूल का इत्तूफान उठा अर्जुन के रथ पर",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 124.82,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.3,
+   "beats_in": [
+    554.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01099.jpg",
+    "t01105.jpg",
+    "t01110.jpg"
+   ]
+  },
+  {
+   "n": 79,
+   "start": 555.64,
+   "end": 563.46,
+   "text": "लगाम थामे श्री कृष्ण और उपर ध्वज पर एक वानर अथव्यवस्थित आंद्रष्ट्वा धार्त",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 171.12,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.3,
+   "beats_in": [
+    562.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01114.jpg",
+    "t01120.jpg",
+    "t01126.jpg"
+   ]
+  },
+  {
+   "n": 80,
+   "start": 563.46,
+   "end": 570.88,
+   "text": "राष्ट्रान का पिध्धवजः गीता खुद अर्जुन",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 167.54,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 1.0,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t01130.jpg",
+    "t01135.jpg",
+    "t01140.jpg"
+   ]
+  },
+  {
+   "n": 81,
+   "start": 570.88,
+   "end": 577.99,
+   "text": "को कहती है कपिध्वज वो जिसके",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "slow",
+   "f0": 102.45,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.3,
+   "beats_in": [
+    573.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01144.jpg",
+    "t01149.jpg",
+    "t01155.jpg"
+   ]
+  },
+  {
+   "n": 82,
+   "start": 577.99,
+   "end": 585.27,
+   "text": "ध्वज पर वानर है सामने कौर्वों की ओर भीश्म और द्रोन और अपने",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 108.94,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.4,
+   "beats_in": [
+    580.5,
+    585.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01159.jpg",
+    "t01164.jpg",
+    "t01169.jpg"
+   ]
+  },
+  {
+   "n": 83,
+   "start": 585.27,
+   "end": 592.53,
+   "text": "शिविर में कर्ण तीनों के अस्त्रों के पीछे एक ही नाम था परशुराम वही परशुराम",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 127.06,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.3,
+   "beats_in": [
+    591.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t01173.jpg",
+    "t01178.jpg",
+    "t01184.jpg"
+   ]
+  },
+  {
+   "n": 84,
+   "start": 592.53,
+   "end": 599.58,
+   "text": "जिन्होंने कभी श्री राम में विश्नु को पहचाना था अर्जुन ने धनुश रख दिया",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 117.42,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.7,
+   "beats_in": [
+    595.5,
+    597.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01188.jpg",
+    "t01193.jpg",
+    "t01198.jpg"
+   ]
+  },
+  {
+   "n": 85,
+   "start": 599.58,
+   "end": 606.69,
+   "text": "सामने उनके अपने थे और श्री कृष्ण ने गीता कही उसी में एक जगह वो",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 101.79,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.6,
+   "beats_in": [
+    600.0,
+    602.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t01202.jpg",
+    "t01207.jpg",
+    "t01212.jpg"
+   ]
+  },
+  {
+   "n": 86,
+   "start": 606.69,
+   "end": 613.88,
+   "text": "कहते हैं पवनफ पवतामस्मि रामश शस्त्रभ्रता महम यशानाम",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 165.32,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.4,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t01216.jpg",
+    "t01221.jpg",
+    "t01227.jpg"
+   ]
+  },
+  {
+   "n": 87,
+   "start": 613.88,
+   "end": 621.25,
+   "text": "मकरश्चास्मि स्रोतसा मस्मि जान हवी पवित्र करने वालों में",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 167.29,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.6,
+   "beats_in": [
+    619.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01230.jpg",
+    "t01236.jpg",
+    "t01241.jpg"
+   ]
+  },
+  {
+   "n": 88,
+   "start": 621.25,
+   "end": 628.33,
+   "text": "मैं पवन हूँ और शस्त्रधारन करने वालों में मैं राम हूँ उपर ध्वज पर बैठे",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 96.01,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.5,
+   "beats_in": [
+    627.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01245.jpg",
+    "t01250.jpg",
+    "t01255.jpg"
+   ]
+  },
+  {
+   "n": 89,
+   "start": 628.33,
+   "end": 635.59,
+   "text": "पवन पुत्र ने सुना श्री कृष्ण अपने आपको पवन भी कह रहे थे और राम भी उनके पिता",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 101.15,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.5,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t01259.jpg",
+    "t01264.jpg",
+    "t01270.jpg"
+   ]
+  },
+  {
+   "n": 90,
+   "start": 635.59,
+   "end": 642.63,
+   "text": "भी और उनके प्रभु भी कहते हैं गीता सुनने वाले गिने चुने थे अर्जुन,",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 107.67,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.9,
+   "beats_in": [
+    639.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01274.jpg",
+    "t01279.jpg",
+    "t01284.jpg"
+   ]
+  },
+  {
+   "n": 91,
+   "start": 642.63,
+   "end": 649.9,
+   "text": "संजय और ध्वज पर हनुमान पहला बान चलने से पहले युधिष्ठिर ने पुकारा",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 123.26,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.7,
+   "beats_in": [
+    643.0,
+    644.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t01288.jpg",
+    "t01293.jpg",
+    "t01299.jpg"
+   ]
+  },
+  {
+   "n": 92,
+   "start": 649.9,
+   "end": 657.17,
+   "text": "जो हमारी ओर आना चाहे अभी आ जाए और कौर्वों की सेना से एक आदमी निकला धृत्राश्ट्र",
+   "energy": "intense",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 167.7,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.8,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t01302.jpg",
+    "t01308.jpg",
+    "t01313.jpg"
+   ]
+  },
+  {
+   "n": 93,
+   "start": 657.17,
+   "end": 664.36,
+   "text": "का अपना बेटा युयुट्सू ठीक वैसे ही जैसे कभी विभीशन लंका छोड़कर",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "slow",
+   "f0": 121.96,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.8,
+   "beats_in": [
+    660.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01317.jpg",
+    "t01322.jpg",
+    "t01327.jpg"
+   ]
+  },
+  {
+   "n": 94,
+   "start": 664.36,
+   "end": 671.66,
+   "text": "श्री राम की शरण में आये थे युध के तेरहमें दिन चक्रव्यू में अभिमन्यू के बानों से",
+   "energy": "intense",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 145.17,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.1,
+   "beats_in": [
+    670.0,
+    671.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01331.jpg",
+    "t01337.jpg",
+    "t01342.jpg"
+   ]
+  },
+  {
+   "n": 95,
+   "start": 671.66,
+   "end": 678.85,
+   "text": "कोसल का राजा ब्रिहदबल गिरा पुराणों के अनुसार वो श्री राम के बेटे कुष के वंश का राजा था राम",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 112.12,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.7,
+   "beats_in": [],
+   "beat_at_start": true,
+   "frames3": [
+    "t01346.jpg",
+    "t01351.jpg",
+    "t01356.jpg"
+   ]
+  },
+  {
+   "n": 96,
+   "start": 678.85,
+   "end": 685.9,
+   "text": "का अपना वंश कौरवों की ओर से लड़ते हुए गिरा चौधवा दिन भुरिश्रवा ने सात्यकी",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 97.4,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.1,
+   "beats_in": [
+    679.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t01360.jpg",
+    "t01365.jpg",
+    "t01371.jpg"
+   ]
+  },
+  {
+   "n": 97,
+   "start": 685.9,
+   "end": 692.92,
+   "text": "को जमीन पर गिरा दिया बाल पकड़े और तलवार उठाई क्रिश्न ने इशारा",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 147.26,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.9,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t01374.jpg",
+    "t01379.jpg",
+    "t01385.jpg"
+   ]
+  },
+  {
+   "n": 98,
+   "start": 692.92,
+   "end": 700.05,
+   "text": "किया और अर्जुन के बान ने भुरिश्रवा की तलवार वाली बाह काट दी मैं किसी और से",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 123.47,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.1,
+   "beats_in": [
+    695.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01388.jpg",
+    "t01393.jpg",
+    "t01399.jpg"
+   ]
+  },
+  {
+   "n": 99,
+   "start": 700.05,
+   "end": 707.23,
+   "text": "लड़ रहा था अर्जुन और तुमने वार किया भुरिश्रवा ने शस्त्र रख दिये बान बिचाए उन",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 130.05,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.0,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t01403.jpg",
+    "t01408.jpg",
+    "t01413.jpg"
+   ]
+  },
+  {
+   "n": 100,
+   "start": 707.23,
+   "end": 714.52,
+   "text": "पर बैठे और आखे मून कर ध्यान में चले गए मृत्यु तक उपवास का प्रण",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 94.39,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.4,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t01417.jpg",
+    "t01422.jpg",
+    "t01428.jpg"
+   ]
+  },
+  {
+   "n": 101,
+   "start": 714.52,
+   "end": 721.57,
+   "text": "तभी सात्यकी उठे दोनों सेनाय चिल्लाई नहीं और सात्यकी ने उनका सिर",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 197.37,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.5,
+   "beats_in": [
+    715.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t01432.jpg",
+    "t01437.jpg",
+    "t01442.jpg"
+   ]
+  },
+  {
+   "n": 102,
+   "start": 721.57,
+   "end": 728.8,
+   "text": "काट दिया सबकी आँखों में सवाल था और सात्यकी ने जवाद दिया एक शलोक से वालमिकी",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 104.92,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.3,
+   "beats_in": [
+    723.0,
+    725.5,
+    728.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01446.jpg",
+    "t01451.jpg",
+    "t01456.jpg"
+   ]
+  },
+  {
+   "n": 103,
+   "start": 728.8,
+   "end": 736.14,
+   "text": "ने बहुत पहले इस धर्ती पर गाया था जो शत्रु को पीडा दे वही करना चाहिए पर",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 145.68,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.4,
+   "beats_in": [
+    732.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t01460.jpg",
+    "t01465.jpg",
+    "t01471.jpg"
+   ]
+  },
+  {
+   "n": 104,
+   "start": 736.14,
+   "end": 743.63,
+   "text": "ये शब्द श्री राम के नहीं थे ये थे इंद्रजीत के लंका में एक दिन",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 126.78,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.2,
+   "beats_in": [
+    736.5,
+    742.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t01475.jpg",
+    "t01480.jpg",
+    "t01486.jpg"
+   ]
+  },
+  {
+   "n": 105,
+   "start": 743.63,
+   "end": 750.79,
+   "text": "इंद्रजीत अपने रथ पर सीता को घसीटता हुआ वानरों के सामने आया पर वो सीता",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 115.64,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.1,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t01490.jpg",
+    "t01495.jpg",
+    "t01500.jpg"
+   ]
+  },
+  {
+   "n": 106,
+   "start": 750.79,
+   "end": 759.34,
+   "text": "माया थी हनुमान चीखे स्त्री का वद ये पाप है तुम कहते",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 169.13,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.1,
+   "beats_in": [
+    752.5,
+    756.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01505.jpg",
+    "t01511.jpg",
+    "t01517.jpg"
+   ]
+  },
+  {
+   "n": 107,
+   "start": 759.34,
+   "end": 767.38,
+   "text": "हो वानर कि स्त्री को",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 169.6,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 1.8,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t01522.jpg",
+    "t01527.jpg",
+    "t01533.jpg"
+   ]
+  },
+  {
+   "n": 108,
+   "start": 767.38,
+   "end": 774.63,
+   "text": "नहीं मारना चाहिए पर जो शत्रु को पीडा दे",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 124.18,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.3,
+   "beats_in": [
+    769.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01537.jpg",
+    "t01543.jpg",
+    "t01548.jpg"
+   ]
+  },
+  {
+   "n": 109,
+   "start": 774.63,
+   "end": 781.93,
+   "text": "वही करना चाहिए और उसने उस माया की सीता को काट डाला युगों बाद अर्जुन के",
+   "energy": "soft",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 105.6,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.7,
+   "beats_in": [
+    776.5,
+    781.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01552.jpg",
+    "t01557.jpg",
+    "t01563.jpg"
+   ]
+  },
+  {
+   "n": 110,
+   "start": 781.93,
+   "end": 789.24,
+   "text": "ध्वज पर बैठे वानर ने ये शब्द फिर सुने त्रेता में ये शब्द एक राक्षस के",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 125.48,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.9,
+   "beats_in": [
+    786.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01567.jpg",
+    "t01572.jpg",
+    "t01577.jpg"
+   ]
+  },
+  {
+   "n": 111,
+   "start": 789.24,
+   "end": 796.95,
+   "text": "थे और द्वापर में एक वीर की दलील वो युग अब नहीं रहा अठारहवा",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 102.41,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.3,
+   "beats_in": [
+    790.5,
+    793.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01581.jpg",
+    "t01587.jpg",
+    "t01593.jpg"
+   ]
+  },
+  {
+   "n": 112,
+   "start": 796.95,
+   "end": 804.25,
+   "text": "दिन दुर्योधन गिर चुका था युद्ध खत्म हो चुका था शिविर पहुँचकर श्री",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 129.59,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.3,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t01597.jpg",
+    "t01602.jpg",
+    "t01607.jpg"
+   ]
+  },
+  {
+   "n": 113,
+   "start": 804.25,
+   "end": 811.62,
+   "text": "कृष्ण ने कहा अर्जुन पहले तुम उत्रो गांडीव और तरकश लेकर अर्जुन हैरान",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 114.56,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.6,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t01611.jpg",
+    "t01616.jpg",
+    "t01622.jpg"
+   ]
+  },
+  {
+   "n": 114,
+   "start": 811.62,
+   "end": 818.88,
+   "text": "हुए हमेशा सार्थी पहले उतरता था पर वो उतर गए फिर श्री कृष्ण ने लगां छोड़ी",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 114.82,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.3,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t01626.jpg",
+    "t01631.jpg",
+    "t01637.jpg"
+   ]
+  },
+  {
+   "n": 115,
+   "start": 818.88,
+   "end": 826.17,
+   "text": "और उत्रे और ध्वज पर बैठा वानर उठा श्री कृष्ण की ओर देखा और आकाश में ओजल हो",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 100.46,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.6,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t01640.jpg",
+    "t01646.jpg",
+    "t01651.jpg"
+   ]
+  },
+  {
+   "n": 116,
+   "start": 826.17,
+   "end": 833.7,
+   "text": "गया उसी पल रत धू धू करके जल उठा घोडे, जुआ, पहिये, ध्वज",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 135.36,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.7,
+   "beats_in": [
+    828.5,
+    830.5,
+    833.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01655.jpg",
+    "t01660.jpg",
+    "t01666.jpg"
+   ]
+  },
+  {
+   "n": 117,
+   "start": 833.7,
+   "end": 838.02,
+   "text": "सब राख हो गया ये क्या हुआ केशव?",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 157.14,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.4,
+   "beats_in": [
+    836.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01669.jpg",
+    "t01672.jpg",
+    "t01676.jpg"
+   ]
+  },
+  {
+   "n": 118,
+   "start": 838.8,
+   "end": 841.12,
+   "text": "ये रत तो कब का जल चुका था अरजुन?",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "rushed",
+   "f0": 96.42,
+   "pause_before": 0.78,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.5,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t01679.jpg",
+    "t01680.jpg",
+    "t01682.jpg"
+   ]
+  },
+  {
+   "n": 119,
+   "start": 841.7,
+   "end": 848.88,
+   "text": "अनगिनत अस्त्रों से ये टिका था सिर्फ इसलिए क्योंकि मैं इस पर बैठा था द्रोण और कर्ण",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 112.79,
+   "pause_before": 0.58,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.7,
+   "beats_in": [
+    848.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01686.jpg",
+    "t01691.jpg",
+    "t01697.jpg"
+   ]
+  },
+  {
+   "n": 120,
+   "start": 848.88,
+   "end": 856.19,
+   "text": "के दिव्य अस्त्र इसे कब का जला चुके थे और उसके ध्वज पर कोई और भी था जिसने भीम",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "rushed",
+   "f0": 107.98,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.3,
+   "beats_in": [
+    850.5,
+    852.5,
+    855.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01700.jpg",
+    "t01706.jpg",
+    "t01711.jpg"
+   ]
+  },
+  {
+   "n": 121,
+   "start": 856.19,
+   "end": 863.62,
+   "text": "से किया वचन आखरी दिन तक निभाया राख से भरे मैदान के उपर से",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 107.2,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.1,
+   "beats_in": [
+    860.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01715.jpg",
+    "t01720.jpg",
+    "t01726.jpg"
+   ]
+  },
+  {
+   "n": 122,
+   "start": 863.62,
+   "end": 870.77,
+   "text": "हनुमान उत्तर की ओर उड़ चले अपने केलों के वन की ओर तो क्या रामायन त्रेता के साथ खत्म",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 111.54,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.7,
+   "beats_in": [
+    866.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01730.jpg",
+    "t01735.jpg",
+    "t01740.jpg"
+   ]
+  },
+  {
+   "n": 123,
+   "start": 870.77,
+   "end": 871.58,
+   "text": "हो गई थी?",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "rushed",
+   "f0": 169.08,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.4,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t01742.jpg",
+    "t01743.jpg",
+    "t01743.jpg"
+   ]
+  },
+  {
+   "n": 124,
+   "start": 872.34,
+   "end": 879.71,
+   "text": "नहीं, वो महाभारत के भीतर चलती रही एक कथा में, एक धोजपर और एक",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 144.31,
+   "pause_before": 0.76,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.3,
+   "beats_in": [
+    872.5,
+    878.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t01747.jpg",
+    "t01753.jpg",
+    "t01758.jpg"
+   ]
+  },
+  {
+   "n": 125,
+   "start": 879.71,
+   "end": 887.29,
+   "text": "दलील में धर्म अब दो पैरों पर था और कल्यूग इंतजार कर रहा था पर",
+   "energy": "soft",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 101.65,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.9,
+   "beats_in": [
+    881.0,
+    887.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01762.jpg",
+    "t01768.jpg",
+    "t01773.jpg"
+   ]
+  },
+  {
+   "n": 126,
+   "start": 887.29,
+   "end": 894.54,
+   "text": "कहते हैं आज भी जहां कहीं राम की कथा कही जाती है वहां एक बूढ़ा वानर चुपचाप",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 116.17,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.4,
+   "beats_in": [
+    888.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t01777.jpg",
+    "t01782.jpg",
+    "t01788.jpg"
+   ]
+  },
+  {
+   "n": 127,
+   "start": 894.54,
+   "end": 901.67,
+   "text": "सुन रहा होता है और रामायन से कोई और भी लोटा था पांडवों के उसी",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 120.33,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.5,
+   "beats_in": [
+    897.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01792.jpg",
+    "t01797.jpg",
+    "t01802.jpg"
+   ]
+  },
+  {
+   "n": 128,
+   "start": 901.67,
+   "end": 908.86,
+   "text": "राजसुय यग्य में श्री कृष्ण ने उसका वध किया भागवत कहती है वो कभी रावन",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 99.34,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.5,
+   "beats_in": [
+    905.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01806.jpg",
+    "t01811.jpg",
+    "t01816.jpg"
+   ]
+  },
+  {
+   "n": 129,
+   "start": 908.86,
+   "end": 916.24,
+   "text": "था और उससे भी पहले वो जय और विजय की कहानी है पर वो फिर",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 103.15,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.2,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t01820.jpg",
+    "t01826.jpg",
+    "t01831.jpg"
+   ]
+  },
+  {
+   "n": 130,
+   "start": 916.24,
+   "end": 924.06,
+   "text": "कभी एसी ही और रोचक कहानियों",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 330.71,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.0,
+   "beats_in": [
+    920.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t01835.jpg",
+    "t01841.jpg",
+    "t01847.jpg"
+   ]
+  },
+  {
+   "n": 131,
+   "start": 924.06,
+   "end": 929.2,
+   "text": "के लिए माया इफेक्ट्स को सब्सक्राइब करें",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "slow",
+   "f0": 144.22,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 0.4,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t01850.jpg",
+    "t01854.jpg",
+    "t01858.jpg"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "meta": {
+  "id": "FbgOEMUtTpE",
+  "kind": "shorts",
+  "title": "What did Ravana tell Lakshmana as he died?",
+  "views": 116945,
+  "upload_date": "20261103",
+  "duration": 48.0,
+  "chapters": [],
+  "cuts_total": 0,
+  "cuts_per_min": 0.0,
+  "beats_total": 1,
+  "beats_per_min": 1.2,
+  "beats": [
+   47.5
+  ],
+  "summary": {
+   "file": "/Users/nikhilkumar/Movies/AlphaMind - Shorts/research/maya-effects/shorts/FbgOEMUtTpE.mp4",
+   "sentences": 7,
+   "speech_seconds": 45.6,
+   "voice_f0_median_hz": 106.1,
+   "voice_guess": "low/male-range",
+   "pitch_range_st_median": 10.26,
+   "pitch_range_st_whole_file_p10_p90": 14.4,
+   "words_per_min": 130.9,
+   "pause_median_s": 0.0,
+   "pause_long_count_over_1s": 0,
+   "loudness_spread_db_p10_p90": 2.9,
+   "share": {
+    "energy": {
+     "soft": 0.0,
+     "normal": 0.71,
+     "intense": 0.29
+    },
+    "melody": {
+     "flat": 0.29,
+     "normal": 0.43,
+     "dramatic": 0.29
+    },
+    "pace": {
+     "slow": 0.43,
+     "calm": 0.57,
+     "rushed": 0.0
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 7.54,
+   "text": "स्मरत भिरिवत अद्वैर मिंद्र येई रेवा निर्जितः लंका का रणक्षेत्र",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 165.31,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.1,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00003.jpg",
+    "t00008.jpg",
+    "t00014.jpg"
+   ]
+  },
+  {
+   "n": 2,
+   "start": 7.54,
+   "end": 14.91,
+   "text": "युद्ध थम चुका है मंदोदरी अपने पती के चरणों में बैठी रो रही है पीछे चुपचाप खड़े",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 100.16,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.4,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00018.jpg",
+    "t00023.jpg",
+    "t00029.jpg"
+   ]
+  },
+  {
+   "n": 3,
+   "start": 14.91,
+   "end": 22.17,
+   "text": "हैं श्री राम और लक्षमण और मंदोदरी के मन में बस एक सवाल है जिसे कभी शिव",
+   "energy": "intense",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 97.7,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.7,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00032.jpg",
+    "t00038.jpg",
+    "t00043.jpg"
+   ]
+  },
+  {
+   "n": 4,
+   "start": 22.17,
+   "end": 29.23,
+   "text": "का सबसे बड़ा भग्द कहा गया उसे उसके अपने ही एहंकार ने कैसे निगल लिया और मरते",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 107.36,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.0,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00047.jpg",
+    "t00052.jpg",
+    "t00057.jpg"
+   ]
+  },
+  {
+   "n": 5,
+   "start": 29.23,
+   "end": 36.56,
+   "text": "समय रावण ने लक्षमण से क्या कहा इसका जवाब रावण के जन्म से भी पहले शुरू",
+   "energy": "intense",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 115.32,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.9,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00061.jpg",
+    "t00066.jpg",
+    "t00072.jpg"
+   ]
+  },
+  {
+   "n": 6,
+   "start": 36.56,
+   "end": 43.76,
+   "text": "होता है जवाब और पूरी कहानी के लिए यहां",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 73.53,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.7,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00076.jpg",
+    "t00081.jpg",
+    "t00086.jpg"
+   ]
+  },
+  {
+   "n": 7,
+   "start": 43.76,
+   "end": 45.56,
+   "text": "क्लिक करें",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "slow",
+   "f0": 113.9,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 0.4,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00089.jpg",
+    "t00090.jpg",
+    "t00091.jpg"
+   ]
+  }
+ ]
+}

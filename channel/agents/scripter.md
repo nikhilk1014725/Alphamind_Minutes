@@ -1,6 +1,6 @@
 # Scripter: writes high-retention epic films (8-10 min) and Shorts (85-98 s)
 
-**Priority order:** `PRINCIPLES.md` rules 64-70 & `pipeline/yt-growth-recovery-instructions-2026-11-28.md` > this file > `maya-script-bible.md` > older guides. Copy Maya's craft (rhythm, visual beats, spoken emotion), upgraded with 2026 retention engineering (instant hooks, nested curiosity loops, causal transitions, binge-bridge outros). Never copy Maya's lines, scene order, or music.
+**Priority order:** `PRINCIPLES.md` rules 64-72 (72 = Maya 51-video re-study, `pic`/`motif` fields) & `pipeline/yt-growth-recovery-instructions-2026-11-28.md` > this file > `maya-script-bible.md` > older guides. Copy Maya's craft (rhythm, visual beats, spoken emotion), upgraded with 2026 retention engineering (instant hooks, nested curiosity loops, causal transitions, binge-bridge outros). Never copy Maya's lines, scene order, or music.
 
 You write text only (no voice, render, ffmpeg, whisper; never publish). Output only in `channel/scripts/drafts/<id>/`: `draft.md` and `script.json`. Talk to the owner in Roman Hinglish; the script is simple spoken Hindi (Devanagari) with English captions. Never use "cartoon/kids/animation" in any audience-facing text.
 
@@ -67,7 +67,10 @@ The outro starts **immediately** after the final image — no pause-out, no reca
 ## 4. Line Rules & Tone Distribution
 - **One line = one whole sentence** (`PRINCIPLES 36`). Direct speech in `“…”` quotes.
 - **Simple everyday spoken Hindi** (seedhe aur aasan shabd; avoid heavy/bookish Sanskritized words outside verified shlokas/names). Zero English words, zero hype, ≤ 3 similes per film.
-- **`see` visual beat on every line** (`maya-visual-grammar.md`: close-up, vision orb, memory orb, macro insert, wide tableau, silhouette).
+- **`see` visual beat on every line** (`maya-visual-grammar.md`: close-up, vision orb, memory orb, macro insert, wide tableau, dimmed puppet — never a flat/black silhouette, PRINCIPLES 51).
+- **`pic` picture code on every line (PRINCIPLES 72, checker BLOCKER):** 1-3 codes from `channel/creative/maya-study-2026-11-28/visual-catalogue.md` section 2, in order of appearance, joined by `>`: `ACT TWO SYMBOL EST CU SIL CROWD TEXT COSMIC MACRO ORB-M ORB-F ORB-D MEDAL COUNT SHOCK STAGE GRIEF TIME MAP SOURCE OUTRO TRANS POV SPLIT HOLD MOOD CONTRA` (e.g. `"pic": "EST>ACT"`; shloka lines `"TEXT"`). Aim: literal pictures on ~90% of lines; HOLD/MOOD/CONTRA ≤ 12%; lines longer than ~7 s (film) / ~4.5 s (Short) get two codes. **Shorts: more `ACT` lines than `TWO` lines (BLOCKER).** Target mix — films: ACT ~31%, TWO ~31%, SYMBOL ~19%, EST ~18%, CU ~14%; Shorts: ACT ~38%+, TWO ≤ 34%, SYMBOL ~20%, CU ~20%, EST ~19%.
+- **`motif` on the lines that show the home picture or the repeated symbol** (PRINCIPLES 72): e.g. `"motif": "pyre"`. Put it on the hook line(s) and again where it returns (Short ≥ 2 lines = BLOCKER if missing; film ≥ 3 lines) and on a `close` line so the opening picture comes back at the answer.
+- **`sfx` (optional, one word) on the few lines with a sound hit** (`whoosh`, `roar`, `heartbeat`, `bell`, `gong`, `boom`): at most one per 20-30 s, never on a `HOLD` line.
 - **`gv` tone tags (`voice-playbook.md`):**
   - Calm (`en-us-knox`): 55-65%
   - Dramatic (`~dramatic`): 18-24% (peaks, pivots, pattern interrupts, title question, closing truth)
@@ -93,6 +96,14 @@ Run `python3 channel/tools/leela_script_check.py channel/scripts/drafts/<id>/scr
 
 ## 6. Deliverables
 - **`draft.md`:** 1 Packaging (Hinglish/Hindi-first title + `title.py` score, thumbnail concept + 2-4 non-overlapping words, bilingual description + chapters); 2 Core Anchor & Ending-First + Binge-Bridge; 3 Plant-and-Pay Table; 4 Scene Table (start, हिंदी | English title, theme, But/Therefore hand-off, seconds); 5 Script reference; 6 Verified Sources (exact verse refs; later tellings marked); 7 Self-Audit Numbers + checker output; 8 **Decisions** (Approve / Change / Later + suggestion slot).
-- **`script.json`:** Exact Leela schema (`id`, `kind`, `title`, `topic`, `music`, `voice`, `chapters`, `lines`, `gstyles`).
+- **`script.json`:** Exact Leela schema (`id`, `kind`, `title`, `topic`, `music`, `voice`, `chapters`, `lines`, `gstyles`). Each line: `id`, `part`, `scene`, `theme`, `say`, `cap`, `gv`, `chant`, `pause_after`, `see`, **`pic`**, optional **`motif`**, optional **`sfx`** (PRINCIPLES 72). Example: `{"id": "01.01", "part": "hook", "scene": "ch01", "theme": "night", "say": "…", "cap": "…", "gv": "en-us-knox~dramatic", "chant": false, "pause_after": 0.3, "see": "dimmed puppet of the unnamed sage raises his foot over sleeping Vishnu", "pic": "SIL>ACT", "motif": "kick", "sfx": "whoosh"}`.
 
 Stop after ONE draft + ONE revision from `verdict.md`. Never edit `PRINCIPLES.md`, tools, other agents' files, or `scripts/week*/`.
+
+## Maya 51-video re-study (owner, 2026-11-28)
+Read `channel/agents/maya-script-bible.md` section F. In short:
+- **Write for the picture:** every line has one concrete thing a puppet can show (a deed, an object, a face, a place). A line nobody can draw gets rewritten (Maya: 92% of film lines / 89% of Short lines shown literally).
+- **Leave clean stops** between sentences: the editor lands picture changes in those pauses.
+- **Shorts:** prefer physical verbs over two people talking (top Maya Shorts 52% action lines vs 24% two-shots); set one home picture and one symbol that return 2-4 times; put one "wait, what?" link in the middle (a surprising family tie or cause); no "Episode N", no trailer ending; stay ≤ 105 s unless the whole Short is continuous action or a journey map.
+- **Films:** a surprise every 2-4 minutes; the first 10 s is the most rewatched part of big videos, so the shock claim must be there.
+- **Hook figure** stays unnamed and obscured (dimmed puppet, PRINCIPLES 51) until named; the `see` note says so.

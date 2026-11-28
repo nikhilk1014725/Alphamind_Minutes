@@ -1,0 +1,124 @@
+{
+ "summary": {
+  "file": "/Users/nikhilkumar/Movies/AlphaMind - Shorts/research/maya-effects/shorts/vfAuFU9p6Ek.mp4",
+  "sentences": 6,
+  "speech_seconds": 44.7,
+  "voice_f0_median_hz": 126.3,
+  "voice_guess": "low/male-range",
+  "pitch_range_st_median": 12.12,
+  "pitch_range_st_whole_file_p10_p90": 12.92,
+  "words_per_min": 58.2,
+  "pause_median_s": 0.0,
+  "pause_long_count_over_1s": 1,
+  "loudness_spread_db_p10_p90": 2.0,
+  "share": {
+   "energy": {
+    "soft": 0.0,
+    "normal": 1.0,
+    "intense": 0.0
+   },
+   "melody": {
+    "flat": 0.33,
+    "normal": 0.5,
+    "dramatic": 0.17
+   },
+   "pace": {
+    "slow": 0.5,
+    "calm": 0.0,
+    "rushed": 0.5
+   }
+  }
+ },
+ "sentences": [
+  {
+   "db": 80.53,
+   "f0": 167.96,
+   "range_st": 3.97,
+   "move_st": 22.73,
+   "voiced": 0.75,
+   "start": 1.0,
+   "end": 8.3,
+   "pause_before": 1.0,
+   "wps": 1.64,
+   "text": "सशूला निर्भिन्न महा भुजान तरफ प्रविष्वल शोनित मुद्वमन मुखात हर महायोध्धा के",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "rushed"
+  },
+  {
+   "db": 78.36,
+   "f0": 100.21,
+   "range_st": 7.78,
+   "move_st": 68.23,
+   "voiced": 0.37,
+   "start": 8.3,
+   "end": 15.46,
+   "pause_before": 0,
+   "wps": 2.09,
+   "text": "जीवन में एक युद्ध ऐसा आता है जो सबसे कठिन होता है हनुमान भी इससे",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "rushed"
+  },
+  {
+   "db": 78.22,
+   "f0": 145.03,
+   "range_st": 14.9,
+   "move_st": 78.2,
+   "voiced": 0.38,
+   "start": 15.46,
+   "end": 22.02,
+   "pause_before": 0,
+   "wps": 1.68,
+   "text": "नहीं बचपाए वो जिसने समुद्र लांगा जिसने अकेले लंका जला दी",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "rushed"
+  },
+  {
+   "db": 79.81,
+   "f0": 125.57,
+   "range_st": 13.39,
+   "move_st": 72.43,
+   "voiced": 0.4,
+   "start": 30.0,
+   "end": 40.17,
+   "pause_before": 7.98,
+   "wps": 0.3,
+   "text": "पूरी कहानी के",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow"
+  },
+  {
+   "db": 79.96,
+   "f0": 142.52,
+   "range_st": 11.95,
+   "move_st": 76.85,
+   "voiced": 0.47,
+   "start": 40.17,
+   "end": 50.33,
+   "pause_before": 0,
+   "wps": 0.3,
+   "text": "लिए यहां क्लिक",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow"
+  },
+  {
+   "db": 79.17,
+   "f0": 145.02,
+   "range_st": 12.28,
+   "move_st": 72.0,
+   "voiced": 0.63,
+   "start": 50.33,
+   "end": 53.72,
+   "pause_before": 0,
+   "wps": 0.3,
+   "text": "करें",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow"
+  }
+ ]
+}

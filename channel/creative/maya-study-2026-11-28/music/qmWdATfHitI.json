@@ -1,0 +1,92 @@
+{
+ "id": "qmWdATfHitI",
+ "seconds": 120.0,
+ "bed_share": 0.42,
+ "music_db_under_voice": -32.5,
+ "duck_db": 14.0,
+ "music_before_first_word_s": 0.0,
+ "music_after_last_word_s": -931.5,
+ "silence_share": 0.042,
+ "tempo_bpm": 115,
+ "brightness_hz": 1150,
+ "hits": 7,
+ "hits_per_min": 3.5,
+ "hits_on_picture_beat": 0.14,
+ "picture_beats_with_hit": 0.0,
+ "hits_on_line_start": 0.0,
+ "hit_times": [
+  16.6,
+  23.6,
+  29.2,
+  34.1,
+  55.0,
+  83.1,
+  99.0
+ ],
+ "tag_share": {
+  "Music": 0.75,
+  "Violin, fiddle": 0.1,
+  "Cello": 0.07,
+  "Speech": 0.07,
+  "Piano": 0.05,
+  "Brass instrument": 0.05,
+  "Silence": 0.05,
+  "Orchestra": 0.03,
+  "Synthesizer": 0.03,
+  "Ambient music": 0.02,
+  "Whoosh, swoosh, swish": 0.02,
+  "Horse": 0.02,
+  "Ding": 0.02
+ },
+ "tag_times": {
+  "Violin, fiddle": [
+   60.0,
+   74.0,
+   76.0,
+   92.0,
+   94.0,
+   114.0
+  ],
+  "Cello": [
+   60.0,
+   72.0,
+   74.0,
+   114.0
+  ],
+  "Piano": [
+   22.0,
+   28.0,
+   34.0
+  ],
+  "Orchestra": [
+   86.0,
+   92.0
+  ],
+  "Synthesizer": [
+   22.0,
+   34.0
+  ],
+  "Ambient music": [
+   12.0
+  ],
+  "Brass instrument": [
+   26.0,
+   72.0,
+   86.0
+  ],
+  "Whoosh, swoosh, swish": [
+   50.0
+  ],
+  "Horse": [
+   70.0
+  ],
+  "Ding": [
+   54.0
+  ],
+  "Silence": [
+   40.0,
+   44.0,
+   46.0
+  ]
+ }
+}

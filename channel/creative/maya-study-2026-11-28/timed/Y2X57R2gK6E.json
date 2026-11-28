@@ -1,0 +1,654 @@
+{
+ "meta": {
+  "id": "Y2X57R2gK6E",
+  "kind": "shorts",
+  "title": "Shiva-Shakti, Episode 02. The man who would insult Shiva once gave him his own daughter, gladly.",
+  "views": 80226,
+  "upload_date": "20261116",
+  "duration": 123.0,
+  "chapters": [],
+  "cuts_total": 0,
+  "cuts_per_min": 0.0,
+  "beats_total": 45,
+  "beats_per_min": 22.0,
+  "beats": [
+   2.5,
+   4.0,
+   6.5,
+   8.0,
+   13.0,
+   15.0,
+   18.0,
+   27.5,
+   29.5,
+   34.5,
+   37.0,
+   38.5,
+   39.5,
+   41.0,
+   43.5,
+   45.5,
+   48.5,
+   51.5,
+   54.5,
+   58.0,
+   59.5,
+   61.0,
+   63.5,
+   65.5,
+   67.5,
+   69.5,
+   73.0,
+   75.5,
+   76.5,
+   78.0,
+   81.5,
+   83.0,
+   84.0,
+   89.0,
+   93.5,
+   95.0,
+   97.0,
+   98.0,
+   100.0,
+   102.0,
+   105.5,
+   106.5,
+   109.0,
+   111.5,
+   113.0
+  ],
+  "summary": {
+   "file": "/Users/nikhilkumar/Movies/AlphaMind - Shorts/research/maya-effects/shorts/Y2X57R2gK6E.mp4",
+   "sentences": 23,
+   "speech_seconds": 92.9,
+   "voice_f0_median_hz": 110.2,
+   "voice_guess": "low/male-range",
+   "pitch_range_st_median": 9.35,
+   "pitch_range_st_whole_file_p10_p90": 11.25,
+   "words_per_min": 145.0,
+   "pause_median_s": 0.54,
+   "pause_long_count_over_1s": 1,
+   "loudness_spread_db_p10_p90": 3.3,
+   "share": {
+    "energy": {
+     "soft": 0.17,
+     "normal": 0.78,
+     "intense": 0.04
+    },
+    "melody": {
+     "flat": 0.3,
+     "normal": 0.43,
+     "dramatic": 0.26
+    },
+    "pace": {
+     "slow": 0.04,
+     "calm": 0.87,
+     "rushed": 0.09
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 7.03,
+   "text": "जिस दक्ष ने आगे चल कर शिव का अपमान किया, उसी ने कभी खुशी-खुशी अपनी बेटी उन्हें",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 124.22,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.2,
+   "beats_in": [
+    2.5,
+    4.0,
+    6.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00003.jpg",
+    "t00008.jpg",
+    "t00013.jpg"
+   ]
+  },
+  {
+   "n": 2,
+   "start": 7.03,
+   "end": 7.86,
+   "text": "सौपी थी.",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 85.53,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.0,
+   "beats_in": [],
+   "beat_at_start": true,
+   "frames3": [
+    "t00015.jpg",
+    "t00015.jpg",
+    "t00016.jpg"
+   ]
+  },
+  {
+   "n": 3,
+   "start": 8.22,
+   "end": 15.3,
+   "text": "शिव शक्ती, एपिसोड टू, विवाह सती ने कहा था, मेरा हाथ",
+   "energy": "soft",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 148.71,
+   "pause_before": 0.36,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.8,
+   "beats_in": [
+    13.0,
+    15.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00019.jpg",
+    "t00024.jpg",
+    "t00029.jpg"
+   ]
+  },
+  {
+   "n": 4,
+   "start": 15.3,
+   "end": 17.26,
+   "text": "मेरे पिता से मांगिये.",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 105.64,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.0,
+   "beats_in": [],
+   "beat_at_start": true,
+   "frames3": [
+    "t00032.jpg",
+    "t00033.jpg",
+    "t00035.jpg"
+   ]
+  },
+  {
+   "n": 5,
+   "start": 17.92,
+   "end": 20.94,
+   "text": "और महायोगी शिव पहली बार बेचैन थे.",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 112.3,
+   "pause_before": 0.66,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.8,
+   "beats_in": [
+    18.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00037.jpg",
+    "t00039.jpg",
+    "t00042.jpg"
+   ]
+  },
+  {
+   "n": 6,
+   "start": 21.54,
+   "end": 24.4,
+   "text": "गणों से बार-बार पूछते, सती कहा है?",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 151.9,
+   "pause_before": 0.6,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.8,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00044.jpg",
+    "t00046.jpg",
+    "t00049.jpg"
+   ]
+  },
+  {
+   "n": 7,
+   "start": 25.12,
+   "end": 29.18,
+   "text": "दक्ष ने हाथ जोड कर कहा, ऐसा ही हो, ऐसा ही हो.",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 100.99,
+   "pause_before": 0.72,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.2,
+   "beats_in": [
+    27.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00052.jpg",
+    "t00055.jpg",
+    "t00058.jpg"
+   ]
+  },
+  {
+   "n": 8,
+   "start": 29.48,
+   "end": 36.48,
+   "text": "चैत्र की त्रयोदशी को बाराज चली, विश्नु गरुड पर और शिव अपने बैल पर.",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 113.26,
+   "pause_before": 0.3,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.2,
+   "beats_in": [
+    29.5,
+    34.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00062.jpg",
+    "t00066.jpg",
+    "t00072.jpg"
+   ]
+  },
+  {
+   "n": 9,
+   "start": 37.14,
+   "end": 44.54,
+   "text": "शिव ने चाहा, और उनके सांप, उनका बाघंबर, उनकी जटाएं और चंद्रमा, सब विवा के गहने बन",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 134.33,
+   "pause_before": 0.66,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.4,
+   "beats_in": [
+    38.5,
+    39.5,
+    41.0,
+    43.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00077.jpg",
+    "t00082.jpg",
+    "t00088.jpg"
+   ]
+  },
+  {
+   "n": 10,
+   "start": 44.54,
+   "end": 44.98,
+   "text": "गए.",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 82.17,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 0.0,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00090.jpg",
+    "t00090.jpg",
+    "t00090.jpg"
+   ]
+  },
+  {
+   "n": 11,
+   "start": 45.3,
+   "end": 50.84,
+   "text": "दक्ष ने बड़े आदर से उनका स्वागत किया, और ब्रह्मा जी ने विवा करवाया.",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 98.56,
+   "pause_before": 0.32,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.2,
+   "beats_in": [
+    45.5,
+    48.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00093.jpg",
+    "t00097.jpg",
+    "t00101.jpg"
+   ]
+  },
+  {
+   "n": 12,
+   "start": 51.48,
+   "end": 57.42,
+   "text": "विदा के समय, दक्ष बहुत दूर तक बेटी और दामाद के साथ पैदल चलते रहे.",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 103.49,
+   "pause_before": 0.64,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.5,
+   "beats_in": [
+    51.5,
+    54.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00105.jpg",
+    "t00109.jpg",
+    "t00114.jpg"
+   ]
+  },
+  {
+   "n": 13,
+   "start": 57.94,
+   "end": 65.4,
+   "text": "कैलाश पर, शिव अपने हाथों से जंगली फूलों की माला गूंथते, सती के कुंडल सवारते, पैरों",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 112.12,
+   "pause_before": 0.52,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.7,
+   "beats_in": [
+    58.0,
+    59.5,
+    61.0,
+    63.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00119.jpg",
+    "t00124.jpg",
+    "t00130.jpg"
+   ]
+  },
+  {
+   "n": 14,
+   "start": 65.4,
+   "end": 66.8,
+   "text": "में महावर लगाते.",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 101.64,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.8,
+   "beats_in": [
+    65.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00132.jpg",
+    "t00133.jpg",
+    "t00134.jpg"
+   ]
+  },
+  {
+   "n": 15,
+   "start": 67.48,
+   "end": 70.64,
+   "text": "और कभी पीछे से आकर उनकी आखें मूंद लेते.",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 112.05,
+   "pause_before": 0.68,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.0,
+   "beats_in": [
+    67.5,
+    69.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00136.jpg",
+    "t00139.jpg",
+    "t00141.jpg"
+   ]
+  },
+  {
+   "n": 16,
+   "start": 81.48,
+   "end": 85.38,
+   "text": "शिव हस पड़े और उन्हें बादलों से भी उपर ले गए.",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 128.58,
+   "pause_before": 10.84,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 17.9,
+   "beats_in": [
+    81.5,
+    83.0,
+    84.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00165.jpg",
+    "t00167.jpg",
+    "t00170.jpg"
+   ]
+  },
+  {
+   "n": 17,
+   "start": 85.92,
+   "end": 88.28,
+   "text": "यहां बादल कभी नहीं पहुँचते.",
+   "energy": "intense",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 129.95,
+   "pause_before": 0.54,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.7,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00173.jpg",
+    "t00175.jpg",
+    "t00176.jpg"
+   ]
+  },
+  {
+   "n": 18,
+   "start": 88.8,
+   "end": 91.3,
+   "text": "दस हजार दिव्यवर्ष बीद गए.",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 101.73,
+   "pause_before": 0.52,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 18.5,
+   "beats_in": [
+    89.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00179.jpg",
+    "t00181.jpg",
+    "t00183.jpg"
+   ]
+  },
+  {
+   "n": 19,
+   "start": 91.84,
+   "end": 96.42,
+   "text": "शिव को न यग्य याद रहा, न वेद, न तप, बस सती.",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 97.85,
+   "pause_before": 0.54,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 12.8,
+   "beats_in": [
+    93.5,
+    95.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00186.jpg",
+    "t00189.jpg",
+    "t00192.jpg"
+   ]
+  },
+  {
+   "n": 20,
+   "start": 97.22,
+   "end": 101.06,
+   "text": "फिर एक दिन बैल पर घूमते हुए वो दंडकवन पहुँचे.",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 101.26,
+   "pause_before": 0.8,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 12.6,
+   "beats_in": [
+    98.0,
+    100.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00196.jpg",
+    "t00199.jpg",
+    "t00202.jpg"
+   ]
+  },
+  {
+   "n": 21,
+   "start": 101.8,
+   "end": 105.12,
+   "text": "वहां एक राजकुमार अपनी पत्नी के लिए रो रहा था.",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 110.36,
+   "pause_before": 0.74,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.4,
+   "beats_in": [
+    102.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00205.jpg",
+    "t00207.jpg",
+    "t00210.jpg"
+   ]
+  },
+  {
+   "n": 22,
+   "start": 105.12,
+   "end": 108.42,
+   "text": "और महादेव ने जुक कर उसे प्रणाम किया.",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 90.96,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.0,
+   "beats_in": [
+    105.5,
+    106.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00212.jpg",
+    "t00214.jpg",
+    "t00217.jpg"
+   ]
+  },
+  {
+   "n": 23,
+   "start": 109.06,
+   "end": 112.98,
+   "text": "और उसी पल सती के मन में पहला संदेह जागा.",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 88.77,
+   "pause_before": 0.64,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.0,
+   "beats_in": [
+    111.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00220.jpg",
+    "t00223.jpg",
+    "t00226.jpg"
+   ]
+  }
+ ]
+}

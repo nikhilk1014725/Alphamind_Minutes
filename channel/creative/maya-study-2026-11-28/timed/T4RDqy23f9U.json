@@ -1,0 +1,497 @@
+{
+ "meta": {
+  "id": "T4RDqy23f9U",
+  "kind": "shorts",
+  "title": "शेषनाग और वासुकि: एक माँ के दो बेटे 🐍 Sheshnag & Vasuki, the Serpent Brothers",
+  "views": 3894014,
+  "upload_date": "20261030",
+  "duration": 85.0,
+  "chapters": [],
+  "cuts_total": 4,
+  "cuts_per_min": 2.8,
+  "beats_total": 28,
+  "beats_per_min": 19.8,
+  "beats": [
+   2.5,
+   4.5,
+   7.5,
+   10.0,
+   11.5,
+   15.5,
+   18.0,
+   20.5,
+   22.5,
+   25.5,
+   29.5,
+   32.0,
+   33.5,
+   36.0,
+   39.0,
+   42.5,
+   45.0,
+   48.5,
+   50.0,
+   53.5,
+   57.5,
+   68.5,
+   72.0,
+   73.5,
+   75.5,
+   77.0,
+   79.0,
+   81.5
+  ],
+  "summary": {
+   "file": "/Users/nikhilkumar/Movies/AlphaMind - Shorts/research/maya-effects/shorts/T4RDqy23f9U.mp4",
+   "sentences": 17,
+   "speech_seconds": 79.0,
+   "voice_f0_median_hz": 104.5,
+   "voice_guess": "low/male-range",
+   "pitch_range_st_median": 8.92,
+   "pitch_range_st_whole_file_p10_p90": 9.25,
+   "words_per_min": 127.4,
+   "pause_median_s": 0.08,
+   "pause_long_count_over_1s": 1,
+   "loudness_spread_db_p10_p90": 2.5,
+   "share": {
+    "energy": {
+     "soft": 0.0,
+     "normal": 1.0,
+     "intense": 0.0
+    },
+    "melody": {
+     "flat": 0.24,
+     "normal": 0.47,
+     "dramatic": 0.29
+    },
+    "pace": {
+     "slow": 0.0,
+     "calm": 0.76,
+     "rushed": 0.24
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 7.04,
+   "text": "एक ही मा के दो बेटे, एक बने विश्णू की शया और दूसरे शिव के गले का हार.",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "rushed",
+   "f0": 90.51,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.4,
+   "beats_in": [
+    2.5,
+    4.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00003.jpg",
+    "t00008.jpg",
+    "t00013.jpg"
+   ]
+  },
+  {
+   "n": 2,
+   "start": 7.58,
+   "end": 9.04,
+   "text": "शेशनाग और वासुकी.",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 108.86,
+   "pause_before": 0.54,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 1.4,
+   "beats_in": [],
+   "beat_at_start": true,
+   "frames3": [
+    "t00016.jpg",
+    "t00017.jpg",
+    "t00018.jpg"
+   ]
+  },
+  {
+   "n": 3,
+   "start": 9.04,
+   "end": 14.9,
+   "text": "कद्रू के हजार नाग पुत्रों में सबसे बड़े थे शेश, फिर वासुकी.",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 114.59,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.9,
+   "beats_in": [
+    10.0,
+    11.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00020.jpg",
+    "t00024.jpg",
+    "t00029.jpg"
+   ]
+  },
+  {
+   "n": 4,
+   "start": 15.48,
+   "end": 20.04,
+   "text": "मा कद्रू ने एक शर्त में छल किया और बेटों से साथ देने को कहा.",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 116.77,
+   "pause_before": 0.58,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.4,
+   "beats_in": [
+    15.5,
+    18.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00033.jpg",
+    "t00036.jpg",
+    "t00039.jpg"
+   ]
+  },
+  {
+   "n": 5,
+   "start": 20.3,
+   "end": 25.22,
+   "text": "शेश ने मना कर दिया, वे सब छोड़कर तपस्या में चले गए.",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 96.81,
+   "pause_before": 0.26,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.6,
+   "beats_in": [
+    20.5,
+    22.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00043.jpg",
+    "t00046.jpg",
+    "t00050.jpg"
+   ]
+  },
+  {
+   "n": 6,
+   "start": 25.22,
+   "end": 29.32,
+   "text": "प्रसन्न होकर ब्रह्मा ने उन्हें पृत्वी थामने का काम सौपा.",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 115.89,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [
+    29.4,
+    29.77
+   ],
+   "cut_near_start": false,
+   "motion": 3.4,
+   "beats_in": [
+    25.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00052.jpg",
+    "t00055.jpg",
+    "t00058.jpg"
+   ]
+  },
+  {
+   "n": 7,
+   "start": 29.82,
+   "end": 35.3,
+   "text": "तब से शेश धर्ती को अपने फनों पर उठाए हैं, और विश्णू की शया भी वही है.",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "rushed",
+   "f0": 114.52,
+   "pause_before": 0.5,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": true,
+   "motion": 14.4,
+   "beats_in": [
+    32.0,
+    33.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00062.jpg",
+    "t00066.jpg",
+    "t00070.jpg"
+   ]
+  },
+  {
+   "n": 8,
+   "start": 35.68,
+   "end": 40.99,
+   "text": "उधर वासुकी नागों के राजा बने, समुद्र मन्थन में वही बने रस्सी.",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 112.28,
+   "pause_before": 0.38,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.9,
+   "beats_in": [
+    36.0,
+    39.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00073.jpg",
+    "t00077.jpg",
+    "t00081.jpg"
+   ]
+  },
+  {
+   "n": 9,
+   "start": 40.99,
+   "end": 47.62,
+   "text": "विश उठा तो शिव ने पी लिया और वासुकी को मिला उनके गले में स्थान.",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 105.09,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.3,
+   "beats_in": [
+    42.5,
+    45.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00084.jpg",
+    "t00089.jpg",
+    "t00094.jpg"
+   ]
+  },
+  {
+   "n": 10,
+   "start": 48.5,
+   "end": 50.44,
+   "text": "पर शेश फिर आये.",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 121.71,
+   "pause_before": 0.88,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.5,
+   "beats_in": [
+    48.5,
+    50.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00098.jpg",
+    "t00099.jpg",
+    "t00101.jpg"
+   ]
+  },
+  {
+   "n": 11,
+   "start": 50.44,
+   "end": 57.74,
+   "text": "त्रेता में राम के छोटे भाई बनकर, जो 14 साल एक रात भी नहीं सोये.",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 101.41,
+   "pause_before": 0,
+   "cuts_in": [
+    53.67
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.6,
+   "beats_in": [
+    53.5,
+    57.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00104.jpg",
+    "t00109.jpg",
+    "t00114.jpg"
+   ]
+  },
+  {
+   "n": 12,
+   "start": 57.74,
+   "end": 58.22,
+   "text": "पहचाना?",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 118.6,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.3,
+   "beats_in": [],
+   "beat_at_start": true,
+   "frames3": [
+    "t00116.jpg",
+    "t00116.jpg",
+    "t00117.jpg"
+   ]
+  },
+  {
+   "n": 13,
+   "start": 58.22,
+   "end": 62.6,
+   "text": "फिर द्वापर में कृष्ण के बड़े भाई बलराम बनकर.",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 108.88,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.2,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00118.jpg",
+    "t00121.jpg",
+    "t00125.jpg"
+   ]
+  },
+  {
+   "n": 14,
+   "start": 62.76,
+   "end": 68.88,
+   "text": "जब बलराम ने देह त्यागी, तो एक श्वेत नाग सागर में समा गया.",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 97.3,
+   "pause_before": 0.16,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.6,
+   "beats_in": [
+    68.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00128.jpg",
+    "t00132.jpg",
+    "t00137.jpg"
+   ]
+  },
+  {
+   "n": 15,
+   "start": 68.88,
+   "end": 72.65,
+   "text": "वहाँ उनका स्वागत करने आये उनके भाई वासुकी.",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 92.88,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 11.2,
+   "beats_in": [
+    72.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00139.jpg",
+    "t00142.jpg",
+    "t00145.jpg"
+   ]
+  },
+  {
+   "n": 16,
+   "start": 72.65,
+   "end": 78.3,
+   "text": "एक भाई ने धर्ती थामी और दूसरे को महादेव ने थाम लिया.",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 99.75,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [
+    78.97
+   ],
+   "cut_near_start": false,
+   "motion": 10.7,
+   "beats_in": [
+    73.5,
+    75.5,
+    77.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00147.jpg",
+    "t00151.jpg",
+    "t00156.jpg"
+   ]
+  },
+  {
+   "n": 17,
+   "start": 79.76,
+   "end": 83.76,
+   "text": "ऐसी ही और रोचक कहानियों के लिए Maya Effects को follow करें.",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "rushed",
+   "f0": 142.14,
+   "pause_before": 1.46,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.0,
+   "beats_in": [
+    81.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00161.jpg",
+    "t00164.jpg",
+    "t00167.jpg"
+   ]
+  }
+ ]
+}

@@ -71,7 +71,7 @@
 ---
 
 ## Checklist for Future Films & Shorts
-1. [ ] Script checked with `leela_script_check.py` and cold-read by auditor & coordinator.
+1. [ ] Script checked with `leela_script_check.py` (incl. Maya v2 `pic`/`motif` checks, PRINCIPLES 72) and cold-read by auditor & coordinator.
 2. [ ] Mandatory Shloka included in script and visuals (Principle 45).
 3. [ ] Character assets drawn from canonical `Cast.tsx` and `Figure.tsx` presets — no generic props.
 4. [ ] Any visual/script fix delegated immediately to original subagent (Principle 54).

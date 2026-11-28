@@ -1,0 +1,915 @@
+{
+ "meta": {
+  "id": "1SX68MS6bHc",
+  "kind": "shorts",
+  "title": "Shri Ram could not light his own father's pyre, yet he lit a vulture's.",
+  "views": 853681,
+  "upload_date": "20261112",
+  "duration": 168.0,
+  "chapters": [],
+  "cuts_total": 7,
+  "cuts_per_min": 2.5,
+  "beats_total": 52,
+  "beats_per_min": 18.6,
+  "beats": [
+   3.0,
+   4.5,
+   9.0,
+   14.5,
+   17.5,
+   18.5,
+   20.5,
+   21.5,
+   24.0,
+   25.5,
+   26.5,
+   33.0,
+   38.0,
+   42.5,
+   44.0,
+   46.0,
+   49.5,
+   54.5,
+   57.0,
+   62.0,
+   64.0,
+   65.0,
+   66.0,
+   71.0,
+   77.0,
+   79.0,
+   82.0,
+   83.5,
+   90.5,
+   95.0,
+   97.0,
+   107.5,
+   111.5,
+   114.0,
+   118.5,
+   122.5,
+   123.5,
+   128.0,
+   130.0,
+   133.5,
+   135.5,
+   139.5,
+   142.5,
+   144.0,
+   145.0,
+   146.0,
+   148.0,
+   150.5,
+   152.5,
+   158.5,
+   162.5,
+   166.5
+  ],
+  "summary": {
+   "file": "/Users/nikhilkumar/Movies/AlphaMind - Shorts/research/maya-effects/shorts/1SX68MS6bHc.mp4",
+   "sentences": 33,
+   "speech_seconds": 142.9,
+   "voice_f0_median_hz": 122.9,
+   "voice_guess": "low/male-range",
+   "pitch_range_st_median": 10.12,
+   "pitch_range_st_whole_file_p10_p90": 12.14,
+   "words_per_min": 135.9,
+   "pause_median_s": 0.0,
+   "pause_long_count_over_1s": 2,
+   "loudness_spread_db_p10_p90": 4.2,
+   "share": {
+    "energy": {
+     "soft": 0.33,
+     "normal": 0.67,
+     "intense": 0.0
+    },
+    "melody": {
+     "flat": 0.33,
+     "normal": 0.3,
+     "dramatic": 0.33
+    },
+    "pace": {
+     "slow": 0.15,
+     "calm": 0.76,
+     "rushed": 0.09
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 7.11,
+   "text": "श्री राम अपने पिता की चिता को अगनी नहीं दे पाए, पर एक गिध की चिता उन्होंने अपने",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 99.36,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.9,
+   "beats_in": [
+    3.0,
+    4.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00003.jpg",
+    "t00008.jpg",
+    "t00013.jpg"
+   ]
+  },
+  {
+   "n": 2,
+   "start": 7.11,
+   "end": 9.88,
+   "text": "हाथों से जलाई, कौन था ये गिध?",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 134.38,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.8,
+   "beats_in": [
+    9.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00016.jpg",
+    "t00017.jpg",
+    "t00020.jpg"
+   ]
+  },
+  {
+   "n": 3,
+   "start": 10.54,
+   "end": 14.51,
+   "text": "कहानी शुरू होती है विंता के दो अंडों से।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 117.07,
+   "pause_before": 0.66,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.5,
+   "beats_in": [
+    14.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00023.jpg",
+    "t00026.jpg",
+    "t00029.jpg"
+   ]
+  },
+  {
+   "n": 4,
+   "start": 14.51,
+   "end": 21.58,
+   "text": "बेसबरी में उन्होंने एक अंडा समय से पहरे तोड़ दिया और निकला अरुण, आधा बना हुआ।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 117.8,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.2,
+   "beats_in": [
+    17.5,
+    18.5,
+    20.5,
+    21.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00032.jpg",
+    "t00037.jpg",
+    "t00042.jpg"
+   ]
+  },
+  {
+   "n": 5,
+   "start": 21.58,
+   "end": 26.32,
+   "text": "अरुन बने सूर्य के सार्थी और दूसरे अंडे से निकले गरुड।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 137.34,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.1,
+   "beats_in": [
+    24.0,
+    25.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00045.jpg",
+    "t00048.jpg",
+    "t00052.jpg"
+   ]
+  },
+  {
+   "n": 6,
+   "start": 26.32,
+   "end": 32.32,
+   "text": "अरुन के बेटे थे संपाती और जटायू, यानी जटायू गरुड के भतीजे थे।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 117.66,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.8,
+   "beats_in": [
+    26.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00055.jpg",
+    "t00059.jpg",
+    "t00064.jpg"
+   ]
+  },
+  {
+   "n": 7,
+   "start": 32.32,
+   "end": 36.54,
+   "text": "जवानी में दोनों भाई सूरच छूने उड़े।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "slow",
+   "f0": 146.83,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.1,
+   "beats_in": [
+    33.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00066.jpg",
+    "t00069.jpg",
+    "t00073.jpg"
+   ]
+  },
+  {
+   "n": 8,
+   "start": 36.54,
+   "end": 41.52,
+   "text": "जटायू जुलसने लगे तो संपाती ने अपने पं जटायू जुलसने लगे तो संपाती ने अपने पंखों से उन्हें ढक लिया।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "rushed",
+   "f0": 131.69,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.5,
+   "beats_in": [
+    38.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00075.jpg",
+    "t00079.jpg",
+    "t00082.jpg"
+   ]
+  },
+  {
+   "n": 9,
+   "start": 41.52,
+   "end": 45.54,
+   "text": "संपाती के पंख जल गए और दोनों भाई बिछड़ दै।",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 93.0,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.1,
+   "beats_in": [
+    42.5,
+    44.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00085.jpg",
+    "t00088.jpg",
+    "t00091.jpg"
+   ]
+  },
+  {
+   "n": 10,
+   "start": 46.12,
+   "end": 53.15,
+   "text": "युगों बाद राजा दशरत के मित्र जटायू ने पंचवटी में राम को वचन दिया, सीता की रक्षा मैं",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 120.26,
+   "pause_before": 0.58,
+   "cuts_in": [],
+   "cuts_after": [
+    63.3
+   ],
+   "cut_near_start": false,
+   "motion": 6.5,
+   "beats_in": [
+    49.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00095.jpg",
+    "t00100.jpg",
+    "t00105.jpg"
+   ]
+  },
+  {
+   "n": 11,
+   "start": 66.54,
+   "end": 72.54,
+   "text": "चूर-चूर कर दिया, तब रावण ने चंद्रहास से उनके पंख काट डाले।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 144.25,
+   "pause_before": 13.39,
+   "cuts_in": [
+    66.77,
+    71.63
+   ],
+   "cuts_after": [],
+   "cut_near_start": true,
+   "motion": 12.3,
+   "beats_in": [
+    71.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00135.jpg",
+    "t00140.jpg",
+    "t00144.jpg"
+   ]
+  },
+  {
+   "n": 12,
+   "start": 72.54,
+   "end": 78.54,
+   "text": "कटे पंखों के साथ जटायू सांस थामे रहे, सिर्फ राम के इंतजार में।",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 93.33,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.5,
+   "beats_in": [
+    77.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00147.jpg",
+    "t00152.jpg",
+    "t00156.jpg"
+   ]
+  },
+  {
+   "n": 13,
+   "start": 78.54,
+   "end": 82.54,
+   "text": "आखरी सांसों में बोले, रावण दक्षण गया है।",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 108.93,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.3,
+   "beats_in": [
+    79.0,
+    82.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00159.jpg",
+    "t00162.jpg",
+    "t00165.jpg"
+   ]
+  },
+  {
+   "n": 14,
+   "start": 82.54,
+   "end": 86.54,
+   "text": "और उसने सीता को विंद मुहूर्त में चुराया है।",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 99.49,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.3,
+   "beats_in": [
+    83.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00167.jpg",
+    "t00170.jpg",
+    "t00173.jpg"
+   ]
+  },
+  {
+   "n": 15,
+   "start": 86.54,
+   "end": 90.54,
+   "text": "उस घड़ी छीनी गई चीज लौठ ही आती है।",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 98.54,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.5,
+   "beats_in": [
+    90.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00175.jpg",
+    "t00178.jpg",
+    "t00181.jpg"
+   ]
+  },
+  {
+   "n": 16,
+   "start": 90.54,
+   "end": 94.54,
+   "text": "और श्री राम की गोद में जटायू ने प्राण त्याग दिये।",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "rushed",
+   "f0": 89.26,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.9,
+   "beats_in": [],
+   "beat_at_start": true,
+   "frames3": [
+    "t00183.jpg",
+    "t00186.jpg",
+    "t00189.jpg"
+   ]
+  },
+  {
+   "n": 17,
+   "start": 94.54,
+   "end": 96.54,
+   "text": "श्री राम बोले,",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 104.53,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 11.3,
+   "beats_in": [
+    95.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00190.jpg",
+    "t00192.jpg",
+    "t00193.jpg"
+   ]
+  },
+  {
+   "n": 18,
+   "start": 106.54,
+   "end": 110.54,
+   "text": "और अपने हाथों से उनकी चिता को अगनी दी।",
+   "energy": "soft",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 103.49,
+   "pause_before": 10.0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.5,
+   "beats_in": [
+    107.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00215.jpg",
+    "t00218.jpg",
+    "t00221.jpg"
+   ]
+  },
+  {
+   "n": 19,
+   "start": 110.54,
+   "end": 113.54,
+   "text": "पर कहानी यहीं खत्म नहीं होती।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 172.06,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.0,
+   "beats_in": [
+    111.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00222.jpg",
+    "t00225.jpg",
+    "t00227.jpg"
+   ]
+  },
+  {
+   "n": 20,
+   "start": 113.54,
+   "end": 120.87,
+   "text": "सीता को खोजते वानर समुद्र किनारे जटायू की बात कर रहे थे कि एक गुफा से बिना पंखों का",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 127.55,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.8,
+   "beats_in": [
+    114.0,
+    118.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00230.jpg",
+    "t00235.jpg",
+    "t00240.jpg"
+   ]
+  },
+  {
+   "n": 21,
+   "start": 120.87,
+   "end": 121.54,
+   "text": "गिध निकला।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 103.71,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.2,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00242.jpg",
+    "t00243.jpg",
+    "t00243.jpg"
+   ]
+  },
+  {
+   "n": 22,
+   "start": 121.54,
+   "end": 122.54,
+   "text": "संपाती।",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 90.85,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.8,
+   "beats_in": [
+    122.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00244.jpg",
+    "t00245.jpg",
+    "t00245.jpg"
+   ]
+  },
+  {
+   "n": 23,
+   "start": 122.54,
+   "end": 126.54,
+   "text": "जिसने आज सुना कि उसका छोटा भाई अब नहीं रहा।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 100.44,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.9,
+   "beats_in": [
+    123.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00247.jpg",
+    "t00250.jpg",
+    "t00253.jpg"
+   ]
+  },
+  {
+   "n": 24,
+   "start": 126.54,
+   "end": 130.54,
+   "text": "गिध की आखें सौ योजन देखती हैं।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 162.08,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.4,
+   "beats_in": [
+    128.0,
+    130.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00255.jpg",
+    "t00258.jpg",
+    "t00261.jpg"
+   ]
+  },
+  {
+   "n": 25,
+   "start": 130.54,
+   "end": 134.54,
+   "text": "संपाती ने समुद्र के पार देखा सीता लंका में हैं।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 178.97,
+   "pause_before": 0,
+   "cuts_in": [
+    131.17
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 16.4,
+   "beats_in": [
+    133.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00263.jpg",
+    "t00266.jpg",
+    "t00269.jpg"
+   ]
+  },
+  {
+   "n": 26,
+   "start": 134.54,
+   "end": 138.54,
+   "text": "और उसी पल उनके जले हुए पंख फिर से उगाए।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 141.68,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.9,
+   "beats_in": [
+    135.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00271.jpg",
+    "t00274.jpg",
+    "t00277.jpg"
+   ]
+  },
+  {
+   "n": 27,
+   "start": 138.54,
+   "end": 145.54,
+   "text": "और जब मेघनाद के नागपाश ने श्री राम को बाधा तो गरुण ने वो बंधन तोड़ा।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 137.35,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.4,
+   "beats_in": [
+    139.5,
+    142.5,
+    144.0,
+    145.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00280.jpg",
+    "t00285.jpg",
+    "t00290.jpg"
+   ]
+  },
+  {
+   "n": 28,
+   "start": 145.54,
+   "end": 147.54,
+   "text": "एक ही परिवार।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 118.1,
+   "pause_before": 0,
+   "cuts_in": [
+    145.8
+   ],
+   "cuts_after": [],
+   "cut_near_start": true,
+   "motion": 11.1,
+   "beats_in": [
+    146.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00292.jpg",
+    "t00294.jpg",
+    "t00295.jpg"
+   ]
+  },
+  {
+   "n": 29,
+   "start": 147.54,
+   "end": 150.54,
+   "text": "जटायू ने राम के लिए पंख गमाए।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 154.44,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.6,
+   "beats_in": [
+    148.0,
+    150.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00296.jpg",
+    "t00299.jpg",
+    "t00301.jpg"
+   ]
+  },
+  {
+   "n": 30,
+   "start": 150.54,
+   "end": 154.54,
+   "text": "संपाती ने पंख पाए और गरुण ने पंख फैलाए।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 120.97,
+   "pause_before": 0,
+   "cuts_in": [
+    152.4
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.2,
+   "beats_in": [
+    152.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00303.jpg",
+    "t00306.jpg",
+    "t00309.jpg"
+   ]
+  },
+  {
+   "n": 31,
+   "start": 154.54,
+   "end": 162.04,
+   "text": "और हर सुबह सूरच से पहले जो लाली आती है वो अरुण हैं जटायू के",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 97.44,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.2,
+   "beats_in": [
+    158.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00312.jpg",
+    "t00317.jpg",
+    "t00323.jpg"
+   ]
+  },
+  {
+   "n": 32,
+   "start": 162.04,
+   "end": 162.54,
+   "text": "पिता।",
+   "energy": "soft",
+   "melody": "?",
+   "pace": "calm",
+   "f0": null,
+   "pause_before": 0,
+   "cuts_in": [
+    162.27
+   ],
+   "cuts_after": [],
+   "cut_near_start": true,
+   "motion": 49.0,
+   "beats_in": [
+    162.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00325.jpg",
+    "t00325.jpg",
+    "t00325.jpg"
+   ]
+  },
+  {
+   "n": 33,
+   "start": 162.54,
+   "end": 167.54,
+   "text": "ऐसी ही और रोचक कहानियों के लिए माया एफेक्ट्स को फॉलो करें।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 156.37,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": true,
+   "motion": 10.6,
+   "beats_in": [
+    166.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00327.jpg",
+    "t00331.jpg",
+    "t00334.jpg"
+   ]
+  }
+ ]
+}

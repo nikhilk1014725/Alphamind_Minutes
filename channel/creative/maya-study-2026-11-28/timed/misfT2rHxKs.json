@@ -1,0 +1,478 @@
+{
+ "meta": {
+  "id": "misfT2rHxKs",
+  "kind": "shorts",
+  "title": "The golden Lanka never belonged to Ravana. 🪔",
+  "views": 502182,
+  "upload_date": "20261025",
+  "duration": 78.0,
+  "chapters": [],
+  "cuts_total": 5,
+  "cuts_per_min": 3.8,
+  "beats_total": 27,
+  "beats_per_min": 20.8,
+  "beats": [
+   3.0,
+   10.0,
+   11.0,
+   12.5,
+   15.0,
+   16.0,
+   17.5,
+   22.5,
+   25.5,
+   28.0,
+   31.5,
+   33.0,
+   36.5,
+   38.5,
+   44.5,
+   47.0,
+   49.0,
+   52.5,
+   54.0,
+   56.5,
+   57.5,
+   62.0,
+   63.5,
+   66.5,
+   68.5,
+   72.0,
+   75.0
+  ],
+  "summary": {
+   "file": "/Users/nikhilkumar/Movies/AlphaMind - Shorts/research/maya-effects/shorts/misfT2rHxKs.mp4",
+   "sentences": 16,
+   "speech_seconds": 77.8,
+   "voice_f0_median_hz": 130.1,
+   "voice_guess": "low/male-range",
+   "pitch_range_st_median": 11.96,
+   "pitch_range_st_whole_file_p10_p90": 12.0,
+   "words_per_min": 131.3,
+   "pause_median_s": 0.0,
+   "pause_long_count_over_1s": 0,
+   "loudness_spread_db_p10_p90": 1.1,
+   "share": {
+    "energy": {
+     "soft": 0.0,
+     "normal": 1.0,
+     "intense": 0.0
+    },
+    "melody": {
+     "flat": 0.38,
+     "normal": 0.5,
+     "dramatic": 0.12
+    },
+    "pace": {
+     "slow": 0.25,
+     "calm": 0.56,
+     "rushed": 0.19
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 7.17,
+   "text": "सोने की लंका कभी रावन की थी ही नहीं, वो थी",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 135.3,
+   "pause_before": 0,
+   "cuts_in": [
+    3.03,
+    3.4
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.3,
+   "beats_in": [
+    3.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00003.jpg",
+    "t00008.jpg",
+    "t00013.jpg"
+   ]
+  },
+  {
+   "n": 2,
+   "start": 7.17,
+   "end": 14.35,
+   "text": "उसके बड़े सोतेले भाई कुबेर की, दोनों एक ही रिशी विश्रवा",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "slow",
+   "f0": 141.36,
+   "pause_before": 0,
+   "cuts_in": [
+    12.33
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.5,
+   "beats_in": [
+    10.0,
+    11.0,
+    12.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00017.jpg",
+    "t00022.jpg",
+    "t00027.jpg"
+   ]
+  },
+  {
+   "n": 3,
+   "start": 14.35,
+   "end": 21.52,
+   "text": "के बेटे थे, कुबेर ने सालों तपस्या की और ब्रह्मा ने",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 130.82,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.2,
+   "beats_in": [
+    15.0,
+    16.0,
+    17.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00031.jpg",
+    "t00036.jpg",
+    "t00042.jpg"
+   ]
+  },
+  {
+   "n": 4,
+   "start": 21.52,
+   "end": 28.7,
+   "text": "उन्हें धन का स्वामी बना दिया, साथ में दिया पुश्पक विमान,",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 121.5,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.2,
+   "beats_in": [
+    22.5,
+    25.5,
+    28.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00046.jpg",
+    "t00051.jpg",
+    "t00056.jpg"
+   ]
+  },
+  {
+   "n": 5,
+   "start": 28.7,
+   "end": 30.91,
+   "text": "आस्मान में भयानक तपस्या।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 130.15,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 1.5,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00059.jpg",
+    "t00060.jpg",
+    "t00062.jpg"
+   ]
+  },
+  {
+   "n": 6,
+   "start": 30.91,
+   "end": 36.38,
+   "text": "उसने अपने ही सिर एक-एक करके काटे और आग में चड़ा दिये।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 137.79,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.6,
+   "beats_in": [
+    31.5,
+    33.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00064.jpg",
+    "t00068.jpg",
+    "t00072.jpg"
+   ]
+  },
+  {
+   "n": 7,
+   "start": 36.38,
+   "end": 41.88,
+   "text": "ब्रह्मा ने वर्दान दिया कोई देवता, कोई दानव उसे मार नहीं सकेगा।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 128.03,
+   "pause_before": 0,
+   "cuts_in": [
+    36.6
+   ],
+   "cuts_after": [],
+   "cut_near_start": true,
+   "motion": 13.8,
+   "beats_in": [
+    36.5,
+    38.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00075.jpg",
+    "t00079.jpg",
+    "t00083.jpg"
+   ]
+  },
+  {
+   "n": 8,
+   "start": 41.88,
+   "end": 44.68,
+   "text": "इंसानों का तो उसने नाम तक नहीं लिया।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "rushed",
+   "f0": 124.39,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.2,
+   "beats_in": [
+    44.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00085.jpg",
+    "t00087.jpg",
+    "t00089.jpg"
+   ]
+  },
+  {
+   "n": 9,
+   "start": 44.68,
+   "end": 46.8,
+   "text": "फिर रावण ने लंका मांगी।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 121.14,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.7,
+   "beats_in": [],
+   "beat_at_start": true,
+   "frames3": [
+    "t00090.jpg",
+    "t00092.jpg",
+    "t00094.jpg"
+   ]
+  },
+  {
+   "n": 10,
+   "start": 46.8,
+   "end": 52.52,
+   "text": "कुबेर ने भाई से युद्ध नहीं किया, वो लंका छोड़कर उत्तर में कैलाश चले गये।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 127.25,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.0,
+   "beats_in": [
+    47.0,
+    49.0,
+    52.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00096.jpg",
+    "t00100.jpg",
+    "t00104.jpg"
+   ]
+  },
+  {
+   "n": 11,
+   "start": 52.52,
+   "end": 54.76,
+   "text": "पर रावण वहां भी पहुँच गया।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "rushed",
+   "f0": 113.63,
+   "pause_before": 0,
+   "cuts_in": [
+    54.73
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 23.8,
+   "beats_in": [
+    54.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00106.jpg",
+    "t00108.jpg",
+    "t00109.jpg"
+   ]
+  },
+  {
+   "n": 12,
+   "start": 54.76,
+   "end": 58.6,
+   "text": "उसने अपने ही भाई को गिराया और पुश्पक छीन लिया।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 133.77,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": true,
+   "motion": 21.7,
+   "beats_in": [
+    56.5,
+    57.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00111.jpg",
+    "t00114.jpg",
+    "t00117.jpg"
+   ]
+  },
+  {
+   "n": 13,
+   "start": 58.6,
+   "end": 63.52,
+   "text": "सालों बाद एक इंसान, राम ने रावण का अंत किया।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 112.41,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.7,
+   "beats_in": [
+    62.0,
+    63.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00119.jpg",
+    "t00123.jpg",
+    "t00126.jpg"
+   ]
+  },
+  {
+   "n": 14,
+   "start": 63.52,
+   "end": 68.72,
+   "text": "और वही पुश्पक राम को अयोध्या ले गया, फिर लौट गया कुबेर के पास।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "rushed",
+   "f0": 118.73,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.5,
+   "beats_in": [
+    66.5,
+    68.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00129.jpg",
+    "t00133.jpg",
+    "t00137.jpg"
+   ]
+  },
+  {
+   "n": 15,
+   "start": 68.72,
+   "end": 72.92,
+   "text": "तो आखिर रावण का अपना था ही क्या।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 207.13,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 11.1,
+   "beats_in": [
+    72.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00139.jpg",
+    "t00142.jpg",
+    "t00145.jpg"
+   ]
+  },
+  {
+   "n": 16,
+   "start": 72.92,
+   "end": 77.8,
+   "text": "ऐसी ही और रोचक कहानियों के लिए माया इफेक्ट्स को फॉलो करें।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 165.87,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.0,
+   "beats_in": [
+    75.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00148.jpg",
+    "t00151.jpg",
+    "t00155.jpg"
+   ]
+  }
+ ]
+}

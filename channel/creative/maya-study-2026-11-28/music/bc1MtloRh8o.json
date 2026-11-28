@@ -1,0 +1,54 @@
+{
+ "id": "bc1MtloRh8o",
+ "seconds": 101.5,
+ "bed_share": 0.14,
+ "music_db_under_voice": -37.2,
+ "duck_db": 10.2,
+ "music_before_first_word_s": 0.0,
+ "music_after_last_word_s": 0.0,
+ "silence_share": 0.063,
+ "tempo_bpm": 97,
+ "brightness_hz": 736,
+ "hits": 5,
+ "hits_per_min": 3.0,
+ "hits_on_picture_beat": 0.6,
+ "picture_beats_with_hit": 0.07,
+ "hits_on_line_start": 0.0,
+ "hit_times": [
+  2.8,
+  9.3,
+  25.6,
+  34.3,
+  80.3
+ ],
+ "tag_share": {
+  "Music": 0.57,
+  "Speech": 0.1,
+  "Piano": 0.06,
+  "Violin, fiddle": 0.04,
+  "Cello": 0.04,
+  "Synthesizer": 0.02,
+  "Whoosh, swoosh, swish": 0.02
+ },
+ "tag_times": {
+  "Violin, fiddle": [
+   38.0,
+   56.0
+  ],
+  "Cello": [
+   12.0,
+   56.0
+  ],
+  "Piano": [
+   8.0,
+   66.0,
+   74.0
+  ],
+  "Synthesizer": [
+   66.0
+  ],
+  "Whoosh, swoosh, swish": [
+   80.0
+  ]
+ }
+}

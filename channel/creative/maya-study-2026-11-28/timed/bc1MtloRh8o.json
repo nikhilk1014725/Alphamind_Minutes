@@ -1,0 +1,505 @@
+{
+ "meta": {
+  "id": "bc1MtloRh8o",
+  "kind": "shorts",
+  "title": "The bow that burned three cities... a little girl lifted it in play.",
+  "views": 581007,
+  "upload_date": "20261102",
+  "duration": 102.0,
+  "chapters": [],
+  "cuts_total": 5,
+  "cuts_per_min": 2.9,
+  "beats_total": 40,
+  "beats_per_min": 23.5,
+  "beats": [
+   2.0,
+   4.5,
+   8.5,
+   9.5,
+   11.5,
+   13.5,
+   16.5,
+   18.0,
+   19.0,
+   22.0,
+   24.5,
+   28.0,
+   30.5,
+   32.0,
+   33.5,
+   34.5,
+   36.5,
+   38.0,
+   40.5,
+   45.5,
+   49.5,
+   52.5,
+   55.5,
+   58.0,
+   59.0,
+   60.5,
+   63.0,
+   66.0,
+   67.0,
+   70.5,
+   74.5,
+   76.0,
+   77.5,
+   80.5,
+   84.5,
+   89.5,
+   92.5,
+   94.0,
+   95.5,
+   98.5
+  ],
+  "summary": {
+   "file": "/Users/nikhilkumar/Movies/AlphaMind - Shorts/research/maya-effects/shorts/bc1MtloRh8o.mp4",
+   "sentences": 16,
+   "speech_seconds": 100.9,
+   "voice_f0_median_hz": 117.1,
+   "voice_guess": "low/male-range",
+   "pitch_range_st_median": 10.6,
+   "pitch_range_st_whole_file_p10_p90": 11.31,
+   "words_per_min": 131.1,
+   "pause_median_s": 0.0,
+   "pause_long_count_over_1s": 0,
+   "loudness_spread_db_p10_p90": 3.0,
+   "share": {
+    "energy": {
+     "soft": 0.31,
+     "normal": 0.62,
+     "intense": 0.06
+    },
+    "melody": {
+     "flat": 0.38,
+     "normal": 0.5,
+     "dramatic": 0.12
+    },
+    "pace": {
+     "slow": 0.06,
+     "calm": 0.88,
+     "rushed": 0.06
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 7.2,
+   "text": "इस धनुष ने एक तीर से तीन नगर जला दिये और एक नन्नी बच्ची ने इसे खेल-खेल में",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 105.29,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.8,
+   "beats_in": [
+    2.0,
+    4.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00003.jpg",
+    "t00008.jpg",
+    "t00013.jpg"
+   ]
+  },
+  {
+   "n": 2,
+   "start": 7.2,
+   "end": 8.0,
+   "text": "उठा लिया।",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 122.5,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.6,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00015.jpg",
+    "t00016.jpg",
+    "t00016.jpg"
+   ]
+  },
+  {
+   "n": 3,
+   "start": 8.0,
+   "end": 13.0,
+   "text": "पिनाक, विश्व कर्मा का गढ़ा महादेव का धनुष।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 119.28,
+   "pause_before": 0,
+   "cuts_in": [
+    8.47
+   ],
+   "cuts_after": [],
+   "cut_near_start": true,
+   "motion": 12.6,
+   "beats_in": [
+    8.5,
+    9.5,
+    11.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00018.jpg",
+    "t00022.jpg",
+    "t00025.jpg"
+   ]
+  },
+  {
+   "n": 4,
+   "start": 13.0,
+   "end": 16.0,
+   "text": "त्रिपुर, असुरों के तीन उड़ते नगर।",
+   "energy": "intense",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 126.07,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.1,
+   "beats_in": [
+    13.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00027.jpg",
+    "t00030.jpg",
+    "t00032.jpg"
+   ]
+  },
+  {
+   "n": 5,
+   "start": 16.0,
+   "end": 23.12,
+   "text": "ब्रह्मा के वर से अजे होकर वे देवों और रिशियों को सताने लगे शिव ने वासुकी की",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 132.44,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.9,
+   "beats_in": [
+    16.5,
+    18.0,
+    19.0,
+    22.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00035.jpg",
+    "t00040.jpg",
+    "t00045.jpg"
+   ]
+  },
+  {
+   "n": 6,
+   "start": 23.12,
+   "end": 30.14,
+   "text": "डोरी चढ़ाई और तीनों राक फिर देवताओं ने पूछा शिव और विश्नु में बलवान कौन?",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 144.06,
+   "pause_before": 0,
+   "cuts_in": [
+    24.53
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 12.8,
+   "beats_in": [
+    24.5,
+    28.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00049.jpg",
+    "t00054.jpg",
+    "t00059.jpg"
+   ]
+  },
+  {
+   "n": 7,
+   "start": 30.74,
+   "end": 37.76,
+   "text": "धनुष तने और विश्नु की एक हुमकार से पिनाक थम गया शिव ने वो धनुष जनक",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 135.0,
+   "pause_before": 0.6,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.4,
+   "beats_in": [
+    32.0,
+    33.5,
+    34.5,
+    36.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00064.jpg",
+    "t00069.jpg",
+    "t00074.jpg"
+   ]
+  },
+  {
+   "n": 8,
+   "start": 37.76,
+   "end": 44.92,
+   "text": "के पूर्वजों को सौप दिया मिथिला में उसकी लोहे की पेटी पाँच हजार लोग खीचते थे",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 122.73,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.6,
+   "beats_in": [
+    38.0,
+    40.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00078.jpg",
+    "t00083.jpg",
+    "t00089.jpg"
+   ]
+  },
+  {
+   "n": 9,
+   "start": 44.92,
+   "end": 52.09,
+   "text": "कहते हैं वो बच्ची जनक की बेटी सीता थी जनक समझ गये वो साधारन",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 100.04,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.1,
+   "beats_in": [
+    45.5,
+    49.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00092.jpg",
+    "t00098.jpg",
+    "t00103.jpg"
+   ]
+  },
+  {
+   "n": 10,
+   "start": 52.09,
+   "end": 59.19,
+   "text": "नहीं और प्रण लिया सीता का वर वही जो इस धनुष पर डोरी चढ़ा दे राजा आये महारत ही",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 121.3,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.8,
+   "beats_in": [
+    52.5,
+    55.5,
+    58.0,
+    59.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00107.jpg",
+    "t00112.jpg",
+    "t00117.jpg"
+   ]
+  },
+  {
+   "n": 11,
+   "start": 59.19,
+   "end": 66.48,
+   "text": "आये कोई उसे हिला तक न सका फिर आये अयोध्या के राजकुमार श्री राम",
+   "energy": "soft",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 108.26,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.8,
+   "beats_in": [
+    60.5,
+    63.0,
+    66.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00121.jpg",
+    "t00126.jpg",
+    "t00132.jpg"
+   ]
+  },
+  {
+   "n": 12,
+   "start": 66.48,
+   "end": 73.62,
+   "text": "पर पिनाक जानता था ये स्वयम विश्नु है राम ने धनुष ऐसे उठाया जैसे कोई फूल",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 101.09,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.6,
+   "beats_in": [
+    67.0,
+    70.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00136.jpg",
+    "t00141.jpg",
+    "t00146.jpg"
+   ]
+  },
+  {
+   "n": 13,
+   "start": 73.62,
+   "end": 81.01,
+   "text": "हो डोरी चढ़ाई, कान तक खींचा और धनुष बीच से तूट गया वज्रसी",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 141.26,
+   "pause_before": 0,
+   "cuts_in": [
+    80.3
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 12.2,
+   "beats_in": [
+    74.5,
+    76.0,
+    77.5,
+    80.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00150.jpg",
+    "t00155.jpg",
+    "t00161.jpg"
+   ]
+  },
+  {
+   "n": 14,
+   "start": 81.01,
+   "end": 88.15,
+   "text": "गर्जना धरती काप उठी और माता सीता ने वरमाला राम के गले में डाल",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 100.3,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.9,
+   "beats_in": [
+    84.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00165.jpg",
+    "t00170.jpg",
+    "t00175.jpg"
+   ]
+  },
+  {
+   "n": 15,
+   "start": 88.15,
+   "end": 95.58,
+   "text": "दी जिस धनुष ने कभी तीन नगर जलाये थे उसी ने आखिर में दो दिल जोड दिये ऐसी",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 98.22,
+   "pause_before": 0,
+   "cuts_in": [
+    92.37
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.7,
+   "beats_in": [
+    89.5,
+    92.5,
+    94.0,
+    95.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00179.jpg",
+    "t00184.jpg",
+    "t00190.jpg"
+   ]
+  },
+  {
+   "n": 16,
+   "start": 95.58,
+   "end": 101.5,
+   "text": "ही और रोचक कहानियों के लिए माया एफेक्ट्स को फॉलो करें",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 147.56,
+   "pause_before": 0,
+   "cuts_in": [
+    95.67
+   ],
+   "cuts_after": [],
+   "cut_near_start": true,
+   "motion": 12.7,
+   "beats_in": [
+    98.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00193.jpg",
+    "t00198.jpg",
+    "t00202.jpg"
+   ]
+  }
+ ]
+}

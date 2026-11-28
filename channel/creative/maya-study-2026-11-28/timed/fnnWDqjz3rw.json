@@ -1,0 +1,441 @@
+{
+ "meta": {
+  "id": "fnnWDqjz3rw",
+  "kind": "shorts",
+  "title": "🔱 Hanuman was a lifelong celibate. And yet, he had a son.",
+  "views": 110413,
+  "upload_date": "20261027",
+  "duration": 98.0,
+  "chapters": [],
+  "cuts_total": 7,
+  "cuts_per_min": 4.3,
+  "beats_total": 29,
+  "beats_per_min": 17.8,
+  "beats": [
+   4.5,
+   7.0,
+   10.0,
+   11.5,
+   12.5,
+   18.5,
+   20.0,
+   25.0,
+   29.5,
+   31.0,
+   33.0,
+   35.5,
+   40.0,
+   47.0,
+   50.5,
+   51.5,
+   59.0,
+   63.0,
+   64.5,
+   66.5,
+   69.5,
+   74.0,
+   76.0,
+   80.5,
+   84.0,
+   86.5,
+   89.0,
+   92.5,
+   95.0
+  ],
+  "summary": {
+   "file": "/Users/nikhilkumar/Movies/AlphaMind - Shorts/research/maya-effects/shorts/fnnWDqjz3rw.mp4",
+   "sentences": 14,
+   "speech_seconds": 97.2,
+   "voice_f0_median_hz": 147.7,
+   "voice_guess": "low/male-range",
+   "pitch_range_st_median": 10.95,
+   "pitch_range_st_whole_file_p10_p90": 12.08,
+   "words_per_min": 127.8,
+   "pause_median_s": 0.0,
+   "pause_long_count_over_1s": 0,
+   "loudness_spread_db_p10_p90": 1.4,
+   "share": {
+    "energy": {
+     "soft": 0.07,
+     "normal": 0.93,
+     "intense": 0.0
+    },
+    "melody": {
+     "flat": 0.29,
+     "normal": 0.43,
+     "dramatic": 0.29
+    },
+    "pace": {
+     "slow": 0.36,
+     "calm": 0.36,
+     "rushed": 0.29
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 7.33,
+   "text": "हनुमान जी आजीवन ब्रह्म चारी थे, फिर भी उनका एक बेटा",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "slow",
+   "f0": 138.27,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.6,
+   "beats_in": [
+    4.5,
+    7.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00003.jpg",
+    "t00008.jpg",
+    "t00013.jpg"
+   ]
+  },
+  {
+   "n": 2,
+   "start": 7.33,
+   "end": 14.67,
+   "text": "था, कहते हैं लंका जलाने के बाद हनुमान ने अपनी जलती",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "slow",
+   "f0": 141.78,
+   "pause_before": 0,
+   "cuts_in": [
+    12.5
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.9,
+   "beats_in": [
+    10.0,
+    11.5,
+    12.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00017.jpg",
+    "t00023.jpg",
+    "t00028.jpg"
+   ]
+  },
+  {
+   "n": 3,
+   "start": 14.67,
+   "end": 22.0,
+   "text": "पूँच समुद्र में बुछाई, उनके पसीने की एक बूंद पानी में",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 117.35,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.9,
+   "beats_in": [
+    18.5,
+    20.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00032.jpg",
+    "t00037.jpg",
+    "t00043.jpg"
+   ]
+  },
+  {
+   "n": 4,
+   "start": 22.0,
+   "end": 29.33,
+   "text": "गिरी और एक विशाल मचली उसे निगल गई, उसी एक बूंद",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 134.86,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.4,
+   "beats_in": [
+    25.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00047.jpg",
+    "t00052.jpg",
+    "t00057.jpg"
+   ]
+  },
+  {
+   "n": 5,
+   "start": 29.33,
+   "end": 36.74,
+   "text": "से अहिरावन विभीशन बनकर आया और माया से राम और लक्षमन को",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 137.65,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.7,
+   "beats_in": [
+    29.5,
+    31.0,
+    33.0,
+    35.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00061.jpg",
+    "t00067.jpg",
+    "t00072.jpg"
+   ]
+  },
+  {
+   "n": 6,
+   "start": 36.74,
+   "end": 43.75,
+   "text": "बेहोश करके पाताल ले गया बली के लिए हनुमान पीछे पीछे पाताल पहुँचे पर",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 163.39,
+   "pause_before": 0,
+   "cuts_in": [
+    41.0
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 13.4,
+   "beats_in": [
+    40.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00076.jpg",
+    "t00081.jpg",
+    "t00086.jpg"
+   ]
+  },
+  {
+   "n": 7,
+   "start": 43.75,
+   "end": 50.87,
+   "text": "द्वार पर एक वानर योधा ने रास्ता रोका हनुमान चौक गए मैं ही हनुमान हूँ मेरा कोई",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 186.05,
+   "pause_before": 0,
+   "cuts_in": [
+    47.37,
+    47.77
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 15.6,
+   "beats_in": [
+    47.0,
+    50.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00090.jpg",
+    "t00095.jpg",
+    "t00101.jpg"
+   ]
+  },
+  {
+   "n": 8,
+   "start": 50.87,
+   "end": 58.06,
+   "text": "पुत्र नहीं तब मकर ध्वज ने बूंद की कहानी सुनाई पिता और पुत्र पहली बार",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 162.7,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.8,
+   "beats_in": [
+    51.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00104.jpg",
+    "t00109.jpg",
+    "t00115.jpg"
+   ]
+  },
+  {
+   "n": 9,
+   "start": 58.06,
+   "end": 65.27,
+   "text": "मिले पर मकर ध्वज बोला आप मेरे पिता हैं पर अहिरावन मेरे स्वामी आप अंदर नहीं जाएंगे पिता और पुत्र",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "rushed",
+   "f0": 145.04,
+   "pause_before": 0,
+   "cuts_in": [
+    64.6
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 10.8,
+   "beats_in": [
+    59.0,
+    63.0,
+    64.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00119.jpg",
+    "t00124.jpg",
+    "t00129.jpg"
+   ]
+  },
+  {
+   "n": 10,
+   "start": 65.27,
+   "end": 72.37,
+   "text": "में युद्ध हुआ, हनुमान ने उसे पूच में बांधा और भीतर चले गए अहिरावन के प्राण पाँच दिशाओं में जलते पाँच",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 163.43,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.5,
+   "beats_in": [
+    66.5,
+    69.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00133.jpg",
+    "t00138.jpg",
+    "t00144.jpg"
+   ]
+  },
+  {
+   "n": 11,
+   "start": 72.37,
+   "end": 79.53,
+   "text": "दीपकों में थे हनुमान ने पंच मुखी रूप धारन किया और पाँचों दीपक एक साथ बुझा दिये हनुमान ने पंच मुखी रूप धारन किया और पांचो दीपक एक साथ बुझा दिये अहिरावन का अंत",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "rushed",
+   "f0": 194.68,
+   "pause_before": 0,
+   "cuts_in": [
+    73.87,
+    78.8
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.7,
+   "beats_in": [
+    74.0,
+    76.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00147.jpg",
+    "t00152.jpg",
+    "t00158.jpg"
+   ]
+  },
+  {
+   "n": 12,
+   "start": 79.53,
+   "end": 86.82,
+   "text": "हो गया लोटते समय राम ने बंधे हुए मकर ध्वज को देखा और उसे पाताल का राजा बना दिया वफादारी ने उसे पिता के सामने खड़ा किया और उ वफादारी ने",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "rushed",
+   "f0": 150.55,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.1,
+   "beats_in": [
+    80.5,
+    84.0,
+    86.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00162.jpg",
+    "t00167.jpg",
+    "t00172.jpg"
+   ]
+  },
+  {
+   "n": 13,
+   "start": 86.82,
+   "end": 93.94,
+   "text": "उसे पिता के सामने खड़ा किया और उसी वफादारी ने उसे राजा बनाया ऐसी ही और रोचक कहानियों",
+   "energy": "soft",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 141.47,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.3,
+   "beats_in": [
+    89.0,
+    92.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00176.jpg",
+    "t00181.jpg",
+    "t00187.jpg"
+   ]
+  },
+  {
+   "n": 14,
+   "start": 93.94,
+   "end": 97.16,
+   "text": "के लिए माया इफेक्ट्स को फॉलो करें",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 151.87,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.4,
+   "beats_in": [
+    95.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00189.jpg",
+    "t00192.jpg",
+    "t00194.jpg"
+   ]
+  }
+ ]
+}

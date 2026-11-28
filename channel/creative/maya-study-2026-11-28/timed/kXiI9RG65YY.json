@@ -1,0 +1,588 @@
+{
+ "meta": {
+  "id": "kXiI9RG65YY",
+  "kind": "shorts",
+  "title": "The bow that brought down Ravana was once aimed at Rama's own sons.",
+  "views": 1395013,
+  "upload_date": "20261104",
+  "duration": 98.0,
+  "chapters": [],
+  "cuts_total": 4,
+  "cuts_per_min": 2.4,
+  "beats_total": 27,
+  "beats_per_min": 16.5,
+  "beats": [
+   4.5,
+   6.5,
+   9.0,
+   11.5,
+   14.0,
+   20.0,
+   26.5,
+   33.0,
+   34.5,
+   37.5,
+   39.5,
+   41.0,
+   44.0,
+   46.5,
+   50.5,
+   56.0,
+   61.5,
+   64.0,
+   71.0,
+   73.0,
+   75.5,
+   79.5,
+   81.5,
+   83.0,
+   84.0,
+   92.0,
+   96.0
+  ],
+  "summary": {
+   "file": "/Users/nikhilkumar/Movies/AlphaMind - Shorts/research/maya-effects/shorts/kXiI9RG65YY.mp4",
+   "sentences": 21,
+   "speech_seconds": 93.2,
+   "voice_f0_median_hz": 119.3,
+   "voice_guess": "low/male-range",
+   "pitch_range_st_median": 10.03,
+   "pitch_range_st_whole_file_p10_p90": 10.72,
+   "words_per_min": 150.0,
+   "pause_median_s": 0.0,
+   "pause_long_count_over_1s": 0,
+   "loudness_spread_db_p10_p90": 2.2,
+   "share": {
+    "energy": {
+     "soft": 0.1,
+     "normal": 0.9,
+     "intense": 0.0
+    },
+    "melody": {
+     "flat": 0.33,
+     "normal": 0.52,
+     "dramatic": 0.14
+    },
+    "pace": {
+     "slow": 0.1,
+     "calm": 0.9,
+     "rushed": 0.0
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 4.58,
+   "text": "रावन को हरा कर भी राम और सीता साथ न रह सके।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 109.57,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.6,
+   "beats_in": [
+    4.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00002.jpg",
+    "t00005.jpg",
+    "t00009.jpg"
+   ]
+  },
+  {
+   "n": 2,
+   "start": 4.58,
+   "end": 9.26,
+   "text": "अयोध्यावासियों ने लंका में बीते सीता के दिनों पर सवाल उठाए।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 95.92,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 11.1,
+   "beats_in": [
+    6.5,
+    9.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00011.jpg",
+    "t00014.jpg",
+    "t00018.jpg"
+   ]
+  },
+  {
+   "n": 3,
+   "start": 9.26,
+   "end": 11.42,
+   "text": "अगनी परीक्षा के बाद भी।",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 89.56,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.8,
+   "beats_in": [],
+   "beat_at_start": true,
+   "frames3": [
+    "t00020.jpg",
+    "t00021.jpg",
+    "t00023.jpg"
+   ]
+  },
+  {
+   "n": 4,
+   "start": 11.42,
+   "end": 16.32,
+   "text": "राजा राम ने प्रजा को चुना और पती राम का दिल तूट गया।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 108.04,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.5,
+   "beats_in": [
+    11.5,
+    14.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00025.jpg",
+    "t00028.jpg",
+    "t00032.jpg"
+   ]
+  },
+  {
+   "n": 5,
+   "start": 16.32,
+   "end": 20.1,
+   "text": "गर्भवती सीता को लक्षमन वन में छोड़ाए।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow",
+   "f0": 98.39,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.5,
+   "beats_in": [
+    20.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00034.jpg",
+    "t00037.jpg",
+    "t00040.jpg"
+   ]
+  },
+  {
+   "n": 6,
+   "start": 20.1,
+   "end": 26.32,
+   "text": "वहीं वालमीकी के आश्रम में जनमे जुडवा पुत्र लव और कुश।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "slow",
+   "f0": 135.06,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 3.6,
+   "beats_in": [],
+   "beat_at_start": true,
+   "frames3": [
+    "t00043.jpg",
+    "t00047.jpg",
+    "t00052.jpg"
+   ]
+  },
+  {
+   "n": 7,
+   "start": 26.32,
+   "end": 32.32,
+   "text": "बरसों बाद पद्म पुरान कहता है आश्रम में राम के अश्वमेध का घोड़ा आया।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 115.22,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 4.6,
+   "beats_in": [
+    26.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00055.jpg",
+    "t00059.jpg",
+    "t00064.jpg"
+   ]
+  },
+  {
+   "n": 8,
+   "start": 32.96,
+   "end": 36.96,
+   "text": "माथे पर लिखा था जिसमें साहस हो, रोक कर दिखाए।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 133.14,
+   "pause_before": 0.64,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.6,
+   "beats_in": [
+    33.0,
+    34.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00068.jpg",
+    "t00070.jpg",
+    "t00073.jpg"
+   ]
+  },
+  {
+   "n": 9,
+   "start": 37.48,
+   "end": 41.96,
+   "text": "लव ने उसे पेड से बांध दिया, शत्रुगहन की पूरी सेना हार गई।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 159.22,
+   "pause_before": 0.52,
+   "cuts_in": [
+    41.2
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 23.1,
+   "beats_in": [
+    37.5,
+    39.5,
+    41.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00077.jpg",
+    "t00080.jpg",
+    "t00083.jpg"
+   ]
+  },
+  {
+   "n": 10,
+   "start": 42.52,
+   "end": 48.96,
+   "text": "फिर हनुमान आये, पर बालकों में उन्होंने किसी को पहचाना और खुद को बंध जाने दिया।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 111.06,
+   "pause_before": 0.56,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.0,
+   "beats_in": [
+    44.0,
+    46.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00087.jpg",
+    "t00092.jpg",
+    "t00097.jpg"
+   ]
+  },
+  {
+   "n": 11,
+   "start": 48.96,
+   "end": 52.96,
+   "text": "लोक रामायन कहते हैं, अंत में स्वयम श्री राम आये।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 129.95,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 8.3,
+   "beats_in": [
+    50.5
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00100.jpg",
+    "t00102.jpg",
+    "t00105.jpg"
+   ]
+  },
+  {
+   "n": 12,
+   "start": 52.96,
+   "end": 57.96,
+   "text": "जिस धनुष से रावण गिरा था, आज वो अपने ही पुत्रों पर तना था।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 147.95,
+   "pause_before": 0,
+   "cuts_in": [
+    55.77
+   ],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.1,
+   "beats_in": [
+    56.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00108.jpg",
+    "t00111.jpg",
+    "t00115.jpg"
+   ]
+  },
+  {
+   "n": 13,
+   "start": 57.96,
+   "end": 61.19,
+   "text": "तभी वाल्मी की बीच में आ गए।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 136.32,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 2.6,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00117.jpg",
+    "t00120.jpg",
+    "t00122.jpg"
+   ]
+  },
+  {
+   "n": 14,
+   "start": 61.19,
+   "end": 63.96,
+   "text": "राम, ये तुम्हारे ही पुत्र है।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 181.38,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.4,
+   "beats_in": [
+    61.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00124.jpg",
+    "t00126.jpg",
+    "t00128.jpg"
+   ]
+  },
+  {
+   "n": 15,
+   "start": 63.96,
+   "end": 67.96,
+   "text": "फिर सभा में सीता से फिर शपत मागी गई।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 116.26,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.0,
+   "beats_in": [
+    64.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00130.jpg",
+    "t00132.jpg",
+    "t00135.jpg"
+   ]
+  },
+  {
+   "n": 16,
+   "start": 67.96,
+   "end": 74.96,
+   "text": "माता सीता ने धर्ती मा को पुकारा, यदि मेरा मन सदा राम का रहा, तो मुझे गोद में ले लो।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 117.78,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 5.4,
+   "beats_in": [
+    71.0,
+    73.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00139.jpg",
+    "t00143.jpg",
+    "t00149.jpg"
+   ]
+  },
+  {
+   "n": 17,
+   "start": 74.96,
+   "end": 78.96,
+   "text": "धर्ती भटी और धर्ती मा अपनी बेटी को ले गई।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 136.17,
+   "pause_before": 0,
+   "cuts_in": [
+    75.4
+   ],
+   "cuts_after": [],
+   "cut_near_start": true,
+   "motion": 8.3,
+   "beats_in": [
+    75.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00152.jpg",
+    "t00154.jpg",
+    "t00157.jpg"
+   ]
+  },
+  {
+   "n": 18,
+   "start": 78.96,
+   "end": 82.96,
+   "text": "जो धर्ती से जन्मी थी, वो धर्ती में लोट गई।",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 110.63,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 7.9,
+   "beats_in": [
+    79.5,
+    81.5
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00160.jpg",
+    "t00162.jpg",
+    "t00165.jpg"
+   ]
+  },
+  {
+   "n": 19,
+   "start": 83.96,
+   "end": 87.96,
+   "text": "सीता का स्थान राम ने कभी किसी को नहीं दिया।",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm",
+   "f0": 117.12,
+   "pause_before": 1.0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 6.1,
+   "beats_in": [
+    84.0
+   ],
+   "beat_at_start": true,
+   "frames3": [
+    "t00170.jpg",
+    "t00172.jpg",
+    "t00175.jpg"
+   ]
+  },
+  {
+   "n": 20,
+   "start": 87.96,
+   "end": 91.96,
+   "text": "उनके साथ सदा सीता की सोने की प्रतिमा रही।",
+   "energy": "soft",
+   "melody": "flat",
+   "pace": "calm",
+   "f0": 102.94,
+   "pause_before": 0,
+   "cuts_in": [],
+   "cuts_after": [
+    92.2
+   ],
+   "cut_near_start": false,
+   "motion": 5.9,
+   "beats_in": [],
+   "beat_at_start": false,
+   "frames3": [
+    "t00178.jpg",
+    "t00180.jpg",
+    "t00183.jpg"
+   ]
+  },
+  {
+   "n": 21,
+   "start": 92.96,
+   "end": 96.96,
+   "text": "ऐसी ही और रोचक कहानियों के लिए माया एफेक्ट्स को फॉलो करें।",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm",
+   "f0": 140.17,
+   "pause_before": 1.0,
+   "cuts_in": [],
+   "cuts_after": [],
+   "cut_near_start": false,
+   "motion": 9.4,
+   "beats_in": [
+    96.0
+   ],
+   "beat_at_start": false,
+   "frames3": [
+    "t00188.jpg",
+    "t00190.jpg",
+    "t00193.jpg"
+   ]
+  }
+ ]
+}

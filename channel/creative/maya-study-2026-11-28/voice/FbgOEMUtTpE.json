@@ -1,0 +1,139 @@
+{
+ "summary": {
+  "file": "/Users/nikhilkumar/Movies/AlphaMind - Shorts/research/maya-effects/shorts/FbgOEMUtTpE.mp4",
+  "sentences": 7,
+  "speech_seconds": 45.6,
+  "voice_f0_median_hz": 106.1,
+  "voice_guess": "low/male-range",
+  "pitch_range_st_median": 10.26,
+  "pitch_range_st_whole_file_p10_p90": 14.4,
+  "words_per_min": 130.9,
+  "pause_median_s": 0.0,
+  "pause_long_count_over_1s": 0,
+  "loudness_spread_db_p10_p90": 2.9,
+  "share": {
+   "energy": {
+    "soft": 0.0,
+    "normal": 0.71,
+    "intense": 0.29
+   },
+   "melody": {
+    "flat": 0.29,
+    "normal": 0.43,
+    "dramatic": 0.29
+   },
+   "pace": {
+    "slow": 0.43,
+    "calm": 0.57,
+    "rushed": 0.0
+   }
+  }
+ },
+ "sentences": [
+  {
+   "db": 79.11,
+   "f0": 165.31,
+   "range_st": 2.47,
+   "move_st": 15.54,
+   "voiced": 0.63,
+   "start": 0.0,
+   "end": 7.54,
+   "pause_before": 0,
+   "wps": 1.33,
+   "text": "स्मरत भिरिवत अद्वैर मिंद्र येई रेवा निर्जितः लंका का रणक्षेत्र",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow"
+  },
+  {
+   "db": 77.37,
+   "f0": 100.16,
+   "range_st": 8.81,
+   "move_st": 37.53,
+   "voiced": 0.61,
+   "start": 7.54,
+   "end": 14.91,
+   "pause_before": 0,
+   "wps": 2.31,
+   "text": "युद्ध थम चुका है मंदोदरी अपने पती के चरणों में बैठी रो रही है पीछे चुपचाप खड़े",
+   "energy": "normal",
+   "melody": "normal",
+   "pace": "calm"
+  },
+  {
+   "db": 79.75,
+   "f0": 97.7,
+   "range_st": 11.13,
+   "move_st": 41.8,
+   "voiced": 0.56,
+   "start": 14.91,
+   "end": 22.17,
+   "pause_before": 0,
+   "wps": 2.34,
+   "text": "हैं श्री राम और लक्षमण और मंदोदरी के मन में बस एक सवाल है जिसे कभी शिव",
+   "energy": "intense",
+   "melody": "normal",
+   "pace": "calm"
+  },
+  {
+   "db": 77.93,
+   "f0": 107.36,
+   "range_st": 13.88,
+   "move_st": 50.34,
+   "voiced": 0.45,
+   "start": 22.17,
+   "end": 29.23,
+   "pause_before": 0,
+   "wps": 2.41,
+   "text": "का सबसे बड़ा भग्द कहा गया उसे उसके अपने ही एहंकार ने कैसे निगल लिया और मरते",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "calm"
+  },
+  {
+   "db": 80.57,
+   "f0": 115.32,
+   "range_st": 10.26,
+   "move_st": 55.76,
+   "voiced": 0.47,
+   "start": 29.23,
+   "end": 36.56,
+   "pause_before": 0,
+   "wps": 2.18,
+   "text": "समय रावण ने लक्षमण से क्या कहा इसका जवाब रावण के जन्म से भी पहले शुरू",
+   "energy": "intense",
+   "melody": "normal",
+   "pace": "calm"
+  },
+  {
+   "db": 76.88,
+   "f0": 73.53,
+   "range_st": 2.55,
+   "move_st": 14.75,
+   "voiced": 0.67,
+   "start": 36.56,
+   "end": 43.76,
+   "pause_before": 0,
+   "wps": 1.25,
+   "text": "होता है जवाब और पूरी कहानी के लिए यहां",
+   "energy": "normal",
+   "melody": "flat",
+   "pace": "slow"
+  },
+  {
+   "db": 78.03,
+   "f0": 113.9,
+   "range_st": 12.45,
+   "move_st": 54.18,
+   "voiced": 0.58,
+   "start": 43.76,
+   "end": 45.56,
+   "pause_before": 0,
+   "wps": 1.11,
+   "text": "क्लिक करें",
+   "energy": "normal",
+   "melody": "dramatic",
+   "pace": "slow"
+  }
+ ]
+}
