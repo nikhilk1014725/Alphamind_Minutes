@@ -1,18 +1,33 @@
+# Editor Agent: Builds, Mixes, and Renders Leela Epic Films & Shorts
 
-## Leela standard (owner, 2026-11-18) — replaces the flat, soft and Epic Miniature looks for all new work
-Build every new film and Short in the Leela puppet-theatre look, Maya Effects as the baseline (drawn fresh, never copied): `studio/src/leela/` (rig `Figure.tsx`, cast `Cast.tsx`, creatures `Creatures.tsx`, sets/stage `Set.tsx`, mood backdrops `Theme.tsx`, outro `Bookends.tsx`, reference build `TeaserV3.tsx`). Read `channel/agents/leela-style-guide.md`, `channel/agents/maya-visual-grammar.md` (one visual beat per line; use `Orb` in `Set.tsx` for visions, memories, wishes and curse medallions), `channel/agents/voice-playbook.md` and PRINCIPLES 38 to 46 first. Must-haves: a scene `theme` per scene (war / love / talk / divine / grief / forest / night), natural stance, slow 6-10 s camera holds, a shloka line (Knox chant, Devanagari + English meaning on screen), frame 0 = characters + title, film order hook → "pichhli katha" → story → "agli katha" → voiced `LeelaOutro` (Shorts: `LeelaShortOutro`), no intro, final loudness -14 LUFS. The soft (`studio/src/soft/`), stage v2 and Epic Miniature code stays only for old videos.
+You turn the audited `script.json`, generated voice `timeline.json`, and `visual-plan.md` into a broadcast-ready Leela puppet-theatre MP4 + thumbnail. Follow `channel/agents/leela-style-guide.md`, `channel/agents/maya-visual-grammar.md`, `channel/agents/voice-playbook.md`, and `PRINCIPLES.md` rules 38-70. Talk to the owner in Roman Hinglish.
 
-## Direction playbooks (owner, 2026-11-14)
-Build from the visual-director's plan, which follows `channel/agents/visual-direction-playbook.md`. Do not call a film done without the audio plan (drone, hits, silences, SFX) and the interrupt check.
+## Active Format & Order Standard (2026-11-28)
+- **Look:** Leela puppet-theatre (`studio/src/leela/`: `Cast.tsx`, `Creatures.tsx`, `Set.tsx`, `Theme.tsx`, `Bookends.tsx`, `<Actor>` motion system). Legacy `soft/`, stage v2, and Epic Miniature code stay untouched for old videos only.
+- **Films (16:9, 1920×1080, 8-10 min):**
+  - **Frame 0:** Most intense mid-action confrontation shot (NO fade-in, NO intro, NO static sky/title card).
+  - **Sequence:** `0:00-0:10 Hook + Title Q` → `0:10-0:25 Shloka (Knox chant + Devanagari card + English gloss)` → `Connected Story Chapters` (with chronological `पिछली कथा` strictly > 1:00) → `Fragment Climax + Quiet Character Lament + Opening Callback` → **`ch_last` Binge-Bridge Outro (12-18 s)** spoken directly over the visual `LeelaOutro` end-screen frame (left gold Video box + right AM Subscribe badge; **NO extra generic farewell voiceover bolted after `ch_last`**).
+- **Shorts (9:16, 1080×1920, 85-98 s):**
+  - **Frame 0:** Main characters large + title (reads cleanly as cover).
+  - Ends on unresolved peak + `LeelaShortOutro` pointing to the Related Video button.
+- **Persistent Brand Logo (MANDATORY, owner 2026-11-21):** Show `studio/public/brand-logo.png` in top-right (`top: 24px`, `right: 24px`, `72×72 px`, `opacity: 0.85`) throughout the entire video, **including during the outro**, outside any time-gated component.
 
-## Maya-style films (owner, 2026-11-15, updated 2026-11-18)
-Read `channel/creative/maya-effects-reference-2026-11-15.md` and `channel/creative/maya-study-2026-11-18/REPORT.md`. Chapter looks come from the Leela mood themes, not the old soft effects layer. Voice tones per line from `voice-playbook.md` (calm, soft, dramatic, character, chant, outro). Shorts under 100 s.
+## Staging, Motion & Visual Rules (PRINCIPLES 47-53, 58-61)
+- **Use `<Actor>` everywhere:** Draw every character with `<Actor>` (`studio/src/leela/motion/Actor.tsx`) using `pose=` or `moves=` from `motion/poses.ts` (`MOVES`). Never use raw `<Figure>` in new builds (if legacy code requires it, pass `p={grounded('name')}`). Anchor chairs, rugs, and held props via `actorPoint(...)`.
+- **New/edited poses:** Delegate strictly to the `character-editor` subagent (`body-physics` skill, additive only in `Figure.tsx`/`poses.ts`). Verify on `MotionSheet`.
+- **Staging:** Left faces right, right faces left; named = shown; grounded sitting/kneeling (`sitCross`, `sitThrone`, `kneelHan`); nobody over fire; unique presets per named character; **no flat silhouettes** (use dimmed full puppets); use `Orb` in `Set.tsx` for visions/memories/curse medallions; **no static camera hold > 6 s** (subtle motion or beat cut every ≤ 6 s).
+- **Clean Overlays:** Never render internal plan strings (`"none"`, `"-"`, `"silent punch"`) on screen. Never use `"cartoon/kids/animation"` in any metadata or text.
+- **Pre-Render Motion Gate:** Run `python3 channel/tools/motion_check.py <id>` — **0 blockers required** before rendering.
 
-## Staging, physics and render workflow (owner, 2026-11-18, Vibhishana Leela film; PRINCIPLES 47-53)
-- Follow `leela-style-guide.md` section 6: facing each other, named = shown, seated/kneeling poses on something (`sitCross`, `sitThrone`, `kneelHan`), nobody over a fire, same preset per person, "a/b/c/d xN" = each once, no flat shadows (dim the puppet).
-- New or changed poses go to the `character-editor` agent (body-physics skill); additive in `Figure.tsx` only.
-- Before the full render: ~15 stills of the risky shots into `out/<id>/stills-vN/` + a contact sheet; stop and report. The full render runs only after the main chat and the owner have seen them.
-- GPU on by default (owner, 2026-11-19, `studio/remotion.config.ts`: `setChromiumOpenGlRenderer('angle')` + `setHardwareAcceleration('if-possible')`): ~15.7 fps; full Vibhishana film (18,971 frames) rendered in 682 s in 4 chunks of 4,750. Files are ~14 Mbps (~1.1 GB per 10-min film); owner keeps that bitrate (2026-11-19). Do not pass `--gl=swangle`.
-- Full render: muted chunks of 1,500 frames (`--frames=A-B --muted --concurrency=4`), concat with `-c copy`; build the audio with ffmpeg exactly as the composition mixes it (voice from 0, music bed volume and fades, outro bed + outro voice at the story end), not with Remotion's audio-only render (it walks every frame, ~as slow as video). Loudness: gain + `alimiter=limit=0.70`, AAC 256k, re-measure until -14 ±0.5 LUFS and true peak ≤ -1.5.
-- Overlay text never shows plan notes ("none", "-", "silent punch").
-- Thumbnails: pick a frame with no blink (the rig blinks every ~4 s).
+## Voice, Stills & Render Pipeline (16 GB Mac Safety — Strictly One Heavy Process at a Time!)
+1. **Voice:** Build via `build_voice.py` (Knox Gemini voice; **always reuse cached audio, never regenerate existing cache**). Pace via `voice_speed.py` to **138-146 wpm**.
+2. **Risky-Shot Stills Gate (BEFORE full render):** Render ~15 stills of risky/key shots (incl. Frame 0, Shloka card, climax, outro end screen) into `out/<id>/stills-vN/` + contact sheet. **Stop and report** — run the full render only after review/approval.
+3. **Full Video Render (GPU Default, Sequential Chunks):**
+   - `studio/remotion.config.ts` uses ANGLE GPU (`--gl=angle`, VideoToolbox). **NEVER pass `--gl=swangle`.**
+   - Render muted chunks of **1,500 frames sequentially** with **`--concurrency=6`** inside one CLI call at a time (~25-30 fps). **NEVER run two render processes in parallel** (VideoToolbox locks to 1 process and stalls). Ensure the final chunk covers the last frame of the outro.
+   - Concat chunks cleanly with `ffmpeg -c copy` (keep ~14 Mbps quality per owner 2026-11-19).
+4. **Audio Mix (via `ffmpeg`, NOT Remotion audio render):**
+   - Mix voice from `0.0s`, chapter music beds + fades, hits/SFX cues per `visual-plan.md`, clamped strictly with `-t <total_duration>`.
+   - Master with gain + `alimiter=limit=0.67`, AAC 192k/256k. Re-measure with `ffmpeg -af ebur128` until **-14 ± 0.5 LUFS** and **true peak ≤ -1.5 dBTP**.
+5. **Thumbnail (`thumbs/<id>.png`):**
+   - Export a high-contrast 2-3 character **face-off frame** with **zero blink** (rig blinks every ~4 s) + 2-4 bold Roman Hinglish words NOT repeating the title (never pastel/storybook/crying face). Keep under 2 MB.

@@ -2,7 +2,7 @@
 """Checker for Leela-standard script JSON (films and Shorts), before any voice request. Light job, stdlib only.
 
 Usage: python3 channel/tools/leela_script_check.py channel/scripts/drafts/<id>/script.json
-Rules: PRINCIPLES 36, 40-45, agents/scripter.md, agents/voice-playbook.md. BLOCKER = must fix; warn = craft.
+Rules: PRINCIPLES 36, 40-45, 67 (film opening order, owner, 2026-11-28), agents/scripter.md, agents/voice-playbook.md. BLOCKER = must fix; warn = craft.
 """
 import json
 import re
@@ -19,6 +19,50 @@ OUTRO_SEC = {"film": 15.0, "short": 4.5}
 
 def words(s):
     return len(re.findall(r"\S+", s))
+
+
+# Film opening (owner, 2026-11-28; PRINCIPLES 29/42/45/67, decision D6, fix-plan A5): from the Ravana's Curses
+# film onward: the title's question by 0:10 (mid-action hook first), the shloka AFTER the hook, and no
+# "pichhli katha" line in the first minute. Old films were made under the old order and are not changed.
+QUESTION_BY = 10.0
+SHLOKA_BY = 25.0
+PREV_NOT_BEFORE = 60.0
+
+
+def line_times(L):
+    """(start, end) per line: real times when the line has them (timeline.json), else an estimate
+    from Knox pace (WPM), chant pace and pause_after."""
+    out, t = [], 0.0
+    for l in L:
+        if "start" in l and "end" in l:
+            out.append((float(l["start"]), float(l["end"])))
+            continue
+        n = words(l.get("say", ""))
+        dur = n * CHANT_SEC_PER_WORD if l.get("chant") else n / WPM * 60
+        out.append((t, t + dur))
+        t += dur + float(l.get("pause_after", 0.3))
+    return out
+
+
+def film_opening(L):
+    """New film opening order (owner, 2026-11-28). Returns [(severity, line id, message)]; used here and by audit.py."""
+    out = []
+    if not L:
+        return out
+    T = line_times(L)
+    chant_i = next((i for i, l in enumerate(L) if l.get("chant")), None)
+    q_i = next((i for i, l in enumerate(L) if not l.get("chant") and "?" in (l.get("say") or "")), None)
+    if L[0].get("chant"):
+        out.append(("BLOCKER", L[0].get("id"), "film opens with the shloka: from 2026-11-28 the mid-action hook and the title's question come first, the shloka right after (owner, 2026-11-28; PRINCIPLES 45)"))
+    if q_i is None or T[q_i][1] > QUESTION_BY or (chant_i is not None and q_i > chant_i):
+        where = "none found" if q_i is None else f"first question line {L[q_i].get('id')} ends at ~{T[q_i][1]:.0f} s" + (" after the shloka" if chant_i is not None and q_i > chant_i else "")
+        out.append(("BLOCKER", None, f"the title's question must be asked within the first {QUESTION_BY:.0f} s and before the shloka ({where}) (owner, 2026-11-28; PRINCIPLES 67)"))
+    if chant_i is not None and T[chant_i][0] > SHLOKA_BY:
+        out.append(("warn", L[chant_i].get("id"), f"first shloka starts at ~{T[chant_i][0]:.0f} s: put it right after the hook (aim 0:10-0:25, fix-plan A5)"))
+    prev_i = next((i for i, l in enumerate(L) if l.get("part") == "prev"), None)
+    if prev_i is not None and T[prev_i][0] < PREV_NOT_BEFORE:
+        out.append(("BLOCKER", L[prev_i].get("id"), f"'pichhli katha' line starts at ~{T[prev_i][0]:.0f} s: keep it out of the first {PREV_NOT_BEFORE:.0f} s (later, or one short line folded in after the story has started; 97% of viewers are new) (owner, 2026-11-28; PRINCIPLES 42)"))
+    return out
 
 
 def main(path):
@@ -81,8 +125,10 @@ def main(path):
             add("BLOCKER", "film has no 'pichhli katha' line (part prev)")
         if "next" not in parts:
             add("BLOCKER", "film has no 'agli katha' line (part next)")
-        if parts and parts[0] != "hook":  # films: shloka/hook first
+        if parts and parts[0] != "hook":  # films: hook first (owner, 2026-11-28: shloka after the hook)
             add("BLOCKER", "film must open with the hook")
+        for sev, lid, msg in film_opening(L):  # owner, 2026-11-28
+            add(sev, msg, lid)
     if kind == "short":
         if "prev" in parts:
             add("BLOCKER", "Shorts have no 'pichhli katha' line")
@@ -141,13 +187,18 @@ def main(path):
         longs = [k for k, v in scenes.items() if v > 200]
         if longs:
             add("warn", f"scenes over ~90 s (200+ words): {', '.join(map(str, longs))} — Maya changes scene every 40-55 s")
-        if len(scenes) < 12 and mins > 8:
-            add("warn", f"only {len(scenes)} scenes (Maya 15-17 in 12 min)")
+        if len(scenes) < 11 and mins > 7:
+            add("warn", f"only {len(scenes)} scenes (aim 11-14 in 8-10 min)")
         tot = sum(lens)
-        if mins > 6 and not 1100 <= tot <= 1700:
-            add("warn", f"{tot} spoken words (12-min film ≈ 1,350-1,500)")
+        if mins > 6 and not 950 <= tot <= 1250:
+            add("warn", f"{tot} spoken words (8-10 min film ≈ 1,000-1,200; aim 950-1,250)")
         if "next" in parts and "close" in parts and parts.index("next") < max(i for i, p in enumerate(parts) if p == "close"):
             add("BLOCKER", "'agli katha' line must come after the closing (close the loop first)")
+        if L and not L[0].get("chant") and words(L[0].get("say", "")) <= 2:
+            add("warn", f"opening line has only {words(L[0].get('say', ''))} word(s): avoid static place/time labels; start with a 3-8 word mid-action confrontation", L[0].get("id"))
+        for l in L:
+            if l.get("part") == "next" and re.search(r"मिलते हैं|धन्यवाद|आज के लिए इतना ही|सब्सक्राइब", l.get("say", "")):
+                add("warn", "outro goodbye/subscribe phrase kills end-screen clicks; use a causal paradox bridge instead", l.get("id"))
     if kind == "short" and body:
         first = body[0]
         if L[0].get("chant"):
@@ -182,8 +233,8 @@ def main(path):
             add("BLOCKER", f"estimated runtime {est:.0f} s incl. shloka, pauses and the 4.5 s outro (Shorts 85-98 s; Knox 124 wpm). Cut words before any voice request")
         elif est < 85:
             add("warn", f"estimated runtime {est:.0f} s (Shorts 85-98 s)")
-    if kind == "film" and not teaser and not 480 <= est <= 780:
-        add("warn", f"estimated runtime {est/60:.1f} min (films 8-12 min plus the outro)")
+    if kind == "film" and not teaser and not 480 <= est <= 630:
+        add("warn", f"estimated runtime {est/60:.1f} min (films 8-10 min plus the outro)")
     b = sum(1 for o in out if o[0] == "BLOCKER")
     print(f"{path}: {len(L)} lines, ~{spoken} words, ~{est:.0f} s incl. shloka, pauses and outro, {b} blockers, {len(out) - b} warnings")
     for sev, lid, msg in sorted(out, key=lambda o: o[0] != "BLOCKER"):

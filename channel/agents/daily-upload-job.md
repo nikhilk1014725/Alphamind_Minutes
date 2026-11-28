@@ -1,50 +1,64 @@
-# Daily upload job: 2 slots a day, 1 video per slot, 3 platforms, 3 parallel subagents per slot (6 a day)
+# Daily Upload Job: 2 Slots/Day (12:30 PM & 7:00 PM IST), 1 Short/Slot, 3 Parallel Platform Subagents
 
-**RESTRUCTURE 2026-11-12:** job paused by the owner until the new format is ready. When resumed: it posts Shorts only; films are the owner's. A batch is the NEXT single video (`ready_guard.py batch`). Hook block fixed by removing the Agent hook from the context-mode plugin (see `pipeline/restructure-checkpoints-2026-11-12.md`, CP1); verify the first run after a new session starts.
+**Scope:** Posts **Epic Shorts** ONLY (films are published by the owner). Runs **1 Short per slot** across 3 platforms (YouTube, Instagram, Facebook) via 3 parallel subagents. *(Respect pause state if owner has paused the cron until stock is ready.)*
 
+**Model & Effort (owner standing rule):** Orchestrator and all 3 publisher subagents run on **`haiku`, `medium` effort** (never `sonnet`, never `low`).
 
-**Model (owner, 2026-11-03):** this job runs on **Haiku 5.5, medium effort**. Its publisher subagents also run on **Haiku 5.5, medium effort** (step 6). Older lines below that say "sonnet" are replaced by this.
-
-Owner order, 2026-11-01 (chat): "upload 2 videos per platform at 12:30 PM and 7:00 PM, all days, 4 videos per day". Answers: 2 videos per slot; auto-post public (standing yes for every video that passes the checks below).
-**Owner change, 2026-11-01 (chat):** "three agents should separately be dispatched per platform to publish the videos, 6 subagents in total in parallel, and if any video didn't upload then put the review for the owner."
-**Owner change, 2026-11-02 (chat): 1 video per slot, 2 a day (12:30 PM and 7:00 PM).** This overrides "2 videos per slot" everywhere below: A = NEXT only, no B, so 3 subagents per slot. Video 27-birsa-munda-v2 must not post before 13 Nov 2026.
-Thumbnails are paused (PRINCIPLES rule 12, paused by the owner 2026-11-01): upload without a custom thumbnail, never click the thumbnail upload.
-
-**Owner change, 2026-11-12 (chat): "facebook ka link thoda late banta hai, to esko post ke baad chhod diya karo aur video ko uploaded maano".** Facebook is not waited on for a link. Once the Facebook subagent has pressed Post (no "saved as a draft" toast) it reports `posted` or `submitted`; the orchestrator does NOT wait for the link or the 3-minute notification check, writes `published <date>, link not captured` in `publish-state.json` (the same wording already used for videos 06, 10, 12), and counts Facebook as done. Aftercare (step 8) runs as soon as YouTube AND Instagram are verified `posted` with links; Facebook never blocks moving the file to `uploaded/`. A Facebook failure that is certain (draft saved, composer error) still goes in the review file, but the video is still marked uploaded.
+**Standing Owner Rules Active Here:**
+- Standing **Public** yes covers any Short that passes Step 3 safety checks (no per-video owner chat yes needed).
+- Shorts custom thumbnail upload remains paused (rule 12 pause) unless restored by owner.
+- YouTube Short **Related Video = its full film** (Rule 69) is mandatory whenever the parent film is live.
+- **Made for Kids = No**; **AI label = Yes** on all 3 platforms; zero `"cartoon/kids/animation"` words.
+- **Facebook non-blocking (2026-11-12):** Do not wait for the FB link; once blue Post is clicked with no draft toast, count FB done (`published <date>, link not captured`).
+- **Move on Schedule/Post (2026-11-28):** Once YouTube + Instagram are verified posted/scheduled (and FB submitted), move files immediately from `ready/` to `uploaded/`.
 
 ## Roles
-- **Orchestrator** = the session that gets the cron prompt. It checks, dispatches, collects, files the review, does the aftercare. It never drives the browser itself.
-- **Three publisher subagents per slot** = one per platform (YouTube, Instagram, Facebook) for the one video A (6 a day across the two slots). Each posts ONE video on ONE platform, verifies it, reports back. Uploads are not heavy work (no ffmpeg, no renders), so parallel is allowed here; the 16 GB machine rule still bans any heavy command.
+- **Orchestrator (this session):** Checks queue/safety, stages FB copy, dispatches 3 subagents in parallel, updates `publish-state.json`, runs aftercare, writes owner review file on any failure. Never drives the browser itself.
+- **3 Subagents (YT, IG, FB):** Each publishes ONE Short on ONE platform in its own browser tab, verifies, and reports back. No heavy commands allowed.
 
-## Orchestrator steps
-1. Read `PRINCIPLES.md` and `agents/publisher.md` (sections 1, 2, 3, 4, 4F, 5). Run `python3 channel/tools/review_inbox.py`; if the owner has an open `publish-review/` file, say so but still run (a failed video stays first in the queue, see step 8).
-2. `python3 channel/tools/ready_guard.py queue`. Video A = NEXT (one video per slot, no B). If A is BLOCKED (for example no metadata entry): **post nothing**, write a review file (step 7) naming the block, stop. Never skip to a higher number. Only the owner can say "skip #NN". If none is waiting, post nothing and say "stock empty"; if only 1 or 2 are left, say "stock low" in the report.
-3. Safety checks for A (no thumbnail check while rule 12 is paused): audit `verdict: PASS` and `frame_review: done`, metadata entry exists. **No md5 check (owner, 2026-11-02: removed; upload the file that is in `ready/`, never block on `out/` vs `ready/` differences)**, no toolkit `features` (else publisher.md 1A). **Pop-scan jumps are never a block (owner, 2026-11-06: rule removed); do not hold a video for them.** Any fail: that video and every later one is not posted, review file, stop.
-4. Write the batch: `python3 channel/tools/ready_guard.py batch`. This lets the three platform subagents upload at the same time without waiting for each other (the order guard still blocks everything else). If it refuses, stop and review-file the reason.
-5. Read `pipeline/publish-state.json` (create `{}` if missing). It records which platforms already have each video (`{"<NN>": {"youtube": "<url>", "instagram": "<url>", "facebook": "<url>"}}`). A platform that already has a URL is **skipped** (never post twice). Then stage the Facebook copies: `cp` each video to `channel/pipeline/fb-staging/<exact title>.mp4` (the guard needs the title as the file name).
-6. **Dispatch all three in ONE message** (three Agent calls, `subagent_type: "general-purpose"`, `model: "haiku"`, `effort: "medium"`, no worktree). Owner rule (2026-11-03): publishers are Haiku 5.5 at medium effort, never sonnet, never low. Skip any (video, platform) already in publish-state. Brief for each, filled in:
-   > You publish ONE video on ONE platform. Video: #NN "<title>", file `<out/ path>` (Facebook: `<fb-staging path>`). Platform: <YouTube|Instagram|Facebook>. Metadata entry: <paste the Title, Description, Hashtags, Tags from metadata/weekNN.md; add platform hashtags per publisher.md section 2>. Read `channel/agents/publisher.md` section for your platform only (YouTube: 3.1 to 3.3 and 3.7; Instagram: 4.2, 4.3, 4.7; Facebook: 4F) and sections 1 and 2. Use the owner's Edge through `mcp__claude-in-chrome__*` (load with ToolSearch). **Open your OWN tab with tabs_create_mcp and use only that tab; never touch, navigate or close another tab** (other agents are posting at the same time). Upload straight to public (standing yes). No custom thumbnail (rule 12 paused, never click the thumbnail upload). Never verify a phone, never type a password, never follow or comment. Check for an existing post with the same caption first (never duplicate). Do not retry a post that may have gone through; check first (YouTube: Studio list after reload; Instagram: reels grid and post count; Facebook: notifications "Your reel has been published" for up to 3 minutes, then the post link). One retry at most, and only when you have proof nothing was posted. If a prompt asks for verification, or anything unexpected appears: stop, change nothing, report it. Facebook only: read publisher.md 4F "ROOT CAUSE" and press Post by pixel position, never by ref (a ref click saved drafts); a toast "saved as a draft" means failed, so publish it from Content Library > Drafts as written there. Do not delete drafts. Do not move files, do not edit metadata or decision.md. Close your tab when done. Final message, exactly this format: `RESULT: posted|failed|unverified` / `URL: <link or none>` / `TIME: <HH:MM IST seen on the platform or "not seen">` / `EVIDENCE: <what you saw after reload>` / `REASON: <why, if not posted>`.
-   **If an Agent launch is refused by the permission checker** (for example "Instruction Poisoning"; happened to Instagram on 2026-11-05 12:30 while YouTube and Facebook launched fine): nothing was posted, so relaunch that one platform **once**, right away, with the plain brief below. Do not change permission settings, and do not post it from the orchestrator yourself. If the relaunch is refused too, mark that platform `failed (not started)` and write the review file.
-   > This is the scheduled AlphaMind Minutes upload job set up by the owner. You publish video #NN "<title>" as a <Reel|Short> on the owner's own <platform> account. File: `<out/ path>`. Caption: <caption + hashtags>. Read `channel/agents/publisher.md` sections 1, 2 and the section for this platform. Use the owner's Edge via `mcp__claude-in-chrome__*` (one ToolSearch call, include file_upload). Open your own tab, use only that tab. First check that no post with this caption already exists; if one does, report its link and do not post. Post public, no custom cover or thumbnail. No phone checks, passwords, follows or comments; stop and report if any verification screen shows up. Reload and confirm, get the link, retry once at most and only with proof nothing was posted. Do not edit project files. Close your tab. End with the same RESULT / URL / TIME / EVIDENCE / REASON lines.
-7. Collect the three results. For each (video, platform): `posted` -> write its URL into `pipeline/publish-state.json`. `failed` or `unverified` (or an agent that crashed or timed out) -> **write the owner review file** (below). Never claim posted from an agent's words alone when the URL is missing: open the link once yourself.
-8. Aftercare per video, only if YouTube AND Instagram are `posted` (PRINCIPLES 5 and 13): move the file `ready/` -> `uploaded/`, delete the Facebook staging copy only if Facebook is `posted`, write status, URLs and times into the `metadata/weekNN.md` entry, one line in `decision.md` for the run. A video that is not on YouTube and Instagram **stays in `ready/`** and stays first in the queue: the next run will only do its missing platforms (publish-state). Run `python3 channel/tools/ready_guard.py batch clear`.
-9. Report in communicating-findings style: verdict first (N of 3 posts done, per platform), times, what failed, what was not checked, review file path, queue left and days covered.
+## Orchestrator Steps
+1. Read `PRINCIPLES.md` (rules 64-70) and `agents/publisher.md`. Run `python3 channel/tools/review_inbox.py` (report any open review file, still proceed).
+2. Run `python3 channel/tools/ready_guard.py queue`. Take ONLY `A = NEXT`.
+   - If `A` is `BLOCKED` (e.g., missing metadata): post nothing, write review file (below), stop. Never skip without owner `"skip #NN"`.
+   - If empty: report `"stock empty"`; if ≤ 2 left, warn `"stock low"`.
+3. **Safety Gate for `A`:**
+   - `channel/audit/<id>/audit.json` has `verdict: "PASS"` and `frame_review: "done"`.
+   - Metadata exists in `metadata/weekNN.md` with Hinglish/Hindi-first title and ZERO `"cartoon/kids/animation"` words.
+   - *(No md5 check against `out/`; pop-scan warnings never block.)*
+   - Any fail → post nothing, write review file, stop.
+4. Run `python3 channel/tools/ready_guard.py batch`.
+5. Read `channel/pipeline/publish-state.json` (create `{}` if missing). Skip any platform that already has a recorded URL/status for `<id>` (never post twice). Stage Facebook copy: `cp` video to `channel/pipeline/fb-staging/<exact title>.mp4`.
+6. **Dispatch up to 3 subagents in ONE message** (`subagent_type: "general-purpose"`, `model: "haiku"`, `effort: "medium"`, no worktree):
+   > You publish ONE Short on ONE platform for AlphaMind Minutes (owner standing yes).
+   > Video: `#NN "<title>"` | File: `<ready/ path>` (FB: `<fb-staging/ path>`) | Platform: `<YouTube|Instagram|Facebook>` | Parent Film (for YT Related Video): `<film-url-or-pending>`
+   > Metadata: `<paste exact Title, Description, Hashtags, Tags from metadata/weekNN.md>`
+   > Read `channel/agents/publisher.md` sections 1 + your platform section only (YT: 2, IG: 3, FB: 4). Use owner's Edge via `mcp__claude-in-chrome__*` (load via ToolSearch). **Open your OWN tab via `tabs_create_mcp` and never touch another tab.**
+   > Rules: Check first that no duplicate post exists. Use `bigfile_server.py` route if file > 10 MB. Made for Kids = No; AI label = ON/Yes; verify zero `"cartoon/kids/animation"` words. YT: set Related Video = parent film if live, skip custom thumbnail. IG: select **Original** crop, lint ≤ 5 hashtags via `caption.py`, reject blank Frame-0 cover. FB: click blue **Post** by screenshot pixel coordinates (never ref); do not wait for link after confirming no draft toast. Never type passwords/OTPs/phone verification. Reload & verify (YT/IG), close your tab, never edit project files.
+   > Return EXACT format:
+   > `RESULT: posted|submitted|failed|unverified`
+   > `URL: <link or none>`
+   > `TIME: <HH:MM IST or "not seen">`
+   > `RELATED_VIDEO: <set|pending|n/a>`
+   > `EVIDENCE: <what you verified>`
+   > `REASON: <if failed>`
 
-## Owner review file (when anything did not go up)
-Write `channel/publish-review/<YYYY-MM-DD>-<HHMM>.md` (the review inbox lists it; the first reply of the next chat must show it). Per the owner rule of 2026-11-01 it must end with **Decisions**: pick-one options and a suggestion slot, never "nothing needed".
-```
-# Upload review, <date> <slot>  (nothing posted twice; failed items stay in ready/)
-Verdict: <N of 3 posts done>. <one line on the worst failure>.
+   *(If a subagent launch is refused by permission checker, relaunch that one platform ONCE with a plain restatement of the brief; if refused twice, mark `failed (not started)` and file review.)*
+7. **Collect & Verify:**
+   - Record every `posted` URL (and FB `submitted` → `"published <date>, link not captured"`) in `pipeline/publish-state.json`.
+   - Never trust a missing YT/IG URL; if `failed` or `unverified` (or certain FB draft/composer error), file an owner review.
+8. **Aftercare:** Once YouTube AND Instagram are verified `posted` (and FB did not hard-fail):
+   - Move video, aliases, and thumbnail `ready/` → `uploaded/`; delete `fb-staging/` copy if FB is done.
+   - Log URLs, times, and Related Video status in `metadata/weekNN.md` + one line in `decision.md`.
+   - Run `python3 channel/tools/ready_guard.py batch clear`.
+   - *(If YT or IG failed, leave file in `ready/` so next run finishes only missing platforms.)*
+9. Report in communicating-findings format (N of 3 done, URLs, Related Video status, failures, review file path, remaining stock).
+
+## Owner Review File (`channel/publish-review/<YYYY-MM-DD>-<HHMM>.md`)
+```markdown
+# Upload review, <date> <slot> (nothing posted twice; failed items stay in ready/)
+Verdict: <N of 3 done>. <one-line worst failure>.
 | Video | Platform | Result | What I saw | Link or none |
 ## Decisions
-1. <video> on <platform>: Retry on the next run (Recommended) / I will post it by hand / Skip this platform for this video / Skip the whole video (needs "skip #NN")
-2. ... one block per failure
-3. Anything else you want changed in the publishing steps: <free text>
+1. <video> on <platform>: Retry next run (Recommended) / I will post by hand / Skip this platform / Skip whole video ("skip #NN")
+2. Anything else to change in publishing steps: ________________________
 ```
-Mark it reviewed only when the owner says so in chat (`review_inbox.py ack <path>`).
-
-## Hard limits (publisher.md 7 stay)
-No verification clicks, no passwords, no follows or comments, never post twice, no heavy commands. If YouTube asks for phone or ID verification, that subagent leaves the video as it is, reports `failed`, and the orchestrator files the review. Facebook's composer may close with no post: that subagent checks 3 minutes and reports `unverified`/`failed` rather than guessing.
-
-## Known risks of 3 at once (so the report can say what happened)
-Several tabs share one browser, so a slow page can steal focus; Facebook has failed silently before (videos 06, 12) and posting two Reels at the same moment may make that more likely; the Facebook Reel composer and the normal post composer use different file inputs (use the one inside the "Create reel" dialog). If more than one platform fails in a run, the orchestrator says so and suggests going back to one at a time.

@@ -38,11 +38,15 @@ STORY_MAX_SECONDS = 72.0
 # Kinds (pipeline.py add --kind): "film" = 8 to 12 min, 1920x1080; "epicshort" = 85 to 140 s, 1080x1920, ends by pointing
 # to the film. Hindi narration, English subtitles, Devanagari allowed in titles/descriptions/on-screen labels.
 # Older kinds ("story", "short") keep their old rules so already-built videos still audit the same way.
-FILM_MIN_SECONDS, FILM_MAX_SECONDS = 480.0, 720.0
+FILM_MIN_SECONDS, FILM_MAX_SECONDS = 480.0, 630.0
 EPICSHORT_MIN_SECONDS, EPICSHORT_MAX_SECONDS = 85.0, 140.0
 NEW_KINDS = ("film", "epicshort")
+# Films made under the old opening (shloka first, "pichhli katha" in minute 1); the new opening rule starts with
+# the Ravana's Curses film (owner, 2026-11-28). Older films are not changed.
+OLD_OPENING_FILMS = ("film-r-indrajit", "film-r-vibhishana", "film-r-kumbhakarna", "film-r-ram-setu",
+                     "film-r-ravana-end", "film-m04-karna")
 PIPELINE_STATE = ROOT / "pipeline" / "state.json"
-LUFS_TARGET, LUFS_TOL = -16.0, 2.0
+LUFS_TARGET, LUFS_TOL = -14.0, 0.5
 CLOSING_FASTER_BY = 1.12   # closing line chars/sec must beat the median line by this factor
 MAX_CAP_WORD = 16          # caption chunk limit from the playbook
 MAX_GAP = 1.2              # silence longer than this inside a Short is a miss
@@ -557,6 +561,25 @@ def audit(sid):
             add("blocker", "no-shloka", "script", "No shloka line (\"chant\": true). Every film and Short must speak a verse from the text this story comes from, with its source in \"cap\" (e.g. Valmiki Ramayana 6.18.33).")
         elif not all((l.get("cap") or "").strip() for l in sl):
             add("blocker", "no-shloka", "script", "A shloka line has no source in \"cap\". Name the text, book and verse.")
+    # Film opening order (owner, 2026-11-28; PRINCIPLES 29/42/45/67): title's question by 0:10, shloka after the hook,
+    # no "pichhli katha" in the first 60 s. Uses the real line times from timeline.json. Films made before the rule are exempt.
+    if kind == "film" and not str(sid).startswith("teaser") and not str(sid).startswith(OLD_OPENING_FILMS):
+        try:
+            sys.path.insert(0, str(ROOT / "tools"))
+            import leela_script_check
+            for sev, _lid, msg in leela_script_check.film_opening(lines):
+                add("blocker" if sev == "BLOCKER" else "warn", "film-opening", "script", msg)
+        except Exception as e:  # the check must never break the audit itself
+            add("warn", "film-opening", "script", f"film opening check could not run: {e}")
+    # Motion tool (owner, 2026-11-21, PRINCIPLES 58-61): every pose on the floor, nothing floating or sinking; people drawn with <Actor>.
+    if kind in NEW_KINDS:
+        try:
+            sys.path.insert(0, str(ROOT / "tools"))
+            import motion_check
+            for sev, msg in motion_check.check(sid)[0]:
+                add(sev, "motion", "editor", msg)
+        except Exception as e:  # the check must never break the audit itself
+            add("warn", "motion", "editor", f"motion_check could not run: {e}")
     if abs(dur - tl["duration"]) > 1.0:
         add("blocker", "sync", "render", f"Video is {dur:.1f}s but timeline says {tl['duration']:.1f}s. Render is stale.")
     title_name = re.sub(r"( v\d+)?\.mp4$", ".mp4", re.sub(r"^\d+ - ", "", pathlib.Path(video).name))
@@ -661,10 +684,21 @@ def audit(sid):
                 bad = next(r for r in sec.splitlines() if DEVANAGARI.search(r))
                 add("blocker", "hinglish-metadata", "script", f"{mf.name} has Devanagari: '{bad.strip()[:60]}'. Title, description and tags must be Roman Hinglish.")
             if kind in NEW_KINDS:
-                # Restructure 2026-11-12 (CP5): title is "English line | Devanagari line"; the description has chapters (film) and a source.
+                # Growth recovery 2026-11-28 (PRINCIPLES 64-70): title is Hinglish/Hindi FIRST (replaces the 2026-11-12
+                # "English line | Devanagari line" format, which put 85%+ Indian viewers behind an English line).
                 tline = next((r for r in sec.splitlines() if r.startswith("- Title:")), "")
-                if "|" not in tline or not DEVANAGARI.search(tline):
-                    add("blocker", "title-bilingual", "metadata", f"{mf.name}: title must be 'English line | देवनागरी line'. Found: '{tline[:70]}'.")
+                if not tline:
+                    add("blocker", "title-missing", "metadata", f"{mf.name}: no '- Title:' line.")
+                else:
+                    ttext = tline[len("- Title:"):].strip()
+                    first = ttext.split("|")[0]
+                    if re.match(r"(?i)(why|how|what|who|when|where|which|whose)\b", ttext):
+                        add("blocker", "title-english-first", "metadata", f"{mf.name}: title starts with English GK phrasing ('Why/What/Who...'). Lead with Hinglish/Hindi adult drama, e.g. 'Kumbhakarna Ne Jagte Hi Ravan Ko Gaddar Kyun Kaha? | Valmiki Ramayan'. Found: '{ttext[:70]}'.")
+                    elif not DEVANAGARI.search(first) and not re.search(r"(?i)\b(ne|ko|ka|ki|ke|kyun|kya|kaun|kaise|hai|tha|thi|se|par|mein|nahi)\b", first):
+                        add("warn", "title-english-first", "metadata", f"{mf.name}: first part of the title looks English. Lead with Hinglish/Hindi. Found: '{ttext[:70]}'.")
+                kidline = next((r for r in sec.splitlines() if re.search(r"(?i)\b(cartoons?|kids?|animation|animated)\b", r) and not re.search(r"(?i)made for kids", r)), "")
+                if kidline:
+                    add("blocker", "metadata-kids-words", "metadata", f"{mf.name}: 'cartoon/kids/animation' in title, description or tags pulls us into the kids-cartoon feed: '{kidline.strip()[:60]}'.")
                 if "Source:" not in sec:
                     add("warn", "metadata-source", "metadata", f"{mf.name}: description has no 'Source:' line (text and kaand, for example Valmiki Ramayana, Yuddha Kanda).")
                 if kind == "film" and "Chapters" not in sec:
