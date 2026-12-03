@@ -174,3 +174,123 @@ Read: Instagram has the highest number on 7 of the 8 videos it carries (113 to 1
 ## Snapshot 2026-11-01 (Sunday report, ~19:10 IST, read only)
 - YouTube (API): 14 public Shorts, 11 views in total (0 to 3 each), 0 likes, 0 comments. Video 03 Kalam still missing from the list. Detail in `report-2026-11-01.md`.
 - Instagram (profile + Reels grid): 15 posts, **5 followers (was 6)**, 0 following (OK). Grid plays, newest first, 12 of 15 loaded: 113, 158, 282, 128, 405, 100, 147, 134, 136, 2,191, 140, 180. Not mapped to video numbers (order no longer matches the 2026-10-31 mapping). Likes, comments, shares, saves: not read.
+
+## Snapshot 2026-11-21 (manager run, YouTube + Facebook, Instagram skipped by owner)
+Read only. Instagram skipped by owner ("Insta ko chhod ke chalo"), not opened. YouTube by API (`tools/yt_api.py ours --md`): 38 public, 38 read. Facebook Page via owner's signed-in Edge (Reels grid + Videos tab), one tab. Older rows untouched. Facebook numbers are the counts shown on the Reels grid (label not checked, not Insights). Facebook hours = YouTube age of the same video (Facebook post time not checked per video).
+
+### YouTube (API, public counts): 38 public, 38 read
+Totals: 2,055 views, 61 likes, 1 comment across 38 public videos. Films 3 (312 views). Shorts 35 (1,743 views). 9 videos have 0 or 1 view.
+
+Films (long, YouTube + Facebook only):
+| # | Title | YouTube id | Length s | Hours since | Views | Likes | Comments |
+|---|---|---|---|---|---|---|---|
+| 45 | He Knew His Father Was Wrong | IE3d2c5_21A | 693 | 175.7 | 77 | 2 | 0 |
+| 49 | Why Vibhishana Left His Brother | 8LCWQSZSguA | 715 | 91.0 | 58 | 1 | 0 |
+| 50 | Who Was the Stain on the Lanka? | DRtiBhANBPM | 633 | 47.7 | 177 | 5 | 0 |
+
+Shorts, Ramayan wave:
+| # | Title | YouTube id | Length s | Hours since | Views | Likes | Comments |
+|---|---|---|---|---|---|---|---|
+| 51 | Ravana called Vibhishana a stain | nTCI_v0Pkj4 | 98 | 2.5 | 196 | 2 | 1 |
+| 48 | What Did Lakshman Put on the Arrow? | V_KD1u6trnQ | 94 | 22.9 | 177 | 2 | 0 |
+| 47 | Hanuman Saw Sita Die. It Was a Lie | gSCa-n6zfl8 | 100 | 70.9 | 180 | 1 | 0 |
+| 46 | Whose Side Would You Take? | gjf7u6xXnX4 | 77 | 118.9 | 102 | 2 | 0 |
+
+Shorts, earlier (number from publish-state / week08 where known):
+| # | Title | YouTube id | Hours since | Views | Likes | Comments |
+|---|---|---|---|---|---|---|
+| 33 | Draupadi ne teesra vardaan | 9CUBQfRsEz4 | 216.3 | 1011 | 16 | 0 |
+| 32 | Ekalavya ne mitti ke guru se | WdqDuaGKHok | 244.0 | 8 | 1 | 0 |
+| 31 | Sita ne dharti maa se kya maanga | Q0TxWRKoDBQ | 262.8 | 7 | 1 | 0 |
+| 30 | Sita ne aag mein kadam kyun rakha | Of9ggZ8m8bA | 286.8 | 2 | 1 | 0 |
+| 29 | Surpanakha ka gussa | yTjE1NzSDEc | 287.1 | 5 | 1 | 0 |
+| 28 | Teen kadam: roz ek English line | p5yJdFVsHNU | 357.3 | 2 | 1 | 0 |
+| 26 | Interview mein aap kaise dikhte hain | BJ4kLo-g-6c | 382.2 | 1 | 1 | 0 |
+| 25 | Alarm baje toh Gita 6.5 | _mwpSNeFbWw | 389.2 | 1 | 1 | 0 |
+| 24 | Padhai se pehle AI se sawaal | 1P0Lh4_4MlE | 406.3 | 1 | 1 | 0 |
+| 23 | Diwali par diya kyun | zAt0bW-sbGc | 364.3 | 2 | 1 | 0 |
+| 22 | Samundar neela kyun? C. V. Raman | KDi2-2xzyhc | 413.0 | 2 | 1 | 0 |
+| 21 | Student ka pehla chhota kaam | buu7va9kRPQ | 429.9 | 1 | 1 | 0 |
+| 20 | Padhne ki habit | dLFZSGPV91w | 433.1 | 2 | 1 | 0 |
+| 19 | 15 November: Janjatiya Gaurav Divas | w3jS9q2kqu0 | 454.5 | 5 | 1 | 0 |
+| 18 | Ek kaam, do sawaal: AI | bGwDg3O57sg | 459.7 | 6 | 1 | 0 |
+| 17 | Akele mat seekhiye | 78F7oNZJLpQ | 501.2 | 2 | 1 | 0 |
+| 16 | Chhoti problem, bada mauka | Xe-uQjVp5yU | 474.9 | 1 | 1 | 0 |
+| 15 | AI seekhna hai? Paanch level | RLbQ2HIXXqA | 475.0 | 2 | 1 | 0 |
+| 12 | Copy ya naya idea | a_5DwEAKrF8 | 502.1 | 2 | 1 | 0 |
+| 11 | Sirf ek skill kaafi nahi | 03ZABjLs3_c | 505.5 | 4 | 1 | 0 |
+| 14 | Mood ka intezaar | d0bATps9j5o | 522.0 | 1 | 1 | 0 |
+| 13 | Ek bada business ya kai chhote | z4p_FmMg9P0 | 513.8 | 2 | 1 | 0 |
+| 10 | AI ko lamba text yaad kyun nahi rehta | 4lTQz5RU25c | 484.4 | 1 | 1 | 0 |
+| 09 | Dukaan hai? WhatsApp Channel | c4Yj_O8eRog | 484.8 | 1 | 1 | 0 |
+| 06 | 1 Crore ke liye 800 log | PsVqAt6vn0Q | 505.5 | 2 | 1 | 0 |
+| 05 | Ek video, paanch hook | uSjVIVss77M | 530.4 | 2 | 1 | 0 |
+| 02 | Interview se pehle AI se grill | zBEcw-JnjE8 | 527.9 | 2 | 1 | 0 |
+| 01 | Naya habit tikta nahi? Two Minute Rule | f5ytg1UsLyA | 527.5 | 4 | 1 | 0 |
+
+Not numbered in metadata (found by id only): SELJxCSxfvs "Result ki tension? Gita 2.47" (489.4 h, 1 view, 1 like); F4oQIAVzbiI "Is hafte ki 4 badi baatein" (489.3 h, 3 views); dnzGAhT1mHU "Degree ya kaam ka saboot?" (489.2 h, 2 views). Not in week08.
+
+Not in the API list: video 03 Kalam (FaGnXcasUQY). week01 has conflicting lines (private upload 2026-10-30; later note says public 2026-10-31). Visibility not checked in Studio.
+
+### Facebook Page (AlphaMind Minutes): read today
+Page header: 2 followers, 0 following (log on 2026-10-31: 0 followers). Reels grid: 20 reel counts shown. 11 mapped to a title (via Videos tab or publish-state link). 9 not mapped (titles not read).
+
+Side by side, YouTube vs Facebook (same video, hours = YouTube age):
+| # | Video | YouTube views (API) | YouTube hours | Facebook (grid count) | Instagram |
+|---|---|---|---|---|---|
+| 51 | Ravana called Vibhishana a stain (Short) | 196 | 2.5 | 107 (reel 1459084696417840) | skipped (owner) |
+| 50 | Who Was the Stain on the Lanka? (film) | 177 | 47.7 | 207 (reel 2317850952328790, 10:33 long) | not on IG (film) |
+| 48 | Lakshman arrow (Short) | 177 | 22.9 | 169 (reel 1134802702515179) | skipped (owner) |
+| 47 | Hanuman saw Sita die (Short) | 180 | 70.9 | 4 (reel 895580523581094) | skipped (owner) |
+| 46 | Whose Side Would You Take? (Short) | 102 | 118.9 | 235 (reel 1812527643318209) | skipped (owner) |
+| 49 | Why Vibhishana Left (film) | 58 | 91.0 | 209 (reel 2209071093819503, 11:55 long) | not on IG (film) |
+| 45 | He Knew His Father Was Wrong (film) | 77 | 175.7 | 176 (reel 2559709821216866, 11:33 long) | not on IG (film) |
+| 33 | Draupadi teesra vardaan | 1011 | 216.3 | 222 (reel 1877257993292965) | skipped (owner) |
+| 32 | Ekalavya | 8 | 244.0 | 273 (reel 40273601895586606) | skipped (owner) |
+| 28 | Teen kadam | 2 | 357.3 | 157 (reel 2225097014735382) | skipped (owner) |
+| 25 | Alarm baje toh Gita 6.5 | 1 | 389.2 | 74 (reel 2229677200928091) | skipped (owner) |
+
+Facebook reels not mapped to a title (grid counts only): 725, 277, 274, 246, 217, 217, 99, 65, 38. The 725 is the largest Facebook count on the grid; its title was not read.
+
+### Comparison notes
+- Shorts posted 2026-11-02 to 2026-11-06 (10 Shorts, nos. 18-28 group): 23 YouTube views now, at 15 to 19 days old. Owner's baseline figure was 13. Not matched; source of 13 not checked.
+- No channel median yet (fewer than 10 Shorts with same-age reads on Facebook too). "no baseline yet" for every channel-level comparison.
+- Monetization: subscribers not read (API list does not return them). Watch hours not read. Shorts views total 1,743 of 10,000,000 (about 0.02%) for the Shorts goal.
+
+### Mismatches (tracker vs what was read today; nothing edited)
+- publish-state 51 facebook = reel 2317850952328790, which is titled "Who Was the Stain on the Lanka?" (film 50). Short 51's own Facebook reel is 1459084696417840 (107). Fix needed.
+- publish-state 50 facebook says "live status not verified". Read today: live, 207 views.
+- publish-state 45, 46, 47, 48 facebook say "link not captured" (or similar). Read today: links found (see table).
+- publish-state 46-48 instagram "posted 2026-11-20 by hand" vs week08 block 47/48 "Instagram NOT scheduled". Not checked today (Instagram skipped).
+- Video 03 Kalam: week01 conflicting lines; not in API public list.
+- Three YouTube videos (SELJxCSxfvs, F4oQIAVzbiI, dnzGAhT1mHU) are public but week08 does not list them. Their numbers are not in metadata by id.
+
+### Not checked
+Instagram (owner skipped). Studio numbers (retention, traffic source, subscribers, watch hours). Facebook per-video post times. Facebook reel titles for 9 grid items.
+
+## Snapshot 2026-11-28 (manager run, ~08:20 IST, YouTube only; Instagram skipped by owner; Facebook views not read)
+
+### YouTube films (API views + Studio reach, since publish)
+| Film | Published | Hours | Views (API) | Impressions | CTR | Avg view | Unique viewers |
+|---|---|---|---|---|---|---|---|
+| He Knew His Father Was Wrong | 14 Nov | 334 | 77 | not read | not read | not read | not read |
+| Why Vibhishana Left | 17 Nov | 249 | 59 | not read | not read | not read | not read |
+| Who Was the Stain on the Lanka? | 19 Nov | 206 | 265 | 5.9K | 2.1% | 1:52 of 10:33 | 127 |
+| How Ravana Really Fell | 23 Nov | 120 | 8 | 19 | 0.0% | 0:00 | 1 |
+| Why Ram Prayed 3 Days to the Sea | 25 Nov | 62 | 6 | 13 | 0.0% | 0:00 | 3 |
+| Why Kumbhakarna Slept 6 Months | 27 Nov | 13 | 4 | not read | not read | not read | not read |
+
+Channel, long videos, last 28 days: 12.4K impressions, 1.5% CTR, 1:38 avg view. Shorts, last 28 days: 47.2% stayed / 52.8% swiped, 92.1% from Shorts feed, subscribers +0 (Studio card).
+Lanka film traffic: 61.1% suggested (next to big Krishna/Ramayana channels), 35.1% browse.
+Settings checked by API, same on all 6 films: not made for kids, category 22, Hindi, no region block, no restriction in Studio. Not a settings fault.
+
+### Shorts (API views, newest)
+Lakshman spear 76 at 20 h, chariot 40 at 14 h, chita 16 at 68 h, dove 24 at 90 h. Earlier epic Shorts at 7-10 days: 179-275. Guru Nanak 1,159; Draupadi 1,011.
+
+### Reading (updated after the Lanka retention read)
+Lanka film had only 5 views at 48 h; 260 of its 265 came later, mostly suggested (162) and browse (93). So a film starting near 0 is normal here; Ram Setu (6 at 62 h) is at the same point Lanka was.
+Lanka viewers: 97% new, 2% casual, 0% regular; avg view 2:02 (19%); +1 subscriber. The channel has no returning audience, so a new film gets no first push and waits for a random suggested pickup.
+Weak signals when YouTube does test: CTR 2.1% (Lanka), 1.5% (all long videos, 28 days); about 19% watched. Not proven: YouTube does not say why.
+
+### Not checked
+Facebook views of the newest films. Retention graph of the Lanka film (where people leave). Studio reach of Kumbhakarna (13 h old, too early). Instagram (owner).

@@ -14,7 +14,8 @@ import {LankaSabha, ShoreCamp, SeaDusk} from '../Places';
 import type {PlaceProps} from '../Places';
 import {ThemeBackdrop, ThemeId} from '../Theme';
 import {DiyaMacro, EyeArrows, HandsThread} from '../Props';
-import {LeelaShortOutro, SHORT_OUTRO_SEC} from '../Bookends';
+import {LeelaShortOutro, SHORT_OUTRO_SEC, type Platform} from '../Bookends';
+import {ShlokaCard} from '../ShlokaCard';
 import {sitCross, sitThrone} from '../films/VibhishanaPoses';
 import timeline from '../../../public/film-r-vibhishana-leela-s1/timeline.json';
 
@@ -430,35 +431,6 @@ const ShotView: React.FC<{sh: Shot}> = ({sh}) => {
 };
 
 // ---------------------------------------------------------------- global layers: title plate, shloka card, subtitles, sag cut
-const ChantCard: React.FC<{ln: Line; t: number; o: number}> = ({ln, t, o}) => {
-  const verses = ln.say.split(/(?<=[।॥])\s*/).map((s) => s.trim()).filter(Boolean);
-  const total = verses.join(' ').split(/\s+/).length;
-  const p = clamp01(t / Math.max(0.1, (ln.end - ln.start) * 0.92));
-  const lit = Math.floor(p * total) + 1;
-  const cut = ln.cap.indexOf(' — ');
-  const ref = cut >= 0 ? ln.cap.slice(0, cut) : '';
-  const meaning = cut >= 0 ? ln.cap.slice(cut + 3) : ln.cap;
-  const boxA = iv(t, [0, 0.5], [0, 1]);
-  let w = 0;
-  return (
-    <div style={{position: 'absolute', left: 0, right: 0, top: 700, height: 560, display: 'flex', alignItems: 'center', justifyContent: 'center', opacity: o, pointerEvents: 'none'}}>
-      <div style={{maxWidth: 940, padding: '34px 40px', background: `rgba(18,8,6,${0.72 * boxA})`, border: `3px solid rgba(242,193,78,${boxA})`, borderRadius: 26, textAlign: 'center'}}>
-        {ref && <div style={{fontFamily: 'Baskerville, Georgia, serif', letterSpacing: 3, fontSize: 24, color: '#f0d9a0', marginBottom: 14}}>{ref}</div>}
-        {verses.map((v, vi) => (
-          <div key={vi} style={{fontFamily: "Shobhika, 'Devanagari MT', serif", fontSize: 58, lineHeight: 1.4}}>
-            {v.split(/\s+/).map((word, wi) => {
-              w++;
-              const on = w <= lit;
-              return <span key={wi} style={{color: on ? '#ffe08a' : '#7a5a30', textShadow: on ? '0 0 16px rgba(255,200,90,0.8)' : 'none', marginRight: 12}}>{word}</span>;
-            })}
-          </div>
-        ))}
-        <div style={{fontFamily: 'Baskerville, Georgia, serif', fontSize: 32, color: '#fbf1dc', marginTop: 20, lineHeight: 1.35}}>{meaning}</div>
-      </div>
-    </div>
-  );
-};
-
 const TitlePlate: React.FC<{o: number}> = ({o}) => (
   <g opacity={o}>
     <rect x={60} y={170} width={960} height={260} rx={30} fill="#1a0806" opacity={0.74} stroke={GOLD} strokeWidth={3} />
@@ -484,7 +456,7 @@ const FilmOverlay: React.FC = () => {
         {titleO > 0 && <TitlePlate o={titleO} />}
         {sag > 0 && <rect width={1080} height={1920} fill="#000" opacity={sag} />}
       </svg>
-      {chant && <ChantCard ln={chant} t={t - chant.start} o={iv(t, [chant.start - 0.4, chant.start, chant.end - 0.3, chant.end + 0.5], [0, 1, 1, 0])} />}
+      <ShlokaCard lines={LINES} t={t} format="short" endCap={STORY_END} />
       {cur && !cur.chant && subO > 0 && (
         // subtitle on a dark backing band (readable on carpet, sand and sky)
         <div style={{position: 'absolute', left: 40, right: 40, bottom: 260, opacity: subO, display: 'flex', justifyContent: 'center', pointerEvents: 'none'}}>
@@ -496,7 +468,7 @@ const FilmOverlay: React.FC = () => {
 };
 
 // ---------------------------------------------------------------- the Short
-export const VibS1Short: React.FC = () => (
+export const VibS1Short: React.FC<{platform?: Platform}> = ({platform = 'yt'}) => (
   <AbsoluteFill style={{background: '#050302'}}>
     <svg width={0} height={0} style={{position: 'absolute'}}>
       <Defs />
@@ -523,7 +495,7 @@ export const VibS1Short: React.FC = () => (
     })}
     <FilmOverlay />
     <Sequence from={FR(STORY_END)}>
-      <LeelaShortOutro />
+      <LeelaShortOutro platform={platform} />
     </Sequence>
     <Audio src={staticFile('film-r-vibhishana-leela-s1/voice.wav')} />
   </AbsoluteFill>

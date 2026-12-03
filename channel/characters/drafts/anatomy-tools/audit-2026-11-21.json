@@ -1,0 +1,3237 @@
+[
+ {
+  "group": "old-limbs",
+  "item": "rama (male) vs male model",
+  "status": "FAIL",
+  "checks": [
+   {
+    "id": "thigh",
+    "status": "WARN",
+    "value": "thigh: rig 126.3 vs model 147.0 px (x0.86)"
+   },
+   {
+    "id": "shank (knee to ankle pivot)",
+    "status": "WARN",
+    "value": "shank (knee to ankle pivot): rig 132.4 vs model 154.0 px (x0.86)"
+   },
+   {
+    "id": "upper arm",
+    "status": "WARN",
+    "value": "upper arm: rig 95.8 vs model 111.6 px (x0.86)"
+   },
+   {
+    "id": "forearm",
+    "status": "PASS",
+    "value": "forearm: rig 91.7 vs model 87.6 px (x1.05)"
+   },
+   {
+    "id": "foot length",
+    "status": "FAIL",
+    "value": "foot length: rig 50.9 vs model 91.2 px (x0.56)"
+   },
+   {
+    "id": "head height",
+    "status": "FAIL",
+    "value": "head height: rig 139.4 vs model 78.0 px (x1.79)"
+   },
+   {
+    "id": "shoulder:hip width",
+    "status": "NA",
+    "value": "rig 1.63 vs model 1.36 (male 1.36, female 1.11)"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "rama: stand",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "soleL on y=0; soleR on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 9.1 in [-32.0, 83.6] margin 41.0 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (9.1, -286.5) rel. hip; mass 1.000"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "rama: bless",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "soleL on y=0; soleR on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 10.3 in [-32.0, 83.6] margin 42.3 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (10.3, -288.8) rel. hip; mass 1.000"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "rama: bow",
+  "status": "FAIL",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "FAIL",
+    "value": "soleL on y=0; soleR FLOATS 12.8 px above y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 18.0 in [-32.0, 141.9] margin 50.0 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (18.0, -296.6) rel. hip; mass 1.000"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "rama: fold",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "elR -146.0 (lim -145..5)",
+    "note": "clamp to: elR -145"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "soleL on y=0; soleR on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 10.7 in [-32.0, 83.6] margin 42.7 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (10.7, -291.3) rel. hip; mass 1.000"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "rama: point",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "soleL on y=0; soleR on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 12.4 in [-32.0, 83.6] margin 44.4 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (12.4, -291.1) rel. hip; mass 1.000"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "rama: hold",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "soleL on y=0; soleR on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 10.0 in [-32.0, 83.6] margin 41.9 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (10.0, -287.7) rel. hip; mass 1.000"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "rama: proud",
+  "status": "FAIL",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "FAIL",
+    "value": "soleL on y=0; soleR FLOATS 6.1 px above y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 6.6 in [-32.0, 120.8] margin 38.6 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (6.6, -288.9) rel. hip; mass 1.000"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "rama: angry",
+  "status": "FAIL",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "FAIL",
+    "value": "soleL on y=0; soleR FLOATS 6.1 px above y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 18.9 in [-32.0, 105.8] margin 50.9 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (18.9, -289.3) rel. hip; mass 1.000"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "rama: think",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "soleL on y=0; soleR on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 10.1 in [-32.0, 83.6] margin 42.1 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (10.1, -289.6) rel. hip; mass 1.000"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "rama: flute",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "soleL on y=0; soleR on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 3.9 in [-74.4, 16.0] margin 12.1 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (3.9, -295.7) rel. hip; mass 1.000"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "rama: veena",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "soleL on y=0; soleR on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 14.8 in [-32.0, 83.6] margin 46.8 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (14.8, -290.9) rel. hip; mass 1.000"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "rama: cradle",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "soleL on y=0; soleR on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 12.4 in [-32.0, 83.6] margin 44.4 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (12.4, -290.1) rel. hip; mass 1.000"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "rama: touch",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "soleL on y=0; soleR on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 14.2 in [-32.0, 97.6] margin 46.2 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (14.2, -291.2) rel. hip; mass 1.000"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "rama: coverMouth",
+  "status": "WARN",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "WARN",
+    "value": "elR -150.0 (lim -145..5)",
+    "note": "clamp to: elR -145"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "soleL on y=0; soleR on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 11.9 in [-32.0, 83.6] margin 43.9 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (11.9, -291.4) rel. hip; mass 1.000"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "rama: lungeMace",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "soleL on y=0; soleR on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 29.5 in [-159.5, 146.5] margin 117.0 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (29.5, -255.5) rel. hip; mass 1.000"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "rama: walk",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "soles on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 4.5 in [-32.0, 54.0] margin 36.5 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (4.5, -285.6) rel. hip; mass 1.000"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "rama: sit",
+  "status": "FAIL",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "FAIL",
+    "value": "soleL SINKS 5.6 px into y=0; soleR FLOATS 7.6 px above y=0; seat SINKS 21.0 px into y=-147"
+   },
+   {
+    "id": "noSink",
+    "status": "FAIL",
+    "value": "soleL is 5.6 px under the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 33.2 in [-17.1, 168.9] margin 50.3 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (33.2, -198.9) rel. hip; mass 1.000"
+   },
+   {
+    "id": "note",
+    "status": "NA",
+    "value": "chair seat assumed 0.245 H = 147 px"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "rama: sitThrone",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "soleL on y=0; soleR on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x -7.7 in [-57.1, 147.4] margin 49.4 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (-7.7, -175.8) rel. hip; mass 1.000"
+   },
+   {
+    "id": "note",
+    "status": "NA",
+    "value": "throne cushion height is set by the film; feet checked on the floor"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "rama: sitFloor",
+  "status": "FAIL",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "FAIL",
+    "value": "knL 142.0 (lim -5..135); knR 150.0 (lim -5..135); footL 108.0 (lim -20..45); footR 112.0 (lim -20..45); elR -146.0 (lim -145..5)",
+    "note": "clamp to: knL 135, knR 135, footL 45, footR 45, elR -145"
+   },
+   {
+    "id": "ground",
+    "status": "FAIL",
+    "value": "seat FLOATS 34.0 px above y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "FAIL",
+    "value": "soleL is 31.2 px under the floor"
+   },
+   {
+    "id": "bos",
+    "status": "FAIL",
+    "value": "CoM x 24.4 in [-17.1, 17.1] margin -7.3 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (24.4, -109.4) rel. hip; mass 1.000"
+   },
+   {
+    "id": "note",
+    "status": "NA",
+    "value": "floor sit needs the seat at the floor or a mat of the implied height"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "rama: sitFloorHold",
+  "status": "FAIL",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "FAIL",
+    "value": "knL 142.0 (lim -5..135); knR 150.0 (lim -5..135); footL 108.0 (lim -20..45); footR 112.0 (lim -20..45)",
+    "note": "clamp to: knL 135, knR 135, footL 45, footR 45"
+   },
+   {
+    "id": "ground",
+    "status": "FAIL",
+    "value": "seat FLOATS 34.0 px above y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "FAIL",
+    "value": "soleL is 31.2 px under the floor"
+   },
+   {
+    "id": "bos",
+    "status": "FAIL",
+    "value": "CoM x 25.8 in [-17.1, 17.1] margin -8.7 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (25.8, -106.9) rel. hip; mass 1.000"
+   },
+   {
+    "id": "note",
+    "status": "NA",
+    "value": "same as sitFloor"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "rama: sitCross",
+  "status": "WARN",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "WARN",
+    "value": "knL 166.1 (lim -5..135); knR 160.9 (lim -5..135); footL -76.1 (lim -20..45); footR -47.7 (lim -20..45)",
+    "note": " | knee past limit on a foreshortened shin (ls<1): allowed, 3D-projected"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "seat on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 29.1 in [-17.1, 127.7] margin 46.2 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (29.1, -83.9) rel. hip; mass 1.000"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "rama: kneel",
+  "status": "FAIL",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "FAIL",
+    "value": "footL 90.0 (lim -20..45); footR 90.0 (lim -20..45); elR -146.0 (lim -145..5)",
+    "note": "clamp to: footL 45, footR 45, elR -145"
+   },
+   {
+    "id": "ground",
+    "status": "FAIL",
+    "value": "kneeL FLOATS 19.1 px above y=0; kneeR FLOATS 19.2 px above y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x -2.7 in [-23.3, 25.5] margin 20.7 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (-2.7, -174.8) rel. hip; mass 1.000"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "rama: kneel1",
+  "status": "FAIL",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "FAIL",
+    "value": "footL 90.0 (lim -20..45)",
+    "note": "clamp to: footL 45"
+   },
+   {
+    "id": "ground",
+    "status": "FAIL",
+    "value": "kneeL FLOATS 23.3 px above y=0; soleR on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 16.1 in [-27.6, 178.0] margin 43.7 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (16.1, -187.0) rel. hip; mass 1.000"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "rama: pranam",
+  "status": "FAIL",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "FAIL",
+    "value": "shL 176.0 (lim -180..45); shR 180.0 (lim -180..45)",
+    "note": "clamp to: shL 45, shR 45"
+   },
+   {
+    "id": "ground",
+    "status": "FAIL",
+    "value": "all FLOATS 4.0 px above y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "NA",
+    "value": "lying: body is its own base"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (-42.5, -66.2) rel. hip; mass 1.000"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "rama: lie",
+  "status": "FAIL",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "FAIL",
+    "value": "all SINKS 11.6 px into y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "FAIL",
+    "value": "handL is 11.6 px under the floor"
+   },
+   {
+    "id": "bos",
+    "status": "NA",
+    "value": "lying: body is its own base"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (22.2, -63.0) rel. hip; mass 1.000"
+   }
+  ]
+ },
+ {
+  "group": "old-walk",
+  "item": "rama: walk cycle (38 frames, t=0..37)",
+  "status": "FAIL",
+  "checks": [
+   {
+    "id": "slipSingle",
+    "status": "FAIL",
+    "value": "max foot slip, one foot on the floor: 2.35 px/frame"
+   },
+   {
+    "id": "slipDouble",
+    "status": "FAIL",
+    "value": "max foot slip, both feet on the floor: 16.81 px/frame"
+   },
+   {
+    "id": "airborne",
+    "status": "NA",
+    "value": "0 frames with no foot on the floor"
+   }
+  ]
+ },
+ {
+  "group": "old-limbs",
+  "item": "sita (female) vs female model",
+  "status": "FAIL",
+  "checks": [
+   {
+    "id": "thigh",
+    "status": "WARN",
+    "value": "thigh: rig 126.3 vs model 142.8 px (x0.88)"
+   },
+   {
+    "id": "shank (knee to ankle pivot)",
+    "status": "WARN",
+    "value": "shank (knee to ankle pivot): rig 132.4 vs model 152.2 px (x0.87)"
+   },
+   {
+    "id": "upper arm",
+    "status": "WARN",
+    "value": "upper arm: rig 95.8 vs model 102.0 px (x0.94)"
+   },
+   {
+    "id": "forearm",
+    "status": "WARN",
+    "value": "forearm: rig 91.7 vs model 81.0 px (x1.13)"
+   },
+   {
+    "id": "foot length",
+    "status": "FAIL",
+    "value": "foot length: rig 50.9 vs model 88.2 px (x0.58)"
+   },
+   {
+    "id": "head height",
+    "status": "FAIL",
+    "value": "head height: rig 139.4 vs model 75.0 px (x1.86)"
+   },
+   {
+    "id": "shoulder:hip width",
+    "status": "NA",
+    "value": "rig 1.71 vs model 1.11 (male 1.36, female 1.11)"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "sita: stand",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "soleL on y=0; soleR on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 8.7 in [-32.0, 83.6] margin 40.7 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (8.7, -283.9) rel. hip; mass 1.000"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "sita: bless",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "soleL on y=0; soleR on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 9.8 in [-32.0, 83.6] margin 41.8 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (9.8, -285.9) rel. hip; mass 1.000"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "sita: bow",
+  "status": "FAIL",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "FAIL",
+    "value": "soleL on y=0; soleR FLOATS 12.8 px above y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 17.0 in [-32.0, 141.9] margin 49.0 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (17.0, -293.0) rel. hip; mass 1.000"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "sita: fold",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "elR -146.0 (lim -145..5)",
+    "note": "clamp to: elR -145"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "soleL on y=0; soleR on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 10.2 in [-32.0, 83.6] margin 42.1 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (10.2, -288.2) rel. hip; mass 1.000"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "sita: point",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "soleL on y=0; soleR on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 11.7 in [-32.0, 83.6] margin 43.7 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (11.7, -288.0) rel. hip; mass 1.000"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "sita: hold",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "soleL on y=0; soleR on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 9.5 in [-32.0, 83.6] margin 41.5 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (9.5, -285.0) rel. hip; mass 1.000"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "sita: proud",
+  "status": "FAIL",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "FAIL",
+    "value": "soleL on y=0; soleR FLOATS 6.1 px above y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 6.6 in [-32.0, 120.8] margin 38.5 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (6.6, -286.1) rel. hip; mass 1.000"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "sita: angry",
+  "status": "FAIL",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "FAIL",
+    "value": "soleL on y=0; soleR FLOATS 6.1 px above y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 18.0 in [-32.0, 105.8] margin 50.0 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (18.0, -286.4) rel. hip; mass 1.000"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "sita: think",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "soleL on y=0; soleR on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 9.7 in [-32.0, 83.6] margin 41.6 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (9.7, -286.6) rel. hip; mass 1.000"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "sita: flute",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "soleL on y=0; soleR on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 3.1 in [-74.4, 16.0] margin 12.9 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (3.1, -292.2) rel. hip; mass 1.000"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "sita: veena",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "soleL on y=0; soleR on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 13.8 in [-32.0, 83.6] margin 45.8 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (13.8, -287.8) rel. hip; mass 1.000"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "sita: cradle",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "soleL on y=0; soleR on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 11.7 in [-32.0, 83.6] margin 43.6 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (11.7, -287.0) rel. hip; mass 1.000"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "sita: touch",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "soleL on y=0; soleR on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 13.5 in [-32.0, 97.6] margin 45.4 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (13.5, -288.1) rel. hip; mass 1.000"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "sita: coverMouth",
+  "status": "WARN",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "WARN",
+    "value": "elR -150.0 (lim -145..5)",
+    "note": "clamp to: elR -145"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "soleL on y=0; soleR on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 11.4 in [-32.0, 83.6] margin 43.4 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (11.4, -288.2) rel. hip; mass 1.000"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "sita: lungeMace",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "soleL on y=0; soleR on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 28.6 in [-159.5, 146.5] margin 117.9 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (28.6, -252.4) rel. hip; mass 1.000"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "sita: walk",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "soles on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 4.2 in [-32.0, 54.0] margin 36.2 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (4.2, -283.1) rel. hip; mass 1.000"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "sita: sit",
+  "status": "FAIL",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "FAIL",
+    "value": "soleL SINKS 5.6 px into y=0; soleR FLOATS 7.6 px above y=0; seat SINKS 21.0 px into y=-147"
+   },
+   {
+    "id": "noSink",
+    "status": "FAIL",
+    "value": "soleL is 5.6 px under the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 32.6 in [-12.6, 168.9] margin 45.2 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (32.6, -195.9) rel. hip; mass 1.000"
+   },
+   {
+    "id": "note",
+    "status": "NA",
+    "value": "chair seat assumed 0.245 H = 147 px"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "sita: sitThrone",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "soleL on y=0; soleR on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x -8.3 in [-52.6, 147.4] margin 44.3 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (-8.3, -172.7) rel. hip; mass 1.000"
+   },
+   {
+    "id": "note",
+    "status": "NA",
+    "value": "throne cushion height is set by the film; feet checked on the floor"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "sita: sitFloor",
+  "status": "FAIL",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "FAIL",
+    "value": "knL 142.0 (lim -5..135); knR 150.0 (lim -5..135); footL 108.0 (lim -20..45); footR 112.0 (lim -20..45); elR -146.0 (lim -145..5)",
+    "note": "clamp to: knL 135, knR 135, footL 45, footR 45, elR -145"
+   },
+   {
+    "id": "ground",
+    "status": "FAIL",
+    "value": "seat FLOATS 34.0 px above y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "FAIL",
+    "value": "soleL is 31.2 px under the floor"
+   },
+   {
+    "id": "bos",
+    "status": "FAIL",
+    "value": "CoM x 23.7 in [-12.6, 12.6] margin -11.1 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (23.7, -106.2) rel. hip; mass 1.000"
+   },
+   {
+    "id": "note",
+    "status": "NA",
+    "value": "floor sit needs the seat at the floor or a mat of the implied height"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "sita: sitFloorHold",
+  "status": "FAIL",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "FAIL",
+    "value": "knL 142.0 (lim -5..135); knR 150.0 (lim -5..135); footL 108.0 (lim -20..45); footR 112.0 (lim -20..45)",
+    "note": "clamp to: knL 135, knR 135, footL 45, footR 45"
+   },
+   {
+    "id": "ground",
+    "status": "FAIL",
+    "value": "seat FLOATS 34.0 px above y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "FAIL",
+    "value": "soleL is 31.2 px under the floor"
+   },
+   {
+    "id": "bos",
+    "status": "FAIL",
+    "value": "CoM x 25.0 in [-12.6, 12.6] margin -12.4 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (25.0, -104.0) rel. hip; mass 1.000"
+   },
+   {
+    "id": "note",
+    "status": "NA",
+    "value": "same as sitFloor"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "sita: sitCross",
+  "status": "WARN",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "WARN",
+    "value": "knL 166.1 (lim -5..135); knR 160.9 (lim -5..135); footL -76.1 (lim -20..45); footR -47.7 (lim -20..45)",
+    "note": " | knee past limit on a foreshortened shin (ls<1): allowed, 3D-projected"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "seat on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 28.4 in [-12.6, 127.7] margin 41.0 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (28.4, -81.0) rel. hip; mass 1.000"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "sita: kneel",
+  "status": "FAIL",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "FAIL",
+    "value": "footL 90.0 (lim -20..45); footR 90.0 (lim -20..45); elR -146.0 (lim -145..5)",
+    "note": "clamp to: footL 45, footR 45, elR -145"
+   },
+   {
+    "id": "ground",
+    "status": "FAIL",
+    "value": "kneeL FLOATS 19.1 px above y=0; kneeR FLOATS 19.2 px above y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x -3.3 in [-23.3, 25.5] margin 20.0 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (-3.3, -171.8) rel. hip; mass 1.000"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "sita: kneel1",
+  "status": "FAIL",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "FAIL",
+    "value": "footL 90.0 (lim -20..45)",
+    "note": "clamp to: footL 45"
+   },
+   {
+    "id": "ground",
+    "status": "FAIL",
+    "value": "kneeL FLOATS 23.3 px above y=0; soleR on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 15.4 in [-27.6, 178.0] margin 43.0 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (15.4, -184.2) rel. hip; mass 1.000"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "sita: pranam",
+  "status": "FAIL",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "FAIL",
+    "value": "shL 176.0 (lim -180..45); shR 180.0 (lim -180..45)",
+    "note": "clamp to: shL 45, shR 45"
+   },
+   {
+    "id": "ground",
+    "status": "FAIL",
+    "value": "all FLOATS 8.4 px above y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "NA",
+    "value": "lying: body is its own base"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (-47.2, -66.2) rel. hip; mass 1.000"
+   }
+  ]
+ },
+ {
+  "group": "old-pose",
+  "item": "sita: lie",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "all on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "NA",
+    "value": "lying: body is its own base"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (24.8, -62.9) rel. hip; mass 1.000"
+   }
+  ]
+ },
+ {
+  "group": "old-walk",
+  "item": "sita: walk cycle (38 frames, t=0..37)",
+  "status": "FAIL",
+  "checks": [
+   {
+    "id": "slipSingle",
+    "status": "FAIL",
+    "value": "max foot slip, one foot on the floor: 2.35 px/frame"
+   },
+   {
+    "id": "slipDouble",
+    "status": "FAIL",
+    "value": "max foot slip, both feet on the floor: 16.81 px/frame"
+   },
+   {
+    "id": "airborne",
+    "status": "NA",
+    "value": "0 frames with no foot on the floor"
+   }
+  ]
+ },
+ {
+  "group": "new-male",
+  "item": "standIdle",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "soleL on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "NA",
+    "value": "no base declared"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (7.3, -335.2) rel. hip; mass 1.000"
+   },
+   {
+    "id": "frozen",
+    "status": "PASS",
+    "value": "not solved yet: run solve --write"
+   }
+  ]
+ },
+ {
+  "group": "new-male",
+  "item": "sitChair",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "seat on y=-147; soleL on y=0; soleR on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 36.8 in [-25.7, 242.6] margin 62.5 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (36.8, -221.7) rel. hip; mass 1.000"
+   },
+   {
+    "id": "frozen",
+    "status": "PASS",
+    "value": "numbers frozen from solver"
+   }
+  ]
+ },
+ {
+  "group": "new-male",
+  "item": "dandasana",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "seat on y=0; soleL on y=0; soleR on y=0; handL on y=0; handR on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 68.9 in [-29.3, 349.9] margin 98.1 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (68.9, -82.6) rel. hip; mass 1.000"
+   },
+   {
+    "id": "frozen",
+    "status": "PASS",
+    "value": "numbers frozen from solver"
+   }
+  ]
+ },
+ {
+  "group": "new-male",
+  "item": "padmasana",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "seat on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 19.9 in [-25.7, 25.7] margin 5.7 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (19.9, -102.3) rel. hip; mass 1.000"
+   },
+   {
+    "id": "frozen",
+    "status": "PASS",
+    "value": "numbers frozen from solver"
+   }
+  ]
+ },
+ {
+  "group": "new-male",
+  "item": "vajrasanaCushion",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "seat on y=-113; kneeL on y=0; kneeR on y=0; soleL on y=0; soleR on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 3.2 in [-194.5, 24.8] margin 21.6 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (3.2, -167.7) rel. hip; mass 1.000"
+   },
+   {
+    "id": "frozen",
+    "status": "PASS",
+    "value": "numbers frozen from solver"
+   }
+  ]
+ },
+ {
+  "group": "new-male",
+  "item": "malasana",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "soleL on y=0; soleR on y=0; seat on y=-40"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 60.2 in [57.4, 265.5] margin 2.8 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (60.2, -148.6) rel. hip; mass 1.000"
+   },
+   {
+    "id": "frozen",
+    "status": "PASS",
+    "value": "numbers frozen from solver"
+   }
+  ]
+ },
+ {
+  "group": "new-male",
+  "item": "tree",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "soleL on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 7.0 in [-55.5, 32.0] margin 25.0 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (7.0, -363.5) rel. hip; mass 1.000"
+   },
+   {
+    "id": "frozen",
+    "status": "PASS",
+    "value": "numbers frozen from solver"
+   }
+  ]
+ },
+ {
+  "group": "new-male",
+  "item": "warrior2",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "soleR on y=0; soleL on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 15.2 in [-273.5, 226.1] margin 210.8 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (15.2, -288.0) rel. hip; mass 1.000"
+   },
+   {
+    "id": "frozen",
+    "status": "PASS",
+    "value": "numbers frozen from solver"
+   }
+  ]
+ },
+ {
+  "group": "new-male",
+  "item": "balasana",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "kneeL on y=0; kneeR on y=0; handL on y=0; handR on y=0; seat on y=-100"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 77.3 in [-8.6, 420.5] margin 85.9 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (77.3, -116.1) rel. hip; mass 1.000"
+   },
+   {
+    "id": "frozen",
+    "status": "PASS",
+    "value": "numbers frozen from solver"
+   }
+  ]
+ },
+ {
+  "group": "new-male",
+  "item": "bhujangasana",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "handL+handR on y=0; handL on y=0; handR on y=0; soleL on y=0; soleR on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 11.1 in [-344.0, 59.5] margin 48.4 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (11.1, -104.2) rel. hip; mass 1.000"
+   },
+   {
+    "id": "frozen",
+    "status": "PASS",
+    "value": "numbers frozen from solver"
+   }
+  ]
+ },
+ {
+  "group": "new-male",
+  "item": "adhoMukha",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "handL+handR on y=0; handL on y=0; handR on y=0; soleL on y=0; soleR on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 36.9 in [-246.7, 320.8] margin 283.6 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (36.9, -209.6) rel. hip; mass 1.000"
+   },
+   {
+    "id": "frozen",
+    "status": "PASS",
+    "value": "numbers frozen from solver"
+   }
+  ]
+ },
+ {
+  "group": "new-male",
+  "item": "kneelFix",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "kneeL on y=0; kneeR on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x -8.4 in [-45.9, 17.7] margin 26.1 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (-8.4, -179.7) rel. hip; mass 1.000"
+   },
+   {
+    "id": "frozen",
+    "status": "PASS",
+    "value": "numbers frozen from solver"
+   }
+  ]
+ },
+ {
+  "group": "new-male",
+  "item": "lieBack",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "all on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "NA",
+    "value": "lying: body is its own base"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (-15.4, -43.4) rel. hip; mass 1.000"
+   },
+   {
+    "id": "frozen",
+    "status": "PASS",
+    "value": "not solved yet: run solve --write"
+   }
+  ]
+ },
+ {
+  "group": "new-male",
+  "item": "shavasana",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "all on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "NA",
+    "value": "lying: body is its own base"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (-15.6, -82.3) rel. hip; mass 1.000"
+   },
+   {
+    "id": "frozen",
+    "status": "PASS",
+    "value": "not solved yet: run solve --write"
+   }
+  ]
+ },
+ {
+  "group": "new-male",
+  "item": "lieFront",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "all on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "NA",
+    "value": "lying: body is its own base"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (15.4, -80.4) rel. hip; mass 1.000"
+   },
+   {
+    "id": "frozen",
+    "status": "PASS",
+    "value": "not solved yet: run solve --write"
+   }
+  ]
+ },
+ {
+  "group": "new-male",
+  "item": "lieSideL",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "all on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "NA",
+    "value": "lying: body is its own base"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (-16.0, -80.9) rel. hip; mass 1.000"
+   },
+   {
+    "id": "frozen",
+    "status": "PASS",
+    "value": "not solved yet: run solve --write"
+   }
+  ]
+ },
+ {
+  "group": "new-male",
+  "item": "lieSideR",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "all on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "NA",
+    "value": "lying: body is its own base"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (16.0, -92.4) rel. hip; mass 1.000"
+   },
+   {
+    "id": "frozen",
+    "status": "PASS",
+    "value": "not solved yet: run solve --write"
+   }
+  ]
+ },
+ {
+  "group": "new-female",
+  "item": "standIdle",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "soleL on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "NA",
+    "value": "no base declared"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (6.8, -327.2) rel. hip; mass 1.000"
+   },
+   {
+    "id": "frozen",
+    "status": "PASS",
+    "value": "not solved yet: run solve --write"
+   }
+  ]
+ },
+ {
+  "group": "new-female",
+  "item": "sitChair",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "seat on y=-147; soleL on y=0; soleR on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 35.3 in [-27.9, 240.3] margin 63.2 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (35.3, -218.0) rel. hip; mass 1.000"
+   },
+   {
+    "id": "frozen",
+    "status": "PASS",
+    "value": "numbers frozen from solver"
+   }
+  ]
+ },
+ {
+  "group": "new-female",
+  "item": "dandasana",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "seat on y=0; soleL on y=0; soleR on y=0; handL on y=0; handR on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 69.1 in [-31.3, 351.5] margin 100.4 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (69.1, -78.7) rel. hip; mass 1.000"
+   },
+   {
+    "id": "frozen",
+    "status": "PASS",
+    "value": "numbers frozen from solver"
+   }
+  ]
+ },
+ {
+  "group": "new-female",
+  "item": "padmasana",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "seat on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 24.6 in [-27.7, 27.7] margin 3.1 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (24.6, -88.7) rel. hip; mass 1.000"
+   },
+   {
+    "id": "frozen",
+    "status": "PASS",
+    "value": "numbers frozen from solver"
+   }
+  ]
+ },
+ {
+  "group": "new-female",
+  "item": "vajrasanaCushion",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "seat on y=-113; kneeL on y=0; kneeR on y=0; soleL on y=0; soleR on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 0.2 in [-208.1, 27.3] margin 27.0 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (0.2, -164.4) rel. hip; mass 1.000"
+   },
+   {
+    "id": "frozen",
+    "status": "PASS",
+    "value": "numbers frozen from solver"
+   }
+  ]
+ },
+ {
+  "group": "new-female",
+  "item": "malasana",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "soleL on y=0; soleR on y=0; seat on y=-40"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 59.7 in [51.1, 239.0] margin 8.6 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (59.7, -140.8) rel. hip; mass 1.000"
+   },
+   {
+    "id": "frozen",
+    "status": "PASS",
+    "value": "numbers frozen from solver"
+   }
+  ]
+ },
+ {
+  "group": "new-female",
+  "item": "tree",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "soleL on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 5.3 in [-60.1, 24.5] margin 19.2 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (5.3, -350.8) rel. hip; mass 1.000"
+   },
+   {
+    "id": "frozen",
+    "status": "PASS",
+    "value": "numbers frozen from solver"
+   }
+  ]
+ },
+ {
+  "group": "new-female",
+  "item": "warrior2",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "soleR on y=0; soleL on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 9.6 in [-271.0, 226.8] margin 217.2 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (9.6, -280.8) rel. hip; mass 1.000"
+   },
+   {
+    "id": "frozen",
+    "status": "PASS",
+    "value": "numbers frozen from solver"
+   }
+  ]
+ },
+ {
+  "group": "new-female",
+  "item": "balasana",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "lumbar 50.5 (lim -20..50)",
+    "note": "clamp to: lumbar 50"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "kneeL on y=0; kneeR on y=0; handL on y=0; handR on y=0; seat on y=-100"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 65.2 in [-33.8, 381.8] margin 99.0 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (65.2, -118.5) rel. hip; mass 1.000"
+   },
+   {
+    "id": "frozen",
+    "status": "PASS",
+    "value": "numbers frozen from solver"
+   }
+  ]
+ },
+ {
+  "group": "new-female",
+  "item": "bhujangasana",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "handL+handR on y=0; handL on y=0; handR on y=0; soleL on y=0; soleR on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 13.0 in [-335.7, 15.7] margin 2.7 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (13.0, -97.5) rel. hip; mass 1.000"
+   },
+   {
+    "id": "frozen",
+    "status": "PASS",
+    "value": "numbers frozen from solver"
+   }
+  ]
+ },
+ {
+  "group": "new-female",
+  "item": "adhoMukha",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "handL+handR on y=0; handL on y=0; handR on y=0; soleL on y=0; soleR on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x 32.3 in [-233.3, 288.8] margin 256.4 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (32.3, -205.8) rel. hip; mass 1.000"
+   },
+   {
+    "id": "frozen",
+    "status": "PASS",
+    "value": "numbers frozen from solver"
+   }
+  ]
+ },
+ {
+  "group": "new-female",
+  "item": "kneelFix",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "kneeL on y=0; kneeR on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "PASS",
+    "value": "CoM x -11.1 in [-48.4, 26.0] margin 37.1 px"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (-11.1, -172.6) rel. hip; mass 1.000"
+   },
+   {
+    "id": "frozen",
+    "status": "PASS",
+    "value": "numbers frozen from solver"
+   }
+  ]
+ },
+ {
+  "group": "new-female",
+  "item": "lieBack",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "all on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "NA",
+    "value": "lying: body is its own base"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (-13.3, -44.0) rel. hip; mass 1.000"
+   },
+   {
+    "id": "frozen",
+    "status": "PASS",
+    "value": "not solved yet: run solve --write"
+   }
+  ]
+ },
+ {
+  "group": "new-female",
+  "item": "shavasana",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "all on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "NA",
+    "value": "lying: body is its own base"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (-13.4, -73.8) rel. hip; mass 1.000"
+   },
+   {
+    "id": "frozen",
+    "status": "PASS",
+    "value": "not solved yet: run solve --write"
+   }
+  ]
+ },
+ {
+  "group": "new-female",
+  "item": "lieFront",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "all on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "NA",
+    "value": "lying: body is its own base"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (13.3, -81.4) rel. hip; mass 1.000"
+   },
+   {
+    "id": "frozen",
+    "status": "PASS",
+    "value": "not solved yet: run solve --write"
+   }
+  ]
+ },
+ {
+  "group": "new-female",
+  "item": "lieSideL",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "all on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "NA",
+    "value": "lying: body is its own base"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (-13.8, -70.8) rel. hip; mass 1.000"
+   },
+   {
+    "id": "frozen",
+    "status": "PASS",
+    "value": "not solved yet: run solve --write"
+   }
+  ]
+ },
+ {
+  "group": "new-female",
+  "item": "lieSideR",
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "rom",
+    "status": "PASS",
+    "value": "all joints within limits"
+   },
+   {
+    "id": "ground",
+    "status": "PASS",
+    "value": "all on y=0"
+   },
+   {
+    "id": "noSink",
+    "status": "PASS",
+    "value": "nothing below the floor"
+   },
+   {
+    "id": "bos",
+    "status": "NA",
+    "value": "lying: body is its own base"
+   },
+   {
+    "id": "com",
+    "status": "PASS",
+    "value": "CoM (13.8, -96.3) rel. hip; mass 1.000"
+   },
+   {
+    "id": "frozen",
+    "status": "PASS",
+    "value": "not solved yet: run solve --write"
+   }
+  ]
+ },
+ {
+  "group": "gait-male",
+  "item": "walk (33 frames)",
+  "status": "WARN",
+  "checks": [
+   {
+    "id": "slipSingle",
+    "status": "PASS",
+    "value": "max foot slip, one foot on the floor: 0.00 px/frame"
+   },
+   {
+    "id": "slipDouble",
+    "status": "PASS",
+    "value": "max foot slip, both feet on the floor: 0.00 px/frame"
+   },
+   {
+    "id": "airborne",
+    "status": "NA",
+    "value": "0 frames with no foot on the floor"
+   },
+   {
+    "id": "rom",
+    "status": "WARN",
+    "value": "7 of 33 frames with a joint outside its limit"
+   },
+   {
+    "id": "bob",
+    "status": "NA",
+    "value": "hip height range 32.6 px"
+   }
+  ]
+ },
+ {
+  "group": "gait-male",
+  "item": "slowRoyal (33 frames)",
+  "status": "FAIL",
+  "checks": [
+   {
+    "id": "slipSingle",
+    "status": "PASS",
+    "value": "max foot slip, one foot on the floor: 0.00 px/frame"
+   },
+   {
+    "id": "slipDouble",
+    "status": "FAIL",
+    "value": "max foot slip, both feet on the floor: 10.71 px/frame"
+   },
+   {
+    "id": "airborne",
+    "status": "NA",
+    "value": "0 frames with no foot on the floor"
+   },
+   {
+    "id": "rom",
+    "status": "WARN",
+    "value": "3 of 33 frames with a joint outside its limit"
+   },
+   {
+    "id": "bob",
+    "status": "NA",
+    "value": "hip height range 13.5 px"
+   }
+  ]
+ },
+ {
+  "group": "gait-male",
+  "item": "run (33 frames)",
+  "status": "FAIL",
+  "checks": [
+   {
+    "id": "slipSingle",
+    "status": "FAIL",
+    "value": "max foot slip, one foot on the floor: 10.49 px/frame"
+   },
+   {
+    "id": "slipDouble",
+    "status": "PASS",
+    "value": "max foot slip, both feet on the floor: 0.00 px/frame"
+   },
+   {
+    "id": "airborne",
+    "status": "NA",
+    "value": "13 frames with no foot on the floor"
+   },
+   {
+    "id": "rom",
+    "status": "WARN",
+    "value": "17 of 33 frames with a joint outside its limit"
+   },
+   {
+    "id": "bob",
+    "status": "NA",
+    "value": "hip height range 59.7 px"
+   }
+  ]
+ },
+ {
+  "group": "gait-female",
+  "item": "walk (33 frames)",
+  "status": "WARN",
+  "checks": [
+   {
+    "id": "slipSingle",
+    "status": "PASS",
+    "value": "max foot slip, one foot on the floor: 0.00 px/frame"
+   },
+   {
+    "id": "slipDouble",
+    "status": "PASS",
+    "value": "max foot slip, both feet on the floor: 0.17 px/frame"
+   },
+   {
+    "id": "airborne",
+    "status": "NA",
+    "value": "0 frames with no foot on the floor"
+   },
+   {
+    "id": "rom",
+    "status": "WARN",
+    "value": "6 of 33 frames with a joint outside its limit"
+   },
+   {
+    "id": "bob",
+    "status": "NA",
+    "value": "hip height range 21.3 px"
+   }
+  ]
+ },
+ {
+  "group": "gait-female",
+  "item": "slowRoyal (33 frames)",
+  "status": "FAIL",
+  "checks": [
+   {
+    "id": "slipSingle",
+    "status": "PASS",
+    "value": "max foot slip, one foot on the floor: 0.00 px/frame"
+   },
+   {
+    "id": "slipDouble",
+    "status": "FAIL",
+    "value": "max foot slip, both feet on the floor: 10.68 px/frame"
+   },
+   {
+    "id": "airborne",
+    "status": "NA",
+    "value": "0 frames with no foot on the floor"
+   },
+   {
+    "id": "rom",
+    "status": "WARN",
+    "value": "3 of 33 frames with a joint outside its limit"
+   },
+   {
+    "id": "bob",
+    "status": "NA",
+    "value": "hip height range 13.3 px"
+   }
+  ]
+ },
+ {
+  "group": "gait-female",
+  "item": "run (33 frames)",
+  "status": "FAIL",
+  "checks": [
+   {
+    "id": "slipSingle",
+    "status": "FAIL",
+    "value": "max foot slip, one foot on the floor: 10.38 px/frame"
+   },
+   {
+    "id": "slipDouble",
+    "status": "PASS",
+    "value": "max foot slip, both feet on the floor: 0.00 px/frame"
+   },
+   {
+    "id": "airborne",
+    "status": "NA",
+    "value": "13 frames with no foot on the floor"
+   },
+   {
+    "id": "rom",
+    "status": "WARN",
+    "value": "17 of 33 frames with a joint outside its limit"
+   },
+   {
+    "id": "bob",
+    "status": "NA",
+    "value": "hip height range 60.3 px"
+   }
+  ]
+ }
+]

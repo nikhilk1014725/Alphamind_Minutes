@@ -94,10 +94,12 @@ Run `uv run --project ~/.claude-tools/voice-analyze ~/.claude-tools/voice-analyz
 Also check by ear: every tag change, the first 30 s, and every peak → soft drop. If a soft line sounds like calm, or dramatic sounds like shouting, change that tag's style text and rebuild only that group (the others stay cached).
 
 ## 6. Every film's order: hook → last time → story → next time → voiced outro (owner, 2026-11-18; intro dropped by the owner)
+
+**Changed 2026-11-29 (owner, PRINCIPLES 73-74):** the "last time" line may be the recap hook at 0:03-0:12 (≤ 20 words, `~dramatic` or `calm`, it ends on today's question). The outro has two versions: YouTube = shared lines 01+02 (Short 03), Facebook/Instagram = 01+04 (Short 05, "फ़ॉलो"). Lines 04-05 are built once, then reused like 01-03.
 | Part | Length | What is said | Tag |
 |---|---|---|---|
-| Hook (`"part": "hook"`) | film 30-45 s / Short 8 s | film: shloka, then picture/shock, contradiction, 1-3 questions (`maya-script-bible.md` B); Short: the ≤ 12-word claim first, shloka right after | `~chant`, `~dramatic`, `~soft` |
-| Last time (`"part": "prev"`) | 1-2 sentences, ≤ 12 s | "पिछली कथा में हमने देखा…" + one line that links it to today's story | calm (warm, like reminding a friend) |
+| Hook (`"part": "hook"`) | film 30-45 s / Short 8 s | film (owner, 2026-11-28): picture/shock with the title's question by 0:10, then the shloka, contradiction, 1-3 questions (older films: shloka first; `maya-script-bible.md` B); Short: the ≤ 12-word claim first, shloka right after | `~chant`, `~dramatic`, `~soft` |
+| Last time (`"part": "prev"`) | 1-2 sentences, ≤ 12 s; never in the first 60 s (owner, 2026-11-28: later, or folded in briefly after the story has started) | "पिछली कथा में हमने देखा…" + one line that links it to today's story | calm (warm, like reminding a friend) |
 | Story | 8-12 min | chapters as in sections 2-3 | as above |
 | Next time (`"part": "next"`) | 2 sentences, ≤ 12 s | "अगली कथा में…" + the next story's hook as a question | first sentence `~dramatic`, last `~soft` |
 | Outro | ~15 s | shared Knox outro voice (`studio/public/leela-outro/voice.wav`, lines 01-02, built once from `scripts/leela-outro.json`, never regenerated): "…लाइक कीजिए… शेयर कीजिए… सब्सक्राइब कीजिए, और कमेंट में लिखिए अगली कथा किसकी हो"; icons light up on each word | `~outro` |
@@ -125,3 +127,15 @@ Rules that follow:
 3. **Pictures change in the breath:** a clean sentence stop gives a pause the editor uses for the visual beat (Maya: 35% of film lines and 63% of Short lines after a > 0.6 s pause start with a picture change). Do not cut pauses so short that no beat fits.
 4. **Intense lines get one big continuous visual move** (motion 13.8 vs 5.8, fewer separate beats 1.6 vs 1.9 per 10 s); soft lines keep gentle motion (2.1 beats per 10 s), never a dead freeze.
 5. **Music under the voice:** voice from 0:00 (no music intro); quiet strings-led bed that never stops and rises about 8-10 dB in pauses; at most one sound hit every 20-30 s, on a picture change.
+
+## 8. Female voice for shlokas and female characters (owner, 2026-11-30; PRINCIPLES 76-77)
+Updated by the owner the same day (the first version said "Kush lines"; the correct rule is below).
+- **Who gets the female voice:** every line spoken by a female character in the story (Sita, Mandodari, Surpanakha, Urmila, Tara and any other woman), including a shloka (`"chant": true`) that she speaks, and the explanation lines right after that shloka. A shloka spoken by a male character or by the narrator stays Knox, with its explanation. The narrator is always Knox (male). Male characters keep the Knox line as before, never the female voice. Each line plays once (PRINCIPLES 79).
+- **Voice:** Gemini library voice `achernar` (female, soft, calm, higher pitch; `tools/gemini_voices.py`). Tone follows the line tag, not the speaker: `~chant` (very slow devotional recitation), `~calm`, `~soft`, `~dramatic`, `~character` (the quoted speech style of the script's `gstyles`).
+- **Speaker map:** `channel/scripts/voice-speakers/<id>.json`, one entry per shloka and per character line: `female` or `male` / `narrator`. Written by reading the line and its `see` picture note; a line with no entry blocks the build.
+- **Build:** `python3 channel/tools/shloka_revoice.py <id>` (one Gemini request per tag group: female-spoken chants and female character lines; cached; the Whisper alignment splits the reply; Knox narration is copied, not regenerated). It writes `studio/public/<id>-voice-pre-shloka-backup/` once and always splices from that backup.
+- **Pace:** the shloka is recited slowly (about 0.8-1.5 s per word in `achernar~chant`); the card holds 0.42 s per word at least (PRINCIPLES 76). Check the seconds per word and report them.
+- **Check:** `tools/shloka_check.py <id>`; after the splice, `tools/make_film_audio.py <id> <cues.json>` so the music and sound cues follow the new times.
+
+## 9. Gemini quota (owner, 2026-11-30; PRINCIPLES 78)
+Gemini gives about 10 requests a day. Long films reuse nearly the same script, so: reuse the cache for every line with the same text, voice and tone; request only changed lines, batched into one call per tag group; generate shloka and female-character lines once per voice name (`achernar`) and reuse them; never regenerate Knox narration without the owner's yes. Count the requests a run needs and report the number before starting; if the budget is short, stop and tell the owner. A fall-back to `gemini-3.8-flash-lite-tts` is listed in the report because the voice may differ.

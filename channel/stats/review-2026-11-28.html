@@ -1,0 +1,150 @@
+<title>Views Fix Review</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: single column worksheet. One card per file, pick-one chips per decision with a one-line "kyun", notes box, one copy button at the end. */
+:root{
+  --bg:#f6f7f5; --panel:#ffffff; --fg:#1d2420; --muted:#5d6a63; --line:#d9dfdb;
+  --accent:#1f6f5c; --accent-fg:#ffffff; --pick:#e3f1ec; --warn:#a85a00; --hot:#b3261e;
+  --font:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121715; --panel:#1b221f; --fg:#e8eeea; --muted:#9aa8a0; --line:#2e3833;
+  --accent:#5cc3a6; --accent-fg:#0d1512; --pick:#21332d; --warn:#e0a050; --hot:#f2867d; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#121715; --panel:#1b221f; --fg:#e8eeea; --muted:#9aa8a0; --line:#2e3833;
+  --accent:#5cc3a6; --accent-fg:#0d1512; --pick:#21332d; --warn:#e0a050; --hot:#f2867d; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--font);font-size:15px;line-height:1.5;
+  padding-block:24px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+main{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+h1{font-size:24px;margin:0;text-wrap:balance}
+h2{font-size:17px;margin:0}
+p{margin:0}
+.sub{color:var(--muted)}
+.progress{font-family:var(--mono);font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:16px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.file{font-family:var(--mono);font-size:12px;color:var(--muted);word-break:break-all}
+.verdict{font-weight:600}
+.facts{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:4px}
+.q{display:flex;flex-direction:column;gap:8px;padding-top:14px;border-top:1px solid var(--line)}
+.qt{font-weight:600}
+.qt .tag{font-family:var(--mono);font-size:12px;color:var(--muted);margin-right:6px}
+.qt .must{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.04em;color:var(--hot);border:1px solid var(--hot);border-radius:3px;padding:0 5px;margin-left:6px;vertical-align:2px}
+.why{color:var(--muted);font-size:13.5px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts label{position:relative}
+.opts input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.opts span{display:inline-block;border:1px solid var(--line);border-radius:4px;padding:6px 12px;cursor:pointer}
+.opts input:checked + span{background:var(--accent);color:var(--accent-fg);border-color:var(--accent)}
+.opts input:focus-visible + span{outline:2px solid var(--accent);outline-offset:2px}
+textarea{width:100%;font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:8px;min-height:56px;resize:vertical}
+button{font:inherit;font-weight:600;background:var(--accent);color:var(--accent-fg);border:0;border-radius:4px;padding:10px 18px;cursor:pointer;align-self:flex-start}
+button:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
+pre{margin:0;white-space:pre-wrap;word-break:break-word;font-family:var(--mono);font-size:12.5px;background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:12px;max-height:320px;overflow:auto}
+.note{color:var(--warn);font-size:13px}
+</style>
+
+<main>
+  <header style="display:flex;flex-direction:column;gap:6px">
+    <h1>Views fix + saal ka calendar, 28 Nov 2026</h1>
+    <p class="sub">2 files, 14 faisle. Har sawaal par ek chip chuno. Chaho to suggestion likho. Neeche "Copy" dabao aur chat mein paste karo. Paste se pehle kuch bhi live nahi badlega.</p>
+    <p class="progress" id="prog">0 of 14 answered</p>
+  </header>
+
+  <section class="card" data-file="creative/fix-plan-ctr-retention-2026-11-28.md">
+    <h2>Fix plan: click aur dekhne ka time</h2>
+    <p class="file">creative/fix-plan-ctr-retention-2026-11-28.md</p>
+    <p class="verdict">Video quality problem nahi hai. Problem: kam click, kamzor opening, wapas aane wale viewers nahi.</p>
+    <ul class="facts">
+      <li>100 mein se sirf 1.5–2 log film par click karte hain (Lanka 2.1%).</li>
+      <li>Log 10:33 ki film mein se sirf 2:02 dekhte hain (19%).</li>
+      <li>Lanka viewers 97% naye, 0% regular. Ravana film ko 120 ghante mein sirf 19 impressions mile.</li>
+    </ul>
+    <div class="qs" data-set="fix"></div>
+    <textarea id="n-fix" aria-label="Fix plan suggestion" placeholder="Fix plan par koi aur baat (optional)"></textarea>
+  </section>
+
+  <section class="card" data-file="ideas/research-2026-11-28-year-calendar.md">
+    <h2>Saal bhar ka epic calendar</h2>
+    <p class="file">ideas/research-2026-11-28-year-calendar.md</p>
+    <p class="verdict">29 moments mile, Dec 2026 se Nov 2027 tak. 29 mein se 27 ki date verify hui. Agli film Ravana's Curses hi rahegi.</p>
+    <ul class="facts">
+      <li>Sabse bade: Ganesh Chaturthi (median 71.3 lakh), Hanuman Jayanti (50.5 lakh), Mahashivratri (18.9 lakh), Karna (top 4.83 crore).</li>
+      <li>Har video peak se 7–14 din pehle upload hoga.</li>
+      <li>Kamzor demand (Gita Jayanti, Diwali, Bhishma) sirf Shorts ke liye.</li>
+    </ul>
+    <div class="qs" data-set="cal"></div>
+    <textarea id="n-cal" aria-label="Calendar suggestion" placeholder="Calendar par koi aur baat (optional)"></textarea>
+  </section>
+
+  <section class="card">
+    <h2>Aapke jawab</h2>
+    <p class="note">Copy dabao, phir chat mein paste karo. Main sirf "Mark reviewed" wali files ko reviewed karunga.</p>
+    <button id="copy" type="button">Copy my answers</button>
+    <pre id="out"></pre>
+  </section>
+</main>
+
+<script>
+(function(){
+  var DATA={
+    fix:[
+      {id:'F-D1',must:1,t:'Kumbhakarna ka thumbnail theek karein?',why:'Live thumbnail film ka ek frame hai (subtitle dikh raha, title nahi). Maine Studio mein khud dekha.',o:['Approve: naya lagao','Change: design main bataunga','Later']},
+      {id:'F-D2',t:'Har epic Short par "Related video" mein uski film + galat links theek?',why:'Top Shorts par 1,000+ views hain, par viewer film tak nahi jaata. #55, #56 par purana Lanka link hai.',o:['Approve','Reject','Later']},
+      {id:'F-D3',t:'Playlist "Ramayan Yuddh Kand" + har film par end screen?',why:'Abhi koi playlist nahi, end screens set nahi.',o:['Approve (yahi naam)','Change naam (suggestion mein likho)','Later']},
+      {id:'F-D4',t:'Lanka film par thumbnail "Test & compare"?',why:'Sirf isi film ke paas test ke laayak impressions hain (5.9K). Target CTR 2.1% se 3%+.',o:['Approve','Change: sirf 2 variant','Reject']},
+      {id:'F-D5',t:'3 kamzor films ka sirf thumbnail badlein (re-upload nahi)?',why:'Ravana aur Ram Setu ke behtar versions pehle se bane hain, kabhi use nahi hue.',o:['Approve: teeno','Change: sirf kuch (suggestion mein)','Reject','Later']},
+      {id:'F-D6',must:1,t:'Naya opening: hook pehle, shloka baad, "pichhli katha" pehle minute se bahar?',why:'Abhi 14–17 s shloka pehle, title ka sawaal 31–44 s par. PRINCIPLES 29/42/45 badlenge, isliye aapki saaf haan chahiye.',o:['Approve: teeno agli film se','Change: sirf shloka hook ke baad','Reject: jaisa hai waisa','Later']},
+      {id:'F-D7',t:'Hafte mein ek film, fixed din aur time?',why:'Abhi 13 din mein 6 films. Sujhav: Shanivaar 7 PM IST.',o:['Approve: Shanivaar 7 PM','Change din/time (suggestion mein)','Reject']},
+      {id:'F-D8',t:'Har film ke agle din Community poll?',why:'Wapas aane wale viewers banane ke liye.',o:['Approve','Reject','Later']},
+      {id:'F-D9',t:'Is file ka kya karein?',why:'',o:['Mark reviewed','Keep open']}
+    ],
+    cal:[
+      {id:'C-D1',must:1,t:'Calendar ko master plan maanein?',why:'Har chain film ka outro agle calendar slot ki film ka vaada karega, toh outro wala rule nahi tootega.',o:['Approve','Change (suggestion mein)','Reject: sirf Shorts ke liye','Later']},
+      {id:'C-D2',t:'Ravana\'s Curses ke baad Jan–Feb mein kya?',why:'',o:['(a) Ramayana poori, phir Mahashivratri','(b) Bhishma film pehle, phir Ramayana','Change (suggestion mein)','Later']},
+      {id:'C-D3',t:'Dec ke dated Shorts banayein? (Vivah Panchami 14 Dec, Gita Jayanti 20 Dec)',why:'Dono ki demand kam hai (Gita Jayanti median 32K).',o:['Approve dono','Sirf Vivah Panchami','Reject: Ravana\'s Curses par focus','Later']},
+      {id:'C-D4',t:'Karna film (draft ready) ko Pitru Paksha (Sep 2027) tak rokein?',why:'Karna ka top video 4.83 crore views par hai.',o:['Approve: Sep 2–9 upload','Change: abhi bana do, Sep mein Shorts','Reject','Later']},
+      {id:'C-D5',t:'Top 5 topics bank.md mein add hue. Theek? Aur file ka kya?',why:'Ravana\'s Curses, Mahashivratri, Hanuman Jayanti, Ganesh Chaturthi, Holi/Prahlad.',o:['Approve + Mark reviewed','Approve + Keep open','Reject: hata do']}
+    ]
+  };
+  Object.keys(DATA).forEach(function(k){
+    var box=document.querySelector('.qs[data-set="'+k+'"]');
+    DATA[k].forEach(function(q){
+      var d=document.createElement('div');d.className='q';d.setAttribute('data-id',q.id);
+      var h='<p class="qt"><span class="tag">'+q.id+'</span>'+q.t+(q.must?'<span class="must">ZAROORI</span>':'')+'</p>';
+      if(q.why)h+='<p class="why">'+q.why+'</p>';
+      h+='<div class="opts">'+q.o.map(function(o,i){return '<label><input type="radio" id="'+q.id+'-'+i+'" name="'+q.id+'" value="'+o.replace(/"/g,'&quot;')+'"><span>'+o+'</span></label>'}).join('')+'</div>';
+      d.innerHTML=h;box.appendChild(d);
+    });
+  });
+  var qs=[].slice.call(document.querySelectorAll('.q[data-id]'));
+  function val(q){var c=q.querySelector('input:checked');return c?c.value:null}
+  function build(){
+    var out=['REVIEW ANSWERS 2026-11-28'];
+    [].slice.call(document.querySelectorAll('section.card[data-file]')).forEach(function(sec){
+      out.push('', sec.getAttribute('data-file'));
+      [].slice.call(sec.querySelectorAll('.q')).forEach(function(q){
+        var t=q.querySelector('.qt').textContent.replace('ZAROORI','').replace(/\s+/g,' ').trim();
+        out.push('- '+t+' -> '+(val(q)||'NO ANSWER'));
+      });
+      var n=sec.querySelector('textarea');
+      if(n&&n.value.trim())out.push('- Suggestion: '+n.value.trim());
+    });
+    return out.join('\n');
+  }
+  function refresh(){
+    var done=qs.filter(function(q){return val(q)}).length;
+    document.getElementById('prog').textContent=done+' of '+qs.length+' answered';
+    document.getElementById('out').textContent=build();
+  }
+  document.addEventListener('input',refresh);
+  document.addEventListener('change',refresh);
+  document.getElementById('copy').addEventListener('click',function(){
+    var b=this, txt=build();
+    function fallback(){var r=document.createRange();r.selectNodeContents(document.getElementById('out'));var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Text select ho gaya. Cmd+C dabao.'}
+    try{navigator.clipboard.writeText(txt).then(function(){b.textContent='Copied. Chat mein paste karo.'},fallback)}catch(e){fallback()}
+  });
+  refresh();
+})();
+</script>

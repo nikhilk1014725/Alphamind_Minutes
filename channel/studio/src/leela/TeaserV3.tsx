@@ -7,7 +7,7 @@ import {Figure, pose, INK, GOLD} from './Figure';
 import {CAST} from './Cast';
 import {Defs, Cloud, Lanka, Fire, Flag, Spear, Wheel, Dust, Sub} from './Set';
 import {ThemeBackdrop, ThemeId} from './Theme';
-import {LeelaOutro, LeelaShortOutro, OUTRO_FILM_SEC, SHORT_OUTRO_SEC} from './Bookends';
+import {LeelaOutro, LeelaShortOutro, OUTRO_FILM_SEC, SHORT_OUTRO_SEC, type Platform} from './Bookends';
 import timeline from '../../public/teaser-r-ravan-end/timeline.json';
 
 const FPS = 30;
@@ -29,7 +29,7 @@ const cam = (T: number, k: K[]) => [1, 2, 3].map((j) => iv(T, k.map((x) => x[0])
 const THEME_TL: [ThemeId, number, number][] = [['war', -1, 11.6], ['talk', 11.0, 21.4], ['grief', 20.8, 99]];
 const themeO = (T: number, a: number, b: number) => iv(T, [a - 0.6, a + 0.6, b - 0.6, b + 0.6], [a < 0 ? 1 : 0, 1, 1, 0]);
 
-export const LeelaTeaserV3: React.FC<{format?: 'film' | 'short'}> = ({format = 'film'}) => {
+export const LeelaTeaserV3: React.FC<{format?: 'film' | 'short'; platform?: Platform}> = ({format = 'film', platform = 'yt'}) => {
   const f = useCurrentFrame();
   const t = f / FPS;
   const T = t + SHIFT;           // story clock (same key times as v2)
@@ -114,7 +114,7 @@ export const LeelaTeaserV3: React.FC<{format?: 'film' | 'short'}> = ({format = '
       <Sequence from={Math.round(OFF * FPS)}><Audio src={staticFile('teaser-r-ravan-end/voice.wav')} /></Sequence>
       <Audio src={staticFile('teaser-r-ravan-end/bed.wav')} loop volume={(fr) => interpolate(fr, [0, 15, STORY_END * FPS - 30, STORY_END * FPS + 20], [0.12, 0.2, 0.2, 0], {extrapolateRight: 'clamp'})} />
       <Sequence from={Math.round(STORY_END * FPS)}>
-        {short ? <LeelaShortOutro /> : <LeelaOutro bg={false} nextEn="Coming next: Ravana's Last Lesson, full film" nextHi="रावण की आख़िरी सीख" />}
+        {short ? <LeelaShortOutro platform={platform} /> : <LeelaOutro platform={platform} bg={false} nextEn="Coming next: Ravana's Last Lesson, full film" nextHi="रावण की आख़िरी सीख" />}
       </Sequence>
     </AbsoluteFill>
   );

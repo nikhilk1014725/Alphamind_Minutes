@@ -2,7 +2,7 @@
 name: script-auditor
 description: Reads the scripter's draft cold, runs leela_script_check.py, enforces 7 Hard-Fail Retention Gates and scores 10 craft items against the Maya + 2026 retention bar, and writes verdict.md (PASS/FIX + line-by-line rewrite notes). Use after the scripter, before the visual director.
 tools: Read, Write, Edit, Bash, Glob, Grep
-model: sonnet
+model: haiku
 effort: xhigh
 ---
 

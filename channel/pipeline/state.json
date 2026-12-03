@@ -198,7 +198,10 @@
    "added": "2026-11-03 12:55",
    "approved": true,
    "rounds": 1,
-   "approved_at": "2026-11-03 12:55"
+   "approved_at": "2026-11-03 12:55",
+   "done": true,
+   "discarded": true,
+   "discarded_at": "2026-11-28"
   },
   "35-chhath-nahay-khay": {
    "week": 8,
@@ -210,7 +213,10 @@
    "added": "2026-11-03 13:23",
    "approved": true,
    "rounds": 0,
-   "approved_at": "2026-11-03 13:23"
+   "approved_at": "2026-11-03 13:23",
+   "done": true,
+   "discarded": true,
+   "discarded_at": "2026-11-28"
   },
   "36-chhath-kharna": {
    "week": 8,
@@ -222,7 +228,10 @@
    "added": "2026-11-03 13:23",
    "approved": true,
    "rounds": 2,
-   "approved_at": "2026-11-03 13:23"
+   "approved_at": "2026-11-03 13:23",
+   "done": true,
+   "discarded": true,
+   "discarded_at": "2026-11-28"
   },
   "37-chhath-sandhya-arghya": {
    "week": 8,
@@ -234,7 +243,10 @@
    "added": "2026-11-03 13:23",
    "approved": true,
    "rounds": 0,
-   "approved_at": "2026-11-03 13:23"
+   "approved_at": "2026-11-03 13:23",
+   "done": true,
+   "discarded": true,
+   "discarded_at": "2026-11-28"
   },
   "38-chhath-usha-arghya": {
    "week": 8,
@@ -246,7 +258,10 @@
    "added": "2026-11-03 13:23",
    "approved": true,
    "rounds": 1,
-   "approved_at": "2026-11-03 13:23"
+   "approved_at": "2026-11-03 13:23",
+   "done": true,
+   "discarded": true,
+   "discarded_at": "2026-11-28"
   },
   "39-rani-lakshmibai-jhansi": {
    "week": 8,
@@ -260,7 +275,10 @@
    "rounds": 0,
    "approved_at": "2026-11-10 09:11",
    "approved_by": "standing order 2026-11-01 (builder picked from the idea bank)",
-   "pick_reason": "Dated 19 Nov (9 days), lane Indian heroes empty, 6 outliers up to 82x, facts read on Wikipedia 2026-11-10 (Britannica blocked)"
+   "pick_reason": "Dated 19 Nov (9 days), lane Indian heroes empty, 6 outliers up to 82x, facts read on Wikipedia 2026-11-10 (Britannica blocked)",
+   "done": true,
+   "discarded": true,
+   "discarded_at": "2026-11-28"
   },
   "40-padhai-man-nahi-lagta": {
    "week": 8,
@@ -274,7 +292,10 @@
    "rounds": 2,
    "approved_at": "2026-11-10 09:11",
    "approved_by": "standing order 2026-11-01 (builder picked from the idea bank)",
-   "pick_reason": "Self-growth lane thinnest (0), 5 outliers up to 555x, not FO376, evergreen exam season, no facts needed"
+   "pick_reason": "Self-growth lane thinnest (0), 5 outliers up to 555x, not FO376, evergreen exam season, no facts needed",
+   "done": true,
+   "discarded": true,
+   "discarded_at": "2026-11-28"
   },
   "41-salim-ali-parinde": {
    "week": 7,
@@ -326,7 +347,10 @@
    "rounds": 0,
    "approved_at": "2026-11-10 18:22",
    "approved_by": "standing order 2026-11-01 (builder picked from the idea bank)",
-   "pick_reason": "thinnest lane AI & Tech (0 videos); bank row 4, 3-star, no fact to verify, opinion path"
+   "pick_reason": "thinnest lane AI & Tech (0 videos); bank row 4, 3-star, no fact to verify, opinion path",
+   "done": true,
+   "discarded": true,
+   "discarded_at": "2026-11-28"
   }
  }
 }

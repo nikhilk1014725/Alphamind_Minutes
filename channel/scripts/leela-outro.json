@@ -5,7 +5,7 @@
  "topic": "epic",
  "music": "brand/music/cinematic.wav",
  "voice": {"engine": "gemini", "name": "en-us-knox", "fallback": "hi-IN-MadhurNeural"},
- "note": "Built once, reused in every film (lines 01-02) and every Short (line 03). Owner 2026-11-18. Never regenerate unless the owner asks.",
+ "note": "Built once, reused in every film and Short. Owner 2026-11-18. Never regenerate unless the owner asks. Two outros (owner 2026-11-29, PRINCIPLES 73): YouTube film = 01+02, Facebook film = 01+04; YouTube Short = 03, Facebook/Instagram Short = 05. Lines 04 and 05 live in scripts/leela-outro-fb.json (built into studio/public/leela-outro-fb/) so this file and its cached voice are never rebuilt. See pipeline/SERIES.md.",
  "lines": [
   {"id": "01", "scene": "outro", "say": "अगर ये कथा आपके दिल को छू गई, तो लाइक कीजिए, और जिसे ये कहानी सुनानी हो, उसके साथ शेयर कीजिए।", "cap": "If this story touched your heart, like it, and share it with someone who should hear it.", "gv": "en-us-knox~outro", "pause_after": 0.5},
   {"id": "02", "scene": "outro", "say": "ऐसी ही कथाओं के लिए अल्फ़ामाइंड मिनट्स को सब्सक्राइब कीजिए, और कमेंट में लिखिए, अगली कथा किसकी हो।", "cap": "Subscribe to AlphaMind Minutes for more stories, and tell us in the comments whose story comes next.", "gv": "en-us-knox~outro", "pause_after": 0.6},

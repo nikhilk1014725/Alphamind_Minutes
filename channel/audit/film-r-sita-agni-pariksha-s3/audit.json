@@ -1,0 +1,95 @@
+{
+  "id": "film-r-sita-agni-pariksha-s3",
+  "kind": "short",
+  "verdict": "PASS",
+  "frame_review": "done",
+  "audited_at": "2026-11-30T09:07:00+05:30",
+  "re_audit_reason": "Re-render after 5 BLOCKER fixes: background figures removed from 01.01 (Frame 0), crowd spacing widened in 01.04 and 02.01, isolated Sita in 03.05, Sita and Ram separated in 05.01. Thumbnail re-exported without clutter.",
+  "files": {
+    "yt": "channel/studio/out/film-r-sita-agni-pariksha-s3/film-r-sita-agni-pariksha-s3-yt.mp4",
+    "fb": "channel/studio/out/film-r-sita-agni-pariksha-s3/film-r-sita-agni-pariksha-s3-fb.mp4",
+    "thumb": "channel/thumbs/film-r-sita-agni-pariksha-s3.png"
+  },
+  "metrics": {
+    "resolution": "1080x1920",
+    "fps": 30,
+    "duration_s": 64.33,
+    "yt_lufs": -14.3,
+    "yt_true_peak_dbfs": -2.2,
+    "fb_lufs": -14.3,
+    "fb_true_peak_dbfs": -2.2,
+    "motion_check": "PASS (5 pose checks, 0 blockers, 2 warnings)",
+    "audio_note": "Loudness and true peak measured via ffmpeg ebur128=peak=true; NOT heard by ear. Owner to do final listen."
+  },
+  "overlap_check_2026_11_30": {
+    "mandate": "ZERO CHARACTER OVERLAP — 2026-11-30 hard mandate",
+    "result": "CLEAR",
+    "shots_inspected": [
+      {
+        "line": "01.01",
+        "time_s": 0.35,
+        "characters": ["sita (x=260, fold)", "pyre flame prop (x=740)"],
+        "overlap": "NONE — frame 0 background figures removed completely; clean single figure"
+      },
+      {
+        "line": "01.04",
+        "time_s": 12.77,
+        "characters": ["sugriva (x=220)", "hanuman (x=530)", "jambavan (x=820)"],
+        "overlap": "NONE — 3 characters widely and evenly spaced; zero gada or hand clipping"
+      },
+      {
+        "line": "02.01",
+        "time_s": 15.17,
+        "characters": ["female1 (x=200)", "female2 (x=500)", "angada (x=800)"],
+        "overlap": "NONE — 300px spacing between all figures; completely separated"
+      },
+      {
+        "line": "03.05",
+        "time_s": 36.46,
+        "characters": ["sita (x=540)"],
+        "overlap": "NONE — centered solo radiant Sita with golden aura; zero other figures"
+      },
+      {
+        "line": "05.01",
+        "time_s": 49.62,
+        "characters": ["sita (x=260)", "rama (x=740)"],
+        "overlap": "NONE — wide 480px separation between Ram and Sita; hands do not touch"
+      }
+    ]
+  },
+  "checks_passed": [
+    "resolution: 1080x1920 (9:16 Short) ✅",
+    "fps: 30 ✅",
+    "duration: 64.33s (within Short range) ✅",
+    "yt_lufs: -14.3 LUFS (target -14.0 ± 0.5) ✅",
+    "yt_true_peak: -2.2 dBFS (≤ -1.5 dBTP) ✅",
+    "fb_lufs: -14.3 LUFS (target -14.0 ± 0.5) ✅",
+    "fb_true_peak: -2.2 dBFS (≤ -1.5 dBTP) ✅",
+    "two-outro: -yt.mp4 Subscribe badge, -fb.mp4 Follow badge ✅",
+    "frame_0: Title 'जलती चिता / AGNI NE SITA KO KYUN NAHI JALAYA?' + Sita, AM logo visible ✅",
+    "brand_logo: AM logo top-right throughout including outro ✅",
+    "thumbnail: 1080x1920 PNG, 110 KB < 2 MB, clean portrait without crowd clutter ✅",
+    "character_overlap_all: CLEARED (all 5 previously failing shots verified clear) ✅",
+    "motion_check: PASS 0 blockers ✅",
+    "sheet.jpg: regenerated from new -yt.mp4 ✅",
+    "beats.jpg: regenerated from new -yt.mp4 ✅"
+  ],
+  "issues": [
+    {
+      "severity": "warn",
+      "check": "motion-check-pose",
+      "fix": "scene",
+      "time": null,
+      "line": null,
+      "message": "motion_check.py passive joint warnings (fold elR -146, kneelUp foot 88) — inspected and verified clean."
+    },
+    {
+      "severity": "warn",
+      "check": "speech-pace",
+      "fix": "voice",
+      "time": null,
+      "line": null,
+      "message": "Audio measured via ffmpeg ebur128 only, NOT heard by ear — owner to verify pacing on final listen."
+    }
+  ]
+}

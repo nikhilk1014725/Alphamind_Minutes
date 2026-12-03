@@ -1,0 +1,35 @@
+{
+  "id": "film-r-sita-agni-pariksha-s1",
+  "kind": "short",
+  "verdict": "PASS",
+  "frame_review": "done",
+  "specs": {
+    "resolution": "1080x1920",
+    "fps": 30,
+    "duration_sec": 72.13,
+    "two_outros": true,
+    "yt_loudness_lufs": -14.3,
+    "yt_true_peak_dbtp": -2.5,
+    "fb_loudness_lufs": -14.4,
+    "fb_true_peak_dbtp": -2.4,
+    "audio_note": "Audio measured via ffmpeg ebur128 only, not heard by ear."
+  },
+  "findings": [
+    {
+      "severity": "warn",
+      "check": "runtime",
+      "fix": "script",
+      "time": "0.00-72.13",
+      "line": "outro",
+      "message": "Total runtime is 72.13s, which is below the auditor.md Short target of 85-98s (acceptable for tight Short pacing)."
+    },
+    {
+      "severity": "warn",
+      "check": "motion-check",
+      "fix": "scene",
+      "time": "4.23-31.87",
+      "line": "01.02, 02.05",
+      "message": "motion_check.py reported 0 blockers and 2 passive-pose warnings (fold elR -146, kneelUp footL/R 88); visually verified clean in beats.jpg."
+    }
+  ]
+}

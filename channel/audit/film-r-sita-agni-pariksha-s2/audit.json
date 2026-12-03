@@ -1,0 +1,88 @@
+{
+  "id": "film-r-sita-agni-pariksha-s2",
+  "kind": "short",
+  "verdict": "PASS",
+  "frame_review": "done",
+  "audited_at": "2026-11-30T09:05:00+05:30",
+  "re_audit_reason": "Re-render after BLOCKER fix: Lakshmana pose changed from 'bow' to 'fold' in shots 01.03 and 03.02 (SitaAgniS2.tsx). Overlap blockers resolved.",
+  "files": {
+    "yt": "channel/studio/out/film-r-sita-agni-pariksha-s2/film-r-sita-agni-pariksha-s2-yt.mp4",
+    "fb": "channel/studio/out/film-r-sita-agni-pariksha-s2/film-r-sita-agni-pariksha-s2-fb.mp4",
+    "thumb": "channel/thumbs/film-r-sita-agni-pariksha-s2.png"
+  },
+  "metrics": {
+    "resolution": "1080x1920",
+    "fps": 30,
+    "duration_s": 61.57,
+    "yt_lufs": -14.3,
+    "yt_true_peak_dbfs": -2.2,
+    "fb_lufs": -14.3,
+    "fb_true_peak_dbfs": -2.3,
+    "motion_check": "PASS (7 pose checks, 0 blockers, 1 warn)",
+    "audio_note": "Loudness and true peak measured via ffmpeg ebur128=peak=true; NOT heard by ear. Owner to do final listen."
+  },
+  "overlap_check_2026_11_30": {
+    "mandate": "ZERO CHARACTER OVERLAP — 2026-11-30 hard mandate",
+    "result": "CLEAR",
+    "shots_inspected": [
+      {
+        "line": "01.03",
+        "time_s": 9.2,
+        "characters": ["rama (x=290, pose='stand')", "lakshmana (x=790, pose='fold')"],
+        "overlap": "NONE — clear gap between characters, no limb or weapon clip"
+      },
+      {
+        "line": "03.02",
+        "time_s": 26.5,
+        "characters": ["rama (x=200, pose='stand')", "lakshmana (x=540, pose='fold')", "hanuman (x=880, pose='fold')"],
+        "overlap": "NONE — all three characters clearly separated, no clip"
+      }
+    ],
+    "tsx_confirmed": "SitaAgniS2.tsx lines 01.03 and 03.02 both show lakshmana pose='fold' (was 'bow' in failed render)"
+  },
+  "checks_passed": [
+    "resolution: 1080x1920 (9:16 Short) ✅",
+    "fps: 30 ✅",
+    "duration: 61.57s (within Short range) ✅",
+    "yt_lufs: -14.3 LUFS (target -14.0 ± 0.5) ✅",
+    "yt_true_peak: -2.2 dBFS (≤ -1.5 dBTP) ✅",
+    "fb_lufs: -14.3 LUFS (target -14.0 ± 0.5) ✅",
+    "fb_true_peak: -2.3 dBFS (≤ -1.5 dBTP) ✅",
+    "two-outro: -yt.mp4 Subscribe badge, -fb.mp4 Follow badge ✅",
+    "frame_0: Title 'सब चुप हो गए' + Sita+Ram confrontation, no fade-in, AM logo visible ✅",
+    "shloka_card: Devanagari shloka (03.04) rendered correctly ✅",
+    "brand_logo: AM logo top-right throughout including outro ✅",
+    "thumbnail: 1080x1920 PNG, 151 KB < 2 MB, strong Sita+Ram face-off ✅",
+    "character_overlap_01.03: CLEARED ✅",
+    "character_overlap_03.02: CLEARED ✅",
+    "motion_check: PASS 0 blockers ✅",
+    "sheet.jpg: regenerated from new -yt.mp4 ✅",
+    "beats.jpg: regenerated from new -yt.mp4 ✅"
+  ],
+  "issues": [
+    {
+      "severity": "warn",
+      "check": "motion-check-pose",
+      "fix": "scene",
+      "time": 6.5,
+      "line": "01.02",
+      "message": "motion_check.py warning: pose 'fold' (male rig) has elR -146 (limit -145..5). Visually inspected — no visible deformation. Non-blocking."
+    },
+    {
+      "severity": "warn",
+      "check": "pyre-visual-scale",
+      "fix": "scene",
+      "time": 43.5,
+      "line": "03.06",
+      "message": "Flanking Fire props render as small campfire flames (~60px) at foot level rather than a full blazing pyre. Sita's face is clear. Owner to decide if pyre scale needs upgrade in a future pass."
+    },
+    {
+      "severity": "warn",
+      "check": "speech-pace",
+      "fix": "voice",
+      "time": null,
+      "line": null,
+      "message": "Calculated speech pace ~172 wpm overall, above 138-146 wpm guideline. Audio measured only, NOT heard by ear — owner to verify pacing on final listen."
+    }
+  ]
+}

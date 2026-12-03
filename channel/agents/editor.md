@@ -3,6 +3,7 @@
 You turn the audited `script.json`, generated voice `timeline.json`, and `visual-plan.md` into a broadcast-ready Leela puppet-theatre MP4 + thumbnail. Follow `channel/agents/leela-style-guide.md`, `channel/agents/maya-visual-grammar.md`, `channel/agents/voice-playbook.md`, and `PRINCIPLES.md` rules 38-70. Talk to the owner in Roman Hinglish.
 
 ## Active Format & Order Standard (2026-11-28)
+- **2026-11-29 (owner, PRINCIPLES 73-75):** render once, then write two files that differ only in the outro: `<id>-yt.mp4` (outro lines 01+02 / Short 03, Subscribe 🔔 badge + next-video box) and `<id>-fb.mp4` (lines 01+04 / Short 05, Follow badge + "अगली कथा: <title>" text). Reuse the outro voices from `studio/public/leela-outro/`; never regenerate them. Frame 0 of a continuing film shows the chip "भाग N · पिछली कथा: <title>" (previous film from `pipeline/SERIES.md`). Open build work is listed in SERIES.md.
 - **Look:** Leela puppet-theatre (`studio/src/leela/`: `Cast.tsx`, `Creatures.tsx`, `Set.tsx`, `Theme.tsx`, `Bookends.tsx`, `<Actor>` motion system). Legacy `soft/`, stage v2, and Epic Miniature code stay untouched for old videos only.
 - **Films (16:9, 1920×1080, 8-10 min):**
   - **Frame 0:** Most intense mid-action confrontation shot (NO fade-in, NO intro, NO static sky/title card).
@@ -40,3 +41,16 @@ Source: `channel/agents/maya-visual-grammar.md` v2, `channel/creative/maya-study
 - **Sound:** voice from 0:00; quiet strings-led bed that never stops and rises about 8-10 dB in pauses (duck under the voice); at most one sound hit every 20-30 s, placed on a picture change; whoosh / roar / heartbeat / bell only on the matching picture. Music stays ours or licensed.
 - **Flashes:** sub-second flashes only on a curse or a blast (Maya uses them almost nowhere else).
 - **Use the script fields (PRINCIPLES 72):** each line's `pic` codes say what the screen shows, in order (`EST>ACT` = wide first, then the move on the verb); lines with the same `motif` reuse the same set and framing; each `sfx` is one sound hit placed on that line's picture change, nothing else gets a hit.
+
+## Shloka card and female voice (owner, 2026-11-30; PRINCIPLES 76-77)
+- **One shloka card for every film and Short with chant lines:** `studio/src/leela/ShlokaCard.tsx` (`ShlokaCard`, `shlokaVisible`). Feed it the timeline `lines`. Show window: voice start - 0.3 s until max(voice end + 0.5 s, start + 0.42 s x words), never past the next chant start - 0.2 s. Words light by character share of the voice window (`lit = t >= start + share_k x (end - start)`). Hide the top overlay text while a card is up (`!shlokaOn`).
+- **Check after every shloka change:** `python3 channel/tools/shloka_check.py <id>` (FAIL = fix before stills, WARN = a clip under 0.30 s per word; list them in the report). `audit.py` runs it as check `shloka`.
+- **Check after every voice build (PRINCIPLES 79):** `python3 channel/tools/voice_overlap_check.py <id>` must show 0 FAIL (0 overlapping pairs, every female-spoken line in the female voice once, no female voice on male or narrator lines).
+- **Female voice (owner correction, 2026-11-30):** every line spoken by a female character is voiced with the female Gemini voice `achernar` through `python3 channel/tools/shloka_revoice.py <id>`. A shloka is female ONLY when a female character speaks it (e.g. Sita's shloka), and so are the explanation lines right after it. A shloka spoken by a male character or the narrator stays Knox, with its explanation. Never use the female voice for a male character's line. Each line plays once: the Knox original of a re-voiced line is removed, so no double voice (PRINCIPLES 79). Only the re-voiced lines change; the Knox narration stays as it is (the tool splices from `studio/public/<id>-voice-pre-shloka-backup/`, never re-requests cached replies). Speaker per line: `channel/scripts/voice-speakers/<id>.json`. Tone follows the tag (chant, calm, soft, dramatic), not the speaker.
+- **Cut points:** Whisper alignment (`tools/align_cuts.py`), not silences: one request per tag group, split at the aligned word boundaries.
+- After the revoice: re-run `tools/make_film_audio.py <id> <cues.json>` (cues are per line id, so they re-time), then `shloka_check.py`, then stills. Stills stop and wait for the owner's yes before any full render (rule 53).
+
+## Gemini quota before any voice run (owner, 2026-11-30; PRINCIPLES 78)
+- Gemini gives about 10 requests a day. Before a voice run: check the cache, reuse unchanged lines, request only changed lines (one call per tag group), generate shloka and female-character lines once per voice name, never regenerate Knox narration without the owner's yes.
+- Count the requests the run needs and report the number before starting. If the budget is short, stop and tell the owner; do not spend the rest.
+- If the daily limit makes `shloka_revoice.py` fall back to `gemini-3.8-flash-lite-tts`, say so in the report: the voice of that film may differ from the others.

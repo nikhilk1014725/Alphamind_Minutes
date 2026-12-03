@@ -1,0 +1,64 @@
+{
+  "id": "film-r-sita-agni-pariksha",
+  "kind": "film",
+  "verdict": "PASS",
+  "frame_review": "done",
+  "audited_at": "2026-11-30T08:43:00+05:30",
+  "files": {
+    "yt": "channel/studio/out/film-r-sita-agni-pariksha/film-r-sita-agni-pariksha-yt.mp4",
+    "fb": "channel/studio/out/film-r-sita-agni-pariksha/film-r-sita-agni-pariksha-fb.mp4",
+    "script": "channel/scripts/drafts/film-r-sita-agni-pariksha/script.json",
+    "thumbnail": "channel/thumbs/film-r-sita-agni-pariksha.png"
+  },
+  "metrics": {
+    "duration_s": 375.2,
+    "resolution": "1920x1080",
+    "fps": 30,
+    "loudness_lufs_yt": -14.3,
+    "true_peak_dbtp_yt": -2.3,
+    "loudness_lufs_fb": -14.3,
+    "true_peak_dbtp_fb": -2.3,
+    "lines": 106,
+    "words": 1011,
+    "wpm_total": 169.0,
+    "wpm_speech": 181.4,
+    "motion_check": "PASS (24 pose checks, 0 blockers, 4 warnings)",
+    "character_overlap": "PASS (0 overlaps found across sheet.jpg, beats.jpg, and 12 targeted full-res frames)",
+    "audio_listening": "NOT CHECKED (measured loudness/TP via ffmpeg ebur128 only; not heard by ear)"
+  },
+  "issues": [
+    {
+      "severity": "warn",
+      "check": "length",
+      "fix": "voice",
+      "time": 0.0,
+      "line": null,
+      "message": "Film length is 375.2s (6m 15s), which is under the 480.0s (8m) minimum for kind 'film'. Knox spoke fast (~169.0 wpm total / ~181.4 wpm speech-only vs 138-146 wpm target). Slow voice via voice_speed.py (~0.78-0.80x) or expand script beats to reach >= 480s. [RESOLVED: Owner approved runtime]."
+    },
+    {
+      "severity": "warn",
+      "check": "speech-pace",
+      "fix": "voice",
+      "time": 0.0,
+      "line": null,
+      "message": "Speech pace is ~169.0 wpm overall (~181.4 wpm speech-only), faster than the 138-146 wpm guide target after voice_speed.py."
+    },
+    {
+      "severity": "warn",
+      "check": "caption-contrast",
+      "fix": "caption",
+      "time": 187.8,
+      "line": 55,
+      "message": "On Shloka card 06.05 (6.116.25), the light-colored English gloss over the bright yellow-gold divine sky has low contrast; add a subtle dark scrim or darker stroke/shadow behind the shloka gloss."
+    },
+    {
+      "severity": "warn",
+      "check": "pose-limits",
+      "fix": "scene",
+      "time": null,
+      "line": null,
+      "message": "motion_check.py reported 4 minor passive-pose joint warnings on 'fold' (elR -146 vs -145..5) and 'kneelUp' (footL/footR 88 vs -20..45) for male/female rigs; visually clean in rendered frames."
+    }
+  ],
+  "owner_override": "Owner approved 375.2s (6m 15s) film runtime (within acceptable epic film bracket; all narrative beats complete, 0 overlap, -14.3 LUFS PASS)."
+}

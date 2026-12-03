@@ -532,7 +532,11 @@ export const Airavata: React.FC<{t?: number; tusks?: 2 | 6}> = ({t = 0, tusks = 
 // =====================================================================================
 // 4. ASHVA
 // =====================================================================================
-export const Ashva: React.FC<{t?: number; gallop?: number}> = ({t = 0, gallop = 0}) => {
+export type AshvaCoat = 'white' | 'krishnasara' | 'brown' | 'black';
+
+export const Ashva: React.FC<{t?: number; gallop?: number; coat?: AshvaCoat; plate?: boolean; goldPlate?: boolean}> = ({
+  t = 0, gallop = 0, coat = 'white', plate = false, goldPlate = false,
+}) => {
   const g = gallop;
   const ph = t * 0.32;
   const leg = (off: number, front: boolean, rest: [number, number]) => {
@@ -546,6 +550,9 @@ export const Ashva: React.FC<{t?: number; gallop?: number}> = ({t = 0, gallop = 
   const hip = -244;
   const legProps = {L1: 122, L2: 124, w0: 50, w1: 30, w2: 21, hoof: 'horse' as Hoof};
   const crest = (k: number) => ({x: 152 - k * 84, y: -604 + k * 180});
+  const bodyFill = coat === 'brown' ? '#8c4b27' : coat === 'black' ? '#2c272e' : WHITE;
+  const farFill = coat === 'brown' ? '#68351a' : coat === 'black' ? '#1c181e' : WHITE_D;
+  const showPlate = plate || goldPlate;
   return (
     <g transform={`translate(0 ${bob})`}>
       {/* tail */}
@@ -557,8 +564,8 @@ export const Ashva: React.FC<{t?: number; gallop?: number}> = ({t = 0, gallop = 
       </g>
       {/* far legs */}
       <g transform={`translate(0 ${-bob})`}>
-        <QLeg x={-100} y={hip + bob} {...legProps} a1={HF.a1} a2={HF.a2} fill={WHITE_D} />
-        <QLeg x={108} y={hip + bob} {...legProps} a1={FF.a1} a2={FF.a2} fill={WHITE_D} />
+        <QLeg x={-100} y={hip + bob} {...legProps} a1={HF.a1} a2={HF.a2} fill={farFill} />
+        <QLeg x={108} y={hip + bob} {...legProps} a1={FF.a1} a2={FF.a2} fill={farFill} />
       </g>
       {/* mane behind neck */}
       {[0, 1, 2, 3, 4, 5, 6].map((i) => {
@@ -566,14 +573,27 @@ export const Ashva: React.FC<{t?: number; gallop?: number}> = ({t = 0, gallop = 
         return <g key={i} transform={`translate(${c.x - 12} ${c.y + 6}) rotate(${mane(i) - 8}) scale(1.5)`}><P d="M 8 -12 Q -44 -8 -44 32 Q -40 52 -26 60 Q -26 34 -4 24 Q 18 14 22 -4 Z" fill="#e6a53a" sw={3.5} /><circle cx={-24} cy={32} r={3.5} fill={RED} /></g>;
       })}
       {/* body, neck, head union */}
-      <Blob fill={WHITE} ds={[
+      <Blob fill={bodyFill} ds={[
         'M -190 -340 Q -208 -440 -110 -448 L 60 -436 Q 122 -424 130 -352 Q 134 -284 96 -258 L -136 -255 Q -204 -262 -190 -340 Z',
         'M 60 -430 Q 96 -540 148 -590 L 224 -566 Q 176 -470 142 -330 Z',
         'M 152 -602 Q 198 -628 236 -596 Q 282 -548 314 -514 Q 330 -490 310 -472 Q 290 -464 272 -480 Q 238 -496 206 -516 Q 168 -538 148 -568 Q 142 -590 152 -602 Z',
       ]} />
+      {coat === 'krishnasara' && (
+        <g fill="#2e272b" opacity={0.84}>
+          <ellipse cx={-130} cy={-385} rx={36} ry={22} transform="rotate(-14 -130 -385)" />
+          <ellipse cx={-154} cy={-330} rx={24} ry={16} transform="rotate(10 -154 -330)" />
+          <ellipse cx={72} cy={-392} rx={26} ry={18} transform="rotate(-22 72 -392)" />
+          <ellipse cx={116} cy={-495} rx={20} ry={12} transform="rotate(-50 116 -495)" />
+          <ellipse cx={148} cy={-542} rx={16} ry={10} transform="rotate(-38 148 -542)" />
+          <circle cx={-95} cy={-290} r={11} />
+          <circle cx={-142} cy={-278} r={8} />
+          <circle cx={96} cy={-328} r={12} />
+          <circle cx={192} cy={-556} r={9} />
+        </g>
+      )}
       {/* ears */}
-      <P d="M 194 -612 L 196 -672 Q 228 -652 226 -602 Z" fill={WHITE_D} sw={3.5} />
-      <P d="M 164 -606 L 150 -668 Q 190 -656 200 -604 Z" fill={WHITE} />
+      <P d="M 194 -612 L 196 -672 Q 228 -652 226 -602 Z" fill={farFill} sw={3.5} />
+      <P d="M 164 -606 L 150 -668 Q 190 -656 200 -604 Z" fill={bodyFill} />
       <path d="M 166 -620 L 160 -652 Q 180 -644 186 -616 Z" fill={PINK} />
       {/* body ornament + saddle */}
       <Blush x={212} y={-536} r={15} />
@@ -586,8 +606,8 @@ export const Ashva: React.FC<{t?: number; gallop?: number}> = ({t = 0, gallop = 
       <path d="M 84 -422 Q 128 -360 112 -292" fill="none" stroke={GOLD} strokeWidth={2.5} strokeDasharray="1 7" strokeLinecap="round" />
       <circle cx={124} cy={-352} r={11} fill={GOLD} stroke={INK} strokeWidth={3} /><circle cx={124} cy={-352} r={5} fill={TEAL} />
       {/* near legs */}
-      <QLeg x={-150} y={hip + 0} {...legProps} a1={HN.a1} a2={HN.a2} fill={WHITE} />
-      <QLeg x={64} y={hip + 0} {...legProps} a1={FN.a1} a2={FN.a2} fill={WHITE} />
+      <QLeg x={-150} y={hip + 0} {...legProps} a1={HN.a1} a2={HN.a2} fill={bodyFill} />
+      <QLeg x={64} y={hip + 0} {...legProps} a1={FN.a1} a2={FN.a2} fill={bodyFill} />
       {/* bridle */}
       <path d="M 198 -614 Q 216 -552 268 -490" fill="none" stroke={INK} strokeWidth={10} strokeLinecap="round" />
       <path d="M 198 -614 Q 216 -552 268 -490" fill="none" stroke={RED} strokeWidth={6} strokeLinecap="round" />
@@ -605,6 +625,14 @@ export const Ashva: React.FC<{t?: number; gallop?: number}> = ({t = 0, gallop = 
       <path d="M 196 -592 Q 220 -604 244 -590" fill="none" stroke={INK} strokeWidth={4} strokeLinecap="round" />
       <circle cx={300} cy={-498} r={3.4} fill={INK} />
       <path d="M 286 -478 Q 298 -470 308 -476" fill="none" stroke={INK} strokeWidth={3} strokeLinecap="round" />
+      {/* forehead gold swarna-patra plate */}
+      {showPlate && (
+        <g transform="translate(242 -560) rotate(32)">
+          <rect x={-16} y={-11} width={32} height={22} rx={4} fill={GOLD} stroke={INK} strokeWidth={2.5} />
+          <line x1={-10} y1={-3} x2={10} y2={-3} stroke={INK} strokeWidth={1.6} />
+          <line x1={-8} y1={3} x2={8} y2={3} stroke={INK} strokeWidth={1.6} />
+        </g>
+      )}
       {/* forehead plume */}
       <g transform={`translate(190 -622) rotate(${mane(2) * 1.5})`}>
         <path d="M 0 0 Q 10 -34 30 -52" fill="none" stroke={INK} strokeWidth={9} strokeLinecap="round" />
@@ -716,17 +744,20 @@ export const Nandi: React.FC<{t?: number; pose?: 'sit' | 'stand'}> = ({t = 0, po
 // =====================================================================================
 // 6. GOLDEN DEER
 // =====================================================================================
-export const GoldenDeer: React.FC<{t?: number; leap?: number}> = ({t = 0, leap = 0}) => {
+export const GoldenDeer: React.FC<{t?: number; leap?: number; coat?: 'gold' | 'spotted'}> = ({t = 0, leap = 0, coat = 'gold'}) => {
   const L = leap;
-  const GD = '#f3b63f', GBELLY = '#fde7ac', SIL = '#f6f8fc';
+  const GD = coat === 'spotted' ? '#a66832' : '#f3b63f';
+  const GBELLY = coat === 'spotted' ? '#f2dec0' : '#fde7ac';
+  const GFAR = coat === 'spotted' ? '#7d4a20' : '#d89a2a';
+  const SIL = '#f6f8fc';
   const lg = {L1: 112, L2: 112, w0: 34, w1: 20, w2: 13, hoof: 'cloven' as Hoof, hoofC: '#5a3a22'};
   const hip = -218;
   const hd = Math.sin(t * 0.06) * 2;
   const spots: [number, number, number][] = [[-110, -270, 1], [-60, -290, 0.9], [-10, -280, 1.1], [40, -285, 0.9], [-90, -228, 0.8], [-30, -230, 0.9], [20, -226, 0.8], [90, -300, 0.8], [112, -350, 0.7], [128, -392, 0.65]];
   return (
     <g>
-      {/* sparkles */}
-      {Array.from({length: 7}, (_, i) => {
+      {/* sparkles (gold variant only) */}
+      {coat === 'gold' && Array.from({length: 7}, (_, i) => {
         const a = (t * 0.03 + i * 0.9);
         const s = 0.55 + 0.45 * Math.sin(t * 0.15 + i * 2);
         return <Sparkle key={i} x={-190 + i * 80 + Math.sin(a * 2) * 10} y={-560 + ((i * 97) % 5) * 90 - Math.cos(a) * 12} s={s * (i % 2 ? 1.1 : 0.8)} c={i % 2 ? '#fff3b8' : '#ffffff'} />;
@@ -735,8 +766,8 @@ export const GoldenDeer: React.FC<{t?: number; leap?: number}> = ({t = 0, leap =
         {/* tail */}
         <path d="M -148 -270 Q -190 -300 -186 -330 Q -160 -318 -140 -290 Z" fill={SIL} stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
         {/* far legs */}
-        <QLeg x={-98} y={hip} {...lg} a1={L * 62 - 4 * (1 - L)} a2={-L * 30 + 8 * (1 - L)} fill="#d89a2a" />
-        <QLeg x={96} y={hip} {...lg} a1={-L * 58 + 6 * (1 - L)} a2={L * 66 - 5 * (1 - L)} fill="#d89a2a" />
+        <QLeg x={-98} y={hip} {...lg} a1={L * 62 - 4 * (1 - L)} a2={-L * 30 + 8 * (1 - L)} fill={GFAR} />
+        <QLeg x={96} y={hip} {...lg} a1={-L * 58 + 6 * (1 - L)} a2={L * 66 - 5 * (1 - L)} fill={GFAR} />
         {/* antlers (behind head) */}
         <g transform={`rotate(${hd} 170 -480)`}>
           <Tube pts={[pt(166, -498, 14), pt(172, -540, 12), pt(160, -592, 10), pt(186, -646, 7)]} fill="#c98424" dots={{c: GOLD, every: 4, r: 2}} />

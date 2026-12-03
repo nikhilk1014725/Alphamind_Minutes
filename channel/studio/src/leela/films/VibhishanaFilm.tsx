@@ -18,7 +18,8 @@ import type {PlaceProps} from '../Places';
 import {ThemeBackdrop, ThemeId} from '../Theme';
 import {Ashva, Crow, Dove, Jackal, ElephantLanka} from '../Creatures';
 import {HandsThread, DiyaMacro, HawanKund, MapTable, MapSand, LotusDrop, DryCloud, LadduThali, ShadowNoose, EyeArrows, CrownRock, CrownDust, CageNet, Kalash} from '../Props';
-import {LeelaOutro, OUTRO_FILM_SEC} from '../Bookends';
+import {LeelaOutro, OUTRO_FILM_SEC, type Platform} from '../Bookends';
+import {ShlokaCard, shlokaVisible} from '../ShlokaCard';
 import {sitCross, sitThrone, kneelHan, GESTURE} from './VibhishanaPoses';
 import type {Var, KVar} from './VibhishanaPoses';
 import type {PoseData} from '../Figure';
@@ -687,36 +688,6 @@ const SegScene: React.FC<{seg: Seg; first: boolean}> = ({seg, first}) => {
   );
 };
 
-// ---------------------------------------------------------------- shloka card (HTML, global text layer)
-const ChantCard: React.FC<{ln: Line; t: number; reveal: number[]; meaningAt: number; o: number}> = ({ln, t, reveal, meaningAt, o}) => {
-  const verses = ln.say.split(/(?<=[।॥])\s*/).map((s) => s.trim()).filter(Boolean);
-  const total = verses.join(' ').split(/\s+/).length;
-  const p = clamp01(t / Math.max(0.1, (ln.end - ln.start) * 0.92));
-  const lit = Math.floor(p * total) + 1;
-  let w = 0;
-  const cut = ln.cap.indexOf(' — ');
-  const ref = cut >= 0 ? ln.cap.slice(0, cut) : '';
-  const meaning = cut >= 0 ? ln.cap.slice(cut + 3) : ln.cap;
-  const boxA = iv(t, [Math.max(0, (reveal[0] ?? 0) - 0.5), (reveal[0] ?? 0) + 0.5], [0, 1]);
-  return (
-    <div style={{position: 'absolute', left: 0, right: 0, top: '50%', transform: 'translateY(-50%)', textAlign: 'center', opacity: o, pointerEvents: 'none'}}>
-      <div style={{display: 'inline-block', maxWidth: 1500, padding: '36px 60px', background: `rgba(18,8,6,${0.72 * boxA})`, border: `3px solid rgba(242,193,78,${boxA})`, borderRadius: 26}}>
-        {ref && <div style={{fontFamily: 'Baskerville, Georgia, serif', letterSpacing: 4, fontSize: 26, color: '#f0d9a0', marginBottom: 16, opacity: iv(t, [0.2, 0.9], [0, 1])}}>{ref}</div>}
-        {verses.map((v, vi) => (
-          <div key={vi} style={{fontFamily: "Shobhika, 'Devanagari MT', serif", fontSize: 66, lineHeight: 1.35, opacity: iv(t, [reveal[vi] ?? 0, (reveal[vi] ?? 0) + 0.8], [0, 1])}}>
-            {v.split(/\s+/).map((word, wi) => {
-              w++;
-              const on = w <= lit;
-              return <span key={wi} style={{color: on ? '#ffe08a' : '#7a5a30', textShadow: on ? '0 0 18px rgba(255,200,90,0.8)' : 'none', marginRight: 14}}>{word}</span>;
-            })}
-          </div>
-        ))}
-        <div style={{fontFamily: 'Baskerville, Georgia, serif', fontSize: 34, color: '#fbf1dc', marginTop: 22, lineHeight: 1.35, opacity: iv(t, [meaningAt, meaningAt + 0.9], [0, 1])}}>{meaning}</div>
-      </div>
-    </div>
-  );
-};
-
 const FilmOverlay: React.FC = () => {
   const f = useCurrentFrame();
   const t = f / FPS;
@@ -740,12 +711,12 @@ const FilmOverlay: React.FC = () => {
     }
   }
   const tp = txt ? txt.split(/\s\/\s|\s\|\s/) : [];
+  const shlokaOn = shlokaVisible(LINES, t, STORY_END);
   return (
     <AbsoluteFill style={{pointerEvents: 'none'}}>
-      {chant && <ChantCard ln={chant} t={t - chant.start} reveal={chant.id === '01.00a' ? [2, 7] : [0, 0]} meaningAt={chant.id === '01.00a' ? 14 : 0}
-        o={iv(t, [chant.start - 0.4, chant.start, chant.end - 0.3, chant.end + 0.5], [0, 1, 1, 0])} />}
+      <ShlokaCard lines={LINES} t={t} format="film" endCap={STORY_END} />
       {cur && !cur.chant && subO > 0 && <Sub text={cur.cap} o={subO} bottom={74} size={46} />}
-      {txt && txtO > 0 && (
+      {txt && txtO > 0 && !shlokaOn && (
         <div style={{position: 'absolute', left: 0, right: 0, top: 70, textAlign: 'center', opacity: txtO}}>
           <div style={{fontFamily: "Shobhika, 'Devanagari MT', serif", fontSize: 60, color: '#f6d68a', textShadow: '0 2px 10px #000'}}>{tp[0]}</div>
           {tp[1] && <div style={{fontFamily: 'Baskerville, Georgia, serif', fontSize: 30, letterSpacing: 2, color: '#fbf1dc', fontVariant: 'small-caps', textShadow: '0 2px 8px #000'}}>{tp[1]}</div>}
@@ -756,7 +727,7 @@ const FilmOverlay: React.FC = () => {
 };
 
 // ---------------------------------------------------------------- film
-export const VibhishanaFilm: React.FC = () => (
+export const VibhishanaFilm: React.FC<{platform?: Platform}> = ({platform = 'yt'}) => (
   <AbsoluteFill style={{background: '#050302'}}>
     <svg width={0} height={0} style={{position: 'absolute'}}>
       <Defs />
@@ -783,7 +754,7 @@ export const VibhishanaFilm: React.FC = () => (
     })}
     <FilmOverlay />
     <Sequence from={FR(STORY_END)}>
-      <LeelaOutro bg={false} nextEn="Ravana's End" nextHi="रावण का अंत" />
+      <LeelaOutro platform={platform} bg={false} nextEn="Ravana's End" nextHi="रावण का अंत" />
     </Sequence>
     <Audio src={staticFile('film-r-vibhishana-leela/voice.wav')} />
     <Audio src={staticFile('film-r-vibhishana-leela/music.wav')} loop volume={(fr) => interpolate(fr, [0, 30, FR(STORY_END) - 30, FR(STORY_END)], [0, 0.14, 0.14, 0], {extrapolateRight: 'clamp'})} />

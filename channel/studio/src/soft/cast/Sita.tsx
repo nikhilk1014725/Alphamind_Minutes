@@ -141,7 +141,7 @@ const Arm: React.FC<{sh: V2; el: V2; hd: V2; sleeve: string; skin: string; finge
       <path d={shade([el, hd], [16, 12], -1)} fill={pal.skinDk} />
       {finger && <Shp d={ribbon([hd, finger], [6, 4])} c={sk} st={st} />}
       <Shp d={ell(hd[0], hd[1], 15, 13)} c={sk} st={st} />
-      <Ring p={el} r={7} pal={pal} st={st} />
+      <Ring p={el} r={7} pal={pal as any} st={st} />
       {bangles.map((p, i) => (
         <Cap key={i} pts={[[p[0] + nx * 12, p[1] + ny * 12], [p[0] - nx * 12, p[1] - ny * 12]]} w={4} c={pal.gold} st={st} />
       ))}

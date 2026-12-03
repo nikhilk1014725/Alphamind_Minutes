@@ -36,3 +36,8 @@ spike-android/local.properties
 *.flac
 *.ogg
 *.opus
+channel/.cloudflare_ai.json
+
+# YouTube OAuth (owner login) - never commit
+channel/.youtube_oauth_client.json
+channel/.youtube_oauth_token.json

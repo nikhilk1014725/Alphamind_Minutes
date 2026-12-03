@@ -78,16 +78,27 @@ export const LeelaIntro: React.FC<{theme?: ThemeId; audio?: boolean}> = ({theme 
 };
 
 // ---------------------------------------------------------------- action icons (puppet medallions)
-type Act = 'like' | 'share' | 'subscribe' | 'comment';
+// Two outros (owner 2026-11-29, PRINCIPLES 73): 'yt' = YouTube (Subscribe), 'fb' = Facebook/Instagram (Follow, no bell).
+// Default is always 'yt', so every film and Short that does not pass `platform` renders exactly as before.
+export type Platform = 'yt' | 'fb';
+type Act = 'like' | 'share' | 'subscribe' | 'follow' | 'comment';
 const ACT: Record<Act, {hi: string; en: string; c: string}> = {
   like: {hi: 'लाइक', en: 'LIKE', c: '#c2372b'},
   share: {hi: 'शेयर', en: 'SHARE', c: '#2f8a5a'},
   subscribe: {hi: 'सब्सक्राइब', en: 'SUBSCRIBE', c: '#b8302a'},
+  follow: {hi: 'फ़ॉलो', en: 'FOLLOW', c: '#6a3fa0'},
   comment: {hi: 'कमेंट', en: 'COMMENT', c: '#3a6aa8'},
 };
 const Glyph: React.FC<{k: Act}> = ({k}) => {
   if (k === 'like') return <path d="M -30 8 L -30 40 L -14 40 L -14 8 Z M -10 8 L 4 -26 Q 10 -38 18 -30 Q 22 -24 18 -10 L 32 -10 Q 42 -8 40 4 L 34 34 Q 32 40 24 40 L -10 40 Z" fill="#fff6e0" stroke={INK} strokeWidth={3} strokeLinejoin="round" />;
   if (k === 'share') return <g fill="#fff6e0" stroke={INK} strokeWidth={3}><circle cx={-24} cy={0} r={11} /><circle cx={22} cy={-24} r={11} /><circle cx={22} cy={24} r={11} /><path d="M -14 -5 L 12 -19 M -14 5 L 12 19" fill="none" strokeWidth={6} /></g>;
+  if (k === 'follow') return (
+    <g strokeLinecap="round">
+      <g fill="#fff6e0" stroke={INK} strokeWidth={3}><circle cx={-8} cy={-18} r={13} /><path d="M -36 36 Q -36 6 -8 6 Q 20 6 20 36 Z" /></g>
+      <path d="M 28 -26 L 28 2 M 14 -12 L 42 -12" fill="none" stroke={INK} strokeWidth={11} />
+      <path d="M 28 -26 L 28 2 M 14 -12 L 42 -12" fill="none" stroke="#fff6e0" strokeWidth={5} />
+    </g>
+  );
   if (k === 'subscribe') return <g fill="#fff6e0" stroke={INK} strokeWidth={3}><path d="M -26 22 Q -22 14 -22 -2 Q -22 -30 0 -32 Q 22 -30 22 -2 Q 22 14 26 22 Z" /><circle cx={0} cy={30} r={7} /><circle cx={0} cy={-36} r={4} /></g>;
   return <path d="M -34 -24 Q -34 -34 -24 -34 L 24 -34 Q 34 -34 34 -24 L 34 12 Q 34 22 24 22 L -6 22 L -22 38 L -18 22 L -24 22 Q -34 22 -34 12 Z" fill="#fff6e0" stroke={INK} strokeWidth={3} strokeLinejoin="round" />;
 };
@@ -110,15 +121,22 @@ const ActIcon: React.FC<{k: Act; f: number; at: number; s?: number}> = ({k, f, a
 };
 
 // ---------------------------------------------------------------- OUTRO (film): 15 s = 450 frames, Knox voice
-// Times of the key words inside public/leela-outro/voice.wav (lines 01-02).
+// Times of the key words inside public/leela-outro/voice.wav (yt: lines 01-02) and public/leela-outro-fb/voice.wav (fb: lines 01+04).
+// An icon lights 0.35 s after its cue. fb voice: "फ़ॉलो" 10.15-10.65 s, "कमेंट" 11.40-11.78 s; like/share are the same shared line 01.
 export const OUTRO_FILM_SEC = 15;
-const CUE: Record<Act, number> = {like: 2.6, share: 6.4, subscribe: 10.0, comment: 11.6};
-export const LeelaOutro: React.FC<{theme?: ThemeId; nextEn?: string; nextHi?: string; audio?: boolean; bg?: boolean}> = ({theme = 'talk', nextEn = 'Next story', nextHi = 'अगली कथा', audio = true, bg = true}) => {
+const CUE_FILM: Record<Platform, Partial<Record<Act, number>>> = {
+  yt: {like: 2.6, share: 6.4, subscribe: 10.0, comment: 11.6},
+  fb: {like: 2.6, share: 6.4, follow: 10.8, comment: 12.5},
+};
+export const LeelaOutro: React.FC<{theme?: ThemeId; nextEn?: string; nextHi?: string; audio?: boolean; bg?: boolean; platform?: Platform}> = ({theme = 'talk', nextEn = 'Next story', nextHi = 'अगली कथा', audio = true, bg = true, platform = 'yt'}) => {
   const f = useCurrentFrame();
   const t = f / 30;
+  const fb = platform === 'fb';
+  const cue = CUE_FILM[platform];
   const close = iv(t, [0, 1.2], [0, 1]);
   const o = iv(t, [0.9, 1.6, 14.3, 15], [0, 1, 1, 0]);
   const frameIn = iv(t, [1.2, 2.0], [40, 0]);
+  const hiSize = Math.max(40, Math.min(76, Math.floor(600 / Math.max(1, nextHi.length) / 0.62)));
   return (
     <AbsoluteFill style={{background: bg ? '#0a0503' : 'transparent'}}>
       <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
@@ -126,20 +144,32 @@ export const LeelaOutro: React.FC<{theme?: ThemeId; nextEn?: string; nextHi?: st
         {bg && <ThemeBackdrop theme={theme} t={f} id="outro" />}
         <Stage open={1 - close} t={f} />
         <g opacity={o}>
-          {/* next-video slot (16:9): YouTube end-screen video element goes here */}
+          {/* yt: next-video slot (16:9), the YouTube end-screen video element goes here.
+              fb: Facebook has no end screen, so the same gold frame is a text card: "अगली कथा: <title>", nothing clickable. */}
           <g transform={`translate(200 ${290 + frameIn})`}>
             <rect x={-14} y={-14} width={728} height={437} rx={18} fill="#2a1408" stroke={GOLD} strokeWidth={6} />
-            <rect x={0} y={0} width={700} height={409} rx={10} fill="#140a04" opacity={0.6} />
+            <rect x={0} y={0} width={700} height={409} rx={10} fill={fb ? '#3a1a0c' : '#140a04'} opacity={fb ? 0.9 : 0.6} />
             {[[-14, -14], [714, -14], [-14, 423], [714, 423]].map(([x, y], i) => <circle key={i} cx={x} cy={y} r={14} fill={GOLD} stroke={INK} strokeWidth={3} />)}
-            <text x={350} y={-36} textAnchor="middle" fontFamily="Shobhika, 'Devanagari MT', serif" fontSize={46} fill="#f6d68a">{`अगली कथा: ${nextHi}`}</text>
-            <text x={350} y={468} textAnchor="middle" fontFamily="Baskerville, Georgia, serif" fontSize={32} letterSpacing={3} fill="#f0d9a0">{nextEn}</text>
+            {fb ? (
+              <g>
+                <text x={350} y={120} textAnchor="middle" fontFamily="Shobhika, 'Devanagari MT', serif" fontSize={54} fill="#f6d68a">अगली कथा:</text>
+                <path d="M 190 160 L 510 160" stroke={GOLD_D} strokeWidth={3} strokeDasharray="2 9" strokeLinecap="round" />
+                <text x={350} y={268} textAnchor="middle" fontFamily="Shobhika, 'Devanagari MT', serif" fontSize={hiSize} fill="#fff1c8" stroke="#4a080c" strokeWidth={1}>{nextHi}</text>
+                <text x={350} y={350} textAnchor="middle" fontFamily="Baskerville, Georgia, serif" fontSize={32} letterSpacing={3} fill="#f0d9a0">{nextEn}</text>
+              </g>
+            ) : (
+              <g>
+                <text x={350} y={-36} textAnchor="middle" fontFamily="Shobhika, 'Devanagari MT', serif" fontSize={46} fill="#f6d68a">{`अगली कथा: ${nextHi}`}</text>
+                <text x={350} y={468} textAnchor="middle" fontFamily="Baskerville, Georgia, serif" fontSize={32} letterSpacing={3} fill="#f0d9a0">{nextEn}</text>
+              </g>
+            )}
           </g>
-          {/* subscribe slot: YouTube subscribe element goes on the emblem */}
+          {/* yt: the YouTube subscribe element goes on the emblem. fb: same emblem, plain brand mark. */}
           <g transform="translate(1420 380)"><Emblem t={f} s={0.8} /></g>
           <text x={1420 + 0} y={620} textAnchor="middle" fontFamily="Baskerville, Georgia, serif" fontSize={36} letterSpacing={6} fill="#f6d68a">ALPHAMIND MINUTES</text>
-          {/* action row */}
-          {(['like', 'share', 'subscribe', 'comment'] as Act[]).map((k, i) => (
-            <g key={k} transform={`translate(${1130 + i * 195} 780)`}><ActIcon k={k} f={f} at={CUE[k] + 0.35} s={0.78} /></g>
+          {/* action row (fb: Follow medallion instead of Subscribe; no bell anywhere) */}
+          {((fb ? ['like', 'share', 'follow', 'comment'] : ['like', 'share', 'subscribe', 'comment']) as Act[]).map((k, i) => (
+            <g key={k} transform={`translate(${1130 + i * 195} 780)`}><ActIcon k={k} f={f} at={(cue[k] ?? 99) + 0.35} s={0.78} /></g>
           ))}
           {/* little Hanuman blessing the viewers */}
           <g filter="url(#lz-back)" transform="translate(230 1000) scale(0.42)"><Figure c={CAST.hanuman.c} p="bless" t={f} mood="smile" strings={false} /></g>
@@ -147,21 +177,28 @@ export const LeelaOutro: React.FC<{theme?: ThemeId; nextEn?: string; nextHi?: st
         <Dust t={f} n={40} />
       </svg>
       {audio && <Audio src={staticFile('leela/outro_bed.wav')} volume={0.45} />}
-      {audio && <Audio src={staticFile('leela-outro/voice.wav')} endAt={Math.round(14.2 * 30)} />}
+      {audio && !fb && <Audio src={staticFile('leela-outro/voice.wav')} endAt={Math.round(14.2 * 30)} />}
+      {audio && fb && <Audio src={staticFile('leela-outro-fb/voice.wav')} endAt={Math.round(OUTRO_FILM_SEC * 30)} />}
     </AbsoluteFill>
   );
 };
 
 // ---------------------------------------------------------------- SHORTS OUTRO: 4.5 s = 135 frames, 1080x1920, Knox line 03
 export const SHORT_OUTRO_SEC = 4.5;
-export const LeelaShortOutro: React.FC<{audio?: boolean}> = ({audio = true}) => {
+// fb (Facebook + Instagram) voice is public/leela-outro-fb/line_01.wav (line 05): "लाइक, शेयर और फ़ॉलो कीजिए, पूरी कथा पेज पर है" (words: like 0.0-0.24, share 0.38-0.61, follow 0.82-1.04 s).
+const CUE_SHORT: Record<Platform, Partial<Record<Act, number>>> = {
+  yt: {like: 0.5, share: 1.0, subscribe: 1.6},
+  fb: {like: 0.3, share: 0.7, follow: 1.1},
+};
+export const LeelaShortOutro: React.FC<{audio?: boolean; platform?: Platform}> = ({audio = true, platform = 'yt'}) => {
+  const fb = platform === 'fb';
   const f = useCurrentFrame();
   const t = f / 30;
   const close = iv(t, [0, 0.6], [0, 1]);
   const o = iv(t, [0.4, 0.9], [0, 1]);
   const SW = 1080, SH = 1920;
   const cw = SW / 2 + 20;
-  const cue: Record<Act, number> = {like: 0.5, share: 1.0, subscribe: 1.6, comment: 99};
+  const cue = CUE_SHORT[platform];
   return (
     <AbsoluteFill style={{background: 'transparent'}}>
       <svg viewBox={`0 0 ${SW} ${SH}`} width={SW} height={SH}>
@@ -170,14 +207,14 @@ export const LeelaShortOutro: React.FC<{audio?: boolean}> = ({audio = true}) => 
         <g transform={`translate(${(1 - close) * cw} 0)`}><rect x={SW / 2} y={0} width={cw} height={SH} fill="url(#lz-curtain)" /></g>
         <g opacity={o}>
           <g transform={`translate(${SW / 2} 620)`}><Emblem t={f} s={1.0} /></g>
-          {(['like', 'share', 'subscribe'] as Act[]).map((k, i) => (
-            <g key={k} transform={`translate(${SW / 2 + (i - 1) * 300} 1050)`}><ActIcon k={k} f={f} at={cue[k]} s={0.95} /></g>
+          {((fb ? ['like', 'share', 'follow'] : ['like', 'share', 'subscribe']) as Act[]).map((k, i) => (
+            <g key={k} transform={`translate(${SW / 2 + (i - 1) * 300} 1050)`}><ActIcon k={k} f={f} at={cue[k] ?? 99} s={0.95} /></g>
           ))}
-          <text x={SW / 2} y={1330} textAnchor="middle" fontFamily="Shobhika, 'Devanagari MT', serif" fontSize={74} fill="#f6d68a">पूरी कथा चैनल पर</text>
-          <text x={SW / 2} y={1410} textAnchor="middle" fontFamily="Baskerville, Georgia, serif" fontSize={42} letterSpacing={4} fill="#f0d9a0">FULL STORY ON THE CHANNEL</text>
+          <text x={SW / 2} y={1330} textAnchor="middle" fontFamily="Shobhika, 'Devanagari MT', serif" fontSize={74} fill="#f6d68a">{fb ? 'पूरी कथा पेज पर' : 'पूरी कथा चैनल पर'}</text>
+          <text x={SW / 2} y={1410} textAnchor="middle" fontFamily="Baskerville, Georgia, serif" fontSize={42} letterSpacing={4} fill="#f0d9a0">{fb ? 'FULL STORY ON THE PAGE' : 'FULL STORY ON THE CHANNEL'}</text>
         </g>
       </svg>
-      {audio && <Sequence from={0}><Audio src={staticFile('leela-outro/line_02.wav')} /></Sequence>}
+      {audio && <Sequence from={0}><Audio src={staticFile(fb ? 'leela-outro-fb/line_01.wav' : 'leela-outro/line_02.wav')} /></Sequence>}
       {audio && <Audio src={staticFile('leela/short_sting.wav')} volume={0.5} />}
     </AbsoluteFill>
   );

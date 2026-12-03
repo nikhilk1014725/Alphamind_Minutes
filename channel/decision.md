@@ -397,6 +397,25 @@ Owner: the English "WISDOM" topic chip and the "Subscribe" button are allowed (o
 ## 2026-11-10 7:00 PM slot (job run 19:03 IST), #31 Sita Dharti Maa
 - #31: 3 of 3 posted via big-file route (Haiku publishers, parallel). YouTube https://youtube.com/shorts/Q0TxWRKoDBQ (19:07), Facebook 19:08 (Published list, link not captured), Instagram https://www.instagram.com/reel/DfkB6axRPBi/ (~19:10). Moved ready/ -> uploaded/, FB staging copy deleted, batch cleared, server stopped. Note: the 12:30 PM slot left a batch + FB staging copy (13:12) but no post, no log, no review file; this run's pre-checks found no earlier copy on any platform. Queue NEXT #32.
 
-- 2026-11-11 12:30 slot run: #32 posted 3 of 3 via big-file route (Haiku publishers). YouTube https://youtube.com/shorts/WdqDqaGKHok (watch page 'Video unavailable' at ~14:10, Studio says Public; recheck), Instagram https://www.instagram.com/reel/DfmDkPVRZxT/ (~14:00), Facebook 13:57 (Published list, link not captured). First Instagram agent false-failed (looked in audit/32 instead of audit/32-ekalavya-guru-dakshina); nothing posted, relaunched once. Moved ready/ -> uploaded/, FB staging copy deleted, batch cleared, server stopped. Queue NEXT #33.
+- 2026-11-11 12:30 slot run: #32 posted 3 of 3 via big-file route (Haiku publishers). YouTube https://youtube.com/shorts/WdqDuaGKHok (watch page 'Video unavailable' at ~14:10, Studio says Public; recheck), Instagram https://www.instagram.com/reel/DfmDkPVRZxT/ (~14:00), Facebook 13:57 (Published list, link not captured). First Instagram agent false-failed (looked in audit/32 instead of audit/32-ekalavya-guru-dakshina); nothing posted, relaunched once. Moved ready/ -> uploaded/, FB staging copy deleted, batch cleared, server stopped. Queue NEXT #33.
 
 - 2026-11-12 ~17:35: manual upload job run for #33 (Draupadi, Sabha Parva), owner yes in chat. 3 of 3 posted: YouTube 9CUBQfRsEz4, Instagram DfpAtaxxIqU, Facebook Reel 17:33. Agent hook test: first Agent launch refused (hook changed a call in the same message), retry with the 3 Agent calls alone worked. File moved to uploaded/, queue empty.
+
+## 2026-11-28 owner review (checklist answers pasted in chat): views fix plan + year calendar
+Fix plan (`creative/fix-plan-ctr-retention-2026-11-28.md`), all APPROVED:
+- D1 Kumbhakarna thumbnail: make and put a new designed one (live one is a raw video frame, checked in Studio 2026-11-28).
+- D2 Every epic Short: "Related video" = its own film; fix wrong pinned/description links (#55, #56 carry the old Lanka link).
+- D3 Playlist "Ramayan Yuddh Kand" in story order + end screen on every film.
+- D4 Thumbnail Test & compare on the Lanka film (DRtiBhANBPM).
+- D5 Thumbnail-only change on Ravana (variant B), Ram Setu (variant A), Kumbhakarna (new). No re-upload. Titles in a later, separate week.
+- D6 New opening from the NEXT film: title question within 10 s, shloka after the hook, "pichhli katha" out of the first minute. Changes PRINCIPLES 29/42/45 (owner's explicit yes).
+- D7 One film a week, Saturday 7 PM IST.
+- D8 Community poll the day after each film.
+- D9 Mark reviewed (acked).
+Calendar (`ideas/research-2026-11-28-year-calendar.md`):
+- C-D1 Calendar is the master plan; every chain film's outro promises the next calendar slot.
+- C-D2 CHANGE. Owner: "Muje ramayana puri khtm krni hai, sath mai mahabharat. In dono ko popular aur unpopular stories bhi." → finish the whole Ramayana AND run the Mahabharata alongside, covering popular and lesser-known stories. Research to redo the story map.
+- C-D3 Dec dated Shorts: both (Vivah Panchami 14 Dec, Gita Jayanti 20 Dec).
+- C-D4 Karna film held for Pitru Paksha, upload Sep 2-9 2027.
+- C-D5 Top 5 in bank.md OK; file marked reviewed (acked).
+- 2026-11-28: tracker id typos fixed (r-7loM4saA0 -> r-7IoM4saA0 #55, WdqDqaGKHok -> WdqDuaGKHok #32); both confirmed public by API (76 and 8 views).

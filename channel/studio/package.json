@@ -8,14 +8,18 @@
     "render": "remotion render Short --concurrency=2"
   },
   "dependencies": {
+    "@react-three/fiber": "9.4.0",
     "@remotion/cli": "4.0.539",
     "@remotion/media-utils": "4.0.539",
+    "@remotion/three": "4.0.539",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "remotion": "4.0.539"
+    "remotion": "4.0.539",
+    "three": "0.181.2"
   },
   "devDependencies": {
     "@types/react": "^19.0.0",
+    "@types/three": "0.181.0",
     "typescript": "^5.6.0"
   }
 }

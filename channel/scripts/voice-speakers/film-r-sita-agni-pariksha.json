@@ -1,0 +1,19 @@
+{
+ "_note": "Speaker of each shloka and each character line (owner 2026-11-30, PRINCIPLES 77, corrected same day). female = voiced with achernar; male = stays Knox. A shloka is female ONLY when a female character speaks it (with the explanation lines right after it). A male character's or the narrator's shloka stays Knox with its explanation. Narration is always Knox. Each line plays once.",
+ "speakers": {
+  "01.05": "female",
+  "01.06": "female",
+  "03.07": "male",
+  "03.08": "male",
+  "04.03": "female",
+  "04.05": "female",
+  "04.06": "female",
+  "05.03": "female",
+  "05.04": "female",
+  "06.05": "female",
+  "06.06": "female",
+  "09.03": "male",
+  "09.04": "male",
+  "10.05": "male"
+ }
+}

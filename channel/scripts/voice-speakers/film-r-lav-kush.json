@@ -1,0 +1,24 @@
+{
+ "_note": "Speaker of each character-tag AND chant line (owner 2026-11-30, PRINCIPLES 77). female = voiced with achernar; male = stays Knox. Narration is always Knox. Lav-Kush (#69): every shloka is recited by the narrator or by Lav and Kush, so all lines are male (no achernar request).",
+ "speakers": {
+  "04.07": "male",
+  "05.03": "male",
+  "06.03": "male",
+  "06.05": "male",
+  "06.07": "male",
+  "07.05": "male",
+  "08.11": "male",
+  "09.02": "male",
+  "09.07": "male",
+  "09.08": "male",
+  "10.06": "male",
+  "10.08": "male",
+  "11.02": "male",
+  "11.03": "male",
+  "01.05": "male",
+  "04.02": "male",
+  "08.04": "male",
+  "08.10": "male",
+  "09.04": "male"
+ }
+}

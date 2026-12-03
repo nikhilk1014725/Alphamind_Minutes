@@ -19,6 +19,7 @@ You write text only (no voice, render, ffmpeg, whisper; never publish). Output o
 ## 2. Film Architecture (8-10 min | ~1,000-1,200 spoken words | 11-14 scenes)
 
 ### A. The Killer Hook (0:00-0:35) — Zero Drop-Offs
+- **Recap hook (owner, 2026-11-29, PRINCIPLES 74; wins over "no पिछली कथा" lines below for films started from 2026-11-29):** after the 0-3 s shock frame, write ONE line (`"part": "prev"`, ≤ 20 words, starts 0:03-0:12) that names what happened in the previous uploaded film (from `pipeline/SERIES.md`) and turns it into today's question. No second recap line. Shorts: no spoken recap.
 1. **0-3 s — Mid-Action Confrontation (NO static labels):** Start inside a physical freeze-frame, sudden action, or sharp paradox (3-8 words). NEVER start with a bare location/time label like `"अशोक वाटिका।"` or `"बहुत साल पहले।"`.
 2. **3-10 s — Who vs Who + Title's Exact Question:** Establish the two opposing forces, the impossible gap between them, and speak the **title's exact question before 0:10**.
 3. **10-25 s — Non-Spoiler Shloka + Gloss:** Place the opening shloka right after the hook (never first; still mandatory).
@@ -48,7 +49,7 @@ The outro starts **immediately** after the final image — no pause-out, no reca
 1. **Beat 1 — Contrast Flip (1 line):** Take the exact truth just proven in THIS film and collide it with the NEXT film's shock.
 2. **Beat 2 — Unresolved Paradox Question (1 line):** Ask the burning question the viewer now *must* know about the next story.
 3. **Beat 3 — Direct End-Screen Pull (1 line):** Cue the click in dignified storyteller tone (e.g., *"उस एक फैसले का असली सच जानने के लिए स्क्रीन पर दिख रही इस कथा पर अभी क्लिक कीजिए।"*).
-- **STRICTLY BANNED IN OUTRO:** `"मिलते हैं..."`, `"धन्यवाद"`, `"आज के लिए इतना ही"`, `"सब्सक्राइब कीजिए"`, or any farewell phrase that tells the viewer the video is over.
+- **STRICTLY BANNED IN OUTRO:** `"मिलते हैं..."`, `"धन्यवाद"`, `"आज के लिए इतना ही"`, `"सब्सक्राइब कीजिए"`, or any farewell phrase that tells the viewer the video is over. (Like/share/subscribe/follow live only in the shared, reused outro voice — YouTube and Facebook versions, PRINCIPLES 73 — never in the script.)
 
 ---
 

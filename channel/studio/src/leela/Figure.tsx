@@ -3,6 +3,7 @@
 // Stance: weight on the back leg, free front knee bent, hips and shoulders tilted against each other,
 // elbows soft, hands in real gestures (mudras), slow breathing and sway from `t`.
 import React from 'react';
+import type {Geo} from './anatomy/types';   // body geometry for the opt-in anatomy models (2026-11-21); undefined for every old preset
 
 export const INK = '#3a1d0e';
 export const GOLD = '#f2c14e';
@@ -41,6 +42,7 @@ export type Char = {
   snout?: 'long' | 'short'; mane?: 'tall' | 'low'; browRidge?: boolean; // vanara face variants
   size?: number; // overall scale
   shiver?: boolean; // cold tremble (hunter); off for every old preset
+  geo?: Geo; // opt-in sex-correct proportions (anatomy/male.ts, female.ts). undefined = the old rig, pixel for pixel
 };
 
 export type PoseName = 'stand' | 'bless' | 'bow' | 'fold' | 'point' | 'hold' | 'sit' | 'walk' | 'proud' | 'flute' | 'veena' | 'cradle' | 'angry' | 'think'
@@ -66,6 +68,8 @@ type P = {
   ls?: [number, number, number, number];
   // optional cloth length factor for floor poses: the waist drape and the back fall of the shawl are shortened so they rest on the floor instead of hanging through it (undefined = 1)
   cloth?: number;
+  // lying poses: squeezes the trunk, hips and shoulders along the figure's own x (side view of a body lying down). undefined = 1
+  depth?: number;
 };
 
 const BASE: P = {hipY: -268, pelvis: -3, torso: 4, head: -3, hipL: 3, knL: 0, hipR: -12, knR: 16, footL: 0, footR: 0,
@@ -572,11 +576,20 @@ export const Head: React.FC<{c: Char; mood: Mood; blink: number; talk: number; t
 };
 
 // ---------------------------------------------------------------- body parts
-const Leg: React.FC<{x: number; hip: number; kn: number; foot: number; c: Char; front: boolean; s: number; l1?: number; l2?: number}> = ({x, hip, kn, foot, c, front, s, l1 = 1, l2 = 1}) => {
+// foot outline (Leg); shared by the default rig and the anatomy scale
+const footArt = (sk: string) => (
+  <>
+    <path d="M -13 -6 Q -15 12 -7 17 L 30 17 Q 37 13 30 7 Q 16 1 11 -6 Z" fill={sk} stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
+    <path d="M 18 17 l 0 -5 M 24 17 l 0 -5" stroke={INK} strokeWidth={1.6} />
+    <circle cx={6} cy={8} r={3} fill={RED} opacity={0.7} />
+  </>
+);
+
+const Leg: React.FC<{x: number; hip: number; kn: number; foot: number; c: Char; front: boolean; s: number; l1?: number; l2?: number; g?: Geo}> = ({x, hip, kn, foot, c, front, s, l1 = 1, l2 = 1, g}) => {
   const sk = front ? c.skin : c.skinD;
   const cl = front ? c.lc : c.lcD;
   const short = c.lower === 'dhoti' || c.lower === 'pitambar' || c.lower === 'valkala' || c.lower === 'tiger' || c.lower === 'loin';
-  const L1 = 124 * s * l1, L2 = 126 * s * l2;
+  const L1 = (g ? g.thigh : 124) * s * l1, L2 = (g ? g.shank : 126) * s * l2;
   const fur = c.face === 'monkey' || c.face === 'bear';
   return (
     <g transform={`translate(${x} 0) rotate(${hip})`}>
@@ -586,9 +599,7 @@ const Leg: React.FC<{x: number; hip: number; kn: number; foot: number; c: Char; 
         <Limb L={L2} w0={31} wm={33} w1={20} fill={c.lower === 'robe' ? cl : sk} at={0.28} />
         <Band y={L2 * 0.92} w={22} />
         <g transform={`translate(0 ${L2 + 4}) rotate(${foot})`}>
-          <path d="M -13 -6 Q -15 12 -7 17 L 30 17 Q 37 13 30 7 Q 16 1 11 -6 Z" fill={sk} stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
-          <path d="M 18 17 l 0 -5 M 24 17 l 0 -5" stroke={INK} strokeWidth={1.6} />
-          <circle cx={6} cy={8} r={3} fill={RED} opacity={0.7} />
+          {g && g.footSX !== 1 ? <g transform={`scale(${g.footSX} 1)`}>{footArt(sk)}</g> : footArt(sk)}
         </g>
         <Pin r={6} />
       </g>
@@ -596,11 +607,11 @@ const Leg: React.FC<{x: number; hip: number; kn: number; foot: number; c: Char; 
   );
 };
 
-const Arm: React.FC<{x: number; y: number; sh: number; el: number; wr: number; hand: P['handL']; c: Char; front: boolean; item?: Item; t: number; s: number; base?: number; rods?: boolean}> = ({x, y, sh, el, wr, hand, c, front, item, t, s, base = 0, rods = true}) => {
+const Arm: React.FC<{x: number; y: number; sh: number; el: number; wr: number; hand: P['handL']; c: Char; front: boolean; item?: Item; t: number; s: number; base?: number; rods?: boolean; g?: Geo}> = ({x, y, sh, el, wr, hand, c, front, item, t, s, base = 0, rods = true, g}) => {
   const up = -(base + sh + el + wr);
   const sk = front ? c.skin : c.skinD;
   const thin = c.body === 'female' || c.body === 'child' || c.body === 'lean';
-  const L1 = (c.body === 'child' ? 80 : 94) * s, L2 = (c.body === 'child' ? 74 : 88) * s;
+  const L1 = (g ? g.upper : c.body === 'child' ? 80 : 94) * s, L2 = (g ? g.fore : c.body === 'child' ? 74 : 88) * s;
   const sleeve = c.upper === 'robe' || c.upper === 'fur' ? (c.uc ?? c.lc) : null;
   return (
     <g transform={`translate(${x} ${y}) rotate(${sh})`}>
@@ -610,7 +621,7 @@ const Arm: React.FC<{x: number; y: number; sh: number; el: number; wr: number; h
         <Limb L={L2} w0={thin ? 20 : 25} wm={thin ? 21 : 27} w1={thin ? 16 : 19} fill={sk} at={0.3} />
         <g transform={`translate(0 ${L2 + 2}) rotate(${wr})`}>
           {item && item !== 'none' && !['chakra', 'lotus', 'conch', 'stone', 'paduka', 'book'].includes(item) && <g transform={`translate(0 14) rotate(${up}) translate(0 -14)`}><ItemArt it={item} t={t} /></g>}
-          <Hand k={hand} fill={sk} dark={c.skinD} />
+          {g && g.handS !== 1 ? <g transform={`scale(${g.handS})`}><Hand k={hand} fill={sk} dark={c.skinD} /></g> : <Hand k={hand} fill={sk} dark={c.skinD} />}
           {item && ['chakra', 'lotus', 'conch', 'stone', 'paduka', 'book'].includes(item) && <g transform={`translate(0 30) rotate(${up})`}><ItemArt it={item} t={t} /></g>}
           {rods && front && (
             <g opacity={0.52} pointerEvents="none" transform={`rotate(${up + 90})`}>
@@ -628,18 +639,19 @@ const Arm: React.FC<{x: number; y: number; sh: number; el: number; wr: number; h
 };
 
 // Torso + lower garment + upper garment, in the pelvis frame (hip pivot at 0,0)
-const Torso: React.FC<{c: Char; br: number}> = ({c, br}) => {
+const Torso: React.FC<{c: Char; br: number; g?: Geo; dx?: number}> = ({c, br, g, dx = 1}) => {
   const fem = c.body === 'female';
   const kid = c.body === 'child';
   const stout = c.body === 'stout';
   const old = c.body === 'old' || c.body === 'lean';
-  const sh = fem ? 48 : kid ? 40 : stout ? 70 : old ? 54 : 62;
-  const wa = fem ? 28 : kid ? 32 : stout ? 60 : old ? 36 : 38;
-  const top = kid ? -128 : -168;
-  const d = `M ${-wa} -2 C ${-wa - 8} -60 ${-sh - 4} ${top + 58} ${-sh} ${top + 18} Q ${-sh * 0.5} ${top - 4} 0 ${top - 4} Q ${sh * 0.5} ${top - 4} ${sh} ${top + 18} C ${sh + 4} ${top + 58} ${wa + 8} -60 ${wa} -2 Z`;
+  const sh = g ? g.sh : fem ? 48 : kid ? 40 : stout ? 70 : old ? 54 : 62;
+  const wa = g ? g.wa : fem ? 28 : kid ? 32 : stout ? 60 : old ? 36 : 38;
+  const hw = g ? g.hw : wa;   // half-width at the hip (= waist for the old rig)
+  const top = g ? g.top : kid ? -128 : -168;
+  const d = `M ${-hw} -2 C ${-wa - 8} -60 ${-sh - 4} ${top + 58} ${-sh} ${top + 18} Q ${-sh * 0.5} ${top - 4} 0 ${top - 4} Q ${sh * 0.5} ${top - 4} ${sh} ${top + 18} C ${sh + 4} ${top + 58} ${wa + 8} -60 ${hw} -2 Z`;
   const sc = 1 + br * 0.012;
   return (
-    <g transform={`scale(${sc} ${1 + br * 0.008})`}>
+    <g transform={`scale(${sc * dx} ${1 + br * 0.008})`}>
       <path d={d} fill={c.upper === 'robe' || c.upper === 'fur' ? (c.uc ?? c.lc) : c.skin} stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
       {!fem && (!c.upper || c.upper === 'none') && !kid && !old && <><path d={`M -40 ${top + 50} Q -20 ${top + 66} 0 ${top + 56} Q 20 ${top + 66} 40 ${top + 50}`} fill="none" stroke={c.skinD} strokeWidth={3} /><circle cx={0} cy={-46} r={3} fill={c.skinD} /></>}
       {old && (!c.upper || c.upper === 'none') && <path d={`M -30 ${top + 60} q 30 10 60 0 M -26 ${top + 74} q 26 8 52 0`} fill="none" stroke={c.skinD} strokeWidth={2.4} />}
@@ -664,9 +676,9 @@ const Torso: React.FC<{c: Char; br: number}> = ({c, br}) => {
   );
 };
 
-const Waist: React.FC<{c: Char; cloth?: number}> = ({c, cloth = 1}) => {
+const Waist: React.FC<{c: Char; cloth?: number; g?: Geo}> = ({c, cloth = 1, g}) => {
   const fem = c.body === 'female';
-  const wa = fem ? 30 : c.body === 'stout' ? 62 : c.body === 'child' ? 34 : 40;
+  const wa = g ? g.hw : fem ? 30 : c.body === 'stout' ? 62 : c.body === 'child' ? 34 : 40;
   if (c.lower === 'saree') return null;
   return (
     <g>
@@ -723,22 +735,24 @@ export const Figure: React.FC<{c: Char; p?: P | PoseName; t?: number; mood?: Moo
   const sway = Math.sin(t / 45) * 1.2;
   const blinkPh = (t + c.id.length * 17) % 120;
   const blink = (blinkPh < 4 ? Math.abs(blinkPh - 2) / 2 : 1) * eyes;
+  const g = c.geo;
+  const dz = P0.depth ?? 1;
   const hipY = P0.hipY * s + (c.body === 'child' ? 0 : 0);
-  const legX = c.body === 'stout' ? 26 : 19;
+  const legX = g ? g.legX : c.body === 'stout' ? 26 : 19;
   const fem = c.body === 'female';
-  const torsoTop = c.body === 'child' ? -128 : -168;
+  const torsoTop = g ? g.top : c.body === 'child' ? -128 : -168;
   const shY = torsoTop + 18;
-  const shX = fem ? 44 : c.body === 'child' ? 36 : c.body === 'stout' ? 64 : 56;
+  const shX = g ? g.shX : fem ? 44 : c.body === 'child' ? 36 : c.body === 'stout' ? 64 : 56;
   // foot positions for the skirt (FK)
   const fk = (x: number, a: number, k: number): [number, number] => {
-    const r = Math.PI / 180, L1 = 124 * s, L2 = 130 * s;
+    const r = Math.PI / 180, L1 = (g ? g.thigh : 124) * s, L2 = (g ? g.shank + 4 : 130) * s;   // saree feet and skirt follow the geo legs
     return [x - L1 * Math.sin(a * r) - L2 * Math.sin((a + k) * r), L1 * Math.cos(a * r) + L2 * Math.cos((a + k) * r)];
   };
   const extra = c.extra ?? [];
   const arms = c.arms ?? 2;
   const heads = c.heads ?? 1;
   const sp = c.headSpread ?? 40;
-  const headScale = c.body === 'child' ? 1.0 : 1.14;
+  const headScale = g ? g.headScale : c.body === 'child' ? 1.0 : 1.14;
   return (
     <g
       transform={[c.size ? `scale(${c.size})` : '', c.shiver ? `translate(${(Math.sin(t * 1.9) * 2.2).toFixed(2)} ${(Math.sin(t * 2.7) * 1.2).toFixed(2)})` : ''].join(' ').trim() || undefined}
@@ -761,23 +775,23 @@ export const Figure: React.FC<{c: Char; p?: P | PoseName; t?: number; mood?: Moo
       <g transform={`translate(${P0.ox ?? 0} ${hipY}) rotate(${(P0.rot ?? 0) + P0.pelvis + sway * 0.4})`}>
         {c.tail && <Tail c={c} t={t} />}
         {/* back leg */}
-        {c.lower !== 'saree' && <Leg x={-legX} hip={P0.hipL} kn={P0.knL} foot={P0.footL} c={c} front={false} s={s} l1={P0.ls?.[0]} l2={P0.ls?.[1]} />}
+        {c.lower !== 'saree' && <Leg x={-legX * dz} hip={P0.hipL} kn={P0.knL} foot={P0.footL} c={c} front={false} s={s} l1={P0.ls?.[0]} l2={P0.ls?.[1]} g={g} />}
         {/* torso group */}
         <g transform={`rotate(${P0.torso - P0.pelvis + sway})`}>
           {/* back arms (extra) */}
           {arms > 2 && extra.slice(0, (arms - 2) / 2).map((it, i) => (
             <Arm key={'xb' + i} x={-shX + 8} y={shY + 6 + i * 6} sh={160 - i * 38} el={22 - i * 8} wr={0} hand="fist" c={c} front={false} item={it} t={t} s={s * 0.94} base={P0.torso + sway} />
           ))}
-          <Arm x={-shX} y={shY} sh={P0.shL} el={P0.elL} wr={P0.wrL} hand={P0.handL} c={c} front={false} item={c.itemL} t={t} s={s} base={P0.torso + sway} />
+          <Arm x={-shX * dz} y={shY} sh={P0.shL} el={P0.elL} wr={P0.wrL} hand={P0.handL} c={c} front={false} item={c.itemL} t={t} s={s} base={P0.torso + sway} g={g} />
           {/* shawl back fall */}
           {c.shawl && <path d={`M ${-shX + 6} ${shY - 4} Q ${-shX - 30} ${shY + 120 * (P0.cloth ?? 1)} ${-shX - 12 + sway * 3} ${shY + 260 * (P0.cloth ?? 1)} L ${-shX + 14} ${shY + 250 * (P0.cloth ?? 1)} Q ${-shX + 4} ${shY + 120 * (P0.cloth ?? 1)} ${-shX + 24} ${shY + 6} Z`} fill={c.shawl} stroke={INK} strokeWidth={3} />}
-          <Torso c={c} br={br} />
+          <Torso c={c} br={br} g={g} dx={dz} />
         </g>
         {/* front leg + waist garment */}
-        {c.lower !== 'saree' && <Leg x={legX} hip={P0.hipR} kn={P0.knR} foot={P0.footR} c={c} front s={s} l1={P0.ls?.[2]} l2={P0.ls?.[3]} />}
+        {c.lower !== 'saree' && <Leg x={legX * dz} hip={P0.hipR} kn={P0.knR} foot={P0.footR} c={c} front s={s} l1={P0.ls?.[2]} l2={P0.ls?.[3]} g={g} />}
         {c.lower === 'saree'
           ? <Skirt c={c} fl={fk(-legX, P0.hipL, P0.knL)} fr={fk(legX, P0.hipR, P0.knR)} />
-          : <Waist c={c} cloth={P0.cloth} />}
+          : <Waist c={c} cloth={P0.cloth} g={g} />}
         {c.lower === 'saree' && <g>{[[-legX, P0.hipL, P0.knL, P0.footL], [legX, P0.hipR, P0.knR, P0.footR]].map(([x, a, k], i) => { const [fx, fy] = fk(x, a, k); return <g key={i} transform={`translate(${fx} ${fy - 4})`}><path d="M -13 -6 Q -15 12 -7 17 L 30 17 Q 37 13 30 7 Q 16 1 11 -6 Z" fill={i ? c.skin : c.skinD} stroke={INK} strokeWidth={SW} /><rect x={-12} y={-8} width={26} height={6} rx={3} fill={GOLD} stroke={INK} strokeWidth={1.5} /></g>; })}</g>}
         <g transform={`rotate(${P0.torso - P0.pelvis + sway})`}>
           {/* pallu / shawl front drape over the shoulder */}
@@ -785,7 +799,7 @@ export const Figure: React.FC<{c: Char; p?: P | PoseName; t?: number; mood?: Moo
           {/* neck + head(s) */}
           <rect x={-14} y={torsoTop - 26} width={28} height={30} fill={c.skin} stroke={INK} strokeWidth={SW} />
           {heads > 1 && P0.fan && (
-            <g transform={`translate(4 ${torsoTop - 70}) rotate(${-((P0.rot ?? 0) + P0.torso + sway * 1.4)}) scale(${headScale})`}>
+            <g transform={`translate(4 ${g ? g.headY : torsoTop - 70}) rotate(${-((P0.rot ?? 0) + P0.torso + sway * 1.4)}) scale(${headScale})`}>
               {Array.from({length: heads - 1}, (_, k) => {
                 // positions on an arc around the main head (world-aligned); orientation = the body's own (faces to the sky) plus a gentle fan tilt
                 const n = heads - 1, a = -168 + k * (156 / Math.max(1, n - 1)), r = (a * Math.PI) / 180;
@@ -794,7 +808,7 @@ export const Figure: React.FC<{c: Char; p?: P | PoseName; t?: number; mood?: Moo
               })}
             </g>
           )}
-          <g transform={`translate(4 ${torsoTop - 70}) rotate(${P0.head + Math.sin(t / 40) * 1.2}) scale(${headScale})`}>
+          <g transform={`translate(4 ${g ? g.headY : torsoTop - 70}) rotate(${P0.head + Math.sin(t / 40) * 1.2}) scale(${headScale})`}>
             {heads > 1 && !P0.fan && Array.from({length: Math.floor((heads - 1) / 2) + ((heads - 1) % 2)}, (_, k) => (
               <g key={'hl' + k} transform={`translate(${-(k + 1) * sp} ${(k + 1) * 5}) scale(${1 - (k + 1) * 0.06})`}><Head c={c} mood={mood} blink={blink} talk={0} t={t} dim /></g>
             ))}
@@ -805,7 +819,7 @@ export const Figure: React.FC<{c: Char; p?: P | PoseName; t?: number; mood?: Moo
           </g>
           <Pin y={torsoTop - 12} r={5} />
                     {/* front arm */}
-          <Arm x={shX} y={shY} sh={P0.shR} el={P0.elR} wr={P0.wrR} hand={P0.handR} c={c} front item={c.itemR === 'baby' ? 'none' : c.itemR} t={t} s={s} base={P0.torso + sway} />
+          <Arm x={shX * dz} y={shY} sh={P0.shR} el={P0.elR} wr={P0.wrR} hand={P0.handR} c={c} front item={c.itemR === 'baby' ? 'none' : c.itemR} t={t} s={s} base={P0.torso + sway} g={g} />
 {c.itemR === 'baby' && <g transform={`translate(64 ${shY + 96}) rotate(-12)`}>
             <path d="M -70 -10 Q -60 -40 0 -36 Q 50 -34 58 -6 Q 50 26 0 28 Q -60 28 -70 -10 Z" fill="#fbf4e6" stroke={INK} strokeWidth={3} />
             <path d="M -60 4 Q 0 -6 50 4" fill="none" stroke={RED} strokeWidth={4} /><Dots pts={[[-40, 12], [-20, 14], [0, 14], [20, 12]]} r={3.4} c={GOLD} />

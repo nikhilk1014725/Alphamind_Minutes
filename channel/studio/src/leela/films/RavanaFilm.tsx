@@ -3,7 +3,7 @@
 // Data: channel/studio/public/film-r-ravana-end/timeline.json (168 lines, 710.165 s) and
 // channel/scripts/drafts/film-r-ravana-end/shots.json (168 lines, 108 holds, visual-plan.md).
 import React from 'react';
-import {AbsoluteFill, Audio, Sequence, interpolate, staticFile, useCurrentFrame} from 'remotion';
+import {AbsoluteFill, Audio, Img, Sequence, interpolate, staticFile, useCurrentFrame} from 'remotion';
 import {Figure, GOLD, GOLD_D, RED, INK, pose as basePose} from '../Figure';
 import type {Mood, PoseName, PoseData} from '../Figure';
 import {CAST, crowdCitizen} from '../Cast';
@@ -20,7 +20,9 @@ import {
   FloatingStone, SanjeevaniPaste, SeveredHeadsPile, GemNecklace, LotusPetal,
   HandsThread, DiyaMacro,
 } from '../Props';
-import {LeelaOutro, OUTRO_FILM_SEC} from '../Bookends';
+import {LeelaOutro, OUTRO_FILM_SEC, type Platform} from '../Bookends';
+import {ShlokaCard, shlokaVisible} from '../ShlokaCard';
+import {grounded} from '../motion/Actor';
 import {sitCross, sitThrone, kneelHan, GESTURE} from './VibhishanaPoses';
 import type {Var, KVar} from './VibhishanaPoses';
 import timeline from '../../../public/film-r-ravana-end/timeline.json';
@@ -154,29 +156,66 @@ function kindOf(placeRaw: string): Kind {
   return 'rana';
 }
 
-type Slot = {x: number; y: number; s: number};
+type Slot = {x: number; y: number; s: number; flip?: boolean};
+
+// Staging fixes (2026-11-21). Local copies, because Places.tsx RANA_FALLEN / RANA_VIBHISHANA also feed VibhishanaFilm and VibS3.
+// The fallen Ravana lies higher on the frame so the whole body (heads, crowns, feet) clears the subtitle band at the bottom.
+const FALLEN = {x: RANA_FALLEN.x, y: 830};
+const VIB_FALLEN = {x: RANA_VIBHISHANA.x, y: 838};   // Vibhishana beside the fallen Ravana (13.05, 13.07, 13.09 only)
+const VIB_LOW = new Set(['13.05', '13.07', '13.09']);
+// Lakshmana on the camp bed: clear of the camp fire (x 1130) and the small fire (x 330), so no flames rise through him.
+const LAK_BED: Slot = {x: 700, y: 830, s: 0.8};
+// Per-shot overrides: line id -> person -> slot. flip forces the facing.
+const SHOT_SLOT: Record<string, Record<string, Slot>> = {
+  // kneelers sit BESIDE the bed on the far side (drawn first, y 790 < body y 830): chest side, one hand reaches his chest
+  '05.01': {lakshmana: LAK_BED, sushena: {x: 640, y: 750, s: 0.84}},
+  '05.02': {lakshmana: LAK_BED, rama: {x: 610, y: 750, s: 0.86}},
+  '05.04': {lakshmana: LAK_BED, sushena: {x: 640, y: 750, s: 0.84}},
+  '15.02': {mandodari: {x: 1120, y: 842, s: 0.86, flip: true}},   // kneels at his chest side in front, facing him, hands reach toward him
+  '04.04': {lakshmana: {x: 720, y: 850, s: 0.86}},    // lying body raised above the subtitle band (same rule as the fallen Ravana)
+  // Fix 1 (2026-11-21): spread Rama (stage-left) and Matali (stage-right) so they don't overlap in the gift scene.
+  // PRINCIPLES 47: left-of-centre faces right, right-of-centre faces left — handled by the Facing Rule below.
+  '06.08': {rama: {x: 460, y: 920, s: 0.88}, matali: {x: 1460, y: 920, s: 0.84}},
+  '06.09': {rama: {x: 460, y: 920, s: 0.88}, matali: {x: 1460, y: 920, s: 0.84}},
+  '06.11': {rama: {x: 460, y: 920, s: 0.88}, matali: {x: 1460, y: 920, s: 0.84}},
+  // Fix 1b: Ravana and Sarathi confrontation (07.09, 07.10) - Ravana stage-right, Sarathi stage-left facing each other
+  '07.09': {sarathi: {x: 520, y: 920, s: 0.84}, ravana: {x: 1400, y: 910, s: 0.86}},
+  '07.10': {sarathi: {x: 520, y: 920, s: 0.84}, ravana: {x: 1400, y: 910, s: 0.86}},
+  // Fix 1c: Rama and Matali consultation (10.10)
+  '10.10': {rama: {x: 460, y: 920, s: 0.88}, matali: {x: 1460, y: 920, s: 0.84}},
+  // Fix 1d: Hanuman, Rama, Lakshmana victory wide (13.03)
+  '13.03': {hanuman: {x: 400, y: 920, s: 0.86}, rama: {x: 960, y: 920, s: 0.88}, lakshmana: {x: 1500, y: 920, s: 0.86}},
+  // Fix 1e: Rama and Vibhishana dialogue (14.03, 14.04, 14.07, 14.09)
+  '14.03': {rama: {x: 480, y: 920, s: 0.88}, vibhishana: {x: 1440, y: 920, s: 0.86}},
+  '14.04': {rama: {x: 480, y: 920, s: 0.88}, vibhishana: {x: 1440, y: 920, s: 0.86}},
+  '14.07': {rama: {x: 480, y: 920, s: 0.88}, vibhishana: {x: 1440, y: 920, s: 0.86}},
+  '14.09': {rama: {x: 480, y: 920, s: 0.88}, vibhishana: {x: 1440, y: 920, s: 0.86}},
+  // Fix 1f: Sugriva and Angada duo shots
+  '04.01': {angada: {x: 300, y: 920, s: 0.84}, sugriva: {x: 580, y: 920, s: 0.86}},
+  '11.02': {angada: {x: 300, y: 920, s: 0.84}, sugriva: {x: 580, y: 920, s: 0.86}},
+};
 
 const RANA_SLOTS: Record<string, Slot> = {
-  rama: {x: 540, y: 920, s: 0.9},
-  ravana: {x: 1380, y: 880, s: 0.96},
-  lakshmana: {x: 720, y: 920, s: 0.88},
-  hanuman: {x: 460, y: 920, s: 0.92},
-  sugriva: {x: 360, y: 920, s: 0.9},
-  angada: {x: 260, y: 920, s: 0.88},
+  rama: {x: 540, y: 920, s: 0.88},
+  ravana: {x: 1380, y: 910, s: 0.86},
+  lakshmana: {x: 720, y: 920, s: 0.86},
+  hanuman: {x: 460, y: 920, s: 0.88},
+  sugriva: {x: 360, y: 920, s: 0.86},
+  angada: {x: 260, y: 920, s: 0.84},
   sushena: {x: 640, y: 920, s: 0.86},
-  matali: {x: 640, y: 920, s: 0.86},
+  matali: {x: 640, y: 920, s: 0.84},
   agastya: {x: 1200, y: 940, s: 0.82},
-  sarathi: {x: 1260, y: 890, s: 0.86},
+  sarathi: {x: 1260, y: 890, s: 0.84},
   vibhishana: {x: 720, y: 920, s: 0.86},
   mandodari: {x: 720, y: 920, s: 0.86},
   vanara: {x: 300, y: 920, s: 0.82},
 };
 
 const DUEL_SLOTS: Record<string, Slot> = {
-  rama: {x: 400, y: 690, s: 0.88},
-  matali: {x: 280, y: 720, s: 0.82},
-  ravana: {x: 1540, y: 640, s: 0.95},
-  sarathi: {x: 1700, y: 710, s: 0.82},
+  rama: {x: 280, y: 710, s: 0.82},
+  matali: {x: 400, y: 730, s: 0.78},
+  ravana: {x: 1580, y: 735, s: 0.75},
+  sarathi: {x: 1420, y: 735, s: 0.75},
 };
 
 const CAMP_SLOTS: Record<string, Slot> = {
@@ -190,16 +229,20 @@ const CAMP_SLOTS: Record<string, Slot> = {
 };
 
 const SABHA_SLOTS: Record<string, Slot> = {
-  ravana: {x: 960, y: 760, s: 0.95},
-  sarathi: {x: 1340, y: 800, s: 0.86},
+  ravana: {x: 960, y: 820, s: 0.86},
+  sarathi: {x: 1340, y: 840, s: 0.82},
 };
 
 function slotFor(kind: Kind, name: string, idx: number, lineId: string, pose?: string): Slot {
+  const ov = SHOT_SLOT[lineId]?.[name];
+  if (ov) return ov;
   // Aftermath fallen colossus scenes (chapters 13, 14, 15)
   if (kind === 'rana' || kind === 'chita') {
     const isLate = lineId >= '13.01';
-    if (name === 'ravana' && (pose === 'lie' || isLate)) return {x: RANA_FALLEN.x, y: RANA_FALLEN.y, s: 0.95};
-    if (name === 'vibhishana' && isLate) return {x: RANA_VIBHISHANA.x, y: RANA_VIBHISHANA.y, s: 0.88};
+    if (name === 'ravana' && (pose === 'lie' || isLate)) return {x: FALLEN.x, y: FALLEN.y, s: 0.95};
+    if (name === 'vibhishana' && isLate) {
+      return VIB_LOW.has(lineId) ? {x: VIB_FALLEN.x, y: VIB_FALLEN.y, s: 0.88} : {x: RANA_VIBHISHANA.x, y: RANA_VIBHISHANA.y, s: 0.88};
+    }
     if (name === 'rama' && isLate) return {x: RANA_RAMA.x, y: RANA_RAMA.y, s: 0.9};
     if (name === 'mandodari' && isLate) return {x: 680, y: 940, s: 0.86};
   }
@@ -263,6 +306,7 @@ type Placed = {
   ground: 'mat' | 'shadow' | null;
   person: boolean;
   fixedFace: boolean;
+  forceFlip?: boolean;
 };
 
 const NT_VARS: Var[] = ['rest', 'fold', 'think'];
@@ -278,6 +322,7 @@ function Entries({lineId, ents, kind, f, lt, dur, dark, lineIdx}: {
   dark: boolean;
   lineIdx: number;
 }) {
+  if (kind === 'duel') return null;
   const placed: Placed[] = [];
 
   ents.forEach((e, idx) => {
@@ -308,11 +353,19 @@ function Entries({lineId, ents, kind, f, lt, dur, dark, lineIdx}: {
           }
           want = 'sitCross';
         } else if (want === 'kneelHan' || want === 'kneel' || want === 'kneel1') {
-          pose = kneelHan(e.talk ? 'talk' : 'fold');
+          // Mandodari (saree): a true two-knee kneel, so the skirt pools on the ground and the head is at kneeling height; arms reach toward him
+          pose = e.name === 'mandodari'
+            ? grounded({...basePose('kneel'), shR: -72, elR: -22, handR: 'open', shL: -48, elL: -36, handL: 'open'}, ch0.c)
+            : kneelHan(e.talk ? 'talk' : 'fold');
           ground = 'shadow';
         } else if (e.talk && want === 'stand') {
           pose = GESTURE[(lineIdx + idx) % GESTURE.length] as PoseName;
+        } else if (want === 'lie' || want === 'pranam') {
+          // motion tool: the lying body sits exactly on its ground line (no sink, no float)
+          pose = grounded(want as PoseName, ch0.c);
         }
+        // a lying Lakshmana has no bow across his body (the bow is dropped while he lies)
+        if (want === 'lie' && e.name === 'lakshmana') ch = {...ch0, c: {...ch0.c, itemR: 'none'}};
       }
 
       const lying = want === 'lie' || want === 'pranam';
@@ -329,6 +382,7 @@ function Entries({lineId, ents, kind, f, lt, dur, dark, lineIdx}: {
         ground,
         person: !!ch0,
         fixedFace: lying,
+        forceFlip: sl0.flip,
       });
     }
   });
@@ -337,7 +391,8 @@ function Entries({lineId, ents, kind, f, lt, dur, dark, lineIdx}: {
   const people = placed.filter((q) => q.person && !q.fixedFace);
   const gx = people.length > 1 ? people.reduce((a, o) => a + o.x, 0) / people.length : 960;
   people.forEach((q) => {
-    if (people.length === 1 && kind === 'duel' && q.name === 'ravana') q.flip = true;
+    if (q.forceFlip !== undefined) { q.flip = q.forceFlip; return; }
+    if (people.length === 1 && q.name === 'ravana') q.flip = true;
     else if (people.length === 1 && q.name === 'rama') q.flip = false;
     else if (Math.abs(q.x - gx) > 30 || people.length === 1) q.flip = q.x > gx;
     else {
@@ -445,13 +500,21 @@ function Entries({lineId, ents, kind, f, lt, dur, dark, lineIdx}: {
 const InsetWin: React.FC<{lineId: string; f: number; open: number; id: string}> = ({lineId, f, open, id}) => {
   const d = INSET[lineId];
   if (!d) return null;
-  const r = d.r ?? 160;
+  const is1104 = lineId === '11.04' || lineId.startsWith('11.');
+  const r = is1104 ? 125 : (d.r ?? 160);
   const n = d.figs.length;
   const fs = (n === 1 ? 0.44 : 0.34) * (r / 160);
-  // When characters are on the right (like Ravana in 11.04 / 14.01), position orb on the left
-  const orbX = (lineId === '11.04' || lineId === '14.01' || lineId.startsWith('11.') || lineId.startsWith('14.')) ? 340 : 1620;
+  // For 11.04 (Brahma memory orb during duel): position in open center sky between two armies
+  let orbX = 1620, orbY = 280;
+  if (is1104) {
+    orbX = 960;
+    orbY = 440;
+  } else if (lineId === '14.01' || lineId.startsWith('14.')) {
+    orbX = 340;
+    orbY = 280;
+  }
   return (
-    <Orb x={orbX} y={280} r={r} open={open} t={f} id={id}>
+    <Orb x={orbX} y={orbY} r={r} open={open} t={f} id={id}>
       <g>
         {d.figs.map(([name, pose], i) => {
           const dx = n === 1 ? 0 : (i - (n - 1) / 2) * (r * 0.7);
@@ -562,9 +625,9 @@ const HookScene: React.FC<{f: number}> = ({f}) => {
             <g transform="translate(420 920) scale(0.92)">
               <Figure c={CAST.rama.c} p="bow" t={f} mood="angry" strings={false} />
             </g>
-            <g transform="translate(1540 680) scale(0.9)">
-              <RavanaChariot t={f} s={0.9} />
-              <g transform="translate(0 -60)">
+            <g transform="translate(1540 750) scale(0.84)">
+              <RavanaChariot t={f} s={0.88} />
+              <g transform="translate(0 20) scale(0.82)">
                 <Figure c={CAST.ravana.c} p="proud" t={f} mood="angry" strings={false} />
               </g>
             </g>
@@ -606,7 +669,7 @@ const SplitScene: React.FC<{f: number}> = ({f}) => {
       <g clipPath="url(#split-right)">
         <ThemeBackdrop theme="war" t={f} id="split_r" />
         <Ranbhoomi theme="war" t={f} hold={150} id="rana_split" layer="back" />
-        <g transform={`translate(1440 ${RANA_FALLEN.y}) scale(0.95)`}>
+        <g transform={`translate(1440 ${FALLEN.y}) scale(0.95)`}>
           <Figure c={CAST.ravana.c} p="lie" t={f} mood="sad" strings={false} />
         </g>
         <Ranbhoomi theme="war" t={f} hold={150} id="rana_split_f" layer="front" />
@@ -675,6 +738,14 @@ const SegScene: React.FC<{seg: Seg; first: boolean}> = ({seg, first}) => {
     z0 = 1.0; z1 = 1.04;
   }
 
+  // Keep wide dual chariot duel frames stable with safe sky headroom
+  if (pk === 'duel') {
+    z0 = 1.0;
+    z1 = 1.04;
+    fy = 540;
+    fx = 960;
+  }
+
   const z = z0 + (z1 - z0) * u;
   const camX = 960 - fx * z, camY = 540 - fy * z;
 
@@ -727,36 +798,57 @@ const SegScene: React.FC<{seg: Seg; first: boolean}> = ({seg, first}) => {
     );
 
     // Chariots for duel & key vehicle actions
+    const ents = ENTS[lineId] ?? [];
     let chariots: React.ReactNode = null;
     if (pk === 'duel') {
+      const mataliEnt = ents.find((e) => e.name === 'matali');
+      const ramaEnt = ents.find((e) => e.name === 'rama');
+      const ravanaEnt = ents.find((e) => e.name === 'ravana');
+      const sarathiEnt = ents.find((e) => e.name === 'sarathi');
+
+      const mataliPose = (mataliEnt?.pose ?? 'hold') as PoseName;
+      const ramaPose = (ramaEnt?.pose ?? 'hold') as PoseName;
+      const ravanaPose = (ravanaEnt?.pose ?? 'proud') as PoseName;
+      const sarathiPose = (sarathiEnt?.pose ?? 'hold') as PoseName;
+
+      const mataliMood = mataliEnt?.mood ?? 'calm';
+      const ramaMood = ramaEnt?.mood ?? 'angry';
+      const ravanaMood = ravanaEnt?.mood ?? 'angry';
+      const sarathiMood = sarathiEnt?.mood ?? 'angry';
+
       chariots = (
         <g>
           {/* Indra's Chariot with Rama and Matali */}
-          <IndraChariot t={f} s={0.92} x={420} y={640} />
-          <g transform="translate(370 650) scale(0.85)">
-            <Figure c={CAST.matali.c} p="hold" t={f} mood="calm" strings={false} />
+          <IndraChariot t={f} s={0.82} x={360} y={740} />
+          {/* Grounded on Indra Chariot deck (y=866) */}
+          <g transform="translate(420 866) scale(0.74)">
+            <Figure c={CAST.matali.c} p={mataliPose} t={f} mood={mataliMood} strings={false} />
           </g>
-          <g transform="translate(240 600) scale(0.92)">
-            <Figure c={CAST.rama.c} p="hold" t={f} mood="angry" strings={false} />
+          <g transform="translate(280 866) scale(0.78)">
+            <Figure c={CAST.rama.c} p={ramaPose} t={f} mood={ramaMood} strings={false} />
           </g>
 
-          {/* Ravana's Chariot with Sarathi and Ravana */}
-          <RavanaChariot t={f} s={0.92} x={1500} y={640} />
-          <g transform="translate(1420 635) scale(-0.85 0.85)">
-            <Figure c={CAST.sarathi.c} p="hold" t={f} mood="angry" strings={false} />
-          </g>
-          <g transform="translate(1580 540) scale(-0.95 0.95)">
-            <Figure c={CAST.ravana.c} p="proud" t={f} mood="angry" strings={false} />
+          {/* Ravana's War Chariot with Sarathi and Ravana facing LEFT towards Rama */}
+          <g transform="translate(1540 740) scale(-0.84 0.84)">
+            <RavanaChariot t={f} s={1.0} x={0} y={0} />
+            {/* Sarathi on front driver perch */}
+            <g transform="translate(120 30) scale(0.74)">
+              <Figure c={CAST.sarathi.c} p={sarathiPose} t={f} mood={sarathiMood} strings={false} />
+            </g>
+            {/* Ravana commanding high battledeck */}
+            <g transform="translate(-120 -10) scale(0.78)">
+              <Figure c={CAST.ravana.c} p={ravanaPose} t={f} mood={ravanaMood} strings={false} />
+            </g>
           </g>
         </g>
       );
     } else if (lineId === '06.06' || lineId === '06.06a') {
       const uDesc = clamp01(lt / Math.max(ldur, 0.1));
-      const cy = lerp(320, 560, ease(uDesc));
+      const cy = lerp(460, 680, ease(uDesc));
       chariots = (
-        <g transform={`translate(960 ${cy}) scale(1.05)`}>
+        <g transform={`translate(960 ${cy}) scale(0.90)`}>
           <IndraChariot t={f} s={1.0} x={0} y={0} />
-          <g transform="translate(-45 150) scale(0.80)">
+          <g transform="translate(-45 150) scale(0.74)">
             <Figure c={CAST.matali.c} p="bless" t={f} mood="calm" strings={false} />
           </g>
         </g>
@@ -765,18 +857,18 @@ const SegScene: React.FC<{seg: Seg; first: boolean}> = ({seg, first}) => {
       const uTurn = clamp01(lt / Math.max(ldur, 0.1));
       const cx = lerp(1300, 680, ease(uTurn));
       chariots = (
-        <g transform={`translate(${cx} 680) scale(-1.0 1.0)`}>
-          <RavanaChariot t={f} s={1.0} x={0} y={0} />
+        <g transform={`translate(${cx} 740) scale(-1.0 1.0)`}>
+          <RavanaChariot t={f} s={0.88} x={0} y={0} />
           {/* Sarathi on front driver perch */}
-          <g transform="translate(130 35) scale(0.85)">
+          <g transform="translate(120 30) scale(0.78)">
             <Figure c={CAST.sarathi.c} p="hold" t={f} mood="angry" strings={false} />
           </g>
           {/* Ravana commanding high battledeck, spaced far behind Sarathi, sword held skyward */}
-          <g transform="translate(-140 -50) scale(0.95)">
+          <g transform="translate(-120 -10) scale(0.82)">
             <Figure c={CAST.ravana.c} p="proud" t={f} mood="angry" strings={false} />
           </g>
           {/* Front chariot fortified railing over their lower legs */}
-          <rect x={-200} y={-10} width={380} height={42} rx={6} fill="#18151f" stroke={INK} strokeWidth={4} opacity={0.92} />
+          <rect x={-180} y={15} width={340} height={38} rx={6} fill="#18151f" stroke={INK} strokeWidth={4} opacity={0.92} />
         </g>
       );
     }
@@ -839,100 +931,6 @@ const SegScene: React.FC<{seg: Seg; first: boolean}> = ({seg, first}) => {
         <rect width={1920} height={1080} filter="url(#lz-paper)" opacity={0.42} />
       </svg>
     </AbsoluteFill>
-  );
-};
-
-// ---------------------------------------------------------------- ChantCard (Floating Devanagari & Shloka Layer - NO BOX)
-const ChantCard: React.FC<{ln: Line; t: number; o: number}> = ({ln, t, o}) => {
-  const verses = ln.say.split(/(?<=[।॥])\s*/).map((s) => s.trim()).filter(Boolean);
-  const total = verses.join(' ').split(/\s+/).length;
-  const p = clamp01(t / Math.max(0.1, (ln.end - ln.start) * 0.92));
-  const lit = Math.floor(p * total) + 1;
-  let w = 0;
-  const cut = ln.cap.indexOf(' — ');
-  const ref = cut >= 0 ? ln.cap.slice(0, cut) : '';
-  const meaning = cut >= 0 ? ln.cap.slice(cut + 3).replace(/^['"]|['"]$/g, '') : ln.cap;
-
-  return (
-    <div style={{
-      position: 'absolute',
-      left: 0,
-      right: 0,
-      top: 0,
-      bottom: 0,
-      opacity: o,
-      pointerEvents: 'none',
-    }}>
-      {/* Upper Third: Sanskrit Devanagari Floating Verses */}
-      <div style={{
-        position: 'absolute',
-        top: 75,
-        left: 0,
-        right: 0,
-        maxWidth: 1100,
-        margin: '0 auto',
-        textAlign: 'center',
-      }}>
-        {ref && (
-          <div style={{
-            fontFamily: 'Baskerville, Georgia, serif',
-            fontVariant: 'small-caps',
-            letterSpacing: 4,
-            fontSize: 24,
-            color: '#e5c158',
-            marginBottom: 14,
-            textShadow: '0 2px 8px rgba(0,0,0,0.95), 0 0 12px rgba(229,193,88,0.4)',
-          }}>
-            {ref}
-          </div>
-        )}
-        {verses.map((v, vi) => (
-          <div key={vi} style={{
-            fontFamily: "'Shobhika', 'Devanagari MT', serif",
-            fontSize: 56,
-            lineHeight: 1.35,
-            marginBottom: 8,
-          }}>
-            {v.split(/\s+/).map((word, wi) => {
-              w++;
-              const on = w <= lit;
-              return (
-                <span
-                  key={wi}
-                  style={{
-                    color: on ? '#ffffff' : 'rgba(255, 223, 122, 0.75)',
-                    textShadow: on
-                      ? '0 0 28px #ffe082, 0 0 50px #ffb300, 0 2px 6px #000'
-                      : '0 0 18px rgba(255, 210, 110, 0.4), 0 2px 4px #000',
-                    marginRight: 16,
-                  }}
-                >
-                  {word}
-                </span>
-              );
-            })}
-          </div>
-        ))}
-      </div>
-
-      {/* Bottom of Screen: English Sentence Translation */}
-      <div style={{
-        position: 'absolute',
-        bottom: 64,
-        left: 100,
-        right: 100,
-        textAlign: 'center',
-        fontFamily: 'Baskerville, Georgia, serif',
-        fontVariant: 'small-caps',
-        fontSize: 38,
-        letterSpacing: 1.5,
-        color: '#fbf1dc',
-        lineHeight: 1.35,
-        textShadow: '0 2px 12px rgba(0,0,0,0.95), 0 0 4px #000',
-      }}>
-        {meaning}
-      </div>
-    </div>
   );
 };
 
@@ -1034,16 +1032,11 @@ const FilmOverlay: React.FC = () => {
   }
 
   const tp = txt ? txt.split(/\s*\/\s*|\s*\|\s*/) : [];
+  const shlokaOn = shlokaVisible(LINES, t, STORY_END);
 
   return (
     <AbsoluteFill style={{pointerEvents: 'none'}}>
-      {chant && (
-        <ChantCard
-          ln={chant}
-          t={t - chant.start}
-          o={iv(t, [chant.start - 0.4, chant.start, chant.end - 0.3, chant.end + 0.5], [0, 1, 1, 0])}
-        />
-      )}
+      <ShlokaCard lines={LINES} t={t} format="film" endCap={STORY_END} />
       {cur && !cur.chant && subO > 0 && (
         <div style={{
           position: 'absolute',
@@ -1062,7 +1055,7 @@ const FilmOverlay: React.FC = () => {
           {highlightCaption(cur.cap)}
         </div>
       )}
-      {txt && txtO > 0 && (
+      {txt && txtO > 0 && !shlokaOn && (
         <div style={{
           position: 'absolute',
           left: 96,
@@ -1104,7 +1097,7 @@ const FilmOverlay: React.FC = () => {
 };
 
 // ---------------------------------------------------------------- Main RavanaFilm Composition
-export const RavanaFilm: React.FC = () => (
+export const RavanaFilm: React.FC<{platform?: Platform}> = ({platform = 'yt'}) => (
   <AbsoluteFill style={{background: '#050302'}}>
     <svg width={0} height={0} style={{position: 'absolute'}}>
       <Defs />
@@ -1134,8 +1127,25 @@ export const RavanaFilm: React.FC = () => (
     <FilmOverlay />
 
     <Sequence from={FR(STORY_END)} durationInFrames={FR(OUTRO_FILM_SEC)}>
-      <LeelaOutro bg={false} nextEn="Ram Setu: The Floating Bridge" nextHi="राम सेतु" theme="night" />
+      <LeelaOutro platform={platform} bg={false} nextEn="Ram Setu: The Floating Bridge" nextHi="राम सेतु" theme="night" />
     </Sequence>
+
+    {/* Fix 2 (2026-11-21): AlphaMind Minutes brand logo — persistent throughout film including outro.
+        Outside FilmOverlay (which stops at STORY_END) so it shows during the outro too.
+        Rule: editor.md "Channel icon (owner, 2026-11-21)". */}
+    <Img
+      src={staticFile('brand-logo.png')}
+      style={{
+        position: 'absolute',
+        top: 24,
+        right: 24,
+        width: 72,
+        height: 72,
+        opacity: 0.85,
+        pointerEvents: 'none',
+        zIndex: 999,
+      }}
+    />
 
     <Audio src={staticFile('film-r-ravana-end/voice.wav')} />
     <Audio

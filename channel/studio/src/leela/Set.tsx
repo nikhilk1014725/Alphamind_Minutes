@@ -368,3 +368,340 @@ export const Orb: React.FC<{x: number; y: number; r: number; open: number; t: nu
     </g>
   );
 };
+
+// ---- Shared Lav-Kush / Ashram / Yajna stage props (2026-12-02) ----
+export const BanyanTree: React.FC<{x: number; y: number; s?: number; t?: number}> = ({x, y, s = 1, t = 0}) => {
+  const sw = Math.sin(t * 0.9) * 2.2;
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s})`}>
+      {/* roots + thick trunk */}
+      <path d="M -95 0 Q -55 -28 -36 -80 L -42 -290 Q -120 -360 -205 -405 L -180 -430 Q -85 -380 -18 -325 L 18 -325 Q 95 -385 190 -430 L 210 -400 Q 115 -355 44 -285 L 38 -80 Q 60 -28 100 0 Z" fill="#4f311b" stroke={INK} strokeWidth={4.5} strokeLinejoin="round" />
+      <path d="M -18 -270 L -14 -45 M 16 -255 L 22 -35" stroke="#2c190c" strokeWidth={3} strokeLinecap="round" opacity={0.55} />
+      {/* hanging aerial roots */}
+      {[-150, -108, 112, 158].map((rx, i) => (
+        <path
+          key={i}
+          d={`M ${rx} ${-360 + (i % 2) * 24} Q ${rx + sw * (i % 2 ? 1 : -1)} ${-210} ${rx + sw * 1.4} ${-60 - (i % 2) * 45}`}
+          fill="none"
+          stroke="#6b4425"
+          strokeWidth={6}
+          strokeLinecap="round"
+        />
+      ))}
+      {/* layered foliage canopy */}
+      <g transform={`translate(${sw * 0.8} 0)`}>
+        <ellipse cx={-155} cy={-440} rx={125} ry={82} fill="#1f4426" stroke={INK} strokeWidth={4} />
+        <ellipse cx={160} cy={-435} rx={128} ry={84} fill="#1f4426" stroke={INK} strokeWidth={4} />
+        <ellipse cx={0} cy={-500} rx={175} ry={105} fill="#285831" stroke={INK} strokeWidth={4.5} />
+        <ellipse cx={-75} cy={-465} rx={105} ry={66} fill="#316a3b" stroke={INK} strokeWidth={3.5} />
+        <ellipse cx={82} cy={-460} rx={108} ry={68} fill="#316a3b" stroke={INK} strokeWidth={3.5} />
+      </g>
+    </g>
+  );
+};
+
+export const AshramHut: React.FC<{x: number; y: number; s?: number}> = ({x, y, s = 1}) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`}>
+    <rect x={-135} y={-175} width={270} height={175} rx={6} fill="#765130" stroke={INK} strokeWidth={4.5} />
+    <path d="M -175 -170 Q 0 -330 175 -170 Z" fill="#a87b3a" stroke={INK} strokeWidth={5} strokeLinejoin="round" />
+    <path d="M -150 -170 L 150 -170" stroke="#d4a455" strokeWidth={5} strokeDasharray="8 8" />
+    <path d="M -42 0 L -42 -96 Q 0 -132 42 -96 L 42 0 Z" fill="#24140a" stroke={INK} strokeWidth={4} />
+    <circle cx={0} cy={-262} r={9} fill={GOLD} stroke={INK} strokeWidth={2.5} />
+  </g>
+);
+
+export const Yupa: React.FC<{x: number; y: number; s?: number}> = ({x, y, s = 1}) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`}>
+    <rect x={-36} y={-22} width={72} height={22} rx={4} fill="#8a5a28" stroke={INK} strokeWidth={3.5} />
+    <rect x={-18} y={-295} width={36} height={275} fill={GOLD} stroke={INK} strokeWidth={4} />
+    {[-230, -165, -95].map((ry, i) => (
+      <rect key={i} x={-21} y={ry} width={42} height={12} rx={3} fill="#c2372b" stroke={INK} strokeWidth={2.5} />
+    ))}
+    <path d="M -26 -295 L 0 -332 L 26 -295 Z" fill={GOLD} stroke={INK} strokeWidth={3.5} strokeLinejoin="round" />
+    <circle cx={0} cy={-344} r={10} fill="#c2372b" stroke={INK} strokeWidth={3} />
+  </g>
+);
+
+export const Chariot: React.FC<{x: number; y: number; s?: number; t?: number; dir?: 1 | -1; roll?: number}> = ({
+  x, y, s = 1, t = 0, dir = 1, roll = 0,
+}) => {
+  const bob = roll ? Math.sin(t * 9) * 2.5 : 0;
+  const spin = roll ? t * 140 : 0;
+  return (
+    <g transform={`translate(${x} ${y + bob}) scale(${dir * s} ${s})`}>
+      <line x1={85} y1={-95} x2={245} y2={-95} stroke="#784b22" strokeWidth={11} strokeLinecap="round" />
+      <path d="M -105 -95 L 95 -95 L 115 -220 L -85 -210 Z" fill="#8b1e28" stroke={GOLD} strokeWidth={5} strokeLinejoin="round" />
+      <path d="M -70 -210 L -70 -310 L 65 -310 L 65 -218" fill="none" stroke={GOLD} strokeWidth={6} />
+      <path d="M -88 -310 Q 0 -368 85 -310 Z" fill="#c2372b" stroke={GOLD} strokeWidth={5} strokeLinejoin="round" />
+      <line x1={-85} y1={-210} x2={-85} y2={-365} stroke={GOLD} strokeWidth={5} />
+      <path d="M -85 -365 L -145 -348 L -85 -328 Z" fill="#ff9e2c" stroke={INK} strokeWidth={3} />
+      <g transform={`translate(0 -92) rotate(${spin})`}>
+        <Wheel x={0} y={0} s={0.95} />
+      </g>
+    </g>
+  );
+};
+
+export const GoldTray: React.FC<{x: number; y: number; s?: number; t?: number}> = ({x, y, s = 1, t = 0}) => {
+  const glint = 0.6 + 0.4 * Math.sin(t * 4.5);
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s})`}>
+      <ellipse cx={0} cy={6} rx={115} ry={18} fill="#140b07" opacity={0.55} />
+      {/* stacked coins */}
+      {[
+        [-58, -14], [-32, -22], [-4, -28], [26, -24], [54, -14],
+        [-42, -36], [-12, -44], [18, -42], [42, -32], [4, -56],
+      ].map(([cx, cy], i) => (
+        <g key={i} transform={`translate(${cx} ${cy})`}>
+          <ellipse cx={0} cy={0} rx={20} ry={10} fill={GOLD} stroke={INK} strokeWidth={2.4} />
+          <ellipse cx={0} cy={-3} rx={13} ry={5} fill="#ffe58a" opacity={0.8} />
+        </g>
+      ))}
+      {/* ornate tray */}
+      <path d="M -112 -8 Q 0 26 112 -8 L 94 12 Q 0 34 -94 12 Z" fill={GOLD_D} stroke={INK} strokeWidth={3.5} />
+      <ellipse cx={0} cy={-8} rx={112} ry={16} fill="none" stroke={GOLD} strokeWidth={5} />
+      <circle cx={-18} cy={-54} r={5 * glint + 2} fill="#fff8d6" opacity={glint} />
+      <circle cx={34} cy={-34} r={4 * glint + 1.5} fill="#fff8d6" opacity={glint * 0.9} />
+    </g>
+  );
+};
+
+export const RouteMap: React.FC<{x?: number; y?: number; w?: number; h?: number; progress?: number; t?: number}> = ({
+  x = 960, y = 540, w = 1320, h = 680, progress = 1, t = 0,
+}) => {
+  const p = Math.max(0, Math.min(1, progress));
+  const len = 1120;
+  return (
+    <g transform={`translate(${x} ${y})`}>
+      <rect x={-w / 2} y={-h / 2} width={w} height={h} rx={26} fill="#efe0ba" stroke={GOLD_D} strokeWidth={8} />
+      <rect x={-w / 2 + 18} y={-h / 2 + 18} width={w - 36} height={h - 36} rx={18} fill="none" stroke="#a67c42" strokeWidth={2.5} strokeDasharray="8 8" />
+      {/* stylized river & hills */}
+      <path d={`M ${-w * 0.42} ${-h * 0.2} Q ${-w * 0.1} ${h * 0.05} ${w * 0.35} ${-h * 0.15}`} fill="none" stroke="#85a8b8" strokeWidth={10} opacity={0.45} />
+      {/* route path */}
+      <path
+        d={`M ${-w * 0.35} ${h * 0.14} Q ${-w * 0.12} ${-h * 0.22} ${w * 0.04} ${h * 0.04} T ${w * 0.34} ${-h * 0.08}`}
+        fill="none"
+        stroke="#c2372b"
+        strokeWidth={10}
+        strokeLinecap="round"
+        strokeDasharray={len}
+        strokeDashoffset={len * (1 - p)}
+      />
+      <path
+        d={`M ${-w * 0.35} ${h * 0.14} Q ${-w * 0.12} ${-h * 0.22} ${w * 0.04} ${h * 0.04} T ${w * 0.34} ${-h * 0.08}`}
+        fill="none"
+        stroke="#ffd875"
+        strokeWidth={4}
+        strokeLinecap="round"
+        strokeDasharray={len}
+        strokeDashoffset={len * (1 - p)}
+      />
+      {[
+        {px: -w * 0.35, py: h * 0.14, label: 'अयोध्या', show: p >= 0.05},
+        {px: -w * 0.08, py: -h * 0.12, label: 'राज्य सीमा', show: p >= 0.42},
+        {px: w * 0.34, py: -h * 0.08, label: 'वाल्मीकि आश्रम', show: p >= 0.85},
+      ].map((pt, i) => (
+        <g key={i} transform={`translate(${pt.px} ${pt.py})`} opacity={pt.show ? 1 : 0.3}>
+          <circle r={16 + (pt.show ? Math.sin(t * 4 + i) * 2 : 0)} fill={pt.show ? '#ffd875' : '#b89f72'} stroke={INK} strokeWidth={3.5} />
+          <text y={44} textAnchor="middle" fontFamily="Shobhika, 'Devanagari MT', serif" fontSize={32} fontWeight={700} fill="#3a2010">
+            {pt.label}
+          </text>
+        </g>
+      ))}
+    </g>
+  );
+};
+
+// ---- Sita Dharti Mein Samaa shared props (#74-#78)
+export const NaimishaPavilion: React.FC<{t?: number; shake?: number; w?: number; h?: number}> = ({
+  t = 0, shake = 0, w = 1920, h = 1080,
+}) => {
+  const sx = shake > 0 ? Math.sin(t * 28) * shake : 0;
+  const pillars = w <= 1200 ? [120, 960] : [180, 560, 1360, 1740];
+  const floorY = h > 1200 ? 1480 : 920;
+  const topY = h > 1200 ? 220 : 80;
+  return (
+    <g transform={`translate(${sx} 0)`}>
+      {/* Canopy drapes */}
+      <path
+        d={`M 0 ${topY} Q ${w * 0.25} ${topY + 65} ${w * 0.5} ${topY + 25} Q ${w * 0.75} ${topY + 65} ${w} ${topY} L ${w} 0 L 0 0 Z`}
+        fill="#6e161d"
+        stroke={GOLD}
+        strokeWidth={4}
+        opacity={0.9}
+      />
+      <path
+        d={`M 0 ${topY + 14} Q ${w * 0.25} ${topY + 78} ${w * 0.5} ${topY + 38} Q ${w * 0.75} ${topY + 78} ${w} ${topY + 14}`}
+        fill="none"
+        stroke="#f5c542"
+        strokeWidth={4}
+        strokeDasharray="16 10"
+        opacity={0.85}
+      />
+      {/* Carved wooden pillars */}
+      {pillars.map((px, i) => (
+        <g key={i} transform={`translate(${px} 0)`} opacity={0.88}>
+          <rect x={-26} y={topY} width={52} height={floorY - topY} fill="#4b2612" stroke={INK} strokeWidth={4} />
+          <rect x={-36} y={topY} width={72} height={36} rx={6} fill="#6e3819" stroke={GOLD_D} strokeWidth={3} />
+          <rect x={-38} y={floorY - 40} width={76} height={40} rx={6} fill="#6e3819" stroke={GOLD_D} strokeWidth={3} />
+          <line x1={-10} y1={topY + 46} x2={-10} y2={floorY - 50} stroke="#8a4b22" strokeWidth={4} opacity={0.6} />
+          <line x1={10} y1={topY + 46} x2={10} y2={floorY - 50} stroke="#8a4b22" strokeWidth={4} opacity={0.6} />
+        </g>
+      ))}
+      {/* Marigold toran garlands */}
+      {[0.25, 0.75].map((f, idx) => (
+        <path
+          key={idx}
+          d={`M ${w * (f - 0.2)} ${topY + 22} Q ${w * f} ${topY + 95} ${w * (f + 0.2)} ${topY + 22}`}
+          fill="none"
+          stroke="#e87a1c"
+          strokeWidth={14}
+          strokeDasharray="12 8"
+          strokeLinecap="round"
+          opacity={0.85}
+        />
+      ))}
+    </g>
+  );
+};
+
+export const EarthCrack: React.FC<{x: number; y: number; crack?: number; glow?: number; sealed?: boolean; s?: number; t?: number}> = ({
+  x, y, crack = 0.5, glow = 0.7, sealed = false, s = 1, t = 0,
+}) => {
+  const c = Math.max(0.05, Math.min(1, crack));
+  const w = sealed ? 16 : 30 + c * 220;
+  const pulse = 0.8 + 0.2 * Math.sin(t * 4);
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s})`}>
+      {/* Golden underglow */}
+      <ellipse cx={0} cy={0} rx={(140 + c * 220) * pulse} ry={(24 + c * 38) * pulse} fill="#ffdf7a" opacity={glow * 0.55} />
+      {!sealed ? (
+        <>
+          <path
+            d={`M ${-w} 0 L ${-w * 0.6} ${-16 * c} L ${-w * 0.15} ${12 * c} L ${w * 0.25} ${-18 * c} L ${w * 0.65} ${10 * c} L ${w} 0 L ${w * 0.55} ${28 * c} L ${w * 0.1} ${42 * c} L ${-w * 0.4} ${32 * c} Z`}
+            fill="#1b0d06"
+            stroke="#ffd875"
+            strokeWidth={3.5}
+          />
+          <path
+            d={`M ${-w * 0.8} 2 L ${-w * 0.3} ${14 * c} L ${w * 0.2} ${8 * c} L ${w * 0.75} 4`}
+            fill="none"
+            stroke="#fff4c4"
+            strokeWidth={3}
+            opacity={glow}
+          />
+        </>
+      ) : (
+        <>
+          <path d="M -180 0 Q -60 -6 0 2 Q 65 8 180 0" fill="none" stroke="#8a6232" strokeWidth={4} opacity={0.75} />
+          <path d="M -150 0 Q 0 5 150 0" fill="none" stroke="#ffd875" strokeWidth={2} opacity={glow * 0.75} />
+          {/* Single white petal */}
+          <ellipse cx={12} cy={-2} rx={12} ry={6} transform="rotate(-14 12 -2)" fill="#fbf5e8" stroke="#c9b898" strokeWidth={1.5} />
+        </>
+      )}
+    </g>
+  );
+};
+
+export const EarthThrone: React.FC<{x: number; y: number; s?: number; t?: number; rise?: number}> = ({
+  x, y, s = 1, t = 0, rise = 1,
+}) => {
+  const bob = Math.sin(t * 2.2) * 3;
+  return (
+    <g transform={`translate(${x} ${y + (1 - rise) * 260 + bob}) scale(${s})`}>
+      <ellipse cx={0} cy={18} rx={170} ry={34} fill="#ffdf7a" opacity={0.45} />
+      {/* Naga hood support base */}
+      {[-90, -45, 0, 45, 90].map((nx, i) => (
+        <g key={i} transform={`translate(${nx} 6)`}>
+          <path d="M -22 36 Q -24 -12 0 -24 Q 24 -12 22 36 Z" fill="#2c5e6e" stroke={INK} strokeWidth={3} />
+          <circle cx={-7} cy={-6} r={2.8} fill="#ffd875" />
+          <circle cx={7} cy={-6} r={2.8} fill="#ffd875" />
+        </g>
+      ))}
+      {/* Jeweled golden throne */}
+      <rect x={-130} y={-52} width={260} height={46} rx={10} fill={GOLD_D} stroke={INK} strokeWidth={4} />
+      <rect x={-105} y={-106} width={210} height={54} rx={10} fill="#7a1f2b" stroke={GOLD} strokeWidth={4.5} />
+      <path d="M -112 -106 L -112 -260 Q 0 -325 112 -260 L 112 -106" fill="#5a141d" stroke={GOLD} strokeWidth={5.5} />
+      <circle cx={0} cy={-225} r={26} fill={GOLD} stroke={INK} strokeWidth={3} />
+      <circle cx={0} cy={-225} r={11} fill="#2f8a5a" />
+      <circle cx={-68} cy={-78} r={7} fill="#38bdf8" />
+      <circle cx={68} cy={-78} r={7} fill="#e11d48" />
+    </g>
+  );
+};
+
+export const RoyalScroll: React.FC<{x: number; y: number; s?: number; seal?: boolean}> = ({x, y, s = 1, seal = true}) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`}>
+    <rect x={-140} y={-68} width={280} height={136} rx={14} fill="#f2deb0" stroke={GOLD_D} strokeWidth={5} />
+    <rect x={-158} y={-78} width={28} height={156} rx={10} fill="#7a4218" stroke={INK} strokeWidth={3.5} />
+    <rect x={130} y={-78} width={28} height={156} rx={10} fill="#7a4218" stroke={INK} strokeWidth={3.5} />
+    <line x1={-92} y1={-28} x2={92} y2={-28} stroke="#6a3a18" strokeWidth={4} opacity={0.7} />
+    <line x1={-92} y1={-4} x2={72} y2={-4} stroke="#6a3a18" strokeWidth={4} opacity={0.7} />
+    <line x1={-92} y1={20} x2={84} y2={20} stroke="#6a3a18" strokeWidth={4} opacity={0.7} />
+    {seal && (
+      <g transform="translate(64 36)">
+        <circle r={24} fill="#b91c1c" stroke={INK} strokeWidth={3} />
+        <circle r={14} fill="none" stroke="#ffd875" strokeWidth={2.5} />
+      </g>
+    )}
+  </g>
+);
+
+export const RiverBank: React.FC<{y: number; w?: number; t?: number; variant?: 'tamsa' | 'sarayu'}> = ({
+  y, w = 1920, t = 0, variant = 'sarayu',
+}) => {
+  const c1 = variant === 'tamsa' ? '#1c3b52' : '#2a5a78';
+  const c2 = variant === 'tamsa' ? '#3a6c8a' : '#7cb8d4';
+  const sh = Math.sin(t * 2.1) * 14;
+  return (
+    <g transform={`translate(0 ${y})`}>
+      <rect x={0} y={0} width={w} height={140} fill={c1} opacity={0.92} />
+      {[18, 48, 82].map((ry, i) => (
+        <path
+          key={i}
+          d={`M ${-40 + sh * (i % 2 ? 1 : -1)} ${ry} Q ${w * 0.25} ${ry - 10} ${w * 0.5} ${ry} T ${w + 40} ${ry}`}
+          fill="none"
+          stroke={c2}
+          strokeWidth={4}
+          opacity={0.55}
+        />
+      ))}
+    </g>
+  );
+};
+
+export const YajnaAltar: React.FC<{x: number; y: number; s?: number; t?: number}> = ({x, y, s = 1, t = 0}) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`}>
+    <rect x={-110} y={-28} width={220} height={28} rx={4} fill="#8a3a22" stroke={INK} strokeWidth={3.5} />
+    <rect x={-86} y={-58} width={172} height={30} rx={4} fill="#a84a2c" stroke={INK} strokeWidth={3.5} />
+    <rect x={-64} y={-82} width={128} height={24} rx={4} fill="#c25a34" stroke={GOLD_D} strokeWidth={3} />
+    <Fire x={0} y={-82} s={1.15} t={t} />
+  </g>
+);
+
+export const RoyalThrone: React.FC<{x: number; y: number; s?: number}> = ({x, y, s = 1}) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`}>
+    <rect x={-185} y={-44} width={370} height={44} rx={6} fill="#7a242c" stroke={GOLD} strokeWidth={4} />
+    <rect x={-145} y={-88} width={290} height={44} rx={6} fill="#962c34" stroke={GOLD} strokeWidth={4} />
+    <rect x={-86} y={-168} width={172} height={80} rx={10} fill="#5e161d" stroke={GOLD} strokeWidth={4.5} />
+    <path d="M -90 -168 L -90 -288 Q 0 -338 90 -288 L 90 -168" fill="#461016" stroke={GOLD} strokeWidth={5} />
+  </g>
+);
+
+export const CrownProp: React.FC<{x: number; y: number; s?: number; t?: number}> = ({x, y, s = 1, t = 0}) => {
+  const glint = 0.7 + 0.3 * Math.sin(t * 3.8);
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s})`}>
+      {/* Crimson velvet cushion */}
+      <ellipse cx={0} cy={22} rx={126} ry={34} fill="#6e1620" stroke={GOLD} strokeWidth={4} />
+      <ellipse cx={0} cy={14} rx={108} ry={24} fill="#8a1c28" stroke={GOLD_D} strokeWidth={2.5} />
+      {/* Royal sceptre (rajdand) */}
+      <line x1={-110} y1={32} x2={118} y2={4} stroke={GOLD} strokeWidth={10} strokeLinecap="round" />
+      <circle cx={120} cy={4} r={12} fill="#ffd875" stroke={INK} strokeWidth={2.5} />
+      {/* Golden crown */}
+      <path d="M -52 10 L -64 -42 L -28 -22 L 0 -64 L 28 -22 L 64 -42 L 52 10 Z" fill={GOLD} stroke={INK} strokeWidth={4} />
+      <circle cx={0} cy={-26} r={8} fill="#2f8a5a" />
+      <circle cx={0} cy={-66} r={5 * glint} fill="#fff8d6" opacity={glint} />
+    </g>
+  );
+};

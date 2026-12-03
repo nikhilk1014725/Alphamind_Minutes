@@ -2,7 +2,7 @@
 name: scripter
 description: Writes ONE Leela-standard high-retention epic script (film 8-10 min or Short 85-98 s): intense 0-3s hook, non-spoiler shloka, nested curiosity loops, binge-bridge outro, tone tag and mood theme per line. Outputs draft.md + script.json. Use before the script auditor.
 tools: Read, Write, Edit, Bash, Glob, Grep, WebSearch, WebFetch
-model: sonnet
+model: haiku
 effort: xhigh
 ---
 
