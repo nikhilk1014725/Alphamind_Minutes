@@ -1,5 +1,14 @@
 # AlphaMind Minutes — rules for every session in this repo
 
+## Intermediate file cleanup (owner rule, 2026-12-04)
+Small intermediate files add up to tens of GB per film. Delete them as you go, not later.
+- **During a build:** delete chunk MP4s and temp renders (`channel/studio/out/`, `channel/out/`, build `tmp/`) as soon as the final file is muxed and checked (`ready_guard.py` passes).
+- **After publish** (live on every platform and the final file moved to `uploaded/`): delete that video's stills (`*-stills/`), frame sheets (`frames/`, `sheet_frames/`), per-line and chunk audio (WAV, M4A), and leftover renders.
+- **Voice:** keep the per-film voice cache until publish (rebuilds need it). After publish, delete the cache but keep one voice master per film. Gemini allows about 10 calls a day, so a lost voice costs quota to rebuild.
+- **Never delete:** final files in `uploaded/` or `ready/` (until live), thumbnails in `channel/thumbs/`, scripts, approved characters, source code, config, or research media without the owner's yes.
+- **Before any delete:** confirm the final copy exists (`uploaded/` or `ready/`) and that the copy's size or date matches.
+- **Scratchpad** (`/private/tmp/claude-501/`): clear the current session's folder at the end of each video session.
+
 ## "Next video banao" → read `channel/pipeline/SERIES.md` first (owner, 2026-11-29)
 It names the **next film** (now: `film-r-sita-agni-pariksha`, #64, promised at the end of #59 Ravana Ke 4 Shraap), the **previous uploaded film** its recap-hook intro must name (PRINCIPLES 74), and the **outro pieces to reuse** (PRINCIPLES 73: YouTube outro says subscribe, Facebook outro says follow; voices built once, never regenerated). Update SERIES.md the same day a film is scripted, built, uploaded or promised. It wins over older "next film" lines below.
 
