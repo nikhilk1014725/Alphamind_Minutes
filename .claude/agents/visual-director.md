@@ -2,7 +2,7 @@
 name: visual-director
 description: Plans every visual beat of one Leela epic film (16:9, 8-10 min) or Short (9:16, 85-98 s): intense frame-0 confrontation, post-hook shloka card, mood themes, 45-60s pattern interrupts, <Actor> moves, face-off thumbnail frame, and Binge-Bridge end screen. Text only. Use after script-auditor PASS and voice build, before editor.
 tools: Read, Write, Edit, Bash, Glob, Grep, Skill
-model: sonnet
+model: haiku
 effort: xhigh
 ---
 

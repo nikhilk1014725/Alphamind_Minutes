@@ -1,6 +1,6 @@
 # Viral story style guide (from the owner's reference film, 2026-11-12)
 
-> **2026-11-18:** where this file disagrees with `agents/scripter.md` (Leela standard, Maya study) or `voice-playbook.md`, those win: hook 20-40 s (no 3-surprise teaser, no 1:20 cold open), at most 2 lines talking to the viewer (no 5-8 "mirror lines"), tone tags from the voice playbook, shloka required (Knox chant).
+> **2026-11-18:** where this file disagrees with `agents/scripter.md` (Leela standard, Maya study) or `voice-playbook.md`, those win: hook 20-40 s (no 3-surprise teaser, no 1:20 cold open), at most 2 lines talking to the viewer (no 5-8 "mirror lines"), tone tags from the voice playbook, shloka required (Knox chant). **2026-11-28 (owner, 2026-11-28): films open on the hook with the title's question by 0:10, then the shloka; no पिछली कथा line in the first minute (PRINCIPLES 42, 45, 67).**
 
 
 Reference: "What Ravana Told Lakshmana Before He Died" by Maya Effects, https://www.youtube.com/watch?v=i60jgkHo4D0 (11:43, about 413,000 views). The owner is not satisfied with our Karna pilot because it did not bring engagement. This guide says what the reference does that our script did not. **Every film and Short script (scripter, script-auditor, visual-director, editor) follows it from now on.** It does not replace PRINCIPLES rules; it sits on top of them. Never copy the reference's words, order of events or picture ideas. Copy the craft.
@@ -46,7 +46,7 @@ Transcript used: YouTube's own Hindi captions (the video could not be downloaded
 9. **A moral spoken by a character, tied to something we saw.** Not narrator preaching. Maximum 2 lessons.
 10. **Close the loop.** The last image rhymes with the first. The final line is a feeling, not a summary.
 11. **Honesty.** Where traditions differ or the line is from a later telling, say so in one clause ("Valmiki says X, but a story told for generations says Y"). Verses are quoted only when verified. No invented quotes.
-12. **Hindi that people speak.** Short, spoken, no Sanskrit-heavy sentences. Devanagari narration (rule 21). Title `English | देवनागरी`.
+12. **Hindi that people speak.** Short, spoken, no Sanskrit-heavy sentences. Devanagari narration (rule 21). Title Hinglish/Hindi first (PRINCIPLES 65, 2026-11-28).
 
 ## 4. Voice rules (Edge now, paid model later)
 

@@ -89,7 +89,10 @@
       "gv": "en-us-knox~dramatic",
       "chant": false,
       "pause_after": 0.15,
-      "see": "close-up of Ravana's clawed hand freezing inches above a glowing dry blade of grass"
+      "see": "close-up of Ravana's clawed hand freezing inches above a glowing dry blade of grass",
+      "pic": "MACRO>ACT",
+      "motif": "straw",
+      "sfx": "heartbeat"
     },
     {
       "id": "01.02",
@@ -101,7 +104,8 @@
       "gv": "en-us-knox~soft",
       "chant": false,
       "pause_after": 0.15,
-      "see": "two-shot in night Ashoka Vatika: Sita calm and unbroken behind a dry blade of grass, ten-headed Ravana looming"
+      "see": "two-shot in night Ashoka Vatika: Sita calm and unbroken behind a dry blade of grass, ten-headed Ravana looming",
+      "pic": "TWO"
     },
     {
       "id": "01.03",
@@ -113,7 +117,8 @@
       "gv": "en-us-knox~dramatic",
       "chant": false,
       "pause_after": 0.3,
-      "see": "macro insert of sweat rolling down Ravana's brow as his fingers tremble"
+      "see": "macro insert of sweat rolling down Ravana's brow as his fingers tremble",
+      "pic": "CU"
     },
     {
       "id": "01.04",
@@ -125,7 +130,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.2,
-      "see": "quick flash memory orb of Ravana smirking before golden Brahma"
+      "see": "quick flash memory orb of Ravana smirking before golden Brahma",
+      "pic": "ORB-M"
     },
     {
       "id": "01.05",
@@ -137,7 +143,8 @@
       "gv": "en-us-knox~chant",
       "chant": true,
       "pause_after": 0.4,
-      "see": "floating Devanagari shloka across dark indigo night sky with golden fire rim"
+      "see": "floating Devanagari shloka across dark indigo night sky with golden fire rim",
+      "pic": "TEXT"
     },
     {
       "id": "01.06",
@@ -149,7 +156,9 @@
       "gv": "en-us-knox~character",
       "chant": false,
       "pause_after": 0.3,
-      "see": "Ravana flicks a tiny dry blade of straw away in arrogance"
+      "see": "Ravana flicks a tiny dry blade of straw away in arrogance",
+      "pic": "ACT>SYMBOL",
+      "motif": "straw"
     },
     {
       "id": "01.07",
@@ -161,7 +170,9 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.25,
-      "see": "cut back to Ashoka Vatika: the dry blade of grass glows like an iron wall between them"
+      "see": "cut back to Ashoka Vatika: the dry blade of grass glows like an iron wall between them",
+      "pic": "TWO>SYMBOL",
+      "motif": "straw"
     },
     {
       "id": "01.08",
@@ -173,7 +184,10 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.25,
-      "see": "four dark red shadow medallions rise around Ravana's silhouette like prison bars"
+      "see": "four dark red shadow medallions rise around Ravana's full puppet, dimmed ~70% and cooled in indigo rim light, like prison bars",
+      "pic": "SIL>MEDAL",
+      "motif": "medallions",
+      "sfx": "gong"
     },
     {
       "id": "01.09",
@@ -185,7 +199,9 @@
       "gv": "en-us-knox~dramatic",
       "chant": false,
       "pause_after": 0.4,
-      "see": "the fourth medallion stays shrouded in dark smoke, pulsing crimson, camera pulls into a vortex"
+      "see": "the fourth medallion stays shrouded in dark smoke, pulsing crimson, camera pulls into a vortex",
+      "pic": "MEDAL>CU",
+      "motif": "medallions"
     },
     {
       "id": "02.01",
@@ -197,7 +213,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.2,
-      "see": "establishing wide of ancient Gokarna forest, sacred fire blazing in twilight"
+      "see": "establishing wide of ancient Gokarna forest, sacred fire blazing in twilight",
+      "pic": "EST>SYMBOL"
     },
     {
       "id": "02.02",
@@ -209,7 +226,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.2,
-      "see": "sun and moon streak across the sky above the motionless ascetic"
+      "see": "sun and moon streak across the sky above the motionless ascetic",
+      "pic": "TIME>ACT"
     },
     {
       "id": "02.03",
@@ -221,7 +239,8 @@
       "gv": "en-us-knox~dramatic",
       "chant": false,
       "pause_after": 0.25,
-      "see": "nine glowing heads fade into the flames as Ravana raises the blade to his tenth neck"
+      "see": "nine glowing heads fade into the flames as Ravana raises the blade to his tenth neck",
+      "pic": "COUNT>ACT"
     },
     {
       "id": "02.04",
@@ -233,7 +252,9 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.25,
-      "see": "Brahma descends in a burst of golden lotus light, hand raised to stop the blade"
+      "see": "Brahma descends in a burst of golden lotus light, hand raised to stop the blade",
+      "pic": "SHOCK>TWO",
+      "sfx": "bell"
     },
     {
       "id": "02.05",
@@ -245,7 +266,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.2,
-      "see": "silhouettes of heavenly beings bow in a glowing arc around Brahma"
+      "see": "full puppets of heavenly beings, dimmed ~70% and cooled, bow in a glowing arc around Brahma",
+      "pic": "SIL>CROWD"
     },
     {
       "id": "02.06",
@@ -257,7 +279,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.2,
-      "see": "two tiny shadows appear dimly in the corner of the golden aura"
+      "see": "two tiny shadows appear dimly in the corner of the golden aura",
+      "pic": "SIL"
     },
     {
       "id": "02.07",
@@ -269,7 +292,8 @@
       "gv": "en-us-knox~dramatic",
       "chant": false,
       "pause_after": 0.25,
-      "see": "close-up on the faint silhouettes of a man and a monkey"
+      "see": "close-up on the full puppets of a man and a monkey, dimmed ~70% and cooled in mist",
+      "pic": "SIL>CU"
     },
     {
       "id": "02.08",
@@ -281,7 +305,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.2,
-      "see": "close-up of Ravana's cold smirk"
+      "see": "close-up of Ravana's cold smirk",
+      "pic": "CU"
     },
     {
       "id": "02.09",
@@ -293,7 +318,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.3,
-      "see": "Brahma raises his hand; nine heads regrow instantly in blinding gold"
+      "see": "Brahma raises his hand; nine heads regrow instantly in blinding gold",
+      "pic": "TWO>ACT"
     },
     {
       "id": "02.10",
@@ -305,7 +331,9 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.2,
-      "see": "golden shockwave ripples outward from Ravana"
+      "see": "golden shockwave ripples outward from Ravana",
+      "pic": "SHOCK",
+      "sfx": "boom"
     },
     {
       "id": "02.11",
@@ -317,7 +345,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.4,
-      "see": "Ravana's dark shadow stretches across the ocean toward golden Lanka"
+      "see": "Ravana's dark shadow stretches across the ocean toward golden Lanka",
+      "pic": "ACT>EST"
     },
     {
       "id": "03.01",
@@ -329,7 +358,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.2,
-      "see": "establishing wide of golden Lanka shining above the sea"
+      "see": "establishing wide of golden Lanka shining above the sea",
+      "pic": "EST"
     },
     {
       "id": "03.02",
@@ -341,7 +371,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.2,
-      "see": "Kubera seated calmly in Lanka's golden court as drums sound outside"
+      "see": "Kubera seated calmly in Lanka's golden court as drums sound outside",
+      "pic": "EST>ACT"
     },
     {
       "id": "03.03",
@@ -353,7 +384,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.2,
-      "see": "palace doors burst open; Ravana's massive shadow falls over the throne"
+      "see": "palace doors burst open; Ravana's massive shadow falls over the throne",
+      "pic": "ACT"
     },
     {
       "id": "03.04",
@@ -365,7 +397,8 @@
       "gv": "en-us-knox~character",
       "chant": false,
       "pause_after": 0.25,
-      "see": "close-up of Ravana pointing his sword at Kubera"
+      "see": "close-up of Ravana pointing his sword at Kubera",
+      "pic": "TWO>CU"
     },
     {
       "id": "03.05",
@@ -377,7 +410,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.25,
-      "see": "golden Pushpaka Vimana lifts off into the clouds with Ravana at the helm"
+      "see": "golden Pushpaka Vimana lifts off into the clouds with Ravana at the helm",
+      "pic": "ACT>EST"
     },
     {
       "id": "03.06",
@@ -389,7 +423,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.2,
-      "see": "Pushpaka tears across snow-covered Himalayan peaks"
+      "see": "Pushpaka tears across snow-covered Himalayan peaks",
+      "pic": "EST>ACT"
     },
     {
       "id": "03.07",
@@ -401,7 +436,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.25,
-      "see": "Pushpaka charges at full speed toward the glowing white summit of Kailash"
+      "see": "Pushpaka charges at full speed toward the glowing white summit of Kailash",
+      "pic": "ACT"
     },
     {
       "id": "03.08",
@@ -413,7 +449,9 @@
       "gv": "en-us-knox~dramatic",
       "chant": false,
       "pause_after": 0.4,
-      "see": "Pushpaka slams against an invisible wall of silver mist before Kailash"
+      "see": "Pushpaka slams against an invisible wall of silver mist before Kailash",
+      "pic": "SHOCK>ACT",
+      "sfx": "boom"
     },
     {
       "id": "04.01",
@@ -425,7 +463,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.2,
-      "see": "Ravana leans over the chariot rail in fury, icy wind howling across snowy Kailash"
+      "see": "Ravana leans over the chariot rail in fury, icy wind howling across snowy Kailash",
+      "pic": "CU>ACT"
     },
     {
       "id": "04.02",
@@ -437,7 +476,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.2,
-      "see": "Nandi standing firm on the mountain ridge, holding a glowing staff"
+      "see": "Nandi standing firm on the mountain ridge, holding a glowing staff",
+      "pic": "EST>ACT"
     },
     {
       "id": "04.03",
@@ -449,7 +489,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.2,
-      "see": "close-up of Nandi raising his hand toward the stalled chariot"
+      "see": "close-up of Nandi raising his hand toward the stalled chariot",
+      "pic": "CU>ACT"
     },
     {
       "id": "04.04",
@@ -461,7 +502,8 @@
       "gv": "en-us-knox~chant",
       "chant": true,
       "pause_after": 0.4,
-      "see": "pale blue Sanskrit verse glowing in the snow-filled air above Nandi"
+      "see": "pale blue Sanskrit verse glowing in the snow-filled air above Nandi",
+      "pic": "TEXT"
     },
     {
       "id": "04.05",
@@ -473,7 +515,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.25,
-      "see": "two-shot: Nandi pointing back down the slope as Ravana glares"
+      "see": "two-shot: Nandi pointing back down the slope as Ravana glares",
+      "pic": "TWO"
     },
     {
       "id": "04.06",
@@ -485,7 +528,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.2,
-      "see": "Ravana leaning back with mocking laughter"
+      "see": "Ravana leaning back with mocking laughter",
+      "pic": "ACT"
     },
     {
       "id": "04.07",
@@ -497,7 +541,8 @@
       "gv": "en-us-knox~character",
       "chant": false,
       "pause_after": 0.25,
-      "see": "close-up of Ravana's mocking sneer"
+      "see": "close-up of Ravana's mocking sneer",
+      "pic": "CU"
     },
     {
       "id": "04.08",
@@ -509,7 +554,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.2,
-      "see": "extreme close-up of Nandi's blazing red eyes"
+      "see": "extreme close-up of Nandi's blazing red eyes",
+      "pic": "CU"
     },
     {
       "id": "04.09",
@@ -521,7 +567,9 @@
       "gv": "en-us-knox~character",
       "chant": false,
       "pause_after": 0.2,
-      "see": "Nandi strikes his staff on the snow, aura flaring"
+      "see": "Nandi strikes his staff on the snow, aura flaring",
+      "pic": "ACT>SHOCK",
+      "sfx": "gong"
     },
     {
       "id": "04.10",
@@ -533,7 +581,8 @@
       "gv": "en-us-knox~character",
       "chant": false,
       "pause_after": 0.3,
-      "see": "vision orb beside Nandi showing leaping vanaras tearing down burning golden towers"
+      "see": "vision orb beside Nandi showing leaping vanaras tearing down burning golden towers",
+      "pic": "ORB-F"
     },
     {
       "id": "04.11",
@@ -545,7 +594,9 @@
       "gv": "en-us-knox~soft",
       "chant": false,
       "pause_after": 0.25,
-      "see": "first red medallion ignites and locks into the shadow ring around Ravana"
+      "see": "first red medallion ignites and locks into the shadow ring around Ravana",
+      "pic": "MEDAL",
+      "motif": "medallions"
     },
     {
       "id": "04.12",
@@ -557,7 +608,9 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.2,
-      "see": "brief flash of the dry straw turning into a blazing monkey silhouette"
+      "see": "brief flash of the dry straw turning into a blazing monkey puppet, dimmed ~70% in ember light",
+      "pic": "SYMBOL>SIL",
+      "motif": "straw"
     },
     {
       "id": "04.13",
@@ -569,7 +622,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.4,
-      "see": "Ravana leaps down to the frozen base of Mount Kailash"
+      "see": "Ravana leaps down to the frozen base of Mount Kailash",
+      "pic": "ACT"
     },
     {
       "id": "05.01",
@@ -581,7 +635,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.2,
-      "see": "camera pushes in on twenty muscular arms straining beneath snowy rock"
+      "see": "camera pushes in on twenty muscular arms straining beneath snowy rock",
+      "pic": "CU>ACT"
     },
     {
       "id": "05.02",
@@ -593,7 +648,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.2,
-      "see": "boulders tumble, snow avalanches down the cliff"
+      "see": "boulders tumble, snow avalanches down the cliff",
+      "pic": "ACT>EST"
     },
     {
       "id": "05.03",
@@ -605,7 +661,8 @@
       "gv": "en-us-knox~soft",
       "chant": false,
       "pause_after": 0.2,
-      "see": "close-up of Shiva's serene face amidst the tremor"
+      "see": "close-up of Shiva's serene face amidst the tremor",
+      "pic": "CU"
     },
     {
       "id": "05.04",
@@ -617,7 +674,8 @@
       "gv": "en-us-knox~soft",
       "chant": false,
       "pause_after": 0.25,
-      "see": "macro insert of Shiva's left toe touching the stone gently"
+      "see": "macro insert of Shiva's left toe touching the stone gently",
+      "pic": "MACRO"
     },
     {
       "id": "05.05",
@@ -629,7 +687,9 @@
       "gv": "en-us-knox~dramatic",
       "chant": false,
       "pause_after": 0.2,
-      "see": "Kailash slams back down in a massive burst of snow and dust"
+      "see": "Kailash slams back down in a massive burst of snow and dust",
+      "pic": "SHOCK",
+      "sfx": "boom"
     },
     {
       "id": "05.06",
@@ -641,7 +701,8 @@
       "gv": "en-us-knox~soft",
       "chant": false,
       "pause_after": 0.25,
-      "see": "Ravana pinned beneath the giant stone, face twisted in agony"
+      "see": "Ravana pinned beneath the giant stone, face twisted in agony",
+      "pic": "GRIEF>CU"
     },
     {
       "id": "05.07",
@@ -653,7 +714,9 @@
       "gv": "en-us-knox~dramatic",
       "chant": false,
       "pause_after": 0.25,
-      "see": "red shockwave rings explode outward from Ravana's open mouth"
+      "see": "red shockwave rings explode outward from Ravana's open mouth",
+      "pic": "SHOCK",
+      "sfx": "roar"
     },
     {
       "id": "05.08a",
@@ -665,7 +728,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.25,
-      "see": "Ravana sings with folded hands as Shiva lifts the mountain and blesses him with crescent light"
+      "see": "Ravana sings with folded hands as Shiva lifts the mountain and blesses him with crescent light",
+      "pic": "TWO>ACT"
     },
     {
       "id": "05.08b",
@@ -677,7 +741,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.25,
-      "see": "Ravana sings with folded hands as Shiva lifts the mountain and blesses him with crescent light"
+      "see": "Ravana sings with folded hands as Shiva lifts the mountain and blesses him with crescent light",
+      "pic": "TWO"
     },
     {
       "id": "05.09",
@@ -689,7 +754,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.25,
-      "see": "Ravana stands tall again, rubbing his bruised arms, dark fire returning to his eyes"
+      "see": "Ravana stands tall again, rubbing his bruised arms, dark fire returning to his eyes",
+      "pic": "ACT>CU"
     },
     {
       "id": "05.10",
@@ -701,7 +767,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.4,
-      "see": "Pushpaka's dark shadow sweeps over a peaceful golden forest clearing"
+      "see": "Pushpaka's dark shadow sweeps over a peaceful golden forest clearing",
+      "pic": "EST>SIL"
     },
     {
       "id": "06.01",
@@ -713,7 +780,8 @@
       "gv": "en-us-knox~soft",
       "chant": false,
       "pause_after": 0.2,
-      "see": "close-up of Vedavati seated calmly beside a sacred fire in the quiet hermitage"
+      "see": "close-up of Vedavati seated calmly beside a sacred fire in the quiet hermitage",
+      "pic": "CU>EST"
     },
     {
       "id": "06.02",
@@ -725,7 +793,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.2,
-      "see": "soft golden lotus glow radiates behind Vedavati in meditation"
+      "see": "soft golden lotus glow radiates behind Vedavati in meditation",
+      "pic": "SYMBOL"
     },
     {
       "id": "06.03",
@@ -737,7 +806,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.2,
-      "see": "two-shot: towering Ravana interrupting Vedavati's serene prayer"
+      "see": "two-shot: towering Ravana interrupting Vedavati's serene prayer",
+      "pic": "TWO"
     },
     {
       "id": "06.04",
@@ -749,7 +819,8 @@
       "gv": "en-us-knox~character",
       "chant": false,
       "pause_after": 0.25,
-      "see": "Ravana gestures arrogantly toward himself"
+      "see": "Ravana gestures arrogantly toward himself",
+      "pic": "TWO>ACT"
     },
     {
       "id": "06.05",
@@ -761,7 +832,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.2,
-      "see": "close-up of Vedavati's fearless gaze"
+      "see": "close-up of Vedavati's fearless gaze",
+      "pic": "CU"
     },
     {
       "id": "06.06",
@@ -773,7 +845,8 @@
       "gv": "en-us-knox~character",
       "chant": false,
       "pause_after": 0.25,
-      "see": "Vedavati steps back with dignity"
+      "see": "Vedavati steps back with dignity",
+      "pic": "TWO"
     },
     {
       "id": "06.07",
@@ -785,7 +858,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.25,
-      "see": "Ravana's hand seizes Vedavati's braid"
+      "see": "Ravana's hand seizes Vedavati's braid",
+      "pic": "ACT"
     },
     {
       "id": "06.08",
@@ -797,7 +871,8 @@
       "gv": "en-us-knox~dramatic",
       "chant": false,
       "pause_after": 0.25,
-      "see": "her hand flashes like a golden blade, severing her hair free from Ravana's grip"
+      "see": "her hand flashes like a golden blade, severing her hair free from Ravana's grip",
+      "pic": "ACT>MACRO"
     },
     {
       "id": "06.09",
@@ -809,7 +884,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.2,
-      "see": "Vedavati stands beside rising golden flames, pointing straight at Ravana"
+      "see": "Vedavati stands beside rising golden flames, pointing straight at Ravana",
+      "pic": "TWO>ACT"
     },
     {
       "id": "06.10",
@@ -821,7 +897,8 @@
       "gv": "en-us-knox~chant",
       "chant": true,
       "pause_after": 0.4,
-      "see": "Sanskrit verse rises in fiery gold above the sacred flames"
+      "see": "Sanskrit verse rises in fiery gold above the sacred flames",
+      "pic": "TEXT"
     },
     {
       "id": "06.11",
@@ -833,7 +910,8 @@
       "gv": "en-us-knox~character",
       "chant": false,
       "pause_after": 0.25,
-      "see": "vision orb shows a radiant baby girl emerging from ploughed earth"
+      "see": "vision orb shows a radiant baby girl emerging from ploughed earth",
+      "pic": "ORB-F"
     },
     {
       "id": "06.12",
@@ -845,7 +923,10 @@
       "gv": "en-us-knox~soft",
       "chant": false,
       "pause_after": 0.3,
-      "see": "Vedavati vanishes into tall golden flames as celestial flowers rain down; second red medallion ignites"
+      "see": "Vedavati vanishes into tall golden flames as celestial flowers rain down; second red medallion ignites",
+      "pic": "ACT>MEDAL",
+      "motif": "medallions",
+      "sfx": "gong"
     },
     {
       "id": "06.13",
@@ -857,7 +938,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.2,
-      "see": "Ravana turns away dismissively as two red medallions orbit his shadow"
+      "see": "Ravana turns away dismissively as two red medallions orbit his shadow",
+      "pic": "ACT>MEDAL"
     },
     {
       "id": "06.14",
@@ -869,7 +951,8 @@
       "gv": "en-us-knox~dramatic",
       "chant": false,
       "pause_after": 0.4,
-      "see": "firelight dissolves into dust and royal banners of ancient Ayodhya"
+      "see": "firelight dissolves into dust and royal banners of ancient Ayodhya",
+      "pic": "EST"
     },
     {
       "id": "07.01",
@@ -881,7 +964,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.2,
-      "see": "establishing wide of Ayodhya's golden banners against storm clouds"
+      "see": "establishing wide of Ayodhya's golden banners against storm clouds",
+      "pic": "EST>CROWD"
     },
     {
       "id": "07.02",
@@ -893,7 +977,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.2,
-      "see": "white-bearded King Anaranya steps forward, gripping his bow"
+      "see": "white-bearded King Anaranya steps forward, gripping his bow",
+      "pic": "ACT"
     },
     {
       "id": "07.03",
@@ -905,7 +990,8 @@
       "gv": "en-us-knox~character",
       "chant": false,
       "pause_after": 0.25,
-      "see": "close-up of Anaranya drawing his bowstring taut"
+      "see": "close-up of Anaranya drawing his bowstring taut",
+      "pic": "CU>ACT"
     },
     {
       "id": "07.04a",
@@ -917,7 +1003,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.25,
-      "see": "golden arrows shatter; Anaranya crashes onto the dusty earth, crown rolling aside"
+      "see": "golden arrows shatter; Anaranya crashes onto the dusty earth, crown rolling aside",
+      "pic": "ACT"
     },
     {
       "id": "07.04b",
@@ -929,7 +1016,9 @@
       "gv": "en-us-knox~dramatic",
       "chant": false,
       "pause_after": 0.25,
-      "see": "golden arrows shatter; Anaranya crashes onto the dusty earth, crown rolling aside"
+      "see": "golden arrows shatter; Anaranya crashes onto the dusty earth, crown rolling aside",
+      "pic": "ACT>GRIEF",
+      "sfx": "boom"
     },
     {
       "id": "07.05",
@@ -941,7 +1030,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.2,
-      "see": "Ravana looming dark above the wounded king"
+      "see": "Ravana looming dark above the wounded king",
+      "pic": "TWO"
     },
     {
       "id": "07.06",
@@ -953,7 +1043,8 @@
       "gv": "en-us-knox~soft",
       "chant": false,
       "pause_after": 0.2,
-      "see": "close-up of Anaranya's steady, piercing eyes looking up"
+      "see": "close-up of Anaranya's steady, piercing eyes looking up",
+      "pic": "CU"
     },
     {
       "id": "07.07",
@@ -965,7 +1056,8 @@
       "gv": "en-us-knox~chant",
       "chant": true,
       "pause_after": 0.4,
-      "see": "Devanagari shloka glows intensely above the dying king"
+      "see": "Devanagari shloka glows intensely above the dying king",
+      "pic": "TEXT"
     },
     {
       "id": "07.08",
@@ -977,7 +1069,8 @@
       "gv": "en-us-knox~character",
       "chant": false,
       "pause_after": 0.3,
-      "see": "vision orb beside Anaranya reveals a blue-skinned archer drawing a great bow"
+      "see": "vision orb beside Anaranya reveals a blue-skinned archer drawing a great bow",
+      "pic": "ORB-F"
     },
     {
       "id": "07.09",
@@ -989,7 +1082,9 @@
       "gv": "en-us-knox~soft",
       "chant": false,
       "pause_after": 0.25,
-      "see": "the king's hand drops gently into the dust; third red medallion locks into place"
+      "see": "the king's hand drops gently into the dust; third red medallion locks into place",
+      "pic": "GRIEF>MEDAL",
+      "motif": "medallions"
     },
     {
       "id": "07.10",
@@ -1001,7 +1096,9 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.2,
-      "see": "three blazing medallions orbit Ravana; one empty dark socket remains"
+      "see": "three blazing medallions orbit Ravana; one empty dark socket remains",
+      "pic": "MEDAL",
+      "motif": "medallions"
     },
     {
       "id": "07.11",
@@ -1013,7 +1110,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.4,
-      "see": "the fourth empty medallion flashes silver under a cold full moon"
+      "see": "the fourth empty medallion flashes silver under a cold full moon",
+      "pic": "MEDAL>SYMBOL"
     },
     {
       "id": "08.01",
@@ -1025,7 +1123,8 @@
       "gv": "en-us-knox~soft",
       "chant": false,
       "pause_after": 0.2,
-      "see": "silver moonlight washes over Ravana's quiet mountain camp"
+      "see": "silver moonlight washes over Ravana's quiet mountain camp",
+      "pic": "EST"
     },
     {
       "id": "08.02",
@@ -1037,7 +1136,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.2,
-      "see": "Rambha walking gracefully along a moonlit forest trail"
+      "see": "Rambha walking gracefully along a moonlit forest trail",
+      "pic": "ACT"
     },
     {
       "id": "08.03",
@@ -1049,7 +1149,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.2,
-      "see": "Rambha freezes in alarm as Ravana steps out of the shadows to block her path"
+      "see": "Rambha freezes in alarm as Ravana steps out of the shadows to block her path",
+      "pic": "TWO>ACT"
     },
     {
       "id": "08.04",
@@ -1061,7 +1162,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.2,
-      "see": "two-shot: Rambha pleading tearfully while Ravana stands cold and unmoved"
+      "see": "two-shot: Rambha pleading tearfully while Ravana stands cold and unmoved",
+      "pic": "TWO"
     },
     {
       "id": "08.05",
@@ -1073,7 +1175,8 @@
       "gv": "en-us-knox~soft",
       "chant": false,
       "pause_after": 0.25,
-      "see": "close-up of Rambha's tear-filled eyes"
+      "see": "close-up of Rambha's tear-filled eyes",
+      "pic": "CU"
     },
     {
       "id": "08.06",
@@ -1085,7 +1188,8 @@
       "gv": "en-us-knox~character",
       "chant": false,
       "pause_after": 0.25,
-      "see": "red shadow falls across the moonlit path as Ravana steps forward"
+      "see": "red shadow falls across the moonlit path as Ravana steps forward",
+      "pic": "TWO>ACT"
     },
     {
       "id": "08.07",
@@ -1097,7 +1201,8 @@
       "gv": "en-us-knox~soft",
       "chant": false,
       "pause_after": 0.25,
-      "see": "cut away to moonlight disappearing behind dark crimson clouds"
+      "see": "cut away to moonlight disappearing behind dark crimson clouds",
+      "pic": "SYMBOL"
     },
     {
       "id": "08.08",
@@ -1109,7 +1214,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.2,
-      "see": "Rambha weeping at Nalakubara's feet as Nalakubara rises, trembling with anger"
+      "see": "Rambha weeping at Nalakubara's feet as Nalakubara rises, trembling with anger",
+      "pic": "TWO>ACT"
     },
     {
       "id": "08.09",
@@ -1121,7 +1227,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.2,
-      "see": "close-up of glowing sacred water pouring from Nalakubara's palm"
+      "see": "close-up of glowing sacred water pouring from Nalakubara's palm",
+      "pic": "MACRO>ACT"
     },
     {
       "id": "08.10",
@@ -1133,7 +1240,8 @@
       "gv": "en-us-knox~chant",
       "chant": true,
       "pause_after": 0.4,
-      "see": "blazing crimson Devanagari shloka flashes across the night sky"
+      "see": "blazing crimson Devanagari shloka flashes across the night sky",
+      "pic": "TEXT"
     },
     {
       "id": "08.11a",
@@ -1145,7 +1253,8 @@
       "gv": "en-us-knox~character",
       "chant": false,
       "pause_after": 0.3,
-      "see": "vision orb shows Ravana's ten heads cracking along seven glowing fracture lines"
+      "see": "vision orb shows Ravana's ten heads cracking along seven glowing fracture lines",
+      "pic": "ORB-F"
     },
     {
       "id": "08.11b",
@@ -1157,7 +1266,8 @@
       "gv": "en-us-knox~dramatic",
       "chant": false,
       "pause_after": 0.3,
-      "see": "vision orb shows Ravana's ten heads cracking along seven glowing fracture lines"
+      "see": "vision orb shows Ravana's ten heads cracking along seven glowing fracture lines",
+      "pic": "ORB-F>SHOCK"
     },
     {
       "id": "08.12",
@@ -1169,7 +1279,10 @@
       "gv": "en-us-knox~dramatic",
       "chant": false,
       "pause_after": 0.4,
-      "see": "all four crimson medallions complete a blazing ring around Ravana and spin outward"
+      "see": "all four crimson medallions complete a blazing ring around Ravana and spin outward",
+      "pic": "MEDAL>SHOCK",
+      "motif": "medallions",
+      "sfx": "gong"
     },
     {
       "id": "09.01",
@@ -1181,7 +1294,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.2,
-      "see": "medallion 2 opens: radiant Sita standing in golden Mithila"
+      "see": "medallion 2 opens: radiant Sita standing in golden Mithila",
+      "pic": "MEDAL>ACT"
     },
     {
       "id": "09.02",
@@ -1193,7 +1307,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.2,
-      "see": "medallion 3 opens: Rama leading an army across the ocean bridge"
+      "see": "medallion 3 opens: Rama leading an army across the ocean bridge",
+      "pic": "MEDAL>MAP"
     },
     {
       "id": "09.03",
@@ -1205,7 +1320,9 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.25,
-      "see": "medallion 1 opens: Hanuman leaping across Lanka's burning golden towers"
+      "see": "medallion 1 opens: Hanuman leaping across Lanka's burning golden towers",
+      "pic": "MEDAL>ACT",
+      "sfx": "roar"
     },
     {
       "id": "09.04",
@@ -1217,7 +1334,9 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.25,
-      "see": "back to Ashoka Vatika: Ravana's hand trembles above the dry blade of grass"
+      "see": "back to Ashoka Vatika: Ravana's hand trembles above the dry blade of grass",
+      "pic": "TWO>SYMBOL",
+      "motif": "straw"
     },
     {
       "id": "09.05",
@@ -1229,7 +1348,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.2,
-      "see": "close-up of Ravana's sweating face inside a dim torchlit chamber"
+      "see": "close-up of Ravana's sweating face inside a dim torchlit chamber",
+      "pic": "CU"
     },
     {
       "id": "09.06",
@@ -1241,7 +1361,8 @@
       "gv": "en-us-knox~character",
       "chant": false,
       "pause_after": 0.3,
-      "see": "Ravana drops his shaking hand onto his throne"
+      "see": "Ravana drops his shaking hand onto his throne",
+      "pic": "TWO>ACT"
     },
     {
       "id": "09.07",
@@ -1253,7 +1374,9 @@
       "gv": "en-us-knox~dramatic",
       "chant": false,
       "pause_after": 0.4,
-      "see": "wide view of Lanka's gates opening to crimson war smoke"
+      "see": "wide view of Lanka's gates opening to crimson war smoke",
+      "pic": "EST>CROWD",
+      "motif": "straw"
     },
     {
       "id": "10.01",
@@ -1265,7 +1388,8 @@
       "gv": "en-us-knox~soft",
       "chant": false,
       "pause_after": 0.2,
-      "see": "wide battlefield under smoky crimson sky, broken chariots everywhere"
+      "see": "wide battlefield under smoky crimson sky, broken chariots everywhere",
+      "pic": "EST"
     },
     {
       "id": "10.02",
@@ -1277,7 +1401,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.2,
-      "see": "brief sepia memory orb of Kumbhakarna falling, fading into the empty space beside Ravana's chariot"
+      "see": "brief sepia memory orb of Kumbhakarna falling, fading into the empty space beside Ravana's chariot",
+      "pic": "ORB-M"
     },
     {
       "id": "10.03",
@@ -1289,7 +1414,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.2,
-      "see": "Ravana stands completely alone on his battered war chariot"
+      "see": "Ravana stands completely alone on his battered war chariot",
+      "pic": "ACT>EST"
     },
     {
       "id": "10.04",
@@ -1301,7 +1427,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.2,
-      "see": "Rama standing calm and steady, golden bow raised"
+      "see": "Rama standing calm and steady, golden bow raised",
+      "pic": "TWO"
     },
     {
       "id": "10.05",
@@ -1313,7 +1440,9 @@
       "gv": "en-us-knox~dramatic",
       "chant": false,
       "pause_after": 0.1,
-      "see": "rapid flash of a golden arrow slicing across the frame"
+      "see": "rapid flash of a golden arrow slicing across the frame",
+      "pic": "ACT>SHOCK",
+      "sfx": "whoosh"
     },
     {
       "id": "10.06",
@@ -1325,7 +1454,8 @@
       "gv": "en-us-knox~dramatic",
       "chant": false,
       "pause_after": 0.1,
-      "see": "Ravana's heads regrow in blazing firelight"
+      "see": "Ravana's heads regrow in blazing firelight",
+      "pic": "ACT"
     },
     {
       "id": "10.07",
@@ -1337,7 +1467,8 @@
       "gv": "en-us-knox~dramatic",
       "chant": false,
       "pause_after": 0.15,
-      "see": "barrage of glowing arrows tearing through the crimson sky"
+      "see": "barrage of glowing arrows tearing through the crimson sky",
+      "pic": "ACT>SHOCK"
     },
     {
       "id": "10.08",
@@ -1349,7 +1480,9 @@
       "gv": "en-us-knox~dramatic",
       "chant": false,
       "pause_after": 0.3,
-      "see": "blinding golden arrow streaks forward and strikes Ravana's heart"
+      "see": "blinding golden arrow streaks forward and strikes Ravana's heart",
+      "pic": "SHOCK>ACT",
+      "sfx": "boom"
     },
     {
       "id": "10.09",
@@ -1361,7 +1494,8 @@
       "gv": "en-us-knox~soft",
       "chant": false,
       "pause_after": 0.4,
-      "see": "slow-motion fall onto the dusty battlefield, golden crown rolling away"
+      "see": "slow-motion fall onto the dusty battlefield, golden crown rolling away",
+      "pic": "GRIEF>ACT"
     },
     {
       "id": "10.10",
@@ -1373,7 +1507,8 @@
       "gv": "en-us-knox~soft",
       "chant": false,
       "pause_after": 0.5,
-      "see": "war dust settles slowly over the quiet, darkening field"
+      "see": "war dust settles slowly over the quiet, darkening field",
+      "pic": "GRIEF>HOLD"
     },
     {
       "id": "11.01",
@@ -1385,7 +1520,8 @@
       "gv": "en-us-knox~soft",
       "chant": false,
       "pause_after": 0.25,
-      "see": "Mandodari kneeling beside Ravana's still form in warm dying twilight"
+      "see": "Mandodari kneeling beside Ravana's still form in warm dying twilight",
+      "pic": "GRIEF>TWO"
     },
     {
       "id": "11.02a",
@@ -1397,7 +1533,8 @@
       "gv": "en-us-knox~soft",
       "chant": false,
       "pause_after": 0.35,
-      "see": "close-up of Mandodari's tearful face resting near Ravana's quiet chest"
+      "see": "close-up of Mandodari's tearful face resting near Ravana's quiet chest",
+      "pic": "CU"
     },
     {
       "id": "11.02b",
@@ -1409,7 +1546,8 @@
       "gv": "en-us-knox~soft",
       "chant": false,
       "pause_after": 0.35,
-      "see": "close-up of Mandodari's tearful face resting near Ravana's quiet chest"
+      "see": "close-up of Mandodari's tearful face resting near Ravana's quiet chest",
+      "pic": "CU>HOLD"
     },
     {
       "id": "11.03",
@@ -1421,7 +1559,9 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.2,
-      "see": "the four glowing medallions dissolve one by one into thin smoke"
+      "see": "the four glowing medallions dissolve one by one into thin smoke",
+      "pic": "MEDAL",
+      "motif": "medallions"
     },
     {
       "id": "11.04",
@@ -1433,7 +1573,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.2,
-      "see": "camera slowly pulls back from the battlefield toward Lanka's silent golden skyline"
+      "see": "camera slowly pulls back from the battlefield toward Lanka's silent golden skyline",
+      "pic": "EST"
     },
     {
       "id": "11.05",
@@ -1445,7 +1586,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.3,
-      "see": "long shadow of Lanka's towers fades over the quiet ocean"
+      "see": "long shadow of Lanka's towers fades over the quiet ocean",
+      "pic": "EST>SYMBOL"
     },
     {
       "id": "11.06",
@@ -1457,7 +1599,9 @@
       "gv": "en-us-knox~soft",
       "chant": false,
       "pause_after": 0.45,
-      "see": "close-up of the lone dry blade of grass swaying softly in silver moonlight"
+      "see": "close-up of the lone dry blade of grass swaying softly in silver moonlight",
+      "pic": "MACRO>SYMBOL",
+      "motif": "straw"
     },
     {
       "id": "12.01",
@@ -1469,7 +1613,10 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.2,
-      "see": "the dry blade of grass gently ignites into a ring of sacred orange fire"
+      "see": "the dry blade of grass gently ignites into a ring of sacred orange fire",
+      "pic": "SYMBOL>ACT",
+      "motif": "straw",
+      "sfx": "bell"
     },
     {
       "id": "12.02",
@@ -1481,7 +1628,8 @@
       "gv": "en-us-knox~dramatic",
       "chant": false,
       "pause_after": 0.25,
-      "see": "glimpse of a roaring sacred fire as Sita steps forward calm and resolute"
+      "see": "glimpse of a roaring sacred fire as Sita steps forward calm and resolute",
+      "pic": "TWO>ACT"
     },
     {
       "id": "12.03",
@@ -1493,7 +1641,8 @@
       "gv": "en-us-knox",
       "chant": false,
       "pause_after": 0.4,
-      "see": "warm firelight frames the end-screen card slot cleanly with zero fade-out"
+      "see": "warm firelight frames the end-screen card slot cleanly with zero fade-out",
+      "pic": "STAGE>OUTRO"
     }
   ]
 }

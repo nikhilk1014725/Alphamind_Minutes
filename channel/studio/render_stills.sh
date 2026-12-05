@@ -28,7 +28,7 @@ echo "Rendering 19 stills for film-r-ravana-end..."
 for item in "${FRAMES[@]}"; do
   IFS=":" read -r frame name <<< "$item"
   echo "Rendering $name (frame $frame)..."
-  npx remotion still film-r-ravana-end "out/film-r-ravana-end-stills/$name" --frame="$frame"
+  npx remotion still film-r-ravana-end "out/film-r-ravana-end-stills/$name" --frame="$frame" --gl=angle
 done
 
 echo "Building contact sheet..."

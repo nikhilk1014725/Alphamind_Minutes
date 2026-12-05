@@ -120,3 +120,20 @@ Code: presets in `studio/src/leela/Cast.tsx` (`CAST.<id>`), creatures in `studio
 | Jackal | howls (jaw opens, sound arcs), sits on a stone wall (`wall={false}` for the animal alone); silhouette check done | draft | leela/Creatures.tsx : `Jackal` | drafts/jackal/front.png, silhouette.png; drafts/leela/creatures-5.png | Vibhishana film 03.06 |
 | Elephant of Lanka | grey war elephant (iron head plate, ragged ears, capped tusks, crimson battle cloth, banner); `turn` 0..1 swings the head away from the keeper | draft | leela/Creatures.tsx : `ElephantLanka` | drafts/elephant-lanka/front.png; drafts/leela/creatures-5.png | Vibhishana film 03.05 |
 | New poses (rig) | `pranam`, `kneel`, `kneel1`, `lie`, `touch`, `coverMouth`, plus `sitFloor`, `sitFloorHold` (extra, for pandit and young Ravana) | draft | leela/Figure.tsx : `pose()` cases | drafts/vibhishana-film-poses.png, drafts/vibhishana-film/pose-lie.png | Vibhishana film 03.08, 08.08, 08.09, 09.04, 11.12, 12.12, 13.xx |
+
+## Leela rig v2: Ravana's Curses film additions (2026-11-28, Topic B06). Status for all rows: `draft` (owner has not said yes)
+| Name | Kind | Status | Code (file : name) | Still(s) | Used in |
+|---|---|---|---|---|---|
+| Kubera | Yaksha king: stout, fair skin, gold dhoti, king crown, moustache, red shawl, gada | draft | leela/Cast.tsx : `CAST.kubera` | - | film-r-ravana-curses ch03 |
+| Nandi | Shiva's gana: dusk skin, monkey-like face, jata, tripundra, ochre dhoti, staff | draft | leela/Cast.tsx : `CAST.nandi` | - | film-r-ravana-curses ch04 |
+| Vedavati | Ascetic woman: fair skin, saffron saree, open hair, tripundra, garland | draft | leela/Cast.tsx : `CAST.vedavati` | - | film-r-ravana-curses ch06 |
+| Anaranya | Elder Ikshvaku king: dusk skin, white beard, king crown, cream dhoti, bow | draft | leela/Cast.tsx : `CAST.anaranya` | - | film-r-ravana-curses ch07 |
+| Rambha | Apsara: fair skin, rose saree, queen crown, braid, garland | draft | leela/Cast.tsx : `CAST.rambha` | - | film-r-ravana-curses ch08 |
+| Nalakubara | Yaksha prince: fair skin, blue dhoti, cone crown, gold shawl, kamandalu | draft | leela/Cast.tsx : `CAST.nalakubara` | - | film-r-ravana-curses ch08 |
+
+## Leela rig v2: Sita Agni Pariksha film additions (2026-11-30, #64). Status for all rows: `draft` (owner has not said yes)
+| Name | Kind | Status | Code (file : name) | Still(s) | Used in |
+|---|---|---|---|---|---|
+| Agni Dev | Fire god: vermilion-gold skin, king crown, 4 arms (lotus, mala, kamandalu), crimson-gold pitambar | draft | leela/Cast.tsx : `CAST.agni` | - | film-r-sita-agni-pariksha ch08–ch09 |
+| Lav | Child prince: dark-blue skin, child rig, bun hair, saffron-ochre valkala, bow | draft | leela/Cast.tsx : `CAST.lav` | - | film-r-sita-agni-pariksha ch12 |
+| Kush | Child prince: fair skin, child rig, bun hair, forest-green valkala, bow | draft | leela/Cast.tsx : `CAST.kush` | - | film-r-sita-agni-pariksha ch12 |

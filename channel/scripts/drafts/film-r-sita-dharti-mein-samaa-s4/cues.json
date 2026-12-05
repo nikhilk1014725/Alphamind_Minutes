@@ -1,0 +1,14 @@
+{
+  "moods": {
+    "s1": "wonder",
+    "s2": "grief",
+    "s3": "grief",
+    "s4": "unease"
+  },
+  "bed_cuts": [],
+  "cues": [
+    ["01.01", 0.0, "chime", 0.55],
+    ["01.18", 0.0, "bell", 0.55]
+  ],
+  "mutes": []
+}

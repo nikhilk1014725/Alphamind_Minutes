@@ -1,0 +1,16 @@
+{
+ "id": "leela-outro-fb",
+ "kind": "film",
+ "title": "Shared Leela outro voice, Facebook/Instagram version (follow instead of subscribe)",
+ "topic": "epic",
+ "music": "brand/music/cinematic.wav",
+ "voice": {"engine": "gemini", "name": "en-us-knox", "fallback": "hi-IN-MadhurNeural"},
+ "note": "Owner 2026-11-29, PRINCIPLES 73. Built ONCE into studio/public/leela-outro-fb/, then reused in every Facebook/Instagram file, never regenerated. Facebook film outro = leela-outro line 01 + this line 04; Facebook/Instagram Short outro = this line 05. Kept apart from scripts/leela-outro.json so the YouTube outro voice (01-03) is never rebuilt.",
+ "lines": [
+  {"id": "04", "scene": "outro", "platform": "fb", "say": "ऐसी ही कथाओं के लिए अल्फ़ामाइंड मिनट्स को फ़ॉलो कीजिए, और कमेंट में लिखिए, अगली कथा किसकी हो।", "cap": "Follow AlphaMind Minutes for more stories, and tell us in the comments whose story comes next.", "gv": "en-us-knox~outro", "pause_after": 0.6},
+  {"id": "05", "scene": "short-outro", "platform": "fb", "say": "लाइक, शेयर और फ़ॉलो कीजिए, पूरी कथा पेज पर है।", "cap": "Like, share and follow. The full story is on the page.", "gv": "en-us-knox~outro", "pause_after": 0.4}
+ ],
+ "gstyles": {
+  "en-us-knox~outro": "A warm, friendly Hindi storyteller saying goodbye to his listeners after a story, smiling, grateful and inviting, like asking friends to come back tomorrow. Clear, unhurried, with a gentle rise and fall and light emphasis on like, share and follow. Speak in Hindi."
+ }
+}

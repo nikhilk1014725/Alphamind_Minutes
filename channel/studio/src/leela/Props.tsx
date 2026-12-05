@@ -1124,8 +1124,35 @@ export const IndraChariot: React.FC<{t: number; id?: string; s?: number; x?: num
 export const RavanaChariot: React.FC<{t: number; id?: string; s?: number; x?: number; y?: number}> = ({t, id = 'rc', s = 1, x = 0, y = 0}) => {
   const wheelRot = -(t * 160) % 360;
   const flagWave = Math.sin(t * 7) * 12;
+  const gallop = Math.sin(t * 10);
   return (
     <g id={id} transform={`translate(${x} ${y}) scale(${s})`} style={{filter: 'drop-shadow(0 0 24px rgba(220, 30, 20, 0.65)) drop-shadow(0 0 6px rgba(120, 20, 10, 0.4))'}}>
+      {/* 2 Demonic Dark Ashva War Steeds (AshvaFigure Canonical Draft) */}
+      <g style={{filter: 'drop-shadow(0 0 16px rgba(180, 20, 20, 0.45))'}}>
+        {/* Background Dark Steed */}
+        <g transform={`translate(560 ${-80 - gallop * 4}) scale(-0.49 0.49)`} opacity={0.88} style={{filter: 'brightness(0.75)'}}>
+          <AshvaFigure outline mono="#1e1824" />
+        </g>
+
+        {/* Foreground Dark Steed with Crimson Eyes and Obsidian Coat */}
+        <g transform={`translate(490 ${-65 + gallop * 4}) scale(-0.52 0.52)`}>
+          <AshvaFigure outline mono="#241b2c" />
+        </g>
+
+        {/* Heavy Iron Trace Pole linking War Chariot to Steeds */}
+        <line x1="200" y1="120" x2="380" y2="135" stroke="#14111a" strokeWidth={7} strokeLinecap="round" />
+        <line x1="200" y1="120" x2="380" y2="135" stroke="#6e2418" strokeWidth={3} strokeLinecap="round" />
+
+        {/* Spiked War Reins */}
+        <path
+          d="M 160 80 Q 280 120 420 75"
+          fill="none"
+          stroke="#100d14"
+          strokeWidth={3.5}
+          strokeLinecap="round"
+        />
+      </g>
+
       {/* Colossal 8-Wheeled Dark Iron & Bronze Fortress War Chariot */}
       <g transform="translate(0 50)">
         {/* Towering Iron Battle Standard with Golden Veena & Skulls */}

@@ -43,9 +43,36 @@ import {VibLeelaThumbA, VibLeelaThumbB} from './leela/VibLeelaThumb';
 import {PhysicsSampleRama, PHYS_RAMA_FRAMES} from './leela/PhysicsSampleRama';
 import {VibhishanaFilm, VIB_FRAMES} from './leela/films/VibhishanaFilm';
 import {RavanaFilm, RAV_FRAMES} from './leela/films/RavanaFilm';
+import {RavanaCursesFilm, RAV_CURSES_FRAMES} from './leela/films/RavanaCursesFilm';
+import {RavanaCursesThumb} from './leela/RavanaCursesThumb';
+import {SitaAgniParikshaFilm, SITA_AGNI_FRAMES} from './leela/films/SitaAgniParikshaFilm';
+import {SitaAgniParikshaThumb} from './leela/SitaAgniParikshaThumb';
+import {SitaAgniS1, SITA_S1_FRAMES} from './leela/shorts/SitaAgniS1';
+import {SitaAgniS2, SITA_S2_FRAMES} from './leela/shorts/SitaAgniS2';
+import {SitaAgniS3, SITA_S3_FRAMES} from './leela/shorts/SitaAgniS3';
+import {SitaAgniS4, SITA_S4_FRAMES} from './leela/shorts/SitaAgniS4';
+import {RavanaCursesShort, shortFrames} from './leela/shorts/RavanaCursesShort';
 import {VibS1Short, VIB_S1_FRAMES} from './leela/shorts/VibS1';
 import {VibS2Short, VIB_S2_FRAMES} from './leela/shorts/VibS2';
 import {VibS3Short, VIB_S3_FRAMES} from './leela/shorts/VibS3';
+import {KumbhakarnaFilm, KUMBH_FRAMES} from './leela/films/KumbhakarnaFilm';
+import {RamSetuFilm, RAM_SETU_FRAMES} from './leela/films/RamSetuFilm';
+import {RavS1Short, RAV_S1_FRAMES} from './leela/shorts/RavS1';
+import {RavS2Short, RAV_S2_FRAMES} from './leela/shorts/RavS2';
+import {LavKushFilm, LAV_KUSH_FRAMES} from './leela/films/LavKushFilm';
+import {LavKushThumb} from './leela/LavKushThumb';
+import {LavKushS1, LK_S1_FRAMES} from './leela/shorts/LavKushS1';
+import {LavKushS2, LK_S2_FRAMES} from './leela/shorts/LavKushS2';
+import {LavKushS3, LK_S3_FRAMES} from './leela/shorts/LavKushS3';
+import {LavKushS4, LK_S4_FRAMES} from './leela/shorts/LavKushS4';
+import {SitaDhartiFilm, SITA_DHARTI_FRAMES} from './leela/films/SitaDhartiFilm';
+import {SitaDhartiThumb} from './leela/SitaDhartiThumb';
+import {SitaDhartiS1, SD_S1_FRAMES} from './leela/shorts/SitaDhartiS1';
+import {SitaDhartiS2, SD_S2_FRAMES} from './leela/shorts/SitaDhartiS2';
+import {SitaDhartiS3, SD_S3_FRAMES} from './leela/shorts/SitaDhartiS3';
+import {SitaDhartiS4, SD_S4_FRAMES} from './leela/shorts/SitaDhartiS4';
+import {SarayuFilm, SARAYU_FILM_FRAMES} from './leela/films/SarayuFilm';
+import {SarayuThumb} from './leela/SarayuThumb';
 
 export const FPS = 30;
 
@@ -74,16 +101,46 @@ export const RemotionRoot: React.FC = () => (
   <Composition id="LeelaVibCreature" component={LeelaVibCreature} width={1920} height={1080} fps={FPS} durationInFrames={120} />
   <Composition id="LeelaThemes" component={LeelaThemeSheet} width={1920} height={1080} fps={FPS} durationInFrames={60} />
   <Composition id="LeelaIntro" component={LeelaIntro} width={1920} height={1080} fps={FPS} durationInFrames={120} defaultProps={{theme: 'talk' as const, audio: true}} />
-  <Composition id="LeelaOutro" component={LeelaOutro} width={1920} height={1080} fps={FPS} durationInFrames={450} defaultProps={{theme: 'talk' as const, nextEn: "Ravana's Last Lesson", nextHi: 'रावण की आख़िरी सीख', audio: true}} />
-  <Composition id="LeelaShortOutro" component={LeelaShortOutro} width={1080} height={1920} fps={FPS} durationInFrames={135} defaultProps={{audio: true}} />
+  <Composition id="LeelaOutro" component={LeelaOutro} width={1920} height={1080} fps={FPS} durationInFrames={450} defaultProps={{theme: 'talk' as const, nextEn: "Ravana's Last Lesson", nextHi: 'रावण की आख़िरी सीख', audio: true, platform: 'yt' as const}} />
+  <Composition id="LeelaShortOutro" component={LeelaShortOutro} width={1080} height={1920} fps={FPS} durationInFrames={135} defaultProps={{audio: true, platform: 'yt' as const}} />
   <Composition id="LeelaTeaserV3" component={LeelaTeaserV3} width={1920} height={1080} fps={FPS} durationInFrames={teaserFrames('film')} defaultProps={{format: 'film' as const}} />
   <Composition id="LeelaTeaserV3Short" component={LeelaTeaserV3} width={1080} height={1920} fps={FPS} durationInFrames={teaserFrames('short')} defaultProps={{format: 'short' as const}} />
-  <Composition id="FilmVibhishanaLeela" component={VibhishanaFilm} width={1920} height={1080} fps={FPS} durationInFrames={VIB_FRAMES} />
-  <Composition id="film-r-ravana-end" component={RavanaFilm} width={1920} height={1080} fps={FPS} durationInFrames={RAV_FRAMES} />
-  <Composition id="FilmRavanaEnd" component={RavanaFilm} width={1920} height={1080} fps={FPS} durationInFrames={RAV_FRAMES} />
-  <Composition id="VibS1Short" component={VibS1Short} width={1080} height={1920} fps={FPS} durationInFrames={VIB_S1_FRAMES} />
-  <Composition id="VibS2Short" component={VibS2Short} width={1080} height={1920} fps={FPS} durationInFrames={VIB_S2_FRAMES} />
-  <Composition id="VibS3Short" component={VibS3Short} width={1080} height={1920} fps={FPS} durationInFrames={VIB_S3_FRAMES} />
+  <Composition id="FilmVibhishanaLeela" component={VibhishanaFilm} width={1920} height={1080} fps={FPS} durationInFrames={VIB_FRAMES} defaultProps={{platform: 'yt' as const}} />
+  <Composition id="film-r-ravana-end" component={RavanaFilm} width={1920} height={1080} fps={FPS} durationInFrames={RAV_FRAMES} defaultProps={{platform: 'yt' as const}} />
+  <Composition id="FilmRavanaEnd" component={RavanaFilm} width={1920} height={1080} fps={FPS} durationInFrames={RAV_FRAMES} defaultProps={{platform: 'yt' as const}} />
+  <Composition id="film-r-ravana-curses" component={RavanaCursesFilm} width={1920} height={1080} fps={FPS} durationInFrames={RAV_CURSES_FRAMES} defaultProps={{platform: 'yt' as const}} />
+  <Composition id="RavanaCursesThumb" component={RavanaCursesThumb} width={1280} height={720} fps={FPS} durationInFrames={1} />
+  <Composition id="film-r-sita-agni-pariksha" component={SitaAgniParikshaFilm} width={1920} height={1080} fps={FPS} durationInFrames={SITA_AGNI_FRAMES} defaultProps={{platform: 'yt' as const}} />
+  <Composition id="film-r-sita-agni-pariksha-thumb" component={SitaAgniParikshaThumb} width={1280} height={720} fps={FPS} durationInFrames={1} />
+  <Composition id="film-r-sita-agni-pariksha-s1" component={SitaAgniS1} width={1080} height={1920} fps={FPS} durationInFrames={SITA_S1_FRAMES} defaultProps={{platform: 'yt' as const}} />
+  <Composition id="film-r-sita-agni-pariksha-s2" component={SitaAgniS2} width={1080} height={1920} fps={FPS} durationInFrames={SITA_S2_FRAMES} defaultProps={{platform: 'yt' as const}} />
+  <Composition id="film-r-sita-agni-pariksha-s3" component={SitaAgniS3} width={1080} height={1920} fps={FPS} durationInFrames={SITA_S3_FRAMES} defaultProps={{platform: 'yt' as const}} />
+  <Composition id="film-r-sita-agni-pariksha-s4" component={SitaAgniS4} width={1080} height={1920} fps={FPS} durationInFrames={SITA_S4_FRAMES} defaultProps={{platform: 'yt' as const}} />
+  <Composition id="film-r-ravana-curses-s1" component={RavanaCursesShort} width={1080} height={1920} fps={FPS} durationInFrames={shortFrames('film-r-ravana-curses-s1')} defaultProps={{sid: 'film-r-ravana-curses-s1' as const, platform: 'yt' as const}} />
+  <Composition id="film-r-ravana-curses-s2" component={RavanaCursesShort} width={1080} height={1920} fps={FPS} durationInFrames={shortFrames('film-r-ravana-curses-s2')} defaultProps={{sid: 'film-r-ravana-curses-s2' as const, platform: 'yt' as const}} />
+  <Composition id="film-r-ravana-curses-s3" component={RavanaCursesShort} width={1080} height={1920} fps={FPS} durationInFrames={shortFrames('film-r-ravana-curses-s3')} defaultProps={{sid: 'film-r-ravana-curses-s3' as const, platform: 'yt' as const}} />
+  <Composition id="film-r-ravana-curses-s4" component={RavanaCursesShort} width={1080} height={1920} fps={FPS} durationInFrames={shortFrames('film-r-ravana-curses-s4')} defaultProps={{sid: 'film-r-ravana-curses-s4' as const, platform: 'yt' as const}} />
+  <Composition id="VibS1Short" component={VibS1Short} width={1080} height={1920} fps={FPS} durationInFrames={VIB_S1_FRAMES} defaultProps={{platform: 'yt' as const}} />
+  <Composition id="VibS2Short" component={VibS2Short} width={1080} height={1920} fps={FPS} durationInFrames={VIB_S2_FRAMES} defaultProps={{platform: 'yt' as const}} />
+  <Composition id="VibS3Short" component={VibS3Short} width={1080} height={1920} fps={FPS} durationInFrames={VIB_S3_FRAMES} defaultProps={{platform: 'yt' as const}} />
+  <Composition id="film-r-kumbhakarna" component={KumbhakarnaFilm} width={1920} height={1080} fps={FPS} durationInFrames={KUMBH_FRAMES} defaultProps={{platform: 'yt' as const}} />
+  <Composition id="film-r-ram-setu" component={RamSetuFilm} width={1920} height={1080} fps={FPS} durationInFrames={RAM_SETU_FRAMES} defaultProps={{platform: 'yt' as const}} />
+  <Composition id="film-r-ravana-end-s1" component={RavS1Short} width={1080} height={1920} fps={FPS} durationInFrames={RAV_S1_FRAMES} defaultProps={{platform: 'yt' as const}} />
+  <Composition id="film-r-ravana-end-s2" component={RavS2Short} width={1080} height={1920} fps={FPS} durationInFrames={RAV_S2_FRAMES} defaultProps={{platform: 'yt' as const}} />
+  <Composition id="film-r-lav-kush" component={LavKushFilm} width={1920} height={1080} fps={FPS} durationInFrames={LAV_KUSH_FRAMES} defaultProps={{platform: 'yt' as const}} />
+  <Composition id="film-r-lav-kush-thumb" component={LavKushThumb} width={1280} height={720} fps={FPS} durationInFrames={1} />
+  <Composition id="film-r-lav-kush-s1" component={LavKushS1} width={1080} height={1920} fps={FPS} durationInFrames={LK_S1_FRAMES} defaultProps={{platform: 'yt' as const}} />
+  <Composition id="film-r-lav-kush-s2" component={LavKushS2} width={1080} height={1920} fps={FPS} durationInFrames={LK_S2_FRAMES} defaultProps={{platform: 'yt' as const}} />
+  <Composition id="film-r-lav-kush-s3" component={LavKushS3} width={1080} height={1920} fps={FPS} durationInFrames={LK_S3_FRAMES} defaultProps={{platform: 'yt' as const}} />
+  <Composition id="film-r-lav-kush-s4" component={LavKushS4} width={1080} height={1920} fps={FPS} durationInFrames={LK_S4_FRAMES} defaultProps={{platform: 'yt' as const}} />
+  <Composition id="film-r-sita-dharti-mein-samaa" component={SitaDhartiFilm} width={1920} height={1080} fps={FPS} durationInFrames={SITA_DHARTI_FRAMES} defaultProps={{platform: 'yt' as const}} />
+  <Composition id="film-r-sita-dharti-mein-samaa-thumb" component={SitaDhartiThumb} width={1280} height={720} fps={FPS} durationInFrames={1} />
+  <Composition id="film-r-sita-dharti-mein-samaa-s1" component={SitaDhartiS1} width={1080} height={1920} fps={FPS} durationInFrames={SD_S1_FRAMES} defaultProps={{platform: 'yt' as const}} />
+  <Composition id="film-r-sita-dharti-mein-samaa-s2" component={SitaDhartiS2} width={1080} height={1920} fps={FPS} durationInFrames={SD_S2_FRAMES} defaultProps={{platform: 'yt' as const}} />
+  <Composition id="film-r-sita-dharti-mein-samaa-s3" component={SitaDhartiS3} width={1080} height={1920} fps={FPS} durationInFrames={SD_S3_FRAMES} defaultProps={{platform: 'yt' as const}} />
+  <Composition id="film-r-sita-dharti-mein-samaa-s4" component={SitaDhartiS4} width={1080} height={1920} fps={FPS} durationInFrames={SD_S4_FRAMES} defaultProps={{platform: 'yt' as const}} />
+  <Composition id="film-r-ram-sarayu-jal-samadhi" component={SarayuFilm} width={1920} height={1080} fps={FPS} durationInFrames={SARAYU_FILM_FRAMES} defaultProps={{platform: 'yt' as const}} />
+  <Composition id="film-r-ram-sarayu-jal-samadhi-thumb" component={SarayuThumb} width={1280} height={720} fps={FPS} durationInFrames={1} />
   <Composition id="LeelaTeaserV2" component={LeelaTeaserV2} width={1920} height={1080} fps={FPS} durationInFrames={1068} />
   <Composition id="LeelaTeaser" component={LeelaTeaser} width={1920} height={1080} fps={FPS} durationInFrames={1068} />
   <Composition

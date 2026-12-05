@@ -1,6 +1,6 @@
 # Story playbook (scripting and storytelling), 2026-11-14
 
-> **2026-11-18:** where this file disagrees with `agents/scripter.md` (Leela standard, Maya study) or `voice-playbook.md`, those win: hook 20-40 s (no 3-surprise teaser, no 1:20 cold open), at most 2 lines talking to the viewer (no 5-8 "mirror lines"), tone tags from the voice playbook, shloka required (Knox chant).
+> **2026-11-18:** where this file disagrees with `agents/scripter.md` (Leela standard, Maya study) or `voice-playbook.md`, those win: hook 20-40 s (no 3-surprise teaser, no 1:20 cold open), at most 2 lines talking to the viewer (no 5-8 "mirror lines"), tone tags from the voice playbook, shloka required (Knox chant). **2026-11-28 (owner, 2026-11-28): films open on the hook with the title's question by 0:10, the shloka comes after the hook, no पिछली कथा line in the first minute (section 12).**
 
 
 Owner rule: "best of the best in every thing". This playbook is the single place the scripter, the script-auditor and the editor read before any film or Short script. It adapts the MIT-licensed skills of github.com/yaxeen/storytelling-skills (copied unchanged into `.claude/skills/`: `storytelling-hooks`, `long-form-youtube`, `titles-and-thumbnails`, `retention-audit`, `channel-formula`; licence in `.claude/skills/STORYTELLING-SKILLS-LICENSE`) to OUR format: Indian epic stories, Hindi narration in Devanagari, English subtitles, 10-minute films and 85 to 140 s Shorts. It sits on top of `viral-style-guide.md` (which keeps the script rules and the checklist). Where the two disagree, the stricter one wins.
@@ -98,6 +98,7 @@ No gap the film does not pay (clickbait kills retention and trust). Where tradit
 
 ## 12. Maya-style structure (owner, 2026-11-15; PRINCIPLES 28 to 34) wins over older film-skeleton lines
 Study: `channel/creative/maya-effects-reference-2026-11-15.md`.
+- **Opening (owner, 2026-11-28, from the Ravana's Curses film on): mid-action hook with the title's question by 0:10, then the shloka (never first, still required); no पिछली कथा line in the first minute. The old order below applies to older films only.**
 - **Cold open = chant, then mid-action.** Line 1 is the shloka (Knox chant, owner-approved 2026-11-18; the shloka's English gloss appears on screen later in the story, so the opening verse is also a plant). Then the most dramatic moment of the story as an action, not a summary; then a teaser of 3 concrete surprises; then the promise; then the first bridge question. No greeting, no "today we will".
 - **Chapter ladder.** For every chapter write a `handoff` line: the question or problem that the NEXT chapter answers. Chapter N+1 opens by answering it. List them in a table under the open-loop tracker. The script-auditor fails a film with a chapter that has no handoff.
 - **Repeating beats:** when the film has several parallel parts (worlds, sons, vows), give each the same shape (how it began, one surprise that differs), so viewers can follow without effort.

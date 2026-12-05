@@ -45,6 +45,8 @@ NEW_KINDS = ("film", "epicshort")
 # the Ravana's Curses film (owner, 2026-11-28). Older films are not changed.
 OLD_OPENING_FILMS = ("film-r-indrajit", "film-r-vibhishana", "film-r-kumbhakarna", "film-r-ram-setu",
                      "film-r-ravana-end", "film-m04-karna")
+# Two-outro rule (owner, 2026-11-29, PRINCIPLES 73) starts with the next film; everything already built is exempt.
+TWO_OUTRO_EXEMPT = OLD_OPENING_FILMS + ("film-r-ravana-curses", "film-r-vibhishana-leela", "teaser")
 PIPELINE_STATE = ROOT / "pipeline" / "state.json"
 LUFS_TARGET, LUFS_TOL = -14.0, 0.5
 CLOSING_FASTER_BY = 1.12   # closing line chars/sec must beat the median line by this factor
@@ -580,11 +582,40 @@ def audit(sid):
                 add(sev, "motion", "editor", msg)
         except Exception as e:  # the check must never break the audit itself
             add("warn", "motion", "editor", f"motion_check could not run: {e}")
+    # Shloka check (owner, 2026-11-30, PRINCIPLES 76): every chant line has a ShlokaCard, a full hold (0.42 s x words),
+    # a highlight tied to the voice window; clips under 0.30 s per word are warnings.
+    if kind in NEW_KINDS:
+        try:
+            sys.path.insert(0, str(ROOT / "tools"))
+            import shloka_check
+            for sev, msg in shloka_check.check(sid)[0]:
+                add("blocker" if sev == "FAIL" else "warn", "shloka", "editor", msg)
+        except Exception as e:  # the check must never break the audit itself
+            add("warn", "shloka", "editor", f"shloka_check could not run: {e}")
+    # Voice overlap (owner, 2026-11-30, PRINCIPLES 79): no two voice segments overlap; a female-spoken shloka or line plays
+    # once in the female voice (no Knox copy); no female voice on a male or narrator line.
+    if kind in NEW_KINDS:
+        try:
+            sys.path.insert(0, str(ROOT / "tools"))
+            import voice_overlap_check
+            for sev, msg in voice_overlap_check.check(sid)[0]:
+                add("blocker" if sev == "FAIL" else "warn", "voice-overlap", "editor", msg)
+        except Exception as e:  # the check must never break the audit itself
+            add("warn", "voice-overlap", "editor", f"voice_overlap_check could not run: {e}")
     if abs(dur - tl["duration"]) > 1.0:
         add("blocker", "sync", "render", f"Video is {dur:.1f}s but timeline says {tl['duration']:.1f}s. Render is stale.")
     title_name = re.sub(r"( v\d+)?\.mp4$", ".mp4", re.sub(r"^\d+ - ", "", pathlib.Path(video).name))
     if not any((MOVIES / sub / title_name).exists() for sub in ("ready", "uploaded")):
         add("warn", "delivery", "copy", f"Not in {MOVIES}/ready or /uploaded. Rule 5: every finished video goes to ready/, and moves to uploaded/ once it is on YouTube and Instagram.")
+
+    # Two outros (owner, 2026-11-29, PRINCIPLES 73): a new film/Short ships as <name>-yt.mp4 (subscribe outro) and
+    # <name>-fb.mp4 (follow outro), made by studio/render_two_outros.py. Videos finished before the rule are exempt.
+    if kind in NEW_KINDS and not str(sid).startswith(TWO_OUTRO_EXEMPT):
+        stem = pathlib.Path(title_name).stem
+        places = [pathlib.Path(video).parent] + [MOVIES / sub for sub in ("ready", "uploaded")]
+        for tag, what in (("yt", "YouTube (subscribe outro)"), ("fb", "Facebook/Instagram (follow outro)")):
+            if not any(glob.glob(str(p / f"*{stem}*-{tag}.mp4")) or glob.glob(str(p / f"{sid}-{tag}.mp4")) for p in places):
+                add("blocker", "two-outros", "render", f"No -{tag}.mp4 file for {what}. Rule 73: render once with studio/render_two_outros.py, ship <name>-yt.mp4 and <name>-fb.mp4.")
 
     # Ready-folder guardrail (owner, 2026-10-31, PRINCIPLES.md rule 14): a video in ready/ needs a metadata entry.
     if (MOVIES / "ready" / title_name).exists():

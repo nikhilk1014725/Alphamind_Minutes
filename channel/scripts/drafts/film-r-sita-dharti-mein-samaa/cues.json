@@ -1,0 +1,33 @@
+{
+  "moods": {
+    "ch01": "dread",
+    "ch02": "unease",
+    "ch03": "grief",
+    "ch04": "strings",
+    "ch05": "devotion",
+    "ch06": "unease",
+    "ch07": "grief",
+    "ch08": "wonder",
+    "ch09": "dread",
+    "ch10": "wonder",
+    "ch11": "grief",
+    "ch12": "unease"
+  },
+  "bed_cuts": [
+    ["05.05", "devotion"],
+    ["09.01", "dread"],
+    ["11.01", "grief"]
+  ],
+  "cues": [
+    ["01.01", 0.0, "whoosh", 0.70],
+    ["04.05", 0.0, "bell", 0.55],
+    ["08.08", 0.0, "bell", 0.55],
+    ["09.06", 0.0, "gong", 0.75],
+    ["10.10", 0.0, "whoosh", 0.70],
+    ["12.02", 0.0, "bell", 0.60]
+  ],
+  "mutes": [
+    ["09.04", 0.0, "09.04", "end"],
+    ["11.01", 0.0, "11.01", "end"]
+  ]
+}

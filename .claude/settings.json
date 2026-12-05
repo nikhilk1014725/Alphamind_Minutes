@@ -7,6 +7,11 @@
             "type": "command",
             "command": "python3 /Users/nikhilkumar/Projects/AplhaMinds/channel/tools/review_inbox.py --hook",
             "timeout": 20
+          },
+          {
+            "type": "command",
+            "command": "python3 /Users/nikhilkumar/Projects/AplhaMinds/channel/tools/engagement_reminder.py --hook",
+            "timeout": 10
           }
         ]
       }

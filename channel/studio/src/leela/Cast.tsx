@@ -97,6 +97,42 @@ export const CAST: Record<string, Entry> = {
   matali: {p: 'fold', mood: 'calm', c: ch({id: 'matali', name: 'Matali', ...FAIR, lc: '#f5c542', lcD: '#cf9a22', trim: '#2f8a5a', crown: 'cone', shawl: '#2f8a5a', gem: '#3a6aa8'})},
   agastya: {p: 'bless', mood: 'calm', c: ch({id: 'agastya', name: 'Agastya', body: 'old', ...DUSK, lower: 'robe', lc: '#d8641e', lcD: '#a8480e', trim: '#8a1f2a', hair: 'jata', hc: WHITE, beard: 'long', tilak: 'tripundra', itemL: 'kamandalu', shawl: '#e8a456'})},
   sarathi: {p: 'fold', mood: 'calm', c: ch({id: 'sarathi', name: 'Sarathi', ...BRONZE, face: 'demon', hair: 'short', hc: HAIR, moustache: true, upper: 'kavach', uc: '#8a6a2a', lc: '#3a2a1a', lcD: '#241a10', trim: '#c2372b', crown: 'band', gem: '#c2372b'})},
+  // ---- Ram Setu film additions (Topic R14)
+  samudra: {p: 'stand', mood: 'calm', c: ch({id: 'samudra', name: 'Samudra', skin: '#236e96', skinD: '#164863', lower: 'dhoti', lc: '#c2372b', lcD: '#962620', trim: '#f2c14e', crown: 'king', gem: '#38bdf8', moustache: true, garland: '#ffffff', shawl: '#f2c14e', itemR: 'conch'})},
+  valmiki: {p: 'sitFloorHold', mood: 'calm', c: ch({id: 'valmiki', name: 'Valmiki', body: 'old', ...DUSK, lower: 'robe', lc: '#f2c58a', lcD: '#d09a5a', trim: '#c2372b', hair: 'jata', hc: WHITE, beard: 'long', tilak: 'tripundra', itemR: 'book', shawl: '#e8a456'})},
+  vishwakarma: {p: 'bless', mood: 'calm', c: ch({id: 'vishwakarma', name: 'Vishwakarma', ...FAIR, lower: 'dhoti', lc: '#f5c542', lcD: '#cf9a22', trim: '#c2372b', hair: 'bun', hc: GREY, beard: 'short', crown: 'king', gem: '#2f8a5a', tilak: 'u', shawl: '#c2372b', itemR: 'staff'})},
+  ganga: {p: 'stand', mood: 'calm', c: ch({id: 'ganga', name: 'Ganga', body: 'female', ...FAIR, lower: 'saree', lc: '#e0f2fe', lcD: '#bae6fd', trim: '#0284c7', upper: 'blouse', uc: '#0284c7', face: 'female', hair: 'braid', crown: 'queen', tilak: 'none', gem: '#38bdf8', garland: '#ffffff', extra: ['lotus', 'lotus']})},
+  sindhu: {p: 'stand', mood: 'calm', c: ch({id: 'sindhu', name: 'Sindhu', body: 'female', ...WHEAT, lower: 'saree', lc: '#dcfce7', lcD: '#bbf7d0', trim: '#16a34a', upper: 'blouse', uc: '#16a34a', face: 'female', hair: 'braid', crown: 'queen', tilak: 'none', gem: '#22c55e', garland: '#ffffff', extra: ['lotus', 'lotus']})},
+  // ---- Kumbhakarna film addition (Topic B05)
+  saraswati: {p: 'veena', mood: 'calm', c: ch({id: 'saraswati', name: 'Saraswati', body: 'female', ...FAIR, lower: 'saree', lc: '#f6f3ea', lcD: '#dfd9c8', trim: '#e0a02a', upper: 'blouse', uc: '#f6f3ea', face: 'female', hair: 'braid', crown: 'queen', tilak: 'dot', itemR: 'veena', gem: '#38bdf8', garland: '#ffffff'})},
+  // ---- Ravana's Curses film additions (Topic B06)
+  kubera: {p: 'sit', mood: 'calm', c: ch({id: 'kubera', name: 'Kubera', body: 'stout', ...FAIR, lc: '#f5c542', lcD: '#cf9a22', trim: '#2f8a5a', crown: 'king', gem: '#2f8a5a', moustache: true, shawl: '#c2372b', itemR: 'gada'})},
+  nandi: {p: 'stand', mood: 'angry', c: ch({id: 'nandi', name: 'Nandi', ...DUSK, face: 'monkey', muzzle: '#f2dcae', lc: '#e0902a', lcD: '#b06a1a', trim: '#c2372b', hair: 'jata', hc: '#2a1812', tilak: 'tripundra', itemR: 'staff', shawl: '#c2372b'})},
+  vedavati: {p: 'sitFloor', mood: 'calm', c: ch({id: 'vedavati', name: 'Vedavati', body: 'female', ...FAIR, lower: 'saree', lc: '#e8a456', lcD: '#c48036', trim: '#8a1f2a', upper: 'blouse', uc: '#c8641e', face: 'female', hair: 'open', crown: 'none', tilak: 'tripundra', garland: '#f6f0e0'})},
+  anaranya: {p: 'bow', mood: 'angry', c: ch({id: 'anaranya', name: 'Anaranya', body: 'old', ...DUSK, lc: '#f6efe0', lcD: '#d9cdb0', trim: '#c2372b', hc: WHITE, beard: 'long', moustache: true, crown: 'king', tilak: 'u', itemR: 'bow', shawl: '#c2372b'})},
+  rambha: {p: 'fold', mood: 'sad', c: ch({id: 'rambha', name: 'Rambha', body: 'female', ...FAIR, lower: 'saree', lc: '#f08aa6', lcD: '#c96280', trim: '#f2c14e', upper: 'blouse', uc: '#c96280', face: 'female', hair: 'braid', crown: 'queen', tilak: 'dot', garland: '#f6f0e0', gem: '#38bdf8'})},
+  nalakubara: {p: 'point', mood: 'angry', c: ch({id: 'nalakubara', name: 'Nalakubara', ...FAIR, lc: '#3a6aa8', lcD: '#284e80', trim: '#f2c14e', crown: 'cone', gem: '#38bdf8', shawl: '#f2c14e', itemL: 'kamandalu'})},
+  // ---- Sita Agni Pariksha film additions (#64)
+  agni: {p: 'bless', mood: 'calm', c: ch({id: 'agni', name: 'Agni Dev', skin: '#e86b2c', skinD: '#b84818', lower: 'pitambar', lc: '#c2372b', lcD: '#962620', trim: '#f5c542', crown: 'king', tilak: 'u', arms: 4, extra: ['lotus', 'mala'], itemR: 'kamandalu', shawl: '#f5c542', garland: '#ff9e2c', gem: '#ffd970'})},
+  lav: {p: 'bow', mood: 'smile', c: ch({id: 'lav', name: 'Lav', body: 'child', ...BLUE, face: 'child', lower: 'valkala', lc: '#e0762a', lcD: '#b0541a', trim: '#c2372b', hair: 'bun', tilak: 'dot', itemR: 'bow'})},
+  kush: {p: 'bow', mood: 'smile', c: ch({id: 'kush', name: 'Kush', body: 'child', ...FAIR, face: 'child', lower: 'valkala', lc: '#2f8a5a', lcD: '#1f6a42', trim: '#e0a02a', hair: 'bun', tilak: 'dot', itemR: 'bow'})},
+  // ---- Lav-Kush Ashwamedha film additions (#69)
+  ayodhyaSoldier1: {p: 'hold', mood: 'calm', c: ch({id: 'ayodhyaSoldier1', name: 'Ayodhya Soldier 1', ...WHEAT, upper: 'kavach', uc: '#9a6a2a', lc: '#c2372b', lcD: '#8f2420', trim: '#f2c14e', crown: 'band', hair: 'short', moustache: true, itemR: 'spear'})},
+  ayodhyaSoldier2: {p: 'hold', mood: 'calm', c: ch({id: 'ayodhyaSoldier2', name: 'Ayodhya Soldier 2', body: 'stout', ...DUSK, upper: 'kavach', uc: '#7a5220', lc: '#e0762a', lcD: '#b0541a', trim: '#f2c14e', crown: 'band', hair: 'bun', beard: 'short', itemR: 'sword'})},
+  ayodhyaCaptain: {p: 'point', mood: 'angry', c: ch({id: 'ayodhyaCaptain', name: 'Ayodhya Captain', ...FAIR, upper: 'kavach', uc: '#b9832a', lc: '#8a1f2a', lcD: '#5e141c', trim: '#f5c542', crown: 'cone', moustache: true, shawl: '#c2372b', itemR: 'sword'})},
+  ascetic1: {p: 'sitCross', mood: 'calm', c: ch({id: 'ascetic1', name: 'Ascetic (young)', body: 'lean', ...WHEAT, lower: 'valkala', lc: '#c98a4a', lcD: '#9c642a', trim: '#7a4a20', hair: 'jata', tilak: 'tripundra', itemR: 'kamandalu'})},
+  ascetic2: {p: 'sitCross', mood: 'calm', c: ch({id: 'ascetic2', name: 'Ascetic (elder)', body: 'old', ...DUSK, lower: 'valkala', lc: '#a87640', lcD: '#7a5228', trim: '#7a4a20', hair: 'jata', hc: GREY, beard: 'short', tilak: 'u', itemL: 'mala'})},
+  servant1: {p: 'fold', mood: 'calm', c: ch({id: 'servant1', name: 'Royal Attendant', ...WHEAT, lc: '#f0d9a0', lcD: '#c9ad6a', trim: '#c2372b', crown: 'band', hair: 'bun', shawl: '#c2372b'})},
+  king1: {p: 'fold', mood: 'calm', c: ch({id: 'king1', name: 'Allied King 1', ...FAIR, lc: '#2f8a5a', lcD: '#1f6a42', trim: '#f5c542', crown: 'king', moustache: true, shawl: '#e0a02a'})},
+  king2: {p: 'fold', mood: 'calm', c: ch({id: 'king2', name: 'Allied King 2', ...DUSK, lc: '#3a6aa8', lcD: '#244878', trim: '#f5c542', crown: 'king', beard: 'short', shawl: '#c2372b'})},
+  // ---- Sita Dharti Mein Samaa additions (#74-#78)
+  bhumiDevi: {p: 'bless', mood: 'smile', c: ch({id: 'bhumiDevi', name: 'Bhumi Devi', body: 'female', ...WHEAT, lower: 'saree', lc: '#2f8a5a', lcD: '#1f5a3a', trim: '#f5c542', upper: 'blouse', uc: '#2f8a5a', face: 'female', hair: 'braid', crown: 'queen', tilak: 'dot', garland: '#f08aa6', gem: '#f5c542', extra: ['lotus', 'lotus']})},
+  sitaAshram: {p: 'fold', mood: 'calm', c: ch({id: 'sitaAshram', name: 'Sita (Ashram)', body: 'female', ...FAIR, lower: 'saree', lc: '#d87624', lcD: '#a85616', trim: '#8a3a18', upper: 'blouse', uc: '#a85616', face: 'female', hair: 'braid', crown: 'none', tilak: 'none', gem: 'none'})},
+  janaka: {p: 'bless', mood: 'smile', c: ch({id: 'janaka', name: 'King Janaka', body: 'old', ...FAIR, lc: '#f5c542', lcD: '#cf9a22', trim: '#8a1f2a', hc: WHITE, beard: 'long', moustache: true, crown: 'king', tilak: 'u', shawl: '#8a1f2a', gem: '#2f8a5a'})},
+  // ---- Ram Sarayu Jal Samadhi additions (#79-#83)
+  kaal: {p: 'point', mood: 'calm', c: ch({id: 'kaal', name: 'Kaal', ...DEEPBLUE, lower: 'robe', lc: '#2b3a6a', lcD: '#1a2448', trim: '#f5c542', hair: 'jata', hc: '#dce4f7', beard: 'short', tilak: 'tripundra', itemL: 'staff', shawl: '#4a5d9a'})},
+  durvasa: {p: 'point', mood: 'angry', c: ch({id: 'durvasa', name: 'Durvasa', body: 'lean', ...DUSK, lower: 'robe', lc: '#a8321e', lcD: '#7a2012', trim: '#f2c14e', hair: 'jata', hc: GREY, beard: 'short', moustache: true, tilak: 'tripundra', itemR: 'staff', shawl: '#c2372b'})},
+  ramaWhite: {p: 'stand', mood: 'calm', c: ch({id: 'ramaWhite', name: 'Rama (white robes)', ...BLUE, lc: '#f6f2e8', lcD: '#d4ccb8', trim: '#f5c542', crown: 'none', hair: 'bun', tilak: 'u', shawl: '#efe9d8', garland: '#f6f0e0'})},
 };
 
 export const SHEETS: string[][] = [
@@ -111,6 +147,9 @@ export const SHEETS: string[][] = [
   ['courtier1', 'courtier2', 'courtier3', 'pandit1', 'pandit2', 'hunter', 'ravanaYoung'],
   ['lankaCitizenM', 'lankaCitizenF'],
   ['sushena', 'matali', 'agastya', 'sarathi'],
+  ['samudra', 'valmiki', 'vishwakarma', 'ganga', 'sindhu', 'saraswati'],
+  ['kubera', 'nandi', 'vedavati', 'anaranya', 'rambha', 'nalakubara'],
+  ['agni', 'lav', 'kush'],
 ];
 
 // 8 different Lanka citizens for the pyre crowd (i = 0..n): alternates man / woman, varies skin, cloth, hair and build.

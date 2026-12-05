@@ -113,7 +113,7 @@ def number_of(title):
                 if norm(m.group(2)) == want:
                     return cur
             # owner's file rename (2026-11-19): a section's "- File: ready/<name>" line also names the video
-            f = re.match(r"-\s*File:\s*ready/(\S+\.mp4)", line)
+            f = re.match(r"-\s*File:\s*ready/(.+?\.mp4)(?=\s|$)", line)
             if f and cur is not None and norm(f.group(1)) == want:
                 return cur
     return None
@@ -209,6 +209,9 @@ def hook():
         if dest.lower().endswith(".mp4"):
             titles = [dest]
         else:  # destination is the folder: titles come from the .mp4 sources
+            non_mp4 = [a for a in args[:-1] if a.lower().endswith(".png")]
+            if non_mp4:
+                deny.append(f"PNG files are never allowed in ready/ ({', '.join(os.path.basename(x) for x in non_mp4)}); keep thumbnails in channel/thumbs/")
             titles = [a for a in args[:-1] if a.lower().endswith(".mp4")] or [dest]
         for t in titles:
             for p in check(t):
@@ -290,6 +293,11 @@ def main():
         return 1 if probs else 0
     files = args if args else ready_files()
     bad = 0
+    if not args and os.path.isdir(READY):
+        pngs = sorted(f for f in os.listdir(READY) if f.lower().endswith(".png"))
+        for p in pngs:
+            bad += 1
+            print(f"FAIL {p}\n     PNG files are not allowed in ready/ (keep thumbnails in channel/thumbs/)")
     for f in files:
         probs = check(f)
         if probs:

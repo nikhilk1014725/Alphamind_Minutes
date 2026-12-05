@@ -1,0 +1,27 @@
+{
+  "id": "film-r-sita-dharti-mein-samaa-s2",
+  "kind": "epicshort",
+  "verdict": "PASS",
+  "frame_review": "done",
+  "audited_at": "2026-12-02T20:36:00+05:30",
+  "files": {
+    "yt": "channel/studio/out/film-r-sita-dharti-mein-samaa-s2/film-r-sita-dharti-mein-samaa-s2-yt.mp4",
+    "fb": "channel/studio/out/film-r-sita-dharti-mein-samaa-s2/film-r-sita-dharti-mein-samaa-s2-fb.mp4",
+    "script": "channel/scripts/drafts/film-r-sita-dharti-mein-samaa-s2/script.json",
+    "thumbnail": "channel/thumbs/film-r-sita-dharti-mein-samaa-s2.png"
+  },
+  "metrics": {
+    "duration_s": 91.63,
+    "resolution": "1080x1920",
+    "fps": 30,
+    "loudness_lufs_yt": -14.3,
+    "true_peak_dbtp_yt": -2.1,
+    "loudness_lufs_fb": -14.3,
+    "true_peak_dbtp_fb": -2.1,
+    "lines": 23,
+    "motion_check": "PASS (0 blockers)",
+    "shloka_check": "PASS (1 chant line)",
+    "voice_overlap_check": "PASS (23 segments, 0 overlapping pairs)"
+  },
+  "issues": []
+}

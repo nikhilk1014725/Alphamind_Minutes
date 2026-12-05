@@ -31,6 +31,8 @@ def words(s):
 QUESTION_BY = 10.0
 SHLOKA_BY = 25.0
 PREV_NOT_BEFORE = 60.0
+# Recap-hook intro (owner, 2026-11-29; PRINCIPLES 74): the previous film named in one short line inside the hook.
+RECAP_HOOK_FROM, RECAP_HOOK_BY, RECAP_HOOK_MAX_WORDS = 3.0, 12.0, 20
 
 
 def line_times(L):
@@ -65,7 +67,11 @@ def film_opening(L):
         out.append(("warn", L[chant_i].get("id"), f"first shloka starts at ~{T[chant_i][0]:.0f} s: put it right after the hook (aim 0:10-0:25, fix-plan A5)"))
     prev_i = next((i for i, l in enumerate(L) if l.get("part") == "prev"), None)
     if prev_i is not None and T[prev_i][0] < PREV_NOT_BEFORE:
-        out.append(("BLOCKER", L[prev_i].get("id"), f"'pichhli katha' line starts at ~{T[prev_i][0]:.0f} s: keep it out of the first {PREV_NOT_BEFORE:.0f} s (later, or one short line folded in after the story has started; 97% of viewers are new) (owner, 2026-11-28; PRINCIPLES 42)"))
+        # Recap-hook intro (owner, 2026-11-29; PRINCIPLES 74): one short line naming the previous film may sit
+        # in 0:03-0:12 as part of the hook. Anywhere else in the first minute is still a blocker.
+        s, n = T[prev_i][0], words(L[prev_i].get("say", ""))
+        if not (RECAP_HOOK_FROM <= s <= RECAP_HOOK_BY and n <= RECAP_HOOK_MAX_WORDS):
+            out.append(("BLOCKER", L[prev_i].get("id"), f"'pichhli katha' line starts at ~{s:.0f} s with {n} words: either the recap hook (start {RECAP_HOOK_FROM:.0f}-{RECAP_HOOK_BY:.0f} s, at most {RECAP_HOOK_MAX_WORDS} words, PRINCIPLES 74) or after {PREV_NOT_BEFORE:.0f} s (PRINCIPLES 42)"))
     return out
 
 

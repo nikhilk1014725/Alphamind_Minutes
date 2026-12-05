@@ -158,12 +158,22 @@ def gemini_voice_for(spec, voice_arg):
     return name, spec.get("voice", {}).get("style") or pick["style"]
 
 
-def speak_gemini(text, voice, style, out_wav):
-    """One line -> 24 kHz mono WAV. Never prints the key."""
+def speak_gemini(text, voice, style, out_wav, ctx=None):
+    """One request -> 24 kHz mono WAV. Never prints the key.
+    Every HTTP attempt is written to stats/gemini_calls.jsonl (tools/gemini_log.py), and the call is refused
+    when today's budget (GEMINI_DAILY_LIMIT, default 10) is already used, unless GEMINI_FORCE=1.
+    See the count with: python3 channel/tools/gemini_calls.py"""
+    import gemini_log
+    ctx = dict(ctx or {})
+    gemini_log.guard(1, ctx.get("video", "?"))
     key = gemini_key()
     models_to_try = [os.environ.get("GEMINI_MODEL", "gemini-3.8-flash-tts")]
     if "gemini-3.8-flash-lite-tts" not in models_to_try:
         models_to_try.append("gemini-3.8-flash-lite-tts")
+
+    def log(model, status, code=None, note=""):
+        gemini_log.record({**ctx, "voice": voice, "model": model, "chars": len(text),
+                           "status": status, "code": code, "note": note[:160]})
 
     data = None
     last_err = None
@@ -182,11 +192,13 @@ def speak_gemini(text, voice, style, out_wav):
             try:
                 with urllib.request.urlopen(req, timeout=int(os.environ.get('GEMINI_TIMEOUT', '900'))) as r:
                     data = json.load(r)
+                log(model, "ok", 200)
                 last_err = None
                 break
             except urllib.error.HTTPError as e:
                 msg = e.read().decode("utf-8", "ignore")[:300].replace(key, "<key>")
                 last_err = e
+                log(model, "daily_cap" if (e.code == 429 and "per day" in msg) else ("rate_limit" if e.code == 429 else "error"), e.code, msg)
                 if e.code == 429 and "per day" in msg:
                     print(f"  Model {model} hit daily rate limit, trying next model...", flush=True)
                     break
@@ -210,19 +222,56 @@ def speak_gemini(text, voice, style, out_wav):
     out_wav.write_bytes(base64.b64decode(blocks[-1]["data"]))
 
 
+def unit_text(lines):
+    """The exact text one request reads: the lines joined by the pause tag."""
+    return f" {GEMINI_BOUNDARY}\n".join(l["say"].strip() for l in lines) if GEMINI_BOUNDARY else "\n".join(l["say"].strip() for l in lines)
+
+
+def unit_hash(lines, voice, style):
+    """Cache key of one request (text + voice + style). tools/voice_batch.py writes caches with the same key."""
+    return hashlib.sha256(json.dumps([unit_text(lines), voice, style], ensure_ascii=False).encode()).hexdigest()[:16]
+
+
 def gemini_full(spec, lines, voice, style, out, tag=""):
     """ONE request for the whole script (free tier: 10 requests a day). Cached by a hash of text+voice+style,
-    so re-running the build never spends another request unless the words, voice or style changed."""
-    text = f" {GEMINI_BOUNDARY}\n".join(l["say"].strip() for l in lines) if GEMINI_BOUNDARY else "\n".join(l["say"].strip() for l in lines)
-    h = hashlib.sha256(json.dumps([text, voice, style], ensure_ascii=False).encode()).hexdigest()[:16]
+    so re-running the build never spends another request unless the words, voice or style changed.
+    tools/voice_batch.py can fill this cache for several videos with ONE request (then this spends none)."""
+    text = unit_text(lines)
+    h = unit_hash(lines, voice, style)
     full, meta = out / f"gemini_full{tag}.wav", out / f"gemini_full{tag}.json"
     if full.exists() and meta.exists() and json.loads(meta.read_text()).get("hash") == h:
         print("Gemini: reusing cached audio (no request spent)", flush=True)
         return full
     print(f"Gemini: 1 request for the whole script ({len(text)} characters, voice {voice})", flush=True)
-    speak_gemini(text, voice, style, full)
+    speak_gemini(text, voice, style, full, ctx={"video": spec.get("id", "?"), "unit": tag or "main", "tool": "build_voice"})
     meta.write_text(json.dumps({"hash": h, "voice": voice, "style": style, "chars": len(text)}))
     return full
+
+
+SINGLE_KNOX_STYLE = (
+    "Speak the entire story in ONE single consistent male voice (Knox) from start to finish—never switch speakers or pitch into a different person. "
+    "Vary emotion naturally by context: warm and steady for narration, intense and urgent for dramatic peaks, soft and low for grief, "
+    "expressive for quoted dialogue, and slow devotional cadence for Sanskrit shlokas. Speak in Hindi."
+)
+
+
+def gemini_units(spec, voice_arg=None):
+    """The Gemini requests a build of this script makes, before the cache is checked:
+    [{"tag", "voice", "style", "lines"}]. Mirrors main() + gemini_groups() exactly (same tags, voices, styles),
+    so tools/voice_batch.py and tools/gemini_calls.py can plan and pre-fill them."""
+    gvoice, gstyle = gemini_voice_for(spec, voice_arg)
+    lines = spec["lines"]
+    if not any(l.get("gv") for l in lines):
+        return [{"tag": "", "voice": gvoice, "style": gstyle, "lines": lines}]
+    if os.environ.get("SINGLE_KNOX"):
+        v = gvoice.split("~")[0]
+        return [{"tag": f"_{v}_single", "voice": v, "style": SINGLE_KNOX_STYLE, "lines": lines}]
+    groups = {}
+    for l in lines:
+        groups.setdefault(l.get("gv") or gvoice, []).append(l)
+    styles = spec.get("gstyles", {})
+    return [{"tag": f"_{v}", "voice": v.split("~")[0], "style": styles.get(v, gstyle), "lines": sub}
+            for v, sub in sorted(groups.items(), key=lambda kv: len(kv[1]))]
 
 
 GEMINI_TRIES = int(os.environ.get('GEMINI_TRIES', '3'))     # owner 2026-11-02: Knox up to 3 tries, then Edge Madhur (set GEMINI_TRIES=1 to spend one request only)
@@ -255,11 +304,7 @@ def gemini_groups(spec, lines, out, tmp, default_voice, default_style):
     so a bad key or a daily cap shows up on the cheap call. Returns (wav list in line order, {voice: report})."""
     if os.environ.get("SINGLE_KNOX"):
         v = default_voice.split("~")[0]
-        style = (
-            "Speak the entire story in ONE single consistent male voice (Knox) from start to finish—never switch speakers or pitch into a different person. "
-            "Vary emotion naturally by context: warm and steady for narration, intense and urgent for dramatic peaks, soft and low for grief, "
-            "expressive for quoted dialogue, and slow devotional cadence for Sanskrit shlokas. Speak in Hindi."
-        )
+        style = SINGLE_KNOX_STYLE
         d = tmp / "grp_single"
         d.mkdir()
         os.environ.pop("SPLIT_CUTS", None)

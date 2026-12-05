@@ -1,0 +1,27 @@
+{
+  "id": "film-r-lav-kush-s4",
+  "kind": "epicshort",
+  "verdict": "PASS",
+  "frame_review": "done",
+  "audited_at": "2026-12-02T19:15:00+05:30",
+  "files": {
+    "yt": "channel/studio/out/film-r-lav-kush-s4/film-r-lav-kush-s4-yt.mp4",
+    "fb": "channel/studio/out/film-r-lav-kush-s4/film-r-lav-kush-s4-fb.mp4",
+    "script": "channel/scripts/drafts/film-r-lav-kush-s4/script.json",
+    "thumbnail": "channel/thumbs/film-r-lav-kush-s4.png"
+  },
+  "metrics": {
+    "duration_s": 93.23,
+    "resolution": "1080x1920",
+    "fps": 30,
+    "loudness_lufs_yt": -14.3,
+    "true_peak_dbtp_yt": -2.4,
+    "loudness_lufs_fb": -14.3,
+    "true_peak_dbtp_fb": -2.4,
+    "lines": 24,
+    "motion_check": "PASS (0 blockers, 2 warnings)",
+    "shloka_check": "PASS (1 chant line)",
+    "voice_overlap_check": "PASS (24 segments, 0 overlapping pairs)"
+  },
+  "issues": []
+}

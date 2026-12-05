@@ -1,4 +1,5 @@
 {
+  "_note": "Upload tracker. Source of truth is channel/metadata/week08.md (newest Status line in each block). Synced 2026-11-29 (59-63 added). 'scheduled' = set in platform, not re-checked. 'ready' = in ready/, not posted.",
   "09": {
     "youtube": "https://www.youtube.com/shorts/c4Yj_O8eRog",
     "instagram": "https://www.instagram.com/alphamindminutes/reel/DfMPG6BxRdL/",
@@ -94,7 +95,7 @@
     "facebook": "published 2026-11-10 19:08 IST, Content Library > Published (caption exact) + share toast; permalink not captured"
   },
   "32": {
-    "youtube": "https://youtube.com/shorts/WdqDqaGKHok",
+    "youtube": "https://youtube.com/shorts/WdqDuaGKHok",
     "facebook": "published 2026-11-11 13:57 IST, Content Library > Published (caption exact) + notification seen; /reel/ link not captured",
     "instagram": "https://www.instagram.com/reel/DfmDkPVRZxT/"
   },
@@ -105,17 +106,248 @@
   },
   "45": {
     "youtube": "https://youtu.be/IE3d2c5_21A",
-    "facebook": "posted 2026-11-14, link not captured",
-    "instagram": "not posted (films go to YouTube + Facebook only)"
-  },
-  "49": {
-    "youtube": "https://youtu.be/8LCWQSZSguA",
-    "facebook": "https://www.facebook.com/reel/2209071093819503/",
+    "facebook": "https://www.facebook.com/reel/2559709821216866 posted 2026-11-14 (link found by manager report 2026-11-21 on the FB Page grid; owner approved tracker fix 2026-11-21)",
     "instagram": "not posted (films go to YouTube + Facebook only)"
   },
   "46": {
     "instagram": "https://www.instagram.com/alphamindminutes/reel/DfzeQrmRp8w/",
     "youtube": "https://youtu.be/gjf7u6xXnX4",
-    "facebook": "published 2026-11-16 19:00 IST (scheduled), notification seen, link not captured"
+    "facebook": "https://www.facebook.com/reel/1812527643318209 published 2026-11-16 19:00 IST (link found by manager report 2026-11-21 on the FB Page grid; owner approved tracker fix 2026-11-21)",
+    "status": "live on all 3 (checked 2026-11-18); files in uploaded/"
+  },
+  "47": {
+    "youtube": "https://youtube.com/shorts/gSCa-n6zfl8 (live, confirmed via yt_api 2026-11-21)",
+    "facebook": "https://www.facebook.com/reel/895580523581094 live (link found by manager report 2026-11-21 on the FB Page grid; owner approved tracker fix 2026-11-21)",
+    "instagram": "posted 2026-11-20 by hand (owner asked in chat), URL not captured",
+    "status": "Short 2 (Hanuman). Earlier IG FAILED 18 Nov is superseded."
+  },
+  "48": {
+    "youtube": "https://youtube.com/shorts/V_KD1u6trnQ (live, confirmed via yt_api 2026-11-21)",
+    "facebook": "https://www.facebook.com/reel/1134802702515179 live (link found by manager report 2026-11-21 on the FB Page grid; owner approved tracker fix 2026-11-21)",
+    "instagram": "posted 2026-11-20 by hand (owner asked in chat), URL not captured; scheduled IG task disabled to avoid double post",
+    "status": "Short 3 (Lakshman arrow). Check profile count: 35 expected."
+  },
+  "49": {
+    "youtube": "https://youtu.be/8LCWQSZSguA",
+    "facebook": "https://www.facebook.com/reel/2209071093819503/",
+    "instagram": "not posted (films go to YouTube + Facebook only)",
+    "status": "live on YouTube + Facebook since 2026-11-17; files in uploaded/"
+  },
+  "50": {
+    "youtube": "https://youtu.be/DRtiBhANBPM (live, confirmed via yt_api 2026-11-21)",
+    "facebook": "https://www.facebook.com/reel/2317850952328790 live, 207 views on 2026-11-21 (link found by manager report 2026-11-21 on the FB Page grid; owner approved tracker fix 2026-11-21). Earlier this reel was wrongly logged under 51.",
+    "instagram": "not posted (films go to YouTube + Facebook only)",
+    "status": "Vibhishana Leela film, 'Who Was the Stain on the Lanka?'. YouTube public 2026-11-19. week08 has an older READY line that conflicts; newer line used. File moved to uploaded/ 2026-11-25 (move to uploaded/ after owner check)."
+  },
+  "51": {
+    "status": "YouTube live; Facebook live; Instagram NOT posted (owner must ask by name). File moved to uploaded/ 2026-11-24 (YouTube + Facebook only, no Instagram).",
+    "facebook": "https://www.facebook.com/reel/1459084696417840 live, 107 views on 2026-11-21 (link found by manager report 2026-11-21 on the FB Page grid; owner approved tracker fix 2026-11-21). Old entry pointed to reel 2317850952328790, which is film 50's reel (caption 'Who Was the Stain on the Lanka?').",
+    "instagram": "NOT posted (failed at account picker 2026-11-21; owner must ask explicitly before any Instagram upload)",
+    "youtube": "https://youtube.com/shorts/nTCI_v0Pkj4 (posted 2026-11-21 ~15:23 IST, Public, confirmed via yt_api; pinned comment in place; English subtitles NOT added)"
+  },
+  "52": {
+    "status": "YouTube: LIVE, Public, published 24 Nov 2026 ~14:28 IST. Link https://youtube.com/shorts/kqURs8jMRB8. English subtitles published (1 track). Pinned comment posted and pinned. Made for Kids = No, AI = Yes. Facebook: Reel PUBLIC 24 Nov 2026 ~14:35 IST (AI label on), link https://www.facebook.com/reel/1462233781940201. Instagram NOT posted. ready/ original untouched; project copy kept. | File moved to uploaded/ 2026-11-24 (YouTube + Facebook only, no Instagram).",
+    "facebook": "https://www.facebook.com/reel/1462233781940201",
+    "facebook_at": "2026-11-24"
+  },
+  "53": {
+    "status": "YouTube: SCHEDULED, Public, 25 Nov 2026 12:30 IST (GMT+05:30), https://youtube.com/shorts/5eM1fqONP1E. English subtitles published (1 track). Pinned comment NOT yet (add after the video goes live at 12:30 IST). Made for Kids = No, AI = Yes. Facebook: Reel SCHEDULED 25 Nov 2026 12:30 IST (AI label on), link not captured. Instagram NOT posted. ready/ original untouched; file NOT moved to uploaded/ yet (owner to move after the scheduled times pass).",
+    "youtube": "https://youtube.com/shorts/5eM1fqONP1E",
+    "youtube_at": "2026-11-25 12:30 IST (scheduled)",
+    "facebook": "link not captured",
+    "facebook_at": "2026-11-25 12:30 IST (scheduled)"
+  },
+  "54": {
+    "status": "YouTube PUBLIC 2026-11-23; Facebook posted 2026-11-23 (processing, link not captured, not re-checked) | File moved to uploaded/ 2026-11-25 (live on YouTube + Facebook; no Instagram).",
+    "youtube": "https://youtu.be/XQupdvKr5IU",
+    "youtube_at": "2026-11-23",
+    "facebook": "posted 2026-11-23, link not captured",
+    "facebook_at": "2026-11-23"
+  },
+  "55": {
+    "status": "YouTube + Facebook SCHEDULED 27 Nov 2026 12:30 IST (Public). Not re-checked live. Instagram NOT posted (not asked). File still in ready/ until both verified live. Audit waiver (owner 2026-11-25).",
+    "youtube": "https://youtube.com/shorts/r-7IoM4saA0",
+    "youtube_at": "2026-11-27 12:30 IST (scheduled)",
+    "facebook": "link not captured",
+    "facebook_at": "2026-11-27 12:30 IST (scheduled, Reel)"
+  },
+  "56": {
+    "status": "YouTube + Facebook SCHEDULED 27 Nov 2026 18:30 IST (Public). Not re-checked live. Instagram NOT posted (not named). File still in ready/ until both verified live. Audit waiver (owner 2026-11-25).",
+    "youtube": "https://youtube.com/shorts/iXODL20REpw",
+    "youtube_at": "2026-11-27 18:30 IST (scheduled)",
+    "facebook": "link not captured",
+    "facebook_at": "2026-11-27 18:30 IST (scheduled, Reel)"
+  },
+  "43": {
+    "status": "YouTube PUBLIC 2026-11-24 (uploaded; Studio shows 'Published 24 Nov 2026', time not read); link https://www.youtube.com/shorts/q0BCrg10BmA (live page check OK). Instagram not posted (owner rule). Facebook Reel PUBLIC 2026-11-24 ~11:14 IST (link https://www.facebook.com/reel/29893486080292330, page loads, caption OK). File moved to uploaded/ 2026-11-24 (owner: YouTube + Facebook only, no Instagram)",
+    "youtube": "https://www.youtube.com/shorts/q0BCrg10BmA",
+    "youtube_at": "2026-11-24",
+    "facebook": "https://www.facebook.com/reel/29893486080292330",
+    "facebook_at": "2026-11-24"
+  },
+  "57": {
+    "youtube": "https://youtu.be/gFjZZSNAYow (scheduled 2026-11-25 18:30 IST, not re-checked)",
+    "facebook": "scheduled 2026-11-25 18:30 IST (Public, seen in Scheduled list after reload; shows reel icon; link not captured; not re-checked)"
+  },
+  "58": {
+    "status": "YouTube + Facebook SCHEDULED 27 Nov 2026 19:00 IST (Public). Not re-checked live. Audit: owner said complete 2026-11-27 (no audit.json on disk). Subtitles not uploaded. File still in ready/ until both verified live.",
+    "youtube": "https://youtu.be/tg0yG87SwH4",
+    "youtube_at": "2026-11-27 19:00 IST (scheduled)",
+    "facebook": "link not captured",
+    "facebook_at": "2026-11-27 19:00 IST (scheduled, Reel)"
+  },
+  "59": {
+    "youtube": "https://youtu.be/in6EhavaD9M",
+    "facebook": "scheduled 2026-11-29 10:00 IST (Reel, Public, no AI label: control not found in FB composer)",
+    "status": "YouTube PUBLIC 29 Nov 2026 (Studio list). Facebook Reel SCHEDULED 29 Nov 10:00 IST. Instagram NOT posted. File moved ready/ -> uploaded/ 2026-11-29."
+  },
+  "60": {
+    "youtube": "https://youtube.com/shorts/ReYggxXH7iI (scheduled 29 Nov 12:30 IST, from agent report; seen in Studio Shorts list as scheduled)",
+    "facebook": "scheduled 2026-11-29 12:30 IST (Reel, Public, no AI label)",
+    "status": "Short #60. File moved ready/ -> uploaded/ 2026-11-29."
+  },
+  "61": {
+    "youtube": "https://youtube.com/shorts/tZsZmsp94Cs (scheduled 29 Nov 15:40 IST, from agent report; seen in Studio Shorts list as scheduled)",
+    "facebook": "scheduled 2026-11-29 15:40 IST (Reel, Public, no AI label)",
+    "status": "Short #61. File moved ready/ -> uploaded/ 2026-11-29."
+  },
+  "62": {
+    "youtube": "https://youtube.com/shorts/YAb1vqCx8mA (scheduled 29 Nov 18:50 IST, from agent report; seen in Studio Shorts list as scheduled)",
+    "facebook": "scheduled 2026-11-29 18:50 IST (Reel, Public, no AI label)",
+    "status": "Short #62. File moved ready/ -> uploaded/ 2026-11-29."
+  },
+  "63": {
+    "youtube": "https://youtube.com/shorts/Sa-sf3I9IjU (scheduled 29 Nov 22:00 IST, from agent report; seen in Studio Shorts list as scheduled)",
+    "facebook": "scheduled 2026-11-29 22:00 IST (Reel, Public, no AI label)",
+    "status": "Short #63. File moved ready/ -> uploaded/ 2026-11-29."
+  },
+  "64": {
+    "status": "YouTube public 2026-12-01 (https://youtu.be/-w6PfbFpxMg); Facebook posted 2026-12-01; moved to uploaded/",
+    "id": "film-r-sita-agni-pariksha",
+    "kind": "film",
+    "aspect_ratio": "16:9",
+    "ready_yt": "Movies/AlphaMind - Shorts/ready/film-r-sita-agni-pariksha-yt.mp4",
+    "ready_fb": "Movies/AlphaMind - Shorts/ready/film-r-sita-agni-pariksha-fb.mp4",
+    "thumb": "Movies/AlphaMind - Shorts/ready/film-r-sita-agni-pariksha.png",
+    "verdict": "PASS"
+  },
+  "65": {
+    "status": "Live 2026-12-02 13:00 IST: YouTube Public (https://youtube.com/shorts/csDJupQ6jiU) + Facebook Reel published (checked in Studio + FB Content Library 2026-12-03 09:55 IST); moved to uploaded/",
+    "id": "film-r-sita-agni-pariksha-s1",
+    "kind": "short",
+    "aspect_ratio": "9:16",
+    "ready_yt": "Movies/AlphaMind - Shorts/ready/film-r-sita-agni-pariksha-s1-yt.mp4",
+    "ready_fb": "Movies/AlphaMind - Shorts/ready/film-r-sita-agni-pariksha-s1-fb.mp4",
+    "thumb": "Movies/AlphaMind - Shorts/ready/film-r-sita-agni-pariksha-s1.png",
+    "verdict": "PASS"
+  },
+  "66": {
+    "status": "Live 2026-12-02 16:00 IST: YouTube Public (https://youtube.com/shorts/Fi_DYNgy3L4) + Facebook Reel published (checked in Studio + FB Content Library 2026-12-03 09:55 IST); moved to uploaded/",
+    "id": "film-r-sita-agni-pariksha-s2",
+    "kind": "short",
+    "aspect_ratio": "9:16",
+    "ready_yt": "Movies/AlphaMind - Shorts/ready/film-r-sita-agni-pariksha-s2-yt.mp4",
+    "ready_fb": "Movies/AlphaMind - Shorts/ready/film-r-sita-agni-pariksha-s2-fb.mp4",
+    "thumb": "Movies/AlphaMind - Shorts/ready/film-r-sita-agni-pariksha-s2.png",
+    "verdict": "PASS"
+  },
+  "67": {
+    "status": "Live 2026-12-02 19:00 IST: YouTube Public (https://youtube.com/shorts/52NBnQ5Dplw) + Facebook Reel published (checked in Studio + FB Content Library 2026-12-03 09:55 IST); moved to uploaded/",
+    "id": "film-r-sita-agni-pariksha-s3",
+    "kind": "short",
+    "aspect_ratio": "9:16",
+    "ready_yt": "Movies/AlphaMind - Shorts/ready/film-r-sita-agni-pariksha-s3-yt.mp4",
+    "ready_fb": "Movies/AlphaMind - Shorts/ready/film-r-sita-agni-pariksha-s3-fb.mp4",
+    "thumb": "Movies/AlphaMind - Shorts/ready/film-r-sita-agni-pariksha-s3.png",
+    "verdict": "PASS"
+  },
+  "68": {
+    "status": "Live 2026-12-02 21:30 IST: YouTube Public + Facebook Reel published (checked in Studio + FB Content Library 2026-12-03 09:55 IST); moved to uploaded/",
+    "id": "film-r-sita-agni-pariksha-s4",
+    "kind": "short",
+    "aspect_ratio": "9:16",
+    "ready_yt": "Movies/AlphaMind - Shorts/ready/film-r-sita-agni-pariksha-s4-yt.mp4",
+    "ready_fb": "Movies/AlphaMind - Shorts/ready/film-r-sita-agni-pariksha-s4-fb.mp4",
+    "thumb": "Movies/AlphaMind - Shorts/ready/film-r-sita-agni-pariksha-s4.png",
+    "verdict": "PASS"
+  },
+  "69": {
+    "status": "YouTube public 2026-12-02 19:44 IST (https://youtu.be/nnoCOnSBIUU); Facebook posted 2026-12-02 ~19:47 IST (Public, AI label on, link not captured); moved to uploaded/",
+    "id": "film-r-lav-kush",
+    "kind": "film",
+    "aspect_ratio": "16:9",
+    "ready_yt": "Movies/AlphaMind - Shorts/ready/film-r-lav-kush-yt.mp4",
+    "ready_fb": "Movies/AlphaMind - Shorts/ready/film-r-lav-kush-fb.mp4",
+    "thumb": "channel/thumbs/film-r-lav-kush.png",
+    "verdict": "PASS"
+  },
+  "70": {
+    "status": "Scheduled YouTube https://youtube.com/shorts/CC4bZ9_WJx8 (2026-12-03 12:30 IST, Related Video = film #69); Facebook Reel scheduled 2026-12-03 12:30 IST (link not captured); files moved to uploaded/",
+    "id": "film-r-lav-kush-s1",
+    "kind": "short",
+    "aspect_ratio": "9:16",
+    "ready_yt": "Movies/AlphaMind - Shorts/ready/film-r-lav-kush-s1-yt.mp4",
+    "ready_fb": "Movies/AlphaMind - Shorts/ready/film-r-lav-kush-s1-fb.mp4",
+    "thumb": "channel/thumbs/film-r-lav-kush-s1.png",
+    "verdict": "PASS"
+  },
+  "71": {
+    "status": "Scheduled YouTube https://youtube.com/shorts/Y6tPUr7tKuI (2026-12-03 15:45 IST, Related Video = film #69); Facebook Reel scheduled 2026-12-03 15:45 IST (link not captured); files moved to uploaded/",
+    "id": "film-r-lav-kush-s2",
+    "kind": "short",
+    "aspect_ratio": "9:16",
+    "ready_yt": "Movies/AlphaMind - Shorts/ready/film-r-lav-kush-s2-yt.mp4",
+    "ready_fb": "Movies/AlphaMind - Shorts/ready/film-r-lav-kush-s2-fb.mp4",
+    "thumb": "channel/thumbs/film-r-lav-kush-s2.png",
+    "verdict": "PASS"
+  },
+  "72": {
+    "status": "Scheduled YouTube https://youtube.com/shorts/DXk8ckY6XNM (2026-12-03 19:00 IST, Related Video = film #69); Facebook Reel scheduled 2026-12-03 19:00 IST (link not captured); files moved to uploaded/",
+    "id": "film-r-lav-kush-s3",
+    "kind": "short",
+    "aspect_ratio": "9:16",
+    "ready_yt": "Movies/AlphaMind - Shorts/ready/film-r-lav-kush-s3-yt.mp4",
+    "ready_fb": "Movies/AlphaMind - Shorts/ready/film-r-lav-kush-s3-fb.mp4",
+    "thumb": "channel/thumbs/film-r-lav-kush-s3.png",
+    "verdict": "PASS"
+  },
+  "73": {
+    "status": "Scheduled YouTube https://youtube.com/shorts/GIok6kpMb5w (2026-12-03 22:30 IST, Related Video = film #69); Facebook Reel scheduled 2026-12-03 22:30 IST (link not captured); files moved to uploaded/",
+    "id": "film-r-lav-kush-s4",
+    "kind": "short",
+    "aspect_ratio": "9:16",
+    "ready_yt": "Movies/AlphaMind - Shorts/ready/film-r-lav-kush-s4-yt.mp4",
+    "ready_fb": "Movies/AlphaMind - Shorts/ready/film-r-lav-kush-s4-fb.mp4",
+    "thumb": "channel/thumbs/film-r-lav-kush-s4.png",
+    "verdict": "PASS"
+  },
+  "74": {
+    "status": "Scheduled YouTube https://youtu.be/YaxhFVfRapw (2026-12-03 20:00 IST); Facebook video scheduled 2026-12-03 20:00 IST (link not captured); files moved to uploaded/",
+    "id": "film-r-sita-dharti-mein-samaa",
+    "kind": "film",
+    "aspect_ratio": "16:9",
+    "ready_yt": "Movies/AlphaMind - Shorts/ready/film-r-sita-dharti-mein-samaa-yt.mp4",
+    "ready_fb": "Movies/AlphaMind - Shorts/ready/film-r-sita-dharti-mein-samaa-fb.mp4",
+    "thumb": "channel/thumbs/film-r-sita-dharti-mein-samaa.png",
+    "verdict": "PASS"
+  },
+  "75": {
+    "status": "Scheduled YouTube https://youtube.com/shorts/Sv-wl1PyCjE (2026-12-04 12:30 IST); Facebook Reel scheduled 2026-12-04 12:30 IST (link not captured); Related Video pending: film-r-sita-dharti-mein-samaa; files moved to uploaded/",
+    "id": "film-r-sita-dharti-mein-samaa-s1",
+    "kind": "short",
+    "aspect_ratio": "9:16",
+    "ready_yt": "Movies/AlphaMind - Shorts/ready/film-r-sita-dharti-mein-samaa-s1-yt.mp4",
+    "ready_fb": "Movies/AlphaMind - Shorts/ready/film-r-sita-dharti-mein-samaa-s1-fb.mp4",
+    "thumb": "channel/thumbs/film-r-sita-dharti-mein-samaa-s1.png",
+    "verdict": "PASS"
+  },
+  "76": {
+    "status": "Scheduled YouTube https://youtube.com/shorts/3dk4IcSXUtE (2026-12-04 15:45 IST); Facebook Reel scheduled 2026-12-04 15:45 IST (link not captured); Related Video pending: film-r-sita-dharti-mein-samaa; files moved to uploaded/"
+  },
+  "77": {
+    "status": "Scheduled YouTube https://youtube.com/shorts/OzUAnf7v4kU (2026-12-04 19:00 IST); Facebook Reel scheduled 2026-12-04 19:00 IST (link not captured); Related Video pending: film-r-sita-dharti-mein-samaa; files moved to uploaded/"
+  },
+  "78": {
+    "status": "Scheduled YouTube https://youtube.com/shorts/ZRqxErBMuYg (2026-12-04 22:30 IST); Facebook Reel scheduled 2026-12-04 22:30 IST (link not captured); Related Video pending: film-r-sita-dharti-mein-samaa; files moved to uploaded/"
   }
 }

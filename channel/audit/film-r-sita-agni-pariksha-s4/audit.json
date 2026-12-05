@@ -1,0 +1,53 @@
+{
+  "id": "film-r-sita-agni-pariksha-s4",
+  "kind": "short",
+  "title": "Sab Jaan Kar Bhi Shri Ram Ne Pariksha Kyun Li? | Ramayan",
+  "verdict": "PASS",
+  "frame_review": "done",
+  "audited_at": "2026-11-30T08:53:45+05:30",
+  "renders": {
+    "yt": {
+      "path": "channel/studio/out/film-r-sita-agni-pariksha-s4/film-r-sita-agni-pariksha-s4-yt.mp4",
+      "resolution": "1080x1920",
+      "fps": 30,
+      "duration_s": 68.07,
+      "lufs": -14.1,
+      "true_peak_dbtp": -2.3,
+      "outro_verified": "Subscribe / पूरी कथा चैनल पर"
+    },
+    "fb": {
+      "path": "channel/studio/out/film-r-sita-agni-pariksha-s4/film-r-sita-agni-pariksha-s4-fb.mp4",
+      "resolution": "1080x1920",
+      "fps": 30,
+      "duration_s": 68.07,
+      "lufs": -14.1,
+      "true_peak_dbtp": -2.3,
+      "outro_verified": "Follow / पूरी कथा पेज पर"
+    }
+  },
+  "checks": {
+    "zero_character_overlapping": "PASS",
+    "two_outros": "PASS",
+    "loudness": "PASS (-14.1 LUFS, -2.3 dBTP on both -yt and -fb)",
+    "motion_check": "PASS (8 pose checks, 0 blockers, 2 minor passive floor pose warnings)",
+    "frame0_cover": "PASS",
+    "shloka_card": "PASS (Valmiki Ramayana Yuddha Kanda 6.118.19 legible, unclipped)",
+    "safe_zones_9x16": "PASS",
+    "brand_logo": "PASS (top-right AM logo visible throughout including outro)",
+    "thumbnail": "PASS (channel/thumbs/film-r-sita-agni-pariksha-s4.png, 1080x1920, 132 KB)",
+    "metadata": "PASS (channel/metadata/week08.md entry present)"
+  },
+  "not_checked": [
+    "Audio was measured via ffmpeg ebur128 (-14.1 LUFS, -2.3 dBTP), not heard by ear; owner does final listen."
+  ],
+  "issues": [
+    {
+      "severity": "warn",
+      "check": "motion_check",
+      "fix": "scene",
+      "time": null,
+      "line": null,
+      "message": "motion_check.py reported 2 minor passive floor pose warnings ('fold' elR -146 vs -145..5, 'kneelUp' footL/R 88 vs -20..45); visually verified in frames—poses look natural with zero clipping."
+    }
+  ]
+}

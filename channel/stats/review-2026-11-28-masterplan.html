@@ -1,0 +1,157 @@
+<title>Epic Master Plan Review</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: single column worksheet. Thumbnail card first, then master plan card with pick-one chips, notes box, one copy button. */
+:root{
+  --bg:#f6f7f5; --panel:#ffffff; --fg:#1d2420; --muted:#5d6a63; --line:#d9dfdb;
+  --accent:#1f6f5c; --accent-fg:#ffffff; --warn:#a85a00; --hot:#b3261e;
+  --font:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121715; --panel:#1b221f; --fg:#e8eeea; --muted:#9aa8a0; --line:#2e3833;
+  --accent:#5cc3a6; --accent-fg:#0d1512; --warn:#e0a050; --hot:#f2867d; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#121715; --panel:#1b221f; --fg:#e8eeea; --muted:#9aa8a0; --line:#2e3833;
+  --accent:#5cc3a6; --accent-fg:#0d1512; --warn:#e0a050; --hot:#f2867d; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--font);font-size:15px;line-height:1.5;
+  padding-block:24px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+main{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+h1{font-size:24px;margin:0;text-wrap:balance}
+h2{font-size:17px;margin:0}
+p{margin:0}
+.sub{color:var(--muted)}
+.progress{font-family:var(--mono);font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:16px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.file{font-family:var(--mono);font-size:12px;color:var(--muted);word-break:break-all}
+.verdict{font-weight:600}
+.facts{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:4px}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:12px;letter-spacing:.04em;text-transform:uppercase}
+.q{display:flex;flex-direction:column;gap:8px;padding-top:14px;border-top:1px solid var(--line)}
+.qt{font-weight:600}
+.qt .tag{font-family:var(--mono);font-size:12px;color:var(--muted);margin-right:6px}
+.qt .must{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.04em;color:var(--hot);border:1px solid var(--hot);border-radius:3px;padding:0 5px;margin-left:6px;vertical-align:2px}
+.why{color:var(--muted);font-size:13.5px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts label{position:relative}
+.opts input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.opts span{display:inline-block;border:1px solid var(--line);border-radius:4px;padding:6px 12px;cursor:pointer}
+.opts input:checked + span{background:var(--accent);color:var(--accent-fg);border-color:var(--accent)}
+.opts input:focus-visible + span{outline:2px solid var(--accent);outline-offset:2px}
+textarea{width:100%;font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:8px;min-height:56px;resize:vertical}
+button{font:inherit;font-weight:600;background:var(--accent);color:var(--accent-fg);border:0;border-radius:4px;padding:10px 18px;cursor:pointer;align-self:flex-start}
+button:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
+pre{margin:0;white-space:pre-wrap;word-break:break-word;font-family:var(--mono);font-size:12.5px;background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:12px;max-height:320px;overflow:auto}
+.note{color:var(--warn);font-size:13px}
+</style>
+
+<main>
+  <header style="display:flex;flex-direction:column;gap:6px">
+    <h1>Ramayana + Mahabharat master plan, 28 Nov 2026</h1>
+    <p class="sub">9 faisle: 6 master plan ke, 3 thumbnails aur opening rule ke. Har sawaal par ek chip chuno, neeche Copy dabao, chat mein paste karo.</p>
+    <p class="progress" id="prog">0 of 9 answered</p>
+  </header>
+
+  <section class="card" data-file="ideas/epic-master-plan-2027.md">
+    <h2>Saal ka film plan (52 Shanivaar)</h2>
+    <p class="file">ideas/epic-master-plan-2027.md</p>
+    <p class="verdict">26 Ramayana + 26 Mahabharat films, 5 Dec 2026 se 27 Nov 2027. Dono epic Nov 2027 tak poore.</p>
+    <ul class="facts">
+      <li>Ek hafta Ramayana, agla Mahabharat. Festivals ke liye 3 jagah order badla.</li>
+      <li>Week 1 (5 Dec) sirf 7 din door. Ravana's Curses ki script abhi shuru nahi hui.</li>
+      <li>14 kahaniyon ka popular ya kam-jaani hona andaza hai, search nahi chala.</li>
+    </ul>
+    <div class="tbl"><table>
+      <thead><tr><th>Date</th><th>Epic</th><th>Film</th><th>Type</th></tr></thead>
+      <tbody>
+        <tr><td>5 Dec</td><td>Ramayana</td><td>रावण के पाँच श्राप</td><td>Popular</td></tr>
+        <tr><td>12 Dec</td><td>Mahabharat</td><td>भीष्म की प्रतिज्ञा</td><td>Popular</td></tr>
+        <tr><td>19 Dec</td><td>Ramayana</td><td>सीता अग्नि में क्यों उतरीं</td><td>Popular</td></tr>
+        <tr><td>26 Dec</td><td>Mahabharat</td><td>अम्बा का बदला</td><td>Kam-jaani</td></tr>
+        <tr><td>2 Jan</td><td>Ramayana</td><td>चौदह साल का इंतज़ार (Bharat)</td><td>Kam-jaani</td></tr>
+        <tr><td>9 Jan</td><td>Mahabharat</td><td>कर्ण का जन्म</td><td>Popular</td></tr>
+        <tr><td>16 Jan</td><td>Ramayana</td><td>जिस दिन राम राजा बने</td><td>Popular (andaza)</td></tr>
+        <tr><td>23 Jan</td><td>Mahabharat</td><td>पांडु का श्राप</td><td>Kam-jaani</td></tr>
+      </tbody>
+    </table></div>
+    <div class="qs" data-set="mp"></div>
+    <textarea id="n-mp" aria-label="Master plan suggestion" placeholder="Master plan par koi aur baat (optional)"></textarea>
+  </section>
+
+  <section class="card" data-file="thumbs/live-2026-11-28 + opening rule">
+    <h2>Thumbnails aur opening rule</h2>
+    <p class="file">thumbs/live-2026-11-28/ (5 files, Hindi font bug fixed)</p>
+    <p class="verdict">5 thumbnails ready aur check ho gaye. Hindi text ab sahi hai (उगे, विनती, श्री राम). YouTube par abhi kuch nahi lagaya.</p>
+    <div class="qs" data-set="th"></div>
+    <textarea id="n-th" aria-label="Thumbnail suggestion" placeholder="Thumbnails par koi aur baat (optional)"></textarea>
+  </section>
+
+  <section class="card">
+    <h2>Aapke jawab</h2>
+    <p class="note">Copy dabao, phir chat mein paste karo.</p>
+    <button id="copy" type="button">Copy my answers</button>
+    <pre id="out"></pre>
+  </section>
+</main>
+
+<script>
+(function(){
+  var DATA={
+    mp:[
+      {id:'M-D1',must:1,t:'Rhythm: har hafte Ramayana aur Mahabharat badal ke?',why:'Festivals ke liye 3 jagah order badla hai (Apr, May, Aug–Sep).',o:['Approve','Change: 2 Ramayana : 1 Mahabharat','Change (suggestion mein)','Later']},
+      {id:'M-D2',t:'Mix: 40 popular : 12 kam-jaani films + har film ke Shorts mein 1 anjaana angle?',why:'Draupadi Short (popular kahani, anjaana angle) ko 1,011 views. Ravana film (sabse popular kahani) ko 5 din mein 8. Sirf 6 videos ka data.',o:['Approve','Change: 2:1','Change: 1:1','Later']},
+      {id:'M-D3',must:1,t:'Karna: kab jaaye?',why:'Kram mein Karna ki Rangbhoomi Feb mein aati hai, Karna ka ant Sep mein (Pitru Paksha).',o:['(A) Draft 20 Feb + 4 Sep nayi film "Karna\'s Last Day"','(B) Draft 4 Sep, kram se bahar','Change (suggestion mein)','Later']},
+      {id:'M-D4',must:1,t:'Ramayana ka order: pehle ant (Dec–Mar), phir 3 Apr Ram Navami se shuru se?',why:'Week 1 ka outro isi par tika hai.',o:['Approve','Change: abhi shuru se (Bala Kanda)','Change (suggestion mein)','Later']},
+      {id:'M-D5',t:'Nov 2027 ke dono finale ke baad agli katha?',why:'',o:['Shiv Purana series','Krishna ki kahaniyan','Bachi kahaniyan 2028 mein','Later (Oct 2027 mein)']},
+      {id:'M-D6',t:'Is file ka kya karein?',why:'',o:['Mark reviewed','Keep open']}
+    ],
+    th:[
+      {id:'T-1',t:'Ram Setu ka text "तीन दिन की विनती" rakhein?',why:'Yeh title ke Hindi hisse ka hoobahoo copy hai. Rule kehta hai repeat na karo. Naya text = naya picture.',o:['Rakho (jaisa approve kiya tha)','Naya text + naya picture banao']},
+      {id:'T-2',t:'"Pichhli katha" line poori hata sakte hain?',why:'Abhi rule: pehle 60 s ke baad aaye, par line zaroori hai.',o:['Line rahe, 60 s ke baad','Hata sakte hain (scripter ki marzi)']},
+      {id:'T-3',t:'Karna film (abhi bani nahi) ko bhi naya opening rule?',why:'Abhi woh purani films mein gini gayi hai, isliye chhoot hai.',o:['Haan, naya opening','Nahi, purana hi']}
+    ]
+  };
+  Object.keys(DATA).forEach(function(k){
+    var box=document.querySelector('.qs[data-set="'+k+'"]');
+    DATA[k].forEach(function(q){
+      var d=document.createElement('div');d.className='q';d.setAttribute('data-id',q.id);
+      var h='<p class="qt"><span class="tag">'+q.id+'</span>'+q.t+(q.must?'<span class="must">ZAROORI</span>':'')+'</p>';
+      if(q.why)h+='<p class="why">'+q.why+'</p>';
+      h+='<div class="opts">'+q.o.map(function(o,i){return '<label><input type="radio" id="'+q.id+'-'+i+'" name="'+q.id+'" value="'+o.replace(/"/g,'&quot;')+'"><span>'+o+'</span></label>'}).join('')+'</div>';
+      d.innerHTML=h;box.appendChild(d);
+    });
+  });
+  var qs=[].slice.call(document.querySelectorAll('.q[data-id]'));
+  function val(q){var c=q.querySelector('input:checked');return c?c.value:null}
+  function build(){
+    var out=['REVIEW ANSWERS 2026-11-28 (master plan)'];
+    [].slice.call(document.querySelectorAll('section.card[data-file]')).forEach(function(sec){
+      out.push('', sec.getAttribute('data-file'));
+      [].slice.call(sec.querySelectorAll('.q')).forEach(function(q){
+        var t=q.querySelector('.qt').textContent.replace('ZAROORI','').replace(/\s+/g,' ').trim();
+        out.push('- '+t+' -> '+(val(q)||'NO ANSWER'));
+      });
+      var n=sec.querySelector('textarea');
+      if(n&&n.value.trim())out.push('- Suggestion: '+n.value.trim());
+    });
+    return out.join('\n');
+  }
+  function refresh(){
+    var done=qs.filter(function(q){return val(q)}).length;
+    document.getElementById('prog').textContent=done+' of '+qs.length+' answered';
+    document.getElementById('out').textContent=build();
+  }
+  document.addEventListener('input',refresh);
+  document.addEventListener('change',refresh);
+  document.getElementById('copy').addEventListener('click',function(){
+    var b=this, txt=build();
+    function fallback(){var r=document.createRange();r.selectNodeContents(document.getElementById('out'));var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Text select ho gaya. Cmd+C dabao.'}
+    try{navigator.clipboard.writeText(txt).then(function(){b.textContent='Copied. Chat mein paste karo.'},fallback)}catch(e){fallback()}
+  });
+  refresh();
+})();
+</script>

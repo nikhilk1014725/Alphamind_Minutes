@@ -15,7 +15,9 @@ Usage (run from anywhere):
   python3 channel/tools/yt_api.py search "phrase" [--days 30] [--max 50] [--order viewCount|relevance|date]
                                                              search Shorts-length videos in India/Hindi, with channel size and views per subscriber
   python3 channel/tools/yt_api.py suggest "seed"             search suggestions (no key needed)
-  python3 channel/tools/yt_api.py quota                      calls made today by this tool (local count)
+  python3 channel/tools/yt_api.py comments [VIDEO_ID] [--days 7] [--max 100] [--json]
+                                                             public comments + replies (whole channel if no id), flags ones we have not answered
+  python3 channel/tools/yt_api.py quota                    calls made today by this tool (local count)
 
 Quota (Google, read 2026-10-31): 100 search.list calls a day, and 10,000 units a day for
 everything else; a read costs 1 unit. Resets at midnight Pacific. This tool counts its own
@@ -228,6 +230,61 @@ def cmd_suggest(a):
     print(" | ".join(d[1]))
 
 
+def cmd_comments(a):
+    """Read public comments (and their replies) on one video, or on the whole channel. 1 unit per page."""
+    params = dict(part="snippet,replies", maxResults=100, order=a.order, textFormat="plainText")
+    if a.video:
+        params["videoId"] = a.video
+    else:
+        params["allThreadsRelatedToChannelId"] = CHANNEL_ID
+    threads, token = [], None
+    while len(threads) < a.max:
+        if token:
+            params["pageToken"] = token
+        data = call("commentThreads", **params)
+        threads += data.get("items", [])
+        token = data.get("nextPageToken")
+        if not token:
+            break
+    threads = threads[:a.max]
+    if a.days:
+        cut = dt.datetime.utcnow() - dt.timedelta(days=a.days)
+        threads = [t for t in threads if dt.datetime.strptime(t["snippet"]["topLevelComment"]["snippet"]["publishedAt"][:19], "%Y-%m-%dT%H:%M:%S") >= cut]
+    if a.json:
+        print(json.dumps(threads, ensure_ascii=False, indent=1))
+        return
+    if not threads:
+        print("No comments")
+        return
+    titles = {}
+    if not a.video:
+        vids = sorted({t["snippet"].get("videoId") for t in threads if t["snippet"].get("videoId")})
+        for i in range(0, len(vids), 50):
+            for v in video_rows(vids[i:i + 50]):
+                titles[v["id"]] = v["title"]
+    unanswered = 0
+    for t in threads:
+        s = t["snippet"]
+        c = s["topLevelComment"]["snippet"]
+        reps = t.get("replies", {}).get("comments", [])
+        ours = any(r["snippet"].get("authorChannelId", {}).get("value") == CHANNEL_ID for r in reps)
+        if c.get("authorChannelId", {}).get("value") == CHANNEL_ID:
+            ours = True  # our own pinned / prompt comment, nothing to answer
+        if not ours:
+            unanswered += 1
+        vid = s.get("videoId", a.video)
+        print("— %s | %s | likes %d | replies %d%s | video %s %s" % (
+            c["publishedAt"][:16].replace("T", " "), c["authorDisplayName"], c.get("likeCount", 0),
+            s.get("totalReplyCount", 0), "" if ours else " | NOT ANSWERED BY US",
+            vid, ("(" + titles[vid][:50] + ")") if vid in titles else ""))
+        print("  " + c["textDisplay"].replace("\n", "\n  "))
+        for r in reps:
+            rs = r["snippet"]
+            print("    ↳ %s: %s" % (rs["authorDisplayName"], rs["textDisplay"].replace("\n", " ")))
+        print("  thread id: %s" % t["id"])
+    print("\n%d comment threads, %d not answered by us (UTC times)" % (len(threads), unanswered))
+
+
 def cmd_quota(a):
     d = quota_load()
     print("Day (PT) %s: search calls %d of 100, other calls %d (units about equal calls; limit 10,000)" % (d["day"], d["search"], d["other"]))
@@ -255,6 +312,13 @@ def main():
     g = s.add_parser("suggest")
     g.add_argument("seed")
     g.set_defaults(f=cmd_suggest)
+    c = s.add_parser("comments")
+    c.add_argument("video", nargs="?", help="video id; leave out for every video on our channel")
+    c.add_argument("--max", type=int, default=100, help="most comment threads to read (100 per API unit)")
+    c.add_argument("--days", type=int, default=0, help="only comments from the last N days")
+    c.add_argument("--order", default="time", choices=["time", "relevance"])
+    c.add_argument("--json", action="store_true")
+    c.set_defaults(f=cmd_comments)
     s.add_parser("quota").set_defaults(f=cmd_quota)
     a = p.parse_args()
     a.f(a)

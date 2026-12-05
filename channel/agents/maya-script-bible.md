@@ -21,13 +21,14 @@ We copy the **craft** (shapes, rhythm, ratios), never their sentences, scenes in
 Plus: plain spoken Hindi, no English words in narration, no hype words, numbers only to count pressure (turn big numbers into a human image).
 
 ## B. Film recipe (12:00; scale the clock to the runtime)
+**Opening changed (owner, 2026-11-28, from the Ravana's Curses film on; PRINCIPLES 42/45/67):** picture/shock with the title's question by 0:10 → shloka right after (≈0:10-0:25, never first) → contradiction → promise; the पिछली कथा line moves out of the first minute (later, or one short line folded in after the story has started). The rows below show the old clock (shloka first) for older films.
 | Step | Clock | Words | Write |
 |---|---|---|---|
-| Shloka | 0:00-0:08 | — | the source verse, Knox chant (our rule; Maya uses a silent caption lead) |
+| Shloka | 0:00-0:08 (from 2026-11-28: after the hook, ≈0:10-0:25, owner, 2026-11-28) | — | the source verse, Knox chant (our rule; Maya uses a silent caption lead) |
 | Picture / shock | 0:08-0:22 | 35-45 | 3-5 sentences of 3-10 words: place, body, object |
 | Contradiction | 0:22-0:45 | 40-55 | cost ladder (4 one-line costs) + 3 short questions, OR one paradox question |
 | Promise + jump | 0:45-1:05 | 35-45 | "इसका जवाब… से भी पहले शुरू होता है", name, a time marker |
-| पिछली कथा (ours) | ~1:05 | 15-25 | one line linking the last film to today (calm) |
+| पिछली कथा (ours) | ~1:05 (from 2026-11-28: never before 1:00; later, or folded in briefly once the story runs, owner, 2026-11-28) | 15-25 | one line linking the last film to today (calm) |
 | Act 1 | 1:05-4:15 | 400-450 | 3-4 scenes; first speech by 1:30; plant 4-6 details; set-piece reversal at 3:20-4:00; a chant at the boon/curse |
 | Pivot (41-50%) | 4:50-5:30 | 60-80 | the irreversible act + an act-break sentence |
 | Escalation | 5:30-8:45 | 400-450 | 5-6 scenes of 25-55 s; trials in threes; pay the hook's ladder in order; one 16-25 s hinge chapter |
@@ -55,7 +56,7 @@ Totals: 1,350-1,500 voiced words; 3-5 chant slots of 8-15 s, each at the hinge o
 Topic pick (score ≥ 7 of 12, 0-2 each): famous figure; a fact viewers think they know; a flip (someone else paid / the delay was the call / the weapon turned); a close bond; a concrete number or object; pays off fully inside the Short. Prefer a secondary figure of a famous story (Urmila, Vasuki, Gajendra). Never a series, "Episode N" or a trailer-only Short (series 0.3-0.5x). Questions: at most 1-2.
 
 ## D. Our standard on top of Maya (owner rules that win)
-Shloka in every film and Short (Knox chant) · tone tag per line (`voice-playbook.md`) · mood `theme` per scene · film order hook → पिछली कथा → story → अगली कथा → voiced outro · frame 0 = characters + title · Hindi narration, English captions · -14 LUFS.
+Shloka in every film and Short (Knox chant) · tone tag per line (`voice-playbook.md`) · mood `theme` per scene · film order hook → पिछली कथा → story (from 2026-11-28: hook with the title's question by 0:10 → shloka → story, पिछली कथा out of the first minute, owner, 2026-11-28) → अगली कथा → voiced outro · frame 0 = characters + title · Hindi narration, English captions · -14 LUFS.
 
 ## E. Packaging (titles, descriptions, comments) — `analysis-shorts.md` section 10
 - Short title: one sentence, 67-72 characters, the same claim as the first spoken line; no "Episode/Part", no bare question, no abstract nickname.
